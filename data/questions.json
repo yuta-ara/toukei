@@ -1318,5 +1318,995 @@
     "question": "過学習とは何か。",
     "answer": "訓練データの偶然の特徴まで学習して未知データへの性能が悪化すること。",
     "explanation": "複雑なモデルは訓練誤差を下げやすいが、ノイズまで再現すると汎化性能が落ちる。交差検証や正則化などで対策する。"
+  },
+  {
+    "id": "STAT-0133",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "不偏分散",
+    "type": "calculation",
+    "question": "\\(0,2,4\\) の不偏分散を求めよ。",
+    "answer": "\\(s^2=4\\)",
+    "explanation": "標本平均は2、偏差は \\(-2,0,2\\)。平均を推定したため自由度は2。\\[s^2=\\frac{\\sum_i(x_i-\\bar x)^2}{3-1}=\\frac{2\\cdot4}2=4\\]"
+  },
+  {
+    "id": "STAT-0134",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "不偏分散",
+    "type": "calculation",
+    "question": "\\(2,5,8\\) の不偏分散を求めよ。",
+    "answer": "\\(s^2=9\\)",
+    "explanation": "標本平均は5、偏差は \\(-3,0,3\\)。平均を推定したため自由度は2。\\[s^2=\\frac{\\sum_i(x_i-\\bar x)^2}{3-1}=\\frac{2\\cdot9}2=9\\]"
+  },
+  {
+    "id": "STAT-0135",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "不偏分散",
+    "type": "calculation",
+    "question": "\\(8,12,16\\) の不偏分散を求めよ。",
+    "answer": "\\(s^2=16\\)",
+    "explanation": "標本平均は12、偏差は \\(-4,0,4\\)。平均を推定したため自由度は2。\\[s^2=\\frac{\\sum_i(x_i-\\bar x)^2}{3-1}=\\frac{2\\cdot16}2=16\\]"
+  },
+  {
+    "id": "STAT-0136",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "単回帰",
+    "type": "calculation",
+    "question": "\\(r=0.6,s_x=2,s_y=5,\\bar x=10,\\bar y=20\\) のとき、切片ありの単回帰直線の傾きと切片を求めよ。",
+    "answer": "\\(\\hat\\beta_1=1.5,\\hat\\beta_0=5\\)",
+    "explanation": "傾きは共分散を説明変数の分散で割った値。\\[\\hat\\beta_1=r\\frac{s_y}{s_x}=1.5,\\quad \\hat\\beta_0=\\bar y-\\hat\\beta_1\\bar x=5\\]。回帰直線は平均点を通る。"
+  },
+  {
+    "id": "STAT-0137",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "単回帰",
+    "type": "calculation",
+    "question": "\\(r=-0.8,s_x=4,s_y=10,\\bar x=8,\\bar y=5\\) のとき、切片ありの単回帰直線の傾きと切片を求めよ。",
+    "answer": "\\(\\hat\\beta_1=-2,\\hat\\beta_0=21\\)",
+    "explanation": "傾きは共分散を説明変数の分散で割った値。\\[\\hat\\beta_1=r\\frac{s_y}{s_x}=-2,\\quad \\hat\\beta_0=\\bar y-\\hat\\beta_1\\bar x=21\\]。回帰直線は平均点を通る。"
+  },
+  {
+    "id": "STAT-0138",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "単回帰",
+    "type": "calculation",
+    "question": "\\(r=0.5,s_x=3,s_y=6,\\bar x=4,\\bar y=10\\) のとき、切片ありの単回帰直線の傾きと切片を求めよ。",
+    "answer": "\\(\\hat\\beta_1=1,\\hat\\beta_0=6\\)",
+    "explanation": "傾きは共分散を説明変数の分散で割った値。\\[\\hat\\beta_1=r\\frac{s_y}{s_x}=1,\\quad \\hat\\beta_0=\\bar y-\\hat\\beta_1\\bar x=6\\]。回帰直線は平均点を通る。"
+  },
+  {
+    "id": "STAT-0139",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "移動平均",
+    "type": "calculation",
+    "question": "連続3期の観測値が \\(10,15,20\\)。中央期の3期単純移動平均は？",
+    "answer": "\\(\\frac{45}3=15\\)",
+    "explanation": "中央期とその前後の観測値を等しい重みで平均する。\\[M_t=\\frac{x_{t-1}+x_t+x_{t+1}}3=\\frac{10+15+20}3\\]"
+  },
+  {
+    "id": "STAT-0140",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "移動平均",
+    "type": "calculation",
+    "question": "連続3期の観測値が \\(80,100,90\\)。中央期の3期単純移動平均は？",
+    "answer": "\\(\\frac{270}3=90\\)",
+    "explanation": "中央期とその前後の観測値を等しい重みで平均する。\\[M_t=\\frac{x_{t-1}+x_t+x_{t+1}}3=\\frac{80+100+90}3\\]"
+  },
+  {
+    "id": "STAT-0141",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "移動平均",
+    "type": "calculation",
+    "question": "連続3期の観測値が \\(5,11,8\\)。中央期の3期単純移動平均は？",
+    "answer": "\\(\\frac{24}3=8\\)",
+    "explanation": "中央期とその前後の観測値を等しい重みで平均する。\\[M_t=\\frac{x_{t-1}+x_t+x_{t+1}}3=\\frac{5+11+8}3\\]"
+  },
+  {
+    "id": "STAT-0142",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "calculation",
+    "question": "不良率0.1、不良品の陽性率0.8、正常品の陽性率0.2。陽性だった品が不良である確率を小数第4位まで求めよ。",
+    "answer": "\\(P(D\\mid +)\\approx 0.3077\\)",
+    "explanation": "陽性には真陽性と偽陽性がある。\\[P(D\\mid +)=\\frac{P(+\\mid D)P(D)}{P(+\\mid D)P(D)+P(+\\mid D^c)P(D^c)}=\\frac{0.08}{0.26}\\]。事前確率も考慮する。"
+  },
+  {
+    "id": "STAT-0143",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "calculation",
+    "question": "不良率0.2、不良品の陽性率0.9、正常品の陽性率0.05。陽性だった品が不良である確率を小数第4位まで求めよ。",
+    "answer": "\\(P(D\\mid +)\\approx 0.8182\\)",
+    "explanation": "陽性には真陽性と偽陽性がある。\\[P(D\\mid +)=\\frac{P(+\\mid D)P(D)}{P(+\\mid D)P(D)+P(+\\mid D^c)P(D^c)}=\\frac{0.18}{0.22}\\]。事前確率も考慮する。"
+  },
+  {
+    "id": "STAT-0144",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "calculation",
+    "question": "不良率0.05、不良品の陽性率0.95、正常品の陽性率0.05。陽性だった品が不良である確率を小数第4位まで求めよ。",
+    "answer": "\\(P(D\\mid +)\\approx 0.5000\\)",
+    "explanation": "陽性には真陽性と偽陽性がある。\\[P(D\\mid +)=\\frac{P(+\\mid D)P(D)}{P(+\\mid D)P(D)+P(+\\mid D^c)P(D^c)}=\\frac{0.0475}{0.095}\\]。事前確率も考慮する。"
+  },
+  {
+    "id": "STAT-0145",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン確率",
+    "type": "calculation",
+    "question": "\\(X\\sim\\operatorname{Poisson}(2)\\) の \\(P(X=0)\\) を指数関数のまま求めよ。",
+    "answer": "\\(\\frac{1}{1}e^{-2}\\)",
+    "explanation": "ポアソン分布の確率質量関数に代入する。\\[P(X=k)=\\frac{\\lambda^ke^{-\\lambda}}{k!}=\\frac{2^{0}e^{-2}}{1}\\]"
+  },
+  {
+    "id": "STAT-0146",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン確率",
+    "type": "calculation",
+    "question": "\\(X\\sim\\operatorname{Poisson}(3)\\) の \\(P(X=1)\\) を指数関数のまま求めよ。",
+    "answer": "\\(\\frac{3}{1}e^{-3}\\)",
+    "explanation": "ポアソン分布の確率質量関数に代入する。\\[P(X=k)=\\frac{\\lambda^ke^{-\\lambda}}{k!}=\\frac{3^{1}e^{-3}}{1}\\]"
+  },
+  {
+    "id": "STAT-0147",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン確率",
+    "type": "calculation",
+    "question": "\\(X\\sim\\operatorname{Poisson}(4)\\) の \\(P(X=2)\\) を指数関数のまま求めよ。",
+    "answer": "\\(\\frac{16}{2}e^{-4}\\)",
+    "explanation": "ポアソン分布の確率質量関数に代入する。\\[P(X=k)=\\frac{\\lambda^ke^{-\\lambda}}{k!}=\\frac{4^{2}e^{-4}}{2}\\]"
+  },
+  {
+    "id": "STAT-0148",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "正規近似",
+    "type": "calculation",
+    "question": "二項分布 \\(X\\sim B(100,0.5)\\) について、連続補正を行い \\(P(X\\le 55)\\) の正規近似を標準正規分布関数 \\(\\Phi\\) で表せ。",
+    "answer": "\\(\\Phi\\left(\\frac{55.5-50}{\\sqrt{25}}\\right)\\)",
+    "explanation": "平均は \\(np=50\\)、分散は \\(np(1-p)=25\\)。整数の上端を0.5だけ広げるので \\[P(X\\le k)\\approx \\Phi\\left(\\frac{k+0.5-np}{\\sqrt{np(1-p)}}\\right)\\]。"
+  },
+  {
+    "id": "STAT-0149",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "正規近似",
+    "type": "calculation",
+    "question": "二項分布 \\(X\\sim B(200,0.4)\\) について、連続補正を行い \\(P(X\\le 85)\\) の正規近似を標準正規分布関数 \\(\\Phi\\) で表せ。",
+    "answer": "\\(\\Phi\\left(\\frac{85.5-80}{\\sqrt{48}}\\right)\\)",
+    "explanation": "平均は \\(np=80\\)、分散は \\(np(1-p)=48\\)。整数の上端を0.5だけ広げるので \\[P(X\\le k)\\approx \\Phi\\left(\\frac{k+0.5-np}{\\sqrt{np(1-p)}}\\right)\\]。"
+  },
+  {
+    "id": "STAT-0150",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "正規近似",
+    "type": "calculation",
+    "question": "二項分布 \\(X\\sim B(400,0.25)\\) について、連続補正を行い \\(P(X\\le 110)\\) の正規近似を標準正規分布関数 \\(\\Phi\\) で表せ。",
+    "answer": "\\(\\Phi\\left(\\frac{110.5-100}{\\sqrt{75}}\\right)\\)",
+    "explanation": "平均は \\(np=100\\)、分散は \\(np(1-p)=75\\)。整数の上端を0.5だけ広げるので \\[P(X\\le k)\\approx \\Phi\\left(\\frac{k+0.5-np}{\\sqrt{np(1-p)}}\\right)\\]。"
+  },
+  {
+    "id": "STAT-0151",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母比率の信頼区間",
+    "type": "calculation",
+    "question": "独立な100件のうち40件が該当した。Wald型95%信頼区間を1.96を使い小数第3位まで求めよ。",
+    "answer": "\\([0.304,0.496]\\)",
+    "explanation": "標本比率は \\(\\hat p=40/100=0.4\\)。正規近似の標準誤差を使う。\\[\\hat p\\pm1.96\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}=0.4\\pm0.09602\\]"
+  },
+  {
+    "id": "STAT-0152",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母比率の信頼区間",
+    "type": "calculation",
+    "question": "独立な400件のうち100件が該当した。Wald型95%信頼区間を1.96を使い小数第3位まで求めよ。",
+    "answer": "\\([0.208,0.292]\\)",
+    "explanation": "標本比率は \\(\\hat p=100/400=0.25\\)。正規近似の標準誤差を使う。\\[\\hat p\\pm1.96\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}=0.25\\pm0.0424352\\]"
+  },
+  {
+    "id": "STAT-0153",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母比率の信頼区間",
+    "type": "calculation",
+    "question": "独立な400件のうち200件が該当した。Wald型95%信頼区間を1.96を使い小数第3位まで求めよ。",
+    "answer": "\\([0.451,0.549]\\)",
+    "explanation": "標本比率は \\(\\hat p=200/400=0.5\\)。正規近似の標準誤差を使う。\\[\\hat p\\pm1.96\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}=0.5\\pm0.049\\]"
+  },
+  {
+    "id": "STAT-0154",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "母平均のz検定",
+    "type": "calculation",
+    "question": "正規母集団からの独立標本で \\(\\mu_0=100,\\bar x=104,\\sigma=10,n=25\\)。母分散既知、両側5%検定（臨界値±1.96）の統計量と結論は？",
+    "answer": "\\(z=2\\)、帰無仮説を棄却する。",
+    "explanation": "帰無仮説の下で \\[z=\\frac{\\bar x-\\mu_0}{\\sigma/\\sqrt n}=2\\]。両側検定では絶対値を1.96と比較する。"
+  },
+  {
+    "id": "STAT-0155",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "母平均のz検定",
+    "type": "calculation",
+    "question": "正規母集団からの独立標本で \\(\\mu_0=50,\\bar x=48,\\sigma=8,n=64\\)。母分散既知、両側5%検定（臨界値±1.96）の統計量と結論は？",
+    "answer": "\\(z=-2\\)、帰無仮説を棄却する。",
+    "explanation": "帰無仮説の下で \\[z=\\frac{\\bar x-\\mu_0}{\\sigma/\\sqrt n}=-2\\]。両側検定では絶対値を1.96と比較する。"
+  },
+  {
+    "id": "STAT-0156",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "母平均のz検定",
+    "type": "calculation",
+    "question": "正規母集団からの独立標本で \\(\\mu_0=10,\\bar x=11,\\sigma=4,n=36\\)。母分散既知、両側5%検定（臨界値±1.96）の統計量と結論は？",
+    "answer": "\\(z=1.5\\)、帰無仮説を棄却しない。",
+    "explanation": "帰無仮説の下で \\[z=\\frac{\\bar x-\\mu_0}{\\sigma/\\sqrt n}=1.5\\]。両側検定では絶対値を1.96と比較する。"
+  },
+  {
+    "id": "STAT-0157",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対応のあるt検定",
+    "type": "calculation",
+    "question": "独立な対象の前後差が正規分布に従い、\\(n=5,\\bar d=2,s_d=2\\)。平均差0のt検定統計量と自由度を求めよ。",
+    "answer": "\\(t=\\frac{2\\sqrt{5}}{2},\\ df=4\\)",
+    "explanation": "同じ対象の差を一標本として扱う。\\[t=\\frac{\\bar d}{s_d/\\sqrt n}=\\frac{2\\sqrt{5}}{2}\\]。差の母分散が未知なので自由度はn−1。"
+  },
+  {
+    "id": "STAT-0158",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対応のあるt検定",
+    "type": "calculation",
+    "question": "独立な対象の前後差が正規分布に従い、\\(n=10,\\bar d=3,s_d=3\\)。平均差0のt検定統計量と自由度を求めよ。",
+    "answer": "\\(t=\\frac{3\\sqrt{10}}{3},\\ df=9\\)",
+    "explanation": "同じ対象の差を一標本として扱う。\\[t=\\frac{\\bar d}{s_d/\\sqrt n}=\\frac{3\\sqrt{10}}{3}\\]。差の母分散が未知なので自由度はn−1。"
+  },
+  {
+    "id": "STAT-0159",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対応のあるt検定",
+    "type": "calculation",
+    "question": "独立な対象の前後差が正規分布に従い、\\(n=17,\\bar d=1,s_d=4\\)。平均差0のt検定統計量と自由度を求めよ。",
+    "answer": "\\(t=\\frac{1\\sqrt{17}}{4},\\ df=16\\)",
+    "explanation": "同じ対象の差を一標本として扱う。\\[t=\\frac{\\bar d}{s_d/\\sqrt n}=\\frac{1\\sqrt{17}}{4}\\]。差の母分散が未知なので自由度はn−1。"
+  },
+  {
+    "id": "STAT-0160",
+    "grade": "2級",
+    "category": "カイ二乗検定",
+    "subcategory": "適合度",
+    "type": "calculation",
+    "question": "3カテゴリー等確率という仮説に対し、観測度数が \\(24,16,20\\)。適合度検定の統計量と自由度は？",
+    "answer": "\\(\\chi^2=1.6,\\ df=2\\)",
+    "explanation": "各カテゴリーの期待度数は20。\\[\\chi^2=\\sum_i\\frac{(O_i-E_i)^2}{E_i}=\\frac{(24-20)^2+(16-20)^2+(20-20)^2}{20}=1.6\\]。推定母数がないので自由度は2。"
+  },
+  {
+    "id": "STAT-0161",
+    "grade": "2級",
+    "category": "カイ二乗検定",
+    "subcategory": "適合度",
+    "type": "calculation",
+    "question": "3カテゴリー等確率という仮説に対し、観測度数が \\(15,25,20\\)。適合度検定の統計量と自由度は？",
+    "answer": "\\(\\chi^2=2.5,\\ df=2\\)",
+    "explanation": "各カテゴリーの期待度数は20。\\[\\chi^2=\\sum_i\\frac{(O_i-E_i)^2}{E_i}=\\frac{(15-20)^2+(25-20)^2+(20-20)^2}{20}=2.5\\]。推定母数がないので自由度は2。"
+  },
+  {
+    "id": "STAT-0162",
+    "grade": "2級",
+    "category": "カイ二乗検定",
+    "subcategory": "適合度",
+    "type": "calculation",
+    "question": "3カテゴリー等確率という仮説に対し、観測度数が \\(30,20,10\\)。適合度検定の統計量と自由度は？",
+    "answer": "\\(\\chi^2=10,\\ df=2\\)",
+    "explanation": "各カテゴリーの期待度数は20。\\[\\chi^2=\\sum_i\\frac{(O_i-E_i)^2}{E_i}=\\frac{(30-20)^2+(20-20)^2+(10-20)^2}{20}=10\\]。推定母数がないので自由度は2。"
+  },
+  {
+    "id": "STAT-0163",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "層化抽出",
+    "type": "calculation",
+    "question": "母集団を100人と900人の2層に分けた。各層の単純無作為標本平均は20と60。母集団平均の層化推定値は？",
+    "answer": "\\(56\\)",
+    "explanation": "標本数ではなく母集団の層サイズで重み付けする。\\[\\hat\\mu_{\\rm st}=\\sum_h\\frac{N_h}{N}\\bar x_h=\\frac{100\\cdot20+900\\cdot60}{1000}\\]"
+  },
+  {
+    "id": "STAT-0164",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "層化抽出",
+    "type": "calculation",
+    "question": "母集団を200人と800人の2層に分けた。各層の単純無作為標本平均は30と50。母集団平均の層化推定値は？",
+    "answer": "\\(46\\)",
+    "explanation": "標本数ではなく母集団の層サイズで重み付けする。\\[\\hat\\mu_{\\rm st}=\\sum_h\\frac{N_h}{N}\\bar x_h=\\frac{200\\cdot30+800\\cdot50}{1000}\\]"
+  },
+  {
+    "id": "STAT-0165",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "層化抽出",
+    "type": "calculation",
+    "question": "母集団を300人と700人の2層に分けた。各層の単純無作為標本平均は40と70。母集団平均の層化推定値は？",
+    "answer": "\\(61\\)",
+    "explanation": "標本数ではなく母集団の層サイズで重み付けする。\\[\\hat\\mu_{\\rm st}=\\sum_h\\frac{N_h}{N}\\bar x_h=\\frac{300\\cdot40+700\\cdot70}{1000}\\]"
+  },
+  {
+    "id": "STAT-0166",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "実験計画",
+    "type": "concept",
+    "question": "フィッシャーの実験計画3原則と役割を説明せよ。",
+    "answer": "反復・無作為化・局所管理。",
+    "explanation": "反復は誤差分散 \\(\\sigma^2\\) の推定と精度向上、無作為化は交絡の平均的な均衡、局所管理はブロック内比較で既知のばらつきを抑える。"
+  },
+  {
+    "id": "STAT-0167",
+    "grade": "2級",
+    "category": "カイ二乗検定",
+    "subcategory": "独立性",
+    "type": "concept",
+    "question": "3行4列の分割表の独立性検定の自由度と期待度数を記せ。",
+    "answer": "\\(df=6,\\quad E_{ij}=\\frac{R_iC_j}{N}\\)",
+    "explanation": "独立モデルの自由度は \\((3-1)(4-1)=6\\)。行・列の周辺比率の積に全度数を掛けると期待度数になる。"
+  },
+  {
+    "id": "STAT-0168",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "F分布",
+    "type": "concept",
+    "question": "独立な正規標本について、等分散仮説下の不偏分散の比はどの分布に従うか。",
+    "answer": "\\(\\frac{S_1^2}{S_2^2}\\sim F(n_1-1,n_2-1)\\)",
+    "explanation": "各標本で \\((n_i-1)S_i^2/\\sigma^2\\sim\\chi^2_{n_i-1}\\)。独立なカイ二乗変数をそれぞれ自由度で割った比がF分布となる。"
+  },
+  {
+    "id": "STAT-0169",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "密度の正規化",
+    "type": "calculation",
+    "question": "\\(f(x)=cx^{1}\\quad(0<x<1)\\)、範囲外は0。cと期待値を求めよ。",
+    "answer": "\\(c=2,\\ E[X]=\\frac{2}{3}\\)",
+    "explanation": "密度の積分は1である。\\[1=c\\int_0^1x^{1}dx=\\frac c{2}\\]。期待値は \\[E[X]=(2)\\int_0^1x^{2}dx=\\frac{2}{3}\\]"
+  },
+  {
+    "id": "STAT-0170",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "密度の正規化",
+    "type": "calculation",
+    "question": "\\(f(x)=cx^{2}\\quad(0<x<1)\\)、範囲外は0。cと期待値を求めよ。",
+    "answer": "\\(c=3,\\ E[X]=\\frac{3}{4}\\)",
+    "explanation": "密度の積分は1である。\\[1=c\\int_0^1x^{2}dx=\\frac c{3}\\]。期待値は \\[E[X]=(3)\\int_0^1x^{3}dx=\\frac{3}{4}\\]"
+  },
+  {
+    "id": "STAT-0171",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "密度の正規化",
+    "type": "calculation",
+    "question": "\\(f(x)=cx^{3}\\quad(0<x<1)\\)、範囲外は0。cと期待値を求めよ。",
+    "answer": "\\(c=4,\\ E[X]=\\frac{4}{5}\\)",
+    "explanation": "密度の積分は1である。\\[1=c\\int_0^1x^{3}dx=\\frac c{4}\\]。期待値は \\[E[X]=(4)\\int_0^1x^{4}dx=\\frac{4}{5}\\]"
+  },
+  {
+    "id": "STAT-0172",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "順序統計量",
+    "type": "calculation",
+    "question": "3個の独立な \\(U(0,1)\\) の標本の最大値Mの期待値は？",
+    "answer": "\\(E[M]=\\frac{3}{4}\\)",
+    "explanation": "最大値がm以下なら全標本がm以下。\\[F_M(m)=m^{3},\\quad f_M(m)=3m^{2}\\ (0<m<1)\\]。したがって \\(E[M]=\\int_0^1m f_M(m)dm=3/4\\)。"
+  },
+  {
+    "id": "STAT-0173",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "順序統計量",
+    "type": "calculation",
+    "question": "5個の独立な \\(U(0,1)\\) の標本の最大値Mの期待値は？",
+    "answer": "\\(E[M]=\\frac{5}{6}\\)",
+    "explanation": "最大値がm以下なら全標本がm以下。\\[F_M(m)=m^{5},\\quad f_M(m)=5m^{4}\\ (0<m<1)\\]。したがって \\(E[M]=\\int_0^1m f_M(m)dm=5/6\\)。"
+  },
+  {
+    "id": "STAT-0174",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "順序統計量",
+    "type": "calculation",
+    "question": "8個の独立な \\(U(0,1)\\) の標本の最大値Mの期待値は？",
+    "answer": "\\(E[M]=\\frac{8}{9}\\)",
+    "explanation": "最大値がm以下なら全標本がm以下。\\[F_M(m)=m^{8},\\quad f_M(m)=8m^{7}\\ (0<m<1)\\]。したがって \\(E[M]=\\int_0^1m f_M(m)dm=8/9\\)。"
+  },
+  {
+    "id": "STAT-0175",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "二変量正規分布",
+    "type": "calculation",
+    "question": "二変量正規分布で \\(\\mu_X=0,\\mu_Y=1,\\sigma_X=2,\\sigma_Y=3,\\rho=0.5\\)。\\(X=2\\) の下でYの条件付き平均と分散は？",
+    "answer": "\\(E[Y\\mid X=2]=2.5,\\ V(Y\\mid X=2)=6.75\\)",
+    "explanation": "二変量正規の条件付き分布の公式 \\[E[Y\\mid X=x]=\\mu_Y+\\rho\\frac{\\sigma_Y}{\\sigma_X}(x-\\mu_X),\\quad V(Y\\mid X=x)=\\sigma_Y^2(1-\\rho^2)\\] に代入する。条件付き分散はxに依存しない。"
+  },
+  {
+    "id": "STAT-0176",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "二変量正規分布",
+    "type": "calculation",
+    "question": "二変量正規分布で \\(\\mu_X=10,\\mu_Y=20,\\sigma_X=4,\\sigma_Y=6,\\rho=0.5\\)。\\(X=14\\) の下でYの条件付き平均と分散は？",
+    "answer": "\\(E[Y\\mid X=14]=23,\\ V(Y\\mid X=14)=27\\)",
+    "explanation": "二変量正規の条件付き分布の公式 \\[E[Y\\mid X=x]=\\mu_Y+\\rho\\frac{\\sigma_Y}{\\sigma_X}(x-\\mu_X),\\quad V(Y\\mid X=x)=\\sigma_Y^2(1-\\rho^2)\\] に代入する。条件付き分散はxに依存しない。"
+  },
+  {
+    "id": "STAT-0177",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "二変量正規分布",
+    "type": "calculation",
+    "question": "二変量正規分布で \\(\\mu_X=5,\\mu_Y=8,\\sigma_X=2,\\sigma_Y=4,\\rho=-0.5\\)。\\(X=7\\) の下でYの条件付き平均と分散は？",
+    "answer": "\\(E[Y\\mid X=7]=6,\\ V(Y\\mid X=7)=12\\)",
+    "explanation": "二変量正規の条件付き分布の公式 \\[E[Y\\mid X=x]=\\mu_Y+\\rho\\frac{\\sigma_Y}{\\sigma_X}(x-\\mu_X),\\quad V(Y\\mid X=x)=\\sigma_Y^2(1-\\rho^2)\\] に代入する。条件付き分散はxに依存しない。"
+  },
+  {
+    "id": "STAT-0178",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "指数分布の最尤推定",
+    "type": "calculation",
+    "question": "独立な指数分布 \\(f(x;\\lambda)=\\lambda e^{-\\lambda x}\\) の標本数4、総和12。率の最尤推定値は？",
+    "answer": "\\(\\hat\\lambda=\\frac{4}{12}\\)",
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=n\\log\\lambda-\\lambda\\sum_i x_i\\)。\\[\\ell'(\\lambda)=\\frac n\\lambda-\\sum_i x_i=0\\] より \\(\\hat\\lambda=n/\\sum_i x_i\\)。二階微分が負なので最大。"
+  },
+  {
+    "id": "STAT-0179",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "指数分布の最尤推定",
+    "type": "calculation",
+    "question": "独立な指数分布 \\(f(x;\\lambda)=\\lambda e^{-\\lambda x}\\) の標本数5、総和20。率の最尤推定値は？",
+    "answer": "\\(\\hat\\lambda=\\frac{5}{20}\\)",
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=n\\log\\lambda-\\lambda\\sum_i x_i\\)。\\[\\ell'(\\lambda)=\\frac n\\lambda-\\sum_i x_i=0\\] より \\(\\hat\\lambda=n/\\sum_i x_i\\)。二階微分が負なので最大。"
+  },
+  {
+    "id": "STAT-0180",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "指数分布の最尤推定",
+    "type": "calculation",
+    "question": "独立な指数分布 \\(f(x;\\lambda)=\\lambda e^{-\\lambda x}\\) の標本数8、総和16。率の最尤推定値は？",
+    "answer": "\\(\\hat\\lambda=\\frac{8}{16}\\)",
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=n\\log\\lambda-\\lambda\\sum_i x_i\\)。\\[\\ell'(\\lambda)=\\frac n\\lambda-\\sum_i x_i=0\\] より \\(\\hat\\lambda=n/\\sum_i x_i\\)。二階微分が負なので最大。"
+  },
+  {
+    "id": "STAT-0181",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "一様分布の最尤推定",
+    "type": "calculation",
+    "question": "独立な \\(U(0,\\theta)\\) の4標本の最大値が8。最尤推定値と最大値に基づく不偏推定値を求めよ。",
+    "answer": "\\(\\hat\\theta_{\\rm ML}=8,\\quad\\hat\\theta_{\\rm U}=10\\)",
+    "explanation": "尤度は \\(L(\\theta)=\\theta^{-n}\\mathbf1\\{\\theta\\ge M\\}\\) で減少するので最尤値はM。最大値の期待値が \\(E[M]=n\\theta/(n+1)\\) なので不偏補正は \\((n+1)M/n\\)。"
+  },
+  {
+    "id": "STAT-0182",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "一様分布の最尤推定",
+    "type": "calculation",
+    "question": "独立な \\(U(0,\\theta)\\) の6標本の最大値が12。最尤推定値と最大値に基づく不偏推定値を求めよ。",
+    "answer": "\\(\\hat\\theta_{\\rm ML}=12,\\quad\\hat\\theta_{\\rm U}=14\\)",
+    "explanation": "尤度は \\(L(\\theta)=\\theta^{-n}\\mathbf1\\{\\theta\\ge M\\}\\) で減少するので最尤値はM。最大値の期待値が \\(E[M]=n\\theta/(n+1)\\) なので不偏補正は \\((n+1)M/n\\)。"
+  },
+  {
+    "id": "STAT-0183",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "一様分布の最尤推定",
+    "type": "calculation",
+    "question": "独立な \\(U(0,\\theta)\\) の9標本の最大値が18。最尤推定値と最大値に基づく不偏推定値を求めよ。",
+    "answer": "\\(\\hat\\theta_{\\rm ML}=18,\\quad\\hat\\theta_{\\rm U}=20\\)",
+    "explanation": "尤度は \\(L(\\theta)=\\theta^{-n}\\mathbf1\\{\\theta\\ge M\\}\\) で減少するので最尤値はM。最大値の期待値が \\(E[M]=n\\theta/(n+1)\\) なので不偏補正は \\((n+1)M/n\\)。"
+  },
+  {
+    "id": "STAT-0184",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "デルタ法",
+    "type": "calculation",
+    "question": "\\(\\sqrt n(\\bar X-4)\\xrightarrow{d}N(0,9)\\) とする。平方根が定義されるとして \\(\\sqrt n(\\sqrt{\\bar X}-\\sqrt{4})\\) の極限分布を求めよ。",
+    "answer": "\\(N(0,\\frac{9}{16})\\)",
+    "explanation": "変換関数 \\(g(x)=\\sqrt x\\) の導関数は \\(g'(\\mu)=1/(2\\sqrt\\mu)\\)。デルタ法の漸近分散は \\[[g'(\\mu)]^2\\sigma^2=\\frac{9}{4\\cdot4}\\]"
+  },
+  {
+    "id": "STAT-0185",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "デルタ法",
+    "type": "calculation",
+    "question": "\\(\\sqrt n(\\bar X-9)\\xrightarrow{d}N(0,16)\\) とする。平方根が定義されるとして \\(\\sqrt n(\\sqrt{\\bar X}-\\sqrt{9})\\) の極限分布を求めよ。",
+    "answer": "\\(N(0,\\frac{16}{36})\\)",
+    "explanation": "変換関数 \\(g(x)=\\sqrt x\\) の導関数は \\(g'(\\mu)=1/(2\\sqrt\\mu)\\)。デルタ法の漸近分散は \\[[g'(\\mu)]^2\\sigma^2=\\frac{16}{4\\cdot9}\\]"
+  },
+  {
+    "id": "STAT-0186",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "デルタ法",
+    "type": "calculation",
+    "question": "\\(\\sqrt n(\\bar X-16)\\xrightarrow{d}N(0,25)\\) とする。平方根が定義されるとして \\(\\sqrt n(\\sqrt{\\bar X}-\\sqrt{16})\\) の極限分布を求めよ。",
+    "answer": "\\(N(0,\\frac{25}{64})\\)",
+    "explanation": "変換関数 \\(g(x)=\\sqrt x\\) の導関数は \\(g'(\\mu)=1/(2\\sqrt\\mu)\\)。デルタ法の漸近分散は \\[[g'(\\mu)]^2\\sigma^2=\\frac{25}{4\\cdot16}\\]"
+  },
+  {
+    "id": "STAT-0187",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "調整済み決定係数",
+    "type": "calculation",
+    "question": "切片ありの回帰で標本数30、説明変数3個、\\(R^2=0.8\\)。調整済み決定係数を小数第4位まで求めよ。",
+    "answer": "\\(\\bar R^2\\approx 0.7769\\)",
+    "explanation": "残差平方和と全平方和を各自由度で割る。\\[\\bar R^2=1-(1-R^2)\\frac{n-1}{n-k-1}=1-(1-0.8)\\frac{29}{26}\\]。変数追加による見かけの改善を補正する。"
+  },
+  {
+    "id": "STAT-0188",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "調整済み決定係数",
+    "type": "calculation",
+    "question": "切片ありの回帰で標本数50、説明変数5個、\\(R^2=0.6\\)。調整済み決定係数を小数第4位まで求めよ。",
+    "answer": "\\(\\bar R^2\\approx 0.5545\\)",
+    "explanation": "残差平方和と全平方和を各自由度で割る。\\[\\bar R^2=1-(1-R^2)\\frac{n-1}{n-k-1}=1-(1-0.6)\\frac{49}{44}\\]。変数追加による見かけの改善を補正する。"
+  },
+  {
+    "id": "STAT-0189",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "調整済み決定係数",
+    "type": "calculation",
+    "question": "切片ありの回帰で標本数20、説明変数4個、\\(R^2=0.5\\)。調整済み決定係数を小数第4位まで求めよ。",
+    "answer": "\\(\\bar R^2\\approx 0.3667\\)",
+    "explanation": "残差平方和と全平方和を各自由度で割る。\\[\\bar R^2=1-(1-R^2)\\frac{n-1}{n-k-1}=1-(1-0.5)\\frac{19}{15}\\]。変数追加による見かけの改善を補正する。"
+  },
+  {
+    "id": "STAT-0190",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "AICとBIC",
+    "type": "calculation",
+    "question": "同じ100観測に適合したモデルA,Bのパラメータ数と最大対数尤度が \\((3,-50),(5,-47)\\)。AICとBICで選択されるモデルをそれぞれ答えよ。自然対数 \\(\\log 100\\approx 4.6052\\) を使ってよい。",
+    "answer": "AIC：B、BIC：A。",
+    "explanation": "\\[AIC=-2\\ell+2k,\\quad BIC=-2\\ell+k\\log n\\]。AICはA=106, B=104。BICはA≈113.816, B≈117.026。小さい方を選ぶ。"
+  },
+  {
+    "id": "STAT-0191",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "AICとBIC",
+    "type": "calculation",
+    "question": "同じ64観測に適合したモデルA,Bのパラメータ数と最大対数尤度が \\((2,-40),(4,-37)\\)。AICとBICで選択されるモデルをそれぞれ答えよ。自然対数 \\(\\log 64\\approx 4.1589\\) を使ってよい。",
+    "answer": "AIC：B、BIC：A。",
+    "explanation": "\\[AIC=-2\\ell+2k,\\quad BIC=-2\\ell+k\\log n\\]。AICはA=84, B=82。BICはA≈88.318, B≈90.636。小さい方を選ぶ。"
+  },
+  {
+    "id": "STAT-0192",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "AICとBIC",
+    "type": "calculation",
+    "question": "同じ1000観測に適合したモデルA,Bのパラメータ数と最大対数尤度が \\((2,-100),(3,-98)\\)。AICとBICで選択されるモデルをそれぞれ答えよ。自然対数 \\(\\log 1000\\approx 6.9078\\) を使ってよい。",
+    "answer": "AIC：B、BIC：A。",
+    "explanation": "\\[AIC=-2\\ell+2k,\\quad BIC=-2\\ell+k\\log n\\]。AICはA=204, B=202。BICはA≈213.816, B≈216.723。小さい方を選ぶ。"
+  },
+  {
+    "id": "STAT-0193",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "calculation",
+    "question": "ロジスティック回帰で説明変数xが1増えるとオッズが2倍。他の変数一定でxが2増えるときのオッズ比は？",
+    "answer": "\\(OR=4\\)",
+    "explanation": "対数オッズモデル \\(\\log\\frac p{1-p}=\\alpha+\\beta x\\) より \\(e^\\beta=2\\)。2増加では \\(e^{2\\beta}=2^{2}=4\\)。確率比とは異なる。"
+  },
+  {
+    "id": "STAT-0194",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "calculation",
+    "question": "ロジスティック回帰で説明変数xが1増えるとオッズが3倍。他の変数一定でxが2増えるときのオッズ比は？",
+    "answer": "\\(OR=9\\)",
+    "explanation": "対数オッズモデル \\(\\log\\frac p{1-p}=\\alpha+\\beta x\\) より \\(e^\\beta=3\\)。2増加では \\(e^{2\\beta}=3^{2}=9\\)。確率比とは異なる。"
+  },
+  {
+    "id": "STAT-0195",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "calculation",
+    "question": "ロジスティック回帰で説明変数xが1増えるとオッズが0.5倍。他の変数一定でxが3増えるときのオッズ比は？",
+    "answer": "\\(OR=0.125\\)",
+    "explanation": "対数オッズモデル \\(\\log\\frac p{1-p}=\\alpha+\\beta x\\) より \\(e^\\beta=0.5\\)。3増加では \\(e^{3\\beta}=0.5^{3}=0.125\\)。確率比とは異なる。"
+  },
+  {
+    "id": "STAT-0196",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "calculation",
+    "question": "一元配置分散分析で群数3、全標本数15、群間平方和40、群内平方和24。F統計量と自由度を求めよ。",
+    "answer": "\\(F=10,\\ (df_1,df_2)=(2,12)\\)",
+    "explanation": "群間・群内の平均平方の比をとる。\\[F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}=\\frac{40/2}{24/12}\\]。正規性・独立性・等分散性の下でF分布に従う。"
+  },
+  {
+    "id": "STAT-0197",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "calculation",
+    "question": "一元配置分散分析で群数4、全標本数20、群間平方和60、群内平方和32。F統計量と自由度を求めよ。",
+    "answer": "\\(F=10,\\ (df_1,df_2)=(3,16)\\)",
+    "explanation": "群間・群内の平均平方の比をとる。\\[F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}=\\frac{60/3}{32/16}\\]。正規性・独立性・等分散性の下でF分布に従う。"
+  },
+  {
+    "id": "STAT-0198",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "calculation",
+    "question": "一元配置分散分析で群数5、全標本数25、群間平方和80、群内平方和40。F統計量と自由度を求めよ。",
+    "answer": "\\(F=10,\\ (df_1,df_2)=(4,20)\\)",
+    "explanation": "群間・群内の平均平方の比をとる。\\[F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}=\\frac{80/4}{40/20}\\]。正規性・独立性・等分散性の下でF分布に従う。"
+  },
+  {
+    "id": "STAT-0199",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "マハラノビス距離",
+    "type": "calculation",
+    "question": "平均ベクトル0、共分散行列 \\(\\Sigma=\\begin{pmatrix}4&0\\\\0&9\\end{pmatrix}\\)、観測値 \\(z=(2,3)^\\top\\)。二乗マハラノビス距離を求めよ。",
+    "answer": "\\(D^2=2\\)",
+    "explanation": "方向ごとの分散で距離を補正する。\\[D^2=(z-\\mu)^\\top\\Sigma^{-1}(z-\\mu)=\\frac{2^2}{4}+\\frac{3^2}{9}=2\\]"
+  },
+  {
+    "id": "STAT-0200",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "マハラノビス距離",
+    "type": "calculation",
+    "question": "平均ベクトル0、共分散行列 \\(\\Sigma=\\begin{pmatrix}4&0\\\\0&1\\end{pmatrix}\\)、観測値 \\(z=(4,2)^\\top\\)。二乗マハラノビス距離を求めよ。",
+    "answer": "\\(D^2=8\\)",
+    "explanation": "方向ごとの分散で距離を補正する。\\[D^2=(z-\\mu)^\\top\\Sigma^{-1}(z-\\mu)=\\frac{4^2}{4}+\\frac{2^2}{1}=8\\]"
+  },
+  {
+    "id": "STAT-0201",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "マハラノビス距離",
+    "type": "calculation",
+    "question": "平均ベクトル0、共分散行列 \\(\\Sigma=\\begin{pmatrix}9&0\\\\0&4\\end{pmatrix}\\)、観測値 \\(z=(3,4)^\\top\\)。二乗マハラノビス距離を求めよ。",
+    "answer": "\\(D^2=5\\)",
+    "explanation": "方向ごとの分散で距離を補正する。\\[D^2=(z-\\mu)^\\top\\Sigma^{-1}(z-\\mu)=\\frac{3^2}{9}+\\frac{4^2}{4}=5\\]"
+  },
+  {
+    "id": "STAT-0202",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "指数生存モデル",
+    "type": "calculation",
+    "question": "一定ハザード \\(h(t)=0.1\\) の生存モデルで、時点5の生存確率と平均生存時間を求めよ。指数関数のままでよい。",
+    "answer": "\\(S(5)=e^{-0.5},\\ E[T]=10\\)",
+    "explanation": "累積ハザード \\(H(t)=\\int_0^t h(u)du=\\lambda t\\) より \\[S(t)=e^{-H(t)},\\quad E[T]=\\int_0^\\infty S(t)dt=1/\\lambda\\]"
+  },
+  {
+    "id": "STAT-0203",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "指数生存モデル",
+    "type": "calculation",
+    "question": "一定ハザード \\(h(t)=0.2\\) の生存モデルで、時点10の生存確率と平均生存時間を求めよ。指数関数のままでよい。",
+    "answer": "\\(S(10)=e^{-2},\\ E[T]=5\\)",
+    "explanation": "累積ハザード \\(H(t)=\\int_0^t h(u)du=\\lambda t\\) より \\[S(t)=e^{-H(t)},\\quad E[T]=\\int_0^\\infty S(t)dt=1/\\lambda\\]"
+  },
+  {
+    "id": "STAT-0204",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "指数生存モデル",
+    "type": "calculation",
+    "question": "一定ハザード \\(h(t)=0.05\\) の生存モデルで、時点20の生存確率と平均生存時間を求めよ。指数関数のままでよい。",
+    "answer": "\\(S(20)=e^{-1},\\ E[T]=20\\)",
+    "explanation": "累積ハザード \\(H(t)=\\int_0^t h(u)du=\\lambda t\\) より \\[S(t)=e^{-H(t)},\\quad E[T]=\\int_0^\\infty S(t)dt=1/\\lambda\\]"
+  },
+  {
+    "id": "STAT-0205",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "差の差法",
+    "type": "calculation",
+    "question": "処置群の介入前・後平均が20,30、対照群が10,13。差の差推定値と主要な識別仮定は？",
+    "answer": "\\(DID=7\\)、平行トレンド仮定。",
+    "explanation": "対照群の変化を処置なしの場合の処置群の変化の代理にする。\\[\\widehat\\tau=(30-20)-(13-10)=7\\]。介入がなければ両群の平均変化が等しいという仮定が必要。先取り効果がないことなども必要。"
+  },
+  {
+    "id": "STAT-0206",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "差の差法",
+    "type": "calculation",
+    "question": "処置群の介入前・後平均が40,42、対照群が20,25。差の差推定値と主要な識別仮定は？",
+    "answer": "\\(DID=-3\\)、平行トレンド仮定。",
+    "explanation": "対照群の変化を処置なしの場合の処置群の変化の代理にする。\\[\\widehat\\tau=(42-40)-(25-20)=-3\\]。介入がなければ両群の平均変化が等しいという仮定が必要。先取り効果がないことなども必要。"
+  },
+  {
+    "id": "STAT-0207",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "差の差法",
+    "type": "calculation",
+    "question": "処置群の介入前・後平均が50,60、対照群が30,34。差の差推定値と主要な識別仮定は？",
+    "answer": "\\(DID=6\\)、平行トレンド仮定。",
+    "explanation": "対照群の変化を処置なしの場合の処置群の変化の代理にする。\\[\\widehat\\tau=(60-50)-(34-30)=6\\]。介入がなければ両群の平均変化が等しいという仮定が必要。先取り効果がないことなども必要。"
+  },
+  {
+    "id": "STAT-0208",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "有限母集団補正",
+    "type": "calculation",
+    "question": "大きさ100の有限母集団から10個を単純無作為非復元抽出。母分散を \\(S^2=\\frac1{N-1}\\sum_i(y_i-\\bar Y)^2=25\\) とする。標本平均の分散は？",
+    "answer": "\\(V(\\bar y)=2.25\\)",
+    "explanation": "非復元抽出では抽出率が大きいほど変動が小さい。\\[V(\\bar y)=\\left(1-\\frac nN\\right)\\frac{S^2}n=\\left(1-\\frac{10}{100}\\right)\\frac{25}{10}\\]。母分散の分母の定義に注意。"
+  },
+  {
+    "id": "STAT-0209",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "有限母集団補正",
+    "type": "calculation",
+    "question": "大きさ200の有限母集団から50個を単純無作為非復元抽出。母分散を \\(S^2=\\frac1{N-1}\\sum_i(y_i-\\bar Y)^2=16\\) とする。標本平均の分散は？",
+    "answer": "\\(V(\\bar y)=0.24\\)",
+    "explanation": "非復元抽出では抽出率が大きいほど変動が小さい。\\[V(\\bar y)=\\left(1-\\frac nN\\right)\\frac{S^2}n=\\left(1-\\frac{50}{200}\\right)\\frac{16}{50}\\]。母分散の分母の定義に注意。"
+  },
+  {
+    "id": "STAT-0210",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "有限母集団補正",
+    "type": "calculation",
+    "question": "大きさ500の有限母集団から100個を単純無作為非復元抽出。母分散を \\(S^2=\\frac1{N-1}\\sum_i(y_i-\\bar Y)^2=36\\) とする。標本平均の分散は？",
+    "answer": "\\(V(\\bar y)=0.288\\)",
+    "explanation": "非復元抽出では抽出率が大きいほど変動が小さい。\\[V(\\bar y)=\\left(1-\\frac nN\\right)\\frac{S^2}n=\\left(1-\\frac{100}{500}\\right)\\frac{36}{100}\\]。母分散の分母の定義に注意。"
+  },
+  {
+    "id": "STAT-0211",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "全分散公式",
+    "type": "concept",
+    "question": "条件付き期待値・条件付き分散を用いた全分散公式を記せ。",
+    "answer": "\\(V(Y)=E[V(Y\\mid X)]+V(E[Y\\mid X])\\)",
+    "explanation": "条件付き二次モーメント \\(E[Y^2\\mid X]=V(Y\\mid X)+E[Y\\mid X]^2\\) を平均し、\\(E[Y]^2\\) を引くと導ける。"
+  },
+  {
+    "id": "STAT-0212",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "積率母関数",
+    "type": "concept",
+    "question": "独立な変数の和の積率母関数を示せ。",
+    "answer": "\\(M_{X+Y}(t)=M_X(t)M_Y(t)\\)",
+    "explanation": "有限となるtで \\[E[e^{t(X+Y)}]=E[e^{tX}e^{tY}]=E[e^{tX}]E[e^{tY}]\\]。最後の等式が独立性による。"
+  },
+  {
+    "id": "STAT-0213",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "十分統計量",
+    "type": "concept",
+    "question": "独立なベルヌーイ標本について成功確率pの十分統計量を求めよ。",
+    "answer": "\\(T=\\sum_iX_i\\)",
+    "explanation": "尤度は \\(L(p;x)=p^{\\sum_i x_i}(1-p)^{n-\\sum_i x_i}\\)。データへの依存がTだけを通じるため、因子分解定理より十分である。"
+  },
+  {
+    "id": "STAT-0214",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度比検定",
+    "type": "concept",
+    "question": "正則な入れ子モデルの尤度比検定統計量と漸近分布は？",
+    "answer": "\\(-2\\log\\Lambda=2(\\ell_1-\\ell_0)\\xrightarrow{d}\\chi^2_{k_1-k_0}\\)",
+    "explanation": "制約なしモデルと帰無モデルの最大対数尤度差を使う。帰無仮説の下、Wilksの定理により次元差のカイ二乗分布に近づく。境界母数などでは成立しない場合がある。"
+  },
+  {
+    "id": "STAT-0215",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "多重検定",
+    "type": "concept",
+    "question": "独立性を仮定せず5検定の家族内第1種過誤を5%以下に抑えるBonferroni法の個別有意水準は？",
+    "answer": "\\(0.05/5=0.01\\)",
+    "explanation": "和集合の上界 \\(P(\\bigcup_i A_i)\\le\\sum_iP(A_i)\\le0.05\\) を使うため、各検定1%でよい。"
+  },
+  {
+    "id": "STAT-0216",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位和検定",
+    "type": "concept",
+    "question": "独立な2群の分布の差を順位に基づいて検定する代表的な方法は？",
+    "answer": "Mann–WhitneyのU検定（Wilcoxon順位和検定）。",
+    "explanation": "結合標本の一方の群の順位和をWとすると \\(U=W-n_1(n_1+1)/2\\)。同一分布を帰無仮説とし、一般には中央値だけの検定とは限らない。"
+  },
+  {
+    "id": "STAT-0217",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "行列による最小二乗法",
+    "type": "concept",
+    "question": "フル列ランクのデザイン行列Xによる最小二乗推定量を導出せよ。",
+    "answer": "\\(\\hat\\beta=(X^\\top X)^{-1}X^\\top y\\)",
+    "explanation": "残差平方和 \\(S(\\beta)=(y-X\\beta)^\\top(y-X\\beta)\\) を微分すると \\(X^\\top X\\hat\\beta=X^\\top y\\)。フル列ランクのため逆行列が存在する。"
+  },
+  {
+    "id": "STAT-0218",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化線形モデル",
+    "type": "concept",
+    "question": "ポアソン回帰の標準リンクと条件付き平均・分散の関係を記せ。",
+    "answer": "\\(\\log\\mu=x^\\top\\beta,\\quad V(Y\\mid x)=\\mu\\)",
+    "explanation": "対数リンクにより \\(\\mu=e^{x^\\top\\beta}>0\\)。ポアソン分布は平均と分散が等しく、過分散があればモデルを再検討する。"
+  },
+  {
+    "id": "STAT-0219",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "concept",
+    "question": "共通因子の共分散I、独自因子の共分散が対角行列Ψ、両者が無相関の因子モデルの共分散構造は？",
+    "answer": "\\(\\Sigma=\\Lambda\\Lambda^\\top+\\Psi\\)",
+    "explanation": "モデル \\(X=\\Lambda F+\\varepsilon\\) の共分散を展開すると交差項は0となる。\\(V(F)=I\\) を代入して上式を得る。"
+  },
+  {
+    "id": "STAT-0220",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "concept",
+    "question": "正規2群の共分散行列が共通のとき線形判別境界となる理由は？",
+    "answer": "対数事後確率比の二次項が相殺される。",
+    "explanation": "正規密度の対数の二次項 \\(-\\frac12x^\\top\\Sigma^{-1}x\\) が両群で共通。差をとるとxの一次式になる。共分散が異なれば一般に二次判別となる。"
+  },
+  {
+    "id": "STAT-0221",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "concept",
+    "question": "Ward法で2クラスター統合時の群内平方和増加量を記せ。",
+    "answer": "\\(\\Delta=\\frac{n_A n_B}{n_A+n_B}\\|\\bar x_A-\\bar x_B\\|^2\\)",
+    "explanation": "統合後の群内平方和から統合前の和を引くと、重心間距離と群サイズで表せる。各ステップで増加が最小の組を統合する。"
+  },
+  {
+    "id": "STAT-0222",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "concept",
+    "question": "白色雑音によるMA(1)過程のラグ2以上の自己共分散は？",
+    "answer": "\\(\\gamma(h)=0\\quad(|h|\\ge2)\\)",
+    "explanation": "モデル \\(X_t=\\varepsilon_t+\\theta\\varepsilon_{t-1}\\) で2期以上離れると共有する誤差項がない。白色雑音は異時点で無相関なので0。"
+  },
+  {
+    "id": "STAT-0223",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ランダムウォーク",
+    "type": "concept",
+    "question": "初期値0のランダムウォークが弱定常でない理由を説明せよ。",
+    "answer": "分散が時点によって変化する。",
+    "explanation": "独立な平均0・分散 \\(\\sigma^2>0\\) の誤差なら \\(X_t=\\sum_{i=1}^t\\varepsilon_i\\)、\\(V(X_t)=t\\sigma^2\\)。一定分散という弱定常条件を満たさない。"
+  },
+  {
+    "id": "STAT-0224",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "カプラン・マイヤー法",
+    "type": "concept",
+    "question": "リスク集合10人で死亡2人、次にリスク集合5人で死亡1人。2回目のイベント直後の生存率推定値は？",
+    "answer": "\\(\\hat S=(1-2/10)(1-1/5)=0.64\\)",
+    "explanation": "KM推定量は \\(\\prod_{t_i\\le t}(1-d_i/n_i)\\)。打ち切りは死亡数に入れず、その後のリスク集合から除く。"
+  },
+  {
+    "id": "STAT-0225",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "平均処置効果",
+    "type": "concept",
+    "question": "潜在結果によるATEの定義を記せ。",
+    "answer": "\\(ATE=E[Y(1)-Y(0)]\\)",
+    "explanation": "処置あり・なしの潜在結果の差の母集団平均である。個人の両方の潜在結果は同時に観測できないため、無作為化や条件付き交換可能性などの識別仮定を用いる。"
+  },
+  {
+    "id": "STAT-0226",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア調整",
+    "type": "concept",
+    "question": "離散変数Zが十分なバックドア調整集合のとき、介入後平均を観測データで表せ。",
+    "answer": "\\(E[Y\\mid do(T=t)]=\\sum_z E[Y\\mid T=t,Z=z]P(Z=z)\\)",
+    "explanation": "整合性と正値性などの条件の下、各Z層の条件付き平均を共通の母集団分布で平均することで交絡経路を遮断する。"
+  },
+  {
+    "id": "STAT-0227",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "傾向スコア",
+    "type": "concept",
+    "question": "傾向スコアの定義と逆確率重み付けによるATEの母集団表現は？",
+    "answer": "\\(e(X)=P(T=1\\mid X),\\quad E\\left[\\frac{TY}{e(X)}-\\frac{(1-T)Y}{1-e(X)}\\right]\\)",
+    "explanation": "整合性、条件付き交換可能性、正値性の下で、各処置群を処置確率の逆数で重み付けし共変量分布の偏りを補正する。"
+  },
+  {
+    "id": "STAT-0228",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置",
+    "type": "concept",
+    "question": "反復ありの二元配置で因子A,Bの水準数a,b、各セルの反復数r。交互作用の自由度は？",
+    "answer": "\\((a-1)(b-1)\\)",
+    "explanation": "Aの独立な対比とBの独立な対比の組合せに対応する。誤差自由度は \\(ab(r-1)\\)、全自由度は \\(abr-1\\)。"
+  },
+  {
+    "id": "STAT-0229",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "MCARとMARの違いを説明せよ。",
+    "answer": "MCARは欠測が観測値にも未観測値にも依存しない。MARは観測値で条件付けると未観測値に依存しない。",
+    "explanation": "欠測指標Rに対しMARは \\(P(R\\mid Y_{\\rm obs},Y_{\\rm mis})=P(R\\mid Y_{\\rm obs})\\)。MCARでは右辺も観測値に依存しない。"
+  },
+  {
+    "id": "STAT-0230",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "正則化",
+    "type": "concept",
+    "question": "切片を罰しないリッジ回帰とLassoの目的関数を記せ。",
+    "answer": "\\(RSS+\\lambda\\sum_j\\beta_j^2,\\quad RSS+\\lambda\\sum_j|\\beta_j|\\)",
+    "explanation": "リッジはL2罰則で係数を縮小。LassoはL1罰則により一部の係数を厳密に0にでき、変数選択にも使える。"
+  },
+  {
+    "id": "STAT-0231",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "マルコフ連鎖",
+    "type": "concept",
+    "question": "行確率行列Pを持つ有限マルコフ連鎖の定常分布の条件は？",
+    "answer": "\\(\\pi P=\\pi,\\quad \\sum_i\\pi_i=1,\\quad\\pi_i\\ge0\\)",
+    "explanation": "定常分布を初期分布とすると遷移後も変化しない。行ベクトル表記では固有値1の左固有ベクトルとなる。"
   }
 ]
