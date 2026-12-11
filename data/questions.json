@@ -6,7 +6,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(3,5,7\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=5,\\ s^2=\\frac{8}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-2,0,2\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{8}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-2,0,2\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{8}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0002",
@@ -15,7 +16,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(4,7,10\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=7,\\ s^2=\\frac{18}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-3,0,3\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{18}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-3,0,3\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{18}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0003",
@@ -24,7 +26,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(5,9,13\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=9,\\ s^2=\\frac{32}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-4,0,4\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{32}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-4,0,4\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{32}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0004",
@@ -33,7 +36,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(6,7,8\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=7,\\ s^2=\\frac{2}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-1,0,1\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{2}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-1,0,1\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{2}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0005",
@@ -42,7 +46,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(7,9,11\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=9,\\ s^2=\\frac{8}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-2,0,2\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{8}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-2,0,2\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{8}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0006",
@@ -51,7 +56,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(8,11,14\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=11,\\ s^2=\\frac{18}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-3,0,3\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{18}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-3,0,3\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{18}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0007",
@@ -60,7 +66,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(9,13,17\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=13,\\ s^2=\\frac{32}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-4,0,4\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{32}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-4,0,4\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{32}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0008",
@@ -69,7 +76,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(10,11,12\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=11,\\ s^2=\\frac{2}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-1,0,1\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{2}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-1,0,1\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{2}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0009",
@@ -78,7 +86,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(11,13,15\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=13,\\ s^2=\\frac{8}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-2,0,2\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{8}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-2,0,2\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{8}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0010",
@@ -87,7 +96,8 @@
     "subcategory": "平均・分散",
     "question": "データ \\(12,15,18\\) の平均と分母を3とする分散を求めよ。",
     "answer": "\\(\\bar x=15,\\ s^2=\\frac{18}{3}\\)",
-    "explanation": "平均は中央の値。偏差は \\(-3,0,3\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{18}{3}\\) となる。"
+    "explanation": "平均は中央の値。偏差は \\(-3,0,3\\) なので、偏差平方和を3で割ると \\(s^2=\\frac{18}{3}\\) となる。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0011",
@@ -96,7 +106,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(5,\\frac{2}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{10}{5},\\ V[X]=\\frac{30}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=5\\cdot\\frac{2}{5}\\cdot\\frac{3}{5}=\\frac{30}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=5\\cdot\\frac{2}{5}\\cdot\\frac{3}{5}=\\frac{30}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0012",
@@ -105,7 +116,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(6,\\frac{3}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{18}{5},\\ V[X]=\\frac{36}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=6\\cdot\\frac{3}{5}\\cdot\\frac{2}{5}=\\frac{36}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=6\\cdot\\frac{3}{5}\\cdot\\frac{2}{5}=\\frac{36}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0013",
@@ -114,7 +126,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(7,\\frac{4}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{28}{5},\\ V[X]=\\frac{28}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=7\\cdot\\frac{4}{5}\\cdot\\frac{1}{5}=\\frac{28}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=7\\cdot\\frac{4}{5}\\cdot\\frac{1}{5}=\\frac{28}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0014",
@@ -123,7 +136,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(8,\\frac{1}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{8}{5},\\ V[X]=\\frac{32}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=8\\cdot\\frac{1}{5}\\cdot\\frac{4}{5}=\\frac{32}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=8\\cdot\\frac{1}{5}\\cdot\\frac{4}{5}=\\frac{32}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0015",
@@ -132,7 +146,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(9,\\frac{2}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{18}{5},\\ V[X]=\\frac{54}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=9\\cdot\\frac{2}{5}\\cdot\\frac{3}{5}=\\frac{54}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=9\\cdot\\frac{2}{5}\\cdot\\frac{3}{5}=\\frac{54}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0016",
@@ -141,7 +156,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(10,\\frac{3}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{30}{5},\\ V[X]=\\frac{60}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=10\\cdot\\frac{3}{5}\\cdot\\frac{2}{5}=\\frac{60}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=10\\cdot\\frac{3}{5}\\cdot\\frac{2}{5}=\\frac{60}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0017",
@@ -150,7 +166,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(11,\\frac{4}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{44}{5},\\ V[X]=\\frac{44}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=11\\cdot\\frac{4}{5}\\cdot\\frac{1}{5}=\\frac{44}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=11\\cdot\\frac{4}{5}\\cdot\\frac{1}{5}=\\frac{44}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0018",
@@ -159,7 +176,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(12,\\frac{1}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{12}{5},\\ V[X]=\\frac{48}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=12\\cdot\\frac{1}{5}\\cdot\\frac{4}{5}=\\frac{48}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=12\\cdot\\frac{1}{5}\\cdot\\frac{4}{5}=\\frac{48}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0019",
@@ -168,7 +186,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(13,\\frac{2}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{26}{5},\\ V[X]=\\frac{78}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=13\\cdot\\frac{2}{5}\\cdot\\frac{3}{5}=\\frac{78}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=13\\cdot\\frac{2}{5}\\cdot\\frac{3}{5}=\\frac{78}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0020",
@@ -177,7 +196,8 @@
     "subcategory": "二項分布",
     "question": "\\(X\\sim B(14,\\frac{3}{5})\\) の期待値と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{42}{5},\\ V[X]=\\frac{84}{25}\\)",
-    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=14\\cdot\\frac{3}{5}\\cdot\\frac{2}{5}=\\frac{84}{25}\\)。"
+    "explanation": "独立なベルヌーイ変数の和なので \\(E[X]=np,\\ V[X]=np(1-p)\\)。代入すると \\(V[X]=14\\cdot\\frac{3}{5}\\cdot\\frac{2}{5}=\\frac{84}{25}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0021",
@@ -186,7 +206,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=16,\\ \\bar x=41,\\ \\sigma=4\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([39.04,42.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=41\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=41\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0022",
@@ -195,7 +216,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=25,\\ \\bar x=42,\\ \\sigma=5\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([40.04,43.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=42\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=42\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0023",
@@ -204,7 +226,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=36,\\ \\bar x=43,\\ \\sigma=6\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([41.04,44.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=43\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=43\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0024",
@@ -213,7 +236,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=49,\\ \\bar x=44,\\ \\sigma=7\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([42.04,45.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=44\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=44\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0025",
@@ -222,7 +246,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=64,\\ \\bar x=45,\\ \\sigma=8\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([43.04,46.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=45\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=45\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0026",
@@ -231,7 +256,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=81,\\ \\bar x=46,\\ \\sigma=9\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([44.04,47.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=46\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=46\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0027",
@@ -240,7 +266,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=100,\\ \\bar x=47,\\ \\sigma=10\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([45.04,48.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=47\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=47\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0028",
@@ -249,7 +276,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=121,\\ \\bar x=48,\\ \\sigma=11\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([46.04,49.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=48\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=48\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0029",
@@ -258,7 +286,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=144,\\ \\bar x=49,\\ \\sigma=12\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([47.04,50.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=49\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=49\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0030",
@@ -267,7 +296,8 @@
     "subcategory": "母平均の信頼区間",
     "question": "正規母集団からの独立標本で \\(n=169,\\ \\bar x=50,\\ \\sigma=13\\)。母標準偏差既知として95%信頼区間を求めよ。",
     "answer": "\\([48.04,51.96]\\)",
-    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=50\\pm1.96\\)。"
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n=1\\)。標準正規分布の97.5%点を1.96とすると \\(\\bar x\\pm1.96\\sigma/\\sqrt n=50\\pm1.96\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0031",
@@ -276,7 +306,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=6\\)、率 \\(\\beta=3\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{6}{3},\\ V[X]=\\frac{6}{9}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0032",
@@ -285,7 +316,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=7\\)、率 \\(\\beta=4\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{7}{4},\\ V[X]=\\frac{7}{16}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0033",
@@ -294,7 +326,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=8\\)、率 \\(\\beta=2\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{8}{2},\\ V[X]=\\frac{8}{4}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0034",
@@ -303,7 +336,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=9\\)、率 \\(\\beta=3\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{9}{3},\\ V[X]=\\frac{9}{9}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0035",
@@ -312,7 +346,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=10\\)、率 \\(\\beta=4\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{10}{4},\\ V[X]=\\frac{10}{16}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0036",
@@ -321,7 +356,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=11\\)、率 \\(\\beta=2\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{11}{2},\\ V[X]=\\frac{11}{4}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0037",
@@ -330,7 +366,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=12\\)、率 \\(\\beta=3\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{12}{3},\\ V[X]=\\frac{12}{9}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0038",
@@ -339,7 +376,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=13\\)、率 \\(\\beta=4\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{13}{4},\\ V[X]=\\frac{13}{16}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0039",
@@ -348,7 +386,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=14\\)、率 \\(\\beta=2\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{14}{2},\\ V[X]=\\frac{14}{4}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0040",
@@ -357,7 +396,8 @@
     "subcategory": "ガンマ分布",
     "question": "形状 \\(\\alpha=15\\)、率 \\(\\beta=3\\) のガンマ分布の平均と分散を求めよ。",
     "answer": "\\(E[X]=\\frac{15}{3},\\ V[X]=\\frac{15}{9}\\)",
-    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。"
+    "explanation": "密度は \\(f(x)=\\beta^\\alpha x^{\\alpha-1}e^{-\\beta x}/\\Gamma(\\alpha)\\)。積率 \\(E[X^r]=\\Gamma(\\alpha+r)/(\\beta^r\\Gamma(\\alpha))\\) より平均は \\(\\alpha/\\beta\\)、分散は \\(\\alpha(\\alpha+1)/\\beta^2-(\\alpha/\\beta)^2=\\alpha/\\beta^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0041",
@@ -366,7 +406,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(2,3)\\)。独立なベルヌーイ試行で成功4回、失敗2回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(6,5),\\ E[p\\mid D]=\\frac{6}{11}\\)",
-    "explanation": "事前密度に尤度 \\(p^{4}(1-p)^{2}\\) を掛けると \\(p^{5}(1-p)^{4}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{4}(1-p)^{2}\\) を掛けると \\(p^{5}(1-p)^{4}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0042",
@@ -375,7 +416,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(3,4)\\)。独立なベルヌーイ試行で成功5回、失敗3回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(8,7),\\ E[p\\mid D]=\\frac{8}{15}\\)",
-    "explanation": "事前密度に尤度 \\(p^{5}(1-p)^{3}\\) を掛けると \\(p^{7}(1-p)^{6}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{5}(1-p)^{3}\\) を掛けると \\(p^{7}(1-p)^{6}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0043",
@@ -384,7 +426,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(4,5)\\)。独立なベルヌーイ試行で成功6回、失敗1回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(10,6),\\ E[p\\mid D]=\\frac{10}{16}\\)",
-    "explanation": "事前密度に尤度 \\(p^{6}(1-p)^{1}\\) を掛けると \\(p^{9}(1-p)^{5}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{6}(1-p)^{1}\\) を掛けると \\(p^{9}(1-p)^{5}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0044",
@@ -393,7 +436,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(5,2)\\)。独立なベルヌーイ試行で成功7回、失敗2回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(12,4),\\ E[p\\mid D]=\\frac{12}{16}\\)",
-    "explanation": "事前密度に尤度 \\(p^{7}(1-p)^{2}\\) を掛けると \\(p^{11}(1-p)^{3}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{7}(1-p)^{2}\\) を掛けると \\(p^{11}(1-p)^{3}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0045",
@@ -402,7 +446,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(6,3)\\)。独立なベルヌーイ試行で成功8回、失敗3回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(14,6),\\ E[p\\mid D]=\\frac{14}{20}\\)",
-    "explanation": "事前密度に尤度 \\(p^{8}(1-p)^{3}\\) を掛けると \\(p^{13}(1-p)^{5}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{8}(1-p)^{3}\\) を掛けると \\(p^{13}(1-p)^{5}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0046",
@@ -411,7 +456,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(7,4)\\)。独立なベルヌーイ試行で成功9回、失敗1回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(16,5),\\ E[p\\mid D]=\\frac{16}{21}\\)",
-    "explanation": "事前密度に尤度 \\(p^{9}(1-p)^{1}\\) を掛けると \\(p^{15}(1-p)^{4}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{9}(1-p)^{1}\\) を掛けると \\(p^{15}(1-p)^{4}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0047",
@@ -420,7 +466,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(8,5)\\)。独立なベルヌーイ試行で成功10回、失敗2回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(18,7),\\ E[p\\mid D]=\\frac{18}{25}\\)",
-    "explanation": "事前密度に尤度 \\(p^{10}(1-p)^{2}\\) を掛けると \\(p^{17}(1-p)^{6}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{10}(1-p)^{2}\\) を掛けると \\(p^{17}(1-p)^{6}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0048",
@@ -429,7 +476,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(9,2)\\)。独立なベルヌーイ試行で成功11回、失敗3回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(20,5),\\ E[p\\mid D]=\\frac{20}{25}\\)",
-    "explanation": "事前密度に尤度 \\(p^{11}(1-p)^{3}\\) を掛けると \\(p^{19}(1-p)^{4}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{11}(1-p)^{3}\\) を掛けると \\(p^{19}(1-p)^{4}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0049",
@@ -438,7 +486,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(10,3)\\)。独立なベルヌーイ試行で成功12回、失敗1回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(22,4),\\ E[p\\mid D]=\\frac{22}{26}\\)",
-    "explanation": "事前密度に尤度 \\(p^{12}(1-p)^{1}\\) を掛けると \\(p^{21}(1-p)^{3}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{12}(1-p)^{1}\\) を掛けると \\(p^{21}(1-p)^{3}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0050",
@@ -447,7 +496,8 @@
     "subcategory": "ベータ二項共役",
     "question": "成功確率の事前分布が \\(\\mathrm{Beta}(11,4)\\)。独立なベルヌーイ試行で成功13回、失敗2回を観測した。事後分布と事後平均を求めよ。",
     "answer": "\\(\\mathrm{Beta}(24,6),\\ E[p\\mid D]=\\frac{24}{30}\\)",
-    "explanation": "事前密度に尤度 \\(p^{13}(1-p)^{2}\\) を掛けると \\(p^{23}(1-p)^{5}\\) に比例する。ベータ分布の平均公式を適用する。"
+    "explanation": "事前密度に尤度 \\(p^{13}(1-p)^{2}\\) を掛けると \\(p^{23}(1-p)^{5}\\) に比例する。ベータ分布の平均公式を適用する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0051",
@@ -456,7 +506,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=6,\\ \\sum x_i=13\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{13}{6}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0052",
@@ -465,7 +516,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=7,\\ \\sum x_i=16\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{16}{7}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0053",
@@ -474,7 +526,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=8,\\ \\sum x_i=19\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{19}{8}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0054",
@@ -483,7 +536,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=9,\\ \\sum x_i=22\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{22}{9}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0055",
@@ -492,7 +546,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=10,\\ \\sum x_i=25\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{25}{10}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0056",
@@ -501,7 +556,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=11,\\ \\sum x_i=28\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{28}{11}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0057",
@@ -510,7 +566,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=12,\\ \\sum x_i=31\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{31}{12}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0058",
@@ -519,7 +576,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=13,\\ \\sum x_i=34\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{34}{13}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0059",
@@ -528,7 +586,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=14,\\ \\sum x_i=37\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{37}{14}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0060",
@@ -537,7 +596,8 @@
     "subcategory": "最尤推定",
     "question": "独立なポアソン標本で \\(n=15,\\ \\sum x_i=40\\)。率パラメータの最尤推定値を求めよ。",
     "answer": "\\(\\hat\\lambda=\\frac{40}{15}\\)",
-    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。"
+    "explanation": "対数尤度は \\(\\ell(\\lambda)=(\\sum x_i)\\log\\lambda-n\\lambda-\\sum\\log(x_i!)\\)。微分して \\(\\ell'(\\lambda)=\\sum x_i/\\lambda-n=0\\)。二階微分は負なので最大値を与える。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0061",
@@ -546,7 +606,8 @@
     "subcategory": "相関",
     "question": "相関係数が0なら独立といえるか。",
     "answer": "一般にはいえない。",
-    "explanation": "例えば対称な標準正規変数 \\(X\\) と \\(Y=X^2\\) は \\(E[XY]=E[X^3]=0\\) だが、YはXの関数なので独立ではない。"
+    "explanation": "例えば対称な標準正規変数 \\(X\\) と \\(Y=X^2\\) は \\(E[XY]=E[X^3]=0\\) だが、YはXの関数なので独立ではない。",
+    "type": "concept"
   },
   {
     "id": "STAT-0062",
@@ -555,7 +616,8 @@
     "subcategory": "第一種過誤",
     "question": "第一種過誤と第二種過誤を説明せよ。",
     "answer": "真の帰無仮説を棄却する誤りと、偽の帰無仮説を棄却しない誤り。",
-    "explanation": "\\(\\alpha=P(\\text{棄却}\\mid H_0\\text{が真})\\)、固定した対立仮説の下で \\(\\beta=P(\\text{非棄却}\\mid H_1)\\)。検出力は \\(1-\\beta\\)。"
+    "explanation": "\\(\\alpha=P(\\text{棄却}\\mid H_0\\text{が真})\\)、固定した対立仮説の下で \\(\\beta=P(\\text{非棄却}\\mid H_1)\\)。検出力は \\(1-\\beta\\)。",
+    "type": "concept"
   },
   {
     "id": "STAT-0063",
@@ -564,7 +626,8 @@
     "subcategory": "条件付き確率",
     "question": "有病率1%、感度90%、特異度95%の検査で陽性時の有病確率を求めよ。",
     "answer": "\\(2/13\\approx0.154\\)",
-    "explanation": "ベイズ公式より \\(P(D\\mid +)=\\frac{0.01\\cdot0.9}{0.01\\cdot0.9+0.99\\cdot0.05}=\\frac{2}{13}\\)。"
+    "explanation": "ベイズ公式より \\(P(D\\mid +)=\\frac{0.01\\cdot0.9}{0.01\\cdot0.9+0.99\\cdot0.05}=\\frac{2}{13}\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0064",
@@ -573,7 +636,8 @@
     "subcategory": "主成分分析",
     "question": "共分散行列の固有値が5,3,2のとき第2主成分までの累積寄与率を求めよ。",
     "answer": "\\(0.8\\)",
-    "explanation": "全分散は固有値の和なので \\((5+3)/(5+3+2)=0.8\\)。"
+    "explanation": "全分散は固有値の和なので \\((5+3)/(5+3+2)=0.8\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0065",
@@ -582,7 +646,8 @@
     "subcategory": "ARモデル",
     "question": "\\(X_t=0.5X_{t-1}+\\varepsilon_t\\)、白色雑音の分散が3で定常とする。分散と1次自己相関を求めよ。",
     "answer": "\\(4,\\ 0.5\\)",
-    "explanation": "過去と現在の雑音が無相関なので \\(\\gamma_0=0.25\\gamma_0+3\\)。よって \\(\\gamma_0=4,\\ \\rho_1=0.5\\)。"
+    "explanation": "過去と現在の雑音が無相関なので \\(\\gamma_0=0.25\\gamma_0+3\\)。よって \\(\\gamma_0=4,\\ \\rho_1=0.5\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0066",
@@ -591,7 +656,8 @@
     "subcategory": "モデル選択",
     "question": "最大対数尤度が-100、推定パラメータ数が4のモデルのAICを求めよ。",
     "answer": "\\(208\\)",
-    "explanation": "\\(\\mathrm{AIC}=-2\\ell(\\hat\\theta)+2k=200+8=208\\)。"
+    "explanation": "\\(\\mathrm{AIC}=-2\\ell(\\hat\\theta)+2k=200+8=208\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0067",
@@ -600,7 +666,8 @@
     "subcategory": "フィッシャー情報量",
     "question": "ベルヌーイ分布の1観測あたりのフィッシャー情報量を求めよ。",
     "answer": "\\(I(p)=1/[p(1-p)]\\)",
-    "explanation": "\\(\\ell=p^0\\log(1-p)+X\\log\\frac{p}{1-p}\\) と同値な \\(\\ell=X\\log p+(1-X)\\log(1-p)\\) を2回微分し、負の期待値を取ると \\(I(p)=p/p^2+(1-p)/(1-p)^2\\)。"
+    "explanation": "\\(\\ell=p^0\\log(1-p)+X\\log\\frac{p}{1-p}\\) と同値な \\(\\ell=X\\log p+(1-X)\\log(1-p)\\) を2回微分し、負の期待値を取ると \\(I(p)=p/p^2+(1-p)/(1-p)^2\\)。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0068",
@@ -609,7 +676,8 @@
     "subcategory": "変数変換",
     "question": "\\(X\\sim U(0,1),\\ Y=-\\log X\\) の分布を求めよ。",
     "answer": "\\(Y\\sim\\mathrm{Exp}(1)\\)",
-    "explanation": "\\(P(Y\\le y)=P(X\\ge e^{-y})=1-e^{-y}\\)（\\(y\\ge0\\)）。指数分布の分布関数に一致する。"
+    "explanation": "\\(P(Y\\le y)=P(X\\ge e^{-y})=1-e^{-y}\\)（\\(y\\ge0\\)）。指数分布の分布関数に一致する。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0069",
@@ -618,7 +686,8 @@
     "subcategory": "中央値",
     "question": "中央値とは何か。",
     "answer": "並べ替えたデータの中央の値。",
-    "explanation": "奇数個なら中央の1個、偶数個なら中央2個の平均。極端な値の影響を平均より受けにくいため、所得など偏った分布の代表値に向く。"
+    "explanation": "奇数個なら中央の1個、偶数個なら中央2個の平均。極端な値の影響を平均より受けにくいため、所得など偏った分布の代表値に向く。",
+    "type": "concept"
   },
   {
     "id": "STAT-0070",
@@ -627,7 +696,8 @@
     "subcategory": "四分位範囲",
     "question": "四分位範囲の定義は？",
     "answer": "\\(Q_3-Q_1\\)",
-    "explanation": "第3四分位数から第1四分位数を引く。中央50%の広がりを表し、最大値や最小値の影響を受けにくい。"
+    "explanation": "第3四分位数から第1四分位数を引く。中央50%の広がりを表し、最大値や最小値の影響を受けにくい。",
+    "type": "concept"
   },
   {
     "id": "STAT-0071",
@@ -636,7 +706,8 @@
     "subcategory": "標準化",
     "question": "標準化の公式は？",
     "answer": "\\(z=(x-\\mu)/\\sigma\\)",
-    "explanation": "平均を引いて中心を0に移し、標準偏差で割って尺度を統一する。標準化後の平均は0、分散は1となる（標準偏差が正の場合）。"
+    "explanation": "平均を引いて中心を0に移し、標準偏差で割って尺度を統一する。標準化後の平均は0、分散は1となる（標準偏差が正の場合）。",
+    "type": "concept"
   },
   {
     "id": "STAT-0072",
@@ -645,7 +716,8 @@
     "subcategory": "独立",
     "question": "独立な事象A,Bの同時確率は？",
     "answer": "\\(P(A\\cap B)=P(A)P(B)\\)",
-    "explanation": "独立とは一方の発生が他方の確率を変えないこと。条件付き確率の乗法公式に独立性を代入すれば得られる。"
+    "explanation": "独立とは一方の発生が他方の確率を変えないこと。条件付き確率の乗法公式に独立性を代入すれば得られる。",
+    "type": "concept"
   },
   {
     "id": "STAT-0073",
@@ -654,7 +726,8 @@
     "subcategory": "排反",
     "question": "排反と独立は同じか。",
     "answer": "異なる。",
-    "explanation": "排反なら同時発生確率は0。独立なら同時発生確率は各確率の積。両事象の確率が正なら排反と独立は両立しない。"
+    "explanation": "排反なら同時発生確率は0。独立なら同時発生確率は各確率の積。両事象の確率が正なら排反と独立は両立しない。",
+    "type": "concept"
   },
   {
     "id": "STAT-0074",
@@ -663,7 +736,8 @@
     "subcategory": "期待値",
     "question": "期待値の線形性とは？",
     "answer": "\\(E[aX+bY]=aE[X]+bE[Y]\\)",
-    "explanation": "期待値は確率で重み付けした平均なので和と定数倍を分離できる。独立性は不要である。"
+    "explanation": "期待値は確率で重み付けした平均なので和と定数倍を分離できる。独立性は不要である。",
+    "type": "concept"
   },
   {
     "id": "STAT-0075",
@@ -672,7 +746,8 @@
     "subcategory": "分散",
     "question": "定数倍と平行移動による分散の変化は？",
     "answer": "\\(V[aX+b]=a^2V[X]\\)",
-    "explanation": "平均との差を取ると定数bは消える。偏差を二乗するためaは二乗される。"
+    "explanation": "平均との差を取ると定数bは消える。偏差を二乗するためaは二乗される。",
+    "type": "concept"
   },
   {
     "id": "STAT-0076",
@@ -681,7 +756,8 @@
     "subcategory": "ポアソン分布",
     "question": "ポアソン分布の平均と分散は？",
     "answer": "\\(E[X]=V[X]=\\lambda\\)",
-    "explanation": "一定の率で独立に発生する事象の回数をモデル化する。確率母関数は \\(G(t)=e^{\\lambda(t-1)}\\) で、微分により平均と分散がともに率パラメータになる。"
+    "explanation": "一定の率で独立に発生する事象の回数をモデル化する。確率母関数は \\(G(t)=e^{\\lambda(t-1)}\\) で、微分により平均と分散がともに率パラメータになる。",
+    "type": "concept"
   },
   {
     "id": "STAT-0077",
@@ -690,7 +766,8 @@
     "subcategory": "標準誤差",
     "question": "独立同分布標本の標本平均の標準誤差は？",
     "answer": "\\(\\sigma/\\sqrt n\\)",
-    "explanation": "独立性から和の分散は \\(n\\sigma^2\\)。平均は和をnで割るので分散は \\(\\sigma^2/n\\)。その平方根が標準誤差。"
+    "explanation": "独立性から和の分散は \\(n\\sigma^2\\)。平均は和をnで割るので分散は \\(\\sigma^2/n\\)。その平方根が標準誤差。",
+    "type": "concept"
   },
   {
     "id": "STAT-0078",
@@ -699,7 +776,8 @@
     "subcategory": "中心極限定理",
     "question": "中心極限定理は何を述べるか。",
     "answer": "標準化した標本平均が標準正規分布に近づく。",
-    "explanation": "独立同分布で有限かつ正の分散を持つ場合、\\(\\sqrt n(\\bar X-\\mu)/\\sigma\\Rightarrow N(0,1)\\)。元の分布が正規でなくても成立する。"
+    "explanation": "独立同分布で有限かつ正の分散を持つ場合、\\(\\sqrt n(\\bar X-\\mu)/\\sigma\\Rightarrow N(0,1)\\)。元の分布が正規でなくても成立する。",
+    "type": "concept"
   },
   {
     "id": "STAT-0079",
@@ -708,7 +786,8 @@
     "subcategory": "不偏性",
     "question": "不偏推定量の条件は？",
     "answer": "\\(E[\\hat\\theta]=\\theta\\)",
-    "explanation": "繰り返し標本抽出した際の推定値の平均が真値に一致すること。個々の推定値が真値に近いことまでは保証しない。"
+    "explanation": "繰り返し標本抽出した際の推定値の平均が真値に一致すること。個々の推定値が真値に近いことまでは保証しない。",
+    "type": "concept"
   },
   {
     "id": "STAT-0080",
@@ -717,7 +796,8 @@
     "subcategory": "信頼区間",
     "question": "95%信頼区間の95%とは？",
     "answer": "反復抽出で作った区間が真値を含む割合。",
-    "explanation": "頻度論では母数は固定され、区間が標本によって変動する。観測済みの特定区間に母数が入る確率を95%と解釈するわけではない。"
+    "explanation": "頻度論では母数は固定され、区間が標本によって変動する。観測済みの特定区間に母数が入る確率を95%と解釈するわけではない。",
+    "type": "concept"
   },
   {
     "id": "STAT-0081",
@@ -726,7 +806,8 @@
     "subcategory": "p値",
     "question": "p値とは？",
     "answer": "帰無仮説の下で観測値以上に極端な検定統計量が出る確率。",
-    "explanation": "極端さは対立仮説と検定方法で決まる。p値が有意水準以下なら帰無仮説を棄却する。帰無仮説が真である確率ではない。"
+    "explanation": "極端さは対立仮説と検定方法で決まる。p値が有意水準以下なら帰無仮説を棄却する。帰無仮説が真である確率ではない。",
+    "type": "concept"
   },
   {
     "id": "STAT-0082",
@@ -735,7 +816,8 @@
     "subcategory": "決定係数",
     "question": "切片あり最小二乗回帰の決定係数は？",
     "answer": "\\(R^2=1-\\mathrm{SSE}/\\mathrm{SST}\\)",
-    "explanation": "全平方和のうちモデルが説明した割合。残差平方和が小さいほど大きくなるが、因果関係を保証しない。"
+    "explanation": "全平方和のうちモデルが説明した割合。残差平方和が小さいほど大きくなるが、因果関係を保証しない。",
+    "type": "concept"
   },
   {
     "id": "STAT-0083",
@@ -744,7 +826,8 @@
     "subcategory": "指数分布",
     "question": "率λの指数分布の平均は？",
     "answer": "\\(1/\\lambda\\)",
-    "explanation": "密度は \\(\\lambda e^{-\\lambda x}\\)（x≥0）。平均は \\(\\int_0^\\infty x\\lambda e^{-\\lambda x}dx=1/\\lambda\\)。発生率が高いほど平均待ち時間は短い。"
+    "explanation": "密度は \\(\\lambda e^{-\\lambda x}\\)（x≥0）。平均は \\(\\int_0^\\infty x\\lambda e^{-\\lambda x}dx=1/\\lambda\\)。発生率が高いほど平均待ち時間は短い。",
+    "type": "concept"
   },
   {
     "id": "STAT-0084",
@@ -753,7 +836,8 @@
     "subcategory": "積率母関数",
     "question": "積率母関数の定義は？",
     "answer": "\\(M_X(t)=E[e^{tX}]\\)",
-    "explanation": "原点近傍で有限なら微分により \\(M_X^{(k)}(0)=E[X^k]\\) を得る。特に1階微分が平均、2階微分が二次積率。"
+    "explanation": "原点近傍で有限なら微分により \\(M_X^{(k)}(0)=E[X^k]\\) を得る。特に1階微分が平均、2階微分が二次積率。",
+    "type": "concept"
   },
   {
     "id": "STAT-0085",
@@ -762,7 +846,8 @@
     "subcategory": "一致性",
     "question": "一致推定量とは？",
     "answer": "\\(\\hat\\theta_n\\xrightarrow{P}\\theta\\)",
-    "explanation": "標本数を増やすと推定量が真値に確率収束すること。不偏性とは別の性質で、有限標本で偏りがあっても一致する場合がある。"
+    "explanation": "標本数を増やすと推定量が真値に確率収束すること。不偏性とは別の性質で、有限標本で偏りがあっても一致する場合がある。",
+    "type": "concept"
   },
   {
     "id": "STAT-0086",
@@ -771,7 +856,8 @@
     "subcategory": "平均二乗誤差",
     "question": "MSEを分散と偏りで表せ。",
     "answer": "\\(\\mathrm{MSE}=V[\\hat\\theta]+(E[\\hat\\theta]-\\theta)^2\\)",
-    "explanation": "推定誤差を平均からのずれと平均の偏りに分解して二乗する。交差項の期待値が0なので分散と偏りの二乗の和になる。"
+    "explanation": "推定誤差を平均からのずれと平均の偏りに分解して二乗する。交差項の期待値が0なので分散と偏りの二乗の和になる。",
+    "type": "concept"
   },
   {
     "id": "STAT-0087",
@@ -780,7 +866,8 @@
     "subcategory": "十分統計量",
     "question": "十分統計量とは何か。",
     "answer": "母数について標本が持つ情報を失わない統計量。",
-    "explanation": "十分統計量を条件とした標本の条件付き分布は母数に依存しない。例えばベルヌーイ標本では成功回数が十分統計量。"
+    "explanation": "十分統計量を条件とした標本の条件付き分布は母数に依存しない。例えばベルヌーイ標本では成功回数が十分統計量。",
+    "type": "concept"
   },
   {
     "id": "STAT-0088",
@@ -789,7 +876,8 @@
     "subcategory": "クラメール・ラオ",
     "question": "正則条件下で不偏推定量の分散の下限は？",
     "answer": "\\(1/I_n(\\theta)\\)",
-    "explanation": "フィッシャー情報量が大きいほど母数を精密に推定できる。独立同分布なら \\(I_n=nI_1\\) なので下限は標本数に反比例する。"
+    "explanation": "フィッシャー情報量が大きいほど母数を精密に推定できる。独立同分布なら \\(I_n=nI_1\\) なので下限は標本数に反比例する。",
+    "type": "concept"
   },
   {
     "id": "STAT-0089",
@@ -798,7 +886,8 @@
     "subcategory": "ロジスティック回帰",
     "question": "ロジット関数の定義は？",
     "answer": "\\(\\log\\frac{p}{1-p}\\)",
-    "explanation": "確率をオッズに変換し対数を取ることで、0から1の確率を実数全体へ写す。逆変換は \\(p=1/(1+e^{-\\eta})\\)。"
+    "explanation": "確率をオッズに変換し対数を取ることで、0から1の確率を実数全体へ写す。逆変換は \\(p=1/(1+e^{-\\eta})\\)。",
+    "type": "concept"
   },
   {
     "id": "STAT-0090",
@@ -807,7 +896,8 @@
     "subcategory": "主成分分析",
     "question": "第1主成分は何を最大化するか。",
     "answer": "単位長さの方向への射影の分散。",
-    "explanation": "共分散行列をSとすると \\(a^TSa\\) を \\(a^Ta=1\\) の下で最大化する。解は最大固有値に対応する固有ベクトル。"
+    "explanation": "共分散行列をSとすると \\(a^TSa\\) を \\(a^Ta=1\\) の下で最大化する。解は最大固有値に対応する固有ベクトル。",
+    "type": "concept"
   },
   {
     "id": "STAT-0091",
@@ -816,7 +906,8 @@
     "subcategory": "弱定常性",
     "question": "弱定常過程の条件は？",
     "answer": "平均一定、有限分散、自己共分散が時点差だけに依存。",
-    "explanation": "時点をずらしても二次までの統計的性質が変わらない。分布全体の不変性を求める強定常性とは区別する。"
+    "explanation": "時点をずらしても二次までの統計的性質が変わらない。分布全体の不変性を求める強定常性とは区別する。",
+    "type": "concept"
   },
   {
     "id": "STAT-0092",
@@ -825,7 +916,8 @@
     "subcategory": "交互作用",
     "question": "交互作用とは？",
     "answer": "一方の因子の効果が他方の因子の水準で変わること。",
-    "explanation": "例えば薬の効果が年齢層で異なる場合、薬と年齢の交互作用がある。主効果だけではこの違いを表現できない。"
+    "explanation": "例えば薬の効果が年齢層で異なる場合、薬と年齢の交互作用がある。主効果だけではこの違いを表現できない。",
+    "type": "concept"
   },
   {
     "id": "STAT-0093",
@@ -834,7 +926,8 @@
     "subcategory": "事後分布",
     "question": "事後分布と尤度の関係は？",
     "answer": "\\(p(\\theta\\mid x)\\propto p(x\\mid\\theta)p(\\theta)\\)",
-    "explanation": "事前分布に観測データの尤度を掛け、積分が1になるよう正規化する。事前知識を観測で更新する仕組み。"
+    "explanation": "事前分布に観測データの尤度を掛け、積分が1になるよう正規化する。事前知識を観測で更新する仕組み。",
+    "type": "concept"
   },
   {
     "id": "STAT-0094",
@@ -843,7 +936,8 @@
     "subcategory": "ブートストラップ",
     "question": "ノンパラメトリック・ブートストラップの基本操作は？",
     "answer": "観測標本から復元抽出する。",
-    "explanation": "元の標本と同じサイズの再標本を多数作り、各標本で統計量を計算する。そのばらつきから標準誤差などを推定する。"
+    "explanation": "元の標本と同じサイズの再標本を多数作り、各標本で統計量を計算する。そのばらつきから標準誤差などを推定する。",
+    "type": "concept"
   },
   {
     "id": "STAT-0095",
@@ -852,7 +946,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉2個、白玉4個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{1}{5}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤1個、全体5個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(2-1)/(2+4-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤1個、全体5個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(2-1)/(2+4-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0096",
@@ -861,7 +956,8 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(2)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/4\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/4-1/4=1/4\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/4-1/4=1/4\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0097",
@@ -870,7 +966,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉3個、白玉5個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{2}{7}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤2個、全体7個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(3-1)/(3+5-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤2個、全体7個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(3-1)/(3+5-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0098",
@@ -879,7 +976,8 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(3)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/9\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/9-1/9=1/9\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/9-1/9=1/9\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0099",
@@ -888,7 +986,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉4個、白玉6個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{3}{9}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤3個、全体9個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(4-1)/(4+6-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤3個、全体9個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(4-1)/(4+6-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0100",
@@ -897,7 +996,8 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(4)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/16\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/16-1/16=1/16\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/16-1/16=1/16\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0101",
@@ -906,7 +1006,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉5個、白玉7個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{4}{11}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤4個、全体11個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(5-1)/(5+7-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤4個、全体11個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(5-1)/(5+7-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0102",
@@ -915,7 +1016,8 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(5)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/25\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/25-1/25=1/25\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/25-1/25=1/25\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0103",
@@ -924,7 +1026,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉6個、白玉8個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{5}{13}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤5個、全体13個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(6-1)/(6+8-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤5個、全体13個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(6-1)/(6+8-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0104",
@@ -933,7 +1036,8 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(6)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/36\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/36-1/36=1/36\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/36-1/36=1/36\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0105",
@@ -942,7 +1046,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉7個、白玉9個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{6}{15}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤6個、全体15個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(7-1)/(7+9-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤6個、全体15個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(7-1)/(7+9-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0106",
@@ -951,7 +1056,8 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(7)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/49\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/49-1/49=1/49\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/49-1/49=1/49\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0107",
@@ -960,7 +1066,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉8個、白玉10個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{7}{17}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤7個、全体17個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(8-1)/(8+10-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤7個、全体17個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(8-1)/(8+10-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0108",
@@ -969,7 +1076,8 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(8)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/64\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/64-1/64=1/64\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/64-1/64=1/64\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0109",
@@ -978,7 +1086,8 @@
     "subcategory": "条件付き確率",
     "question": "袋に赤玉9個、白玉11個がある。復元せず2個引くとき、1個目が赤だった条件で2個目も赤となる確率は？",
     "answer": "\\(\\frac{8}{19}\\)",
-    "explanation": "1個目が赤と分かっているので残りは赤8個、全体19個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(9-1)/(9+11-1)\\)。復元抽出なら分母も分子も変わらない点に注意。"
+    "explanation": "1個目が赤と分かっているので残りは赤8個、全体19個。条件付き確率は条件を満たした後の標本空間で計算する。したがって \\(P=(9-1)/(9+11-1)\\)。復元抽出なら分母も分子も変わらない点に注意。",
+    "type": "calculation"
   },
   {
     "id": "STAT-0110",
@@ -987,6 +1096,227 @@
     "subcategory": "指数分布",
     "question": "\\(X\\sim\\mathrm{Exp}(9)\\)（率パラメータ）の分散を求めよ。",
     "answer": "\\(1/81\\)",
-    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/81-1/81=1/81\\)。率と尺度を混同しないこと。"
+    "explanation": "指数分布の平均は \\(1/\\lambda\\)、二次積率は \\(2/\\lambda^2\\)。分散の定義 \\(V[X]=E[X^2]-E[X]^2\\) に代入すると \\(2/81-1/81=1/81\\)。率と尺度を混同しないこと。",
+    "type": "calculation"
+  },
+  {
+    "id": "STAT-0111",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "標準正規分布",
+    "type": "concept",
+    "question": "標準正規分布とは何か。",
+    "answer": "平均0、分散1の正規分布。",
+    "explanation": "正規分布のうち基準となる特別な分布。一般の正規分布の値から平均を引き、標準偏差で割るとこの分布に変換できる。異なる平均や尺度のデータを共通の物差しで比較するために使う。 関連式：\\(Z\\sim N(0,1)\\)。"
+  },
+  {
+    "id": "STAT-0112",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "concept",
+    "question": "正規分布とは何か。",
+    "answer": "平均を中心に左右対称な釣鐘型の連続確率分布。",
+    "explanation": "平均が位置を、分散が広がりを決める。平均付近の値が出やすく、遠い値ほど出にくい。ただし左右対称な分布がすべて正規分布とは限らない。 関連式：\\(X\\sim N(\\mu,\\sigma^2)\\)。"
+  },
+  {
+    "id": "STAT-0113",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "標準化",
+    "type": "concept",
+    "question": "標準化は何のために行うか。",
+    "answer": "異なる尺度の値を共通の基準で比較するため。",
+    "explanation": "例えば数学80点と英語70点は平均とばらつきが異なれば単純比較できない。平均から標準偏差何個分離れているかに変換すれば相対的位置を比較できる。 関連式：\\(z=(x-\\mu)/\\sigma\\)。"
+  },
+  {
+    "id": "STAT-0114",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "concept",
+    "question": "分散とは何を表すか。",
+    "answer": "平均からのずれの二乗の平均。",
+    "explanation": "正負の偏差をそのまま平均すると打ち消し合うので二乗する。分散が大きいほど平均周辺のばらつきが大きい。元の単位の二乗になる点に注意。 関連式：\\(V[X]=E[(X-E[X])^2]\\)。"
+  },
+  {
+    "id": "STAT-0115",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準偏差",
+    "type": "concept",
+    "question": "標準偏差と分散の違いは何か。",
+    "answer": "標準偏差は分散の平方根。",
+    "explanation": "分散は元の単位の二乗だが、標準偏差は元のデータと同じ単位になる。身長なら分散は平方cm、標準偏差はcmなので解釈しやすい。 関連式：\\(\\sigma=\\sqrt{V[X]}\\)。"
+  },
+  {
+    "id": "STAT-0116",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標準誤差",
+    "type": "concept",
+    "question": "標準偏差と標準誤差の違いは何か。",
+    "answer": "個々の値のばらつきと、推定量のばらつきの違い。",
+    "explanation": "標準偏差は個人の身長など観測値の散らばり。標準誤差は標本を取り直すたびに標本平均などがどれほど変動するかを表す。独立標本の平均では標本数を増やすと小さくなる。 関連式：\\(\\mathrm{SE}(\\bar X)=\\sigma/\\sqrt n\\)。"
+  },
+  {
+    "id": "STAT-0117",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "確率変数",
+    "type": "concept",
+    "question": "確率変数とは何か。",
+    "answer": "試行の結果を数値に対応させる変数。",
+    "explanation": "サイコロなら出た目、コインなら表を1、裏を0とする変数が例。値そのものが固定されず、どの値になるかを確率で表す。"
+  },
+  {
+    "id": "STAT-0118",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "密度",
+    "type": "concept",
+    "question": "確率密度と確率は同じか。",
+    "answer": "異なる。連続分布の確率は密度の積分で求める。",
+    "explanation": "密度は単位幅あたりの確率の集中度であり、1を超えてもよい。区間の面積が確率で、全範囲の面積は1。連続分布では一点の確率は0。 関連式：\\(P(a\\le X\\le b)=\\int_a^b f(x)dx\\)。"
+  },
+  {
+    "id": "STAT-0119",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母集団",
+    "type": "concept",
+    "question": "母集団と標本の違いは何か。",
+    "answer": "調べたい対象全体と、そこから取り出した観測対象の違い。",
+    "explanation": "全社員の平均年収を知りたいとき、全社員が母集団、抽出した100人が標本。統計的推測は標本から母集団の性質を推定する。"
+  },
+  {
+    "id": "STAT-0120",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母数",
+    "type": "concept",
+    "question": "母数と統計量の違いは何か。",
+    "answer": "母集団の性質を表す値と、標本から計算する値の違い。",
+    "explanation": "母平均は母数、標本平均は統計量。頻度論では母数は固定された未知の値であり、統計量は標本抽出によって変動する。 関連式：\\(\\mu,\\quad \\bar X\\)。"
+  },
+  {
+    "id": "STAT-0121",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "帰無仮説",
+    "type": "concept",
+    "question": "帰無仮説とは何か。",
+    "answer": "検定で基準として仮定する仮説。",
+    "explanation": "例えば新薬と旧薬に効果差がないという仮説。これが真なら観測結果がどれほど珍しいかを調べ、十分珍しければ棄却する。棄却できなくても真と証明したことにはならない。"
+  },
+  {
+    "id": "STAT-0122",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "検出力",
+    "type": "concept",
+    "question": "検出力とは何か。",
+    "answer": "特定の対立仮説が真のとき帰無仮説を棄却する確率。",
+    "explanation": "実際に差があるのに見逃さない能力。一般に標本数や効果量が大きいほど高くなる。第二種過誤の確率の補数である。 関連式：\\(1-\\beta\\)。"
+  },
+  {
+    "id": "STAT-0123",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度",
+    "type": "concept",
+    "question": "尤度とは何か。",
+    "answer": "観測済みデータに対して各母数のもっともらしさを比較する関数。",
+    "explanation": "確率モデルでは母数を固定してデータを変えるが、尤度ではデータを固定して母数を変える。母数について積分して1になる必要はない。 関連式：\\(L(\\theta;x)=f(x\\mid\\theta)\\)。"
+  },
+  {
+    "id": "STAT-0124",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "concept",
+    "question": "最尤推定とは何か。",
+    "answer": "観測データの尤度を最大にする母数を選ぶ方法。",
+    "explanation": "例えばコインを10回投げて7回表なら、独立なベルヌーイモデルでは表の確率0.7が最尤推定値。データを最も説明しやすい母数を選ぶ考え方。 関連式：\\(\\hat\\theta=\\arg\\max_\\theta L(\\theta;x)\\)。"
+  },
+  {
+    "id": "STAT-0125",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "情報量",
+    "type": "concept",
+    "question": "フィッシャー情報量とは何か。",
+    "answer": "観測データが母数の推定にどれだけ情報を持つかを表す量。",
+    "explanation": "母数を少し変えたとき尤度が敏感に変われば、データから母数を区別しやすい。正則条件の下で対数尤度の傾きの二乗の期待値で表される。 関連式：\\(I(\\theta)=E[(\\partial_\\theta\\log f(X\\mid\\theta))^2]\\)。"
+  },
+  {
+    "id": "STAT-0126",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前分布",
+    "type": "concept",
+    "question": "事前分布とは何か。",
+    "answer": "データを観測する前の母数に関する不確実性を表す分布。",
+    "explanation": "過去の経験や知識を確率分布で表す。観測後は尤度を通して更新し事後分布を得る。事前分布は観測値そのものの分布ではない。"
+  },
+  {
+    "id": "STAT-0127",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "信用区間",
+    "type": "concept",
+    "question": "信用区間と信頼区間の違いは何か。",
+    "answer": "事後確率で母数を含む区間と、反復抽出で被覆率を保証する区間の違い。",
+    "explanation": "95%信用区間はモデルと事前分布の下で母数の事後確率が95%の区間。95%信頼区間は区間構成手続きの長期的な被覆率が95%という意味。"
+  },
+  {
+    "id": "STAT-0128",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "主成分分析は何のために使うか。",
+    "answer": "多数の変数を情報の損失を抑えながら少数の変数にまとめるため。",
+    "explanation": "相関する複数の測定値を線形結合し、分散が大きい方向から順に取り出す。次元削減や可視化に使うが、分散が大きいことが目的変数の予測に有用とは限らない。"
+  },
+  {
+    "id": "STAT-0129",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "多重共線性",
+    "type": "concept",
+    "question": "多重共線性とは何か。",
+    "answer": "説明変数同士に強い線形関係がある状態。",
+    "explanation": "例えば身長をcmとmの両方で入れると独立した情報が増えない。完全な線形関係では係数が一意に決まらず、強い関係でも係数の標準誤差が大きくなりやすい。"
+  },
+  {
+    "id": "STAT-0130",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "自己相関",
+    "type": "concept",
+    "question": "自己相関とは何か。",
+    "answer": "同じ時系列の異なる時点の値の相関。",
+    "explanation": "今日の気温が昨日の気温と似るような時間方向の依存性を測る。弱定常過程ではラグごとに定義できる。 関連式：\\(\\rho_k=\\gamma_k/\\gamma_0\\)。"
+  },
+  {
+    "id": "STAT-0131",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "交絡",
+    "type": "concept",
+    "question": "交絡とは何か。",
+    "answer": "調べたい効果と別の要因の影響が混ざって区別しにくくなること。",
+    "explanation": "例えば運動と健康の関係を調べる際、年齢が運動量と健康の両方に影響すると見かけの関係が生じうる。無作為化や適切な調整が対策になる。"
+  },
+  {
+    "id": "STAT-0132",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "過学習",
+    "type": "concept",
+    "question": "過学習とは何か。",
+    "answer": "訓練データの偶然の特徴まで学習して未知データへの性能が悪化すること。",
+    "explanation": "複雑なモデルは訓練誤差を下げやすいが、ノイズまで再現すると汎化性能が落ちる。交差検証や正則化などで対策する。"
   }
 ]
