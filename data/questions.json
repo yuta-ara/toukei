@@ -5734,5 +5734,396 @@
     "family_id": "時系列/白色雑音",
     "variant": "interpretation",
     "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0337",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "外れ値",
+    "type": "concept",
+    "question": "外れ値とは何か。",
+    "answer": "他の観測値から大きく離れた値",
+    "explanation": "測定ミスの場合も、実際に珍しい現象の場合もある。理由を調べずに削除してはいけない。平均や分散への影響が大きい。",
+    "tags": [
+      "記述統計",
+      "外れ値"
+    ],
+    "family_id": "記述統計/外れ値",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0338",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "歪度",
+    "type": "concept",
+    "question": "歪度とは何か。",
+    "answer": "分布の非対称性を表す指標",
+    "explanation": "右に長い裾を持つ分布では通常正、左に長い裾では負となる。平均と中央値の違いを理解する手掛かりになる。",
+    "tags": [
+      "記述統計",
+      "歪度"
+    ],
+    "family_id": "記述統計/歪度",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0339",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "共分散",
+    "type": "concept",
+    "question": "共分散とは何か。",
+    "answer": "二つの変数が平均から同じ方向にずれる傾向を表す量",
+    "explanation": "正なら同方向、負なら逆方向の変動傾向がある。測定単位に依存するため強さの比較には相関係数が便利。",
+    "tags": [
+      "記述統計",
+      "共分散"
+    ],
+    "family_id": "記述統計/共分散",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0340",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "concept",
+    "question": "相関係数とは何か。",
+    "answer": "二変数の線形関係の方向と強さを表す無次元量",
+    "explanation": "標準偏差が正なら共分散を両変数の標準偏差の積で割る。範囲は−1から1。非線形関係や因果関係は直接表さない。",
+    "tags": [
+      "記述統計",
+      "相関係数"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0341",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "concept",
+    "question": "条件付き確率とは何か。",
+    "answer": "ある事象が起きたという条件の下で別の事象が起きる確率",
+    "explanation": "条件を満たす結果だけに対象を絞り、その中で目的の事象が起きる割合を考える。条件の確率が正である必要がある。",
+    "tags": [
+      "確率",
+      "条件付き確率"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0342",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ベルヌーイ分布",
+    "type": "concept",
+    "question": "ベルヌーイ分布とは何か。",
+    "answer": "成功か失敗かの一回の試行を表す分布",
+    "explanation": "成功を1、失敗を0とする。成功確率pが平均であり、分散は \\(p(1-p)\\)。",
+    "tags": [
+      "確率分布",
+      "ベルヌーイ分布"
+    ],
+    "family_id": "確率分布/ベルヌーイ分布",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0343",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "concept",
+    "question": "二項分布とは何か。",
+    "answer": "独立で成功確率が同じ試行を一定回数行ったときの成功回数の分布",
+    "explanation": "ベルヌーイ変数の和である。試行回数は固定され、成功回数が変動する。",
+    "tags": [
+      "確率分布",
+      "二項分布"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0344",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "一様分布",
+    "type": "concept",
+    "question": "一様分布とは何か。",
+    "answer": "指定範囲で確率が均等に割り当てられる分布",
+    "explanation": "連続一様分布では密度が一定なので区間の長さに比例して確率が増える。離散一様分布では各値の確率が等しい。",
+    "tags": [
+      "確率分布",
+      "一様分布"
+    ],
+    "family_id": "確率分布/一様分布",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0345",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "大数の法則",
+    "type": "concept",
+    "question": "大数の法則とは何か。",
+    "answer": "標本数が増えると標本平均が母平均に近づくという法則",
+    "explanation": "独立同分布で有限の期待値を持つ場合に成立する。個々の観測値が平均に近づくという意味ではない。",
+    "tags": [
+      "標本分布",
+      "大数の法則"
+    ],
+    "family_id": "標本分布/大数の法則",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0346",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "有意水準",
+    "type": "concept",
+    "question": "有意水準とは何か。",
+    "answer": "帰無仮説が真のとき誤って棄却する確率の上限として設定する値",
+    "explanation": "通常は検定前に設定する。5%なら真の帰無仮説を誤って棄却する確率を最大5%に抑える設計を意味する。",
+    "tags": [
+      "仮説検定",
+      "有意水準"
+    ],
+    "family_id": "仮説検定/有意水準",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0347",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "周辺分布",
+    "type": "concept",
+    "question": "周辺分布とは何か。",
+    "answer": "同時分布から他の変数を足し合わせたり積分したりして得る個別変数の分布",
+    "explanation": "二変数の関係を表す同時分布から片方だけの確率構造を取り出す。連続変数では他方について積分する。",
+    "tags": [
+      "確率分布",
+      "周辺分布"
+    ],
+    "family_id": "確率分布/周辺分布",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0348",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "条件付き期待値",
+    "type": "concept",
+    "question": "条件付き期待値とは何か。",
+    "answer": "与えられた情報の下での確率変数の平均",
+    "explanation": "例えば年齢が分かっているときの所得の平均。条件によって値が変わるので、条件となる変数の関数として扱える。",
+    "tags": [
+      "確率分布",
+      "条件付き期待値"
+    ],
+    "family_id": "確率分布/条件付き期待値",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0349",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "モーメント法",
+    "type": "concept",
+    "question": "モーメント法とは何か。",
+    "answer": "標本モーメントと理論モーメントを等置して母数を推定する方法",
+    "explanation": "標本平均と理論平均などを一致させ、未知母数について方程式を解く。最尤法と異なる推定値になることもある。",
+    "tags": [
+      "統計的推測",
+      "モーメント法"
+    ],
+    "family_id": "統計的推測/モーメント法",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0350",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化線形モデル",
+    "type": "concept",
+    "question": "一般化線形モデルとは何か。",
+    "answer": "応答分布とリンク関数を用いて線形予測子を拡張するモデル",
+    "explanation": "正規分布以外の二値や回数データにも対応する。応答の平均をリンク関数で変換した値を説明変数の線形結合で表す。",
+    "tags": [
+      "回帰分析",
+      "一般化線形モデル"
+    ],
+    "family_id": "回帰分析/一般化線形モデル",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0351",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "正則化",
+    "type": "concept",
+    "question": "正則化とは何か。",
+    "answer": "モデルの複雑さに罰則を課して推定を安定化する方法",
+    "explanation": "係数が大きくなりすぎることを抑える。偏りを導入する代わりに分散を減らし、未知データでの性能改善を狙う。",
+    "tags": [
+      "回帰分析",
+      "正則化"
+    ],
+    "family_id": "回帰分析/正則化",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0352",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "concept",
+    "question": "因子分析とは何か。",
+    "answer": "観測変数の相関を少数の潜在因子で説明する方法",
+    "explanation": "主成分分析が分散の大きな方向を抽出するのに対し、因子分析は共通因子と独自成分を区別するモデルを用いる。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0353",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "concept",
+    "question": "クラスター分析とは何か。",
+    "answer": "似た観測対象をグループにまとめる方法",
+    "explanation": "正解ラベルを必要としない。距離の定義や標準化、クラスタ数によって結果が変わる。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0354",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "無作為化",
+    "type": "concept",
+    "question": "無作為化とは何か。",
+    "answer": "実験条件への割り付けを偶然に委ねる操作",
+    "explanation": "未知の交絡因子も含めて群間の偏りを確率的に抑える。有限標本で完全に均衡する保証はない。",
+    "tags": [
+      "実験計画",
+      "無作為化"
+    ],
+    "family_id": "実験計画/無作為化",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0355",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "concept",
+    "question": "MAモデルとは何か。",
+    "answer": "現在と過去の雑音の線形結合で時系列を表すモデル",
+    "explanation": "移動平均モデルは観測値の単純移動平均とは異なる。有限次数なら自己相関はその次数を超えるとゼロになる。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0356",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "concept",
+    "question": "共役事前分布とは何か。",
+    "answer": "事後分布が事前分布と同じ分布族になる事前分布",
+    "explanation": "二項尤度とベータ事前分布が代表例。観測後もベータ分布になり、パラメータ更新だけで計算できる。",
+    "tags": [
+      "ベイズ統計",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0357",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "打ち切り",
+    "type": "concept",
+    "question": "打ち切りとは何か。",
+    "answer": "イベント発生時刻を完全には観測できない状態",
+    "explanation": "研究終了時に生存している人は死亡時刻が終了時刻より後だと分かる。この情報を捨てずに解析する。",
+    "tags": [
+      "生存時間解析",
+      "打ち切り"
+    ],
+    "family_id": "生存時間解析/打ち切り",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0358",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "ハザード",
+    "type": "concept",
+    "question": "ハザードとは何か。",
+    "answer": "その時点までイベントが起きていない対象の瞬間的な発生率",
+    "explanation": "確率そのものではなく時間あたりの率。生存関数と密度の比で表される。",
+    "tags": [
+      "生存時間解析",
+      "ハザード"
+    ],
+    "family_id": "生存時間解析/ハザード",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-0359",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位検定",
+    "type": "concept",
+    "question": "順位検定とは何か。",
+    "answer": "観測値の順位を利用して仮説を検定する方法",
+    "explanation": "元の数値の差より順序に注目する。分布に関する仮定が少ない場合があるが、独立性などの条件は必要。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位検定"
+    ],
+    "family_id": "ノンパラメトリック/順位検定",
+    "variant": "definition",
+    "difficulty": "basic"
   }
 ]
