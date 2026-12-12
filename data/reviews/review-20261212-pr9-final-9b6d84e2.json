@@ -1,0 +1,56 @@
+[
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0162",
+    "question_sha256": "12370cdaa06bd277067f1281365e7412249211dfb1062a761ed67124102c1455",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1446-9b6d84e2-7253-4c51-b826-87ad1f0e49c3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立U1,U2のそれぞれの可測関数は独立。別入力に分ける具体的操作を問う。シード再初期化や共通乱数による比較分散低減とは別目的。0161は同目的で除外。 独立数理担当 math-20261212-1247-83b4e190-55ae-4a78-9a19-46cb983c621f-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643776532、教材担当 qa-20261212-1446-9b6d84e2-7253-4c51-b826-87ad1f0e49c3-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645745127。生成者・数理担当・教材担当の別コンテキストを照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、実計算SHA一致。2027準1級範囲表p2、静的LaTeX、関連学習目的比較。main eee4bee2c06e09a7a3284b357b1e0ef0244438cb と候補HEAD 0c74ee9f3c349a079b6540a2ca6b5fb946abac38 の28レビュー・598行に相反なし。実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0165",
+    "question_sha256": "7726417a538b108d95a391976ffdf32b8169ef72716dbb907e40a5c0fc70c4cc",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1446-9b6d84e2-7253-4c51-b826-87ad1f0e49c3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立単位である顧客を丸ごと復元抽出し3観測の相関を保持する。時間依存・層化とは別のクラスター再標本化。0166は同目的で除外。 独立数理担当 math-20261212-1247-83b4e190-55ae-4a78-9a19-46cb983c621f-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643776532、教材担当 qa-20261212-1446-9b6d84e2-7253-4c51-b826-87ad1f0e49c3-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645745127。生成者・数理担当・教材担当の別コンテキストを照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、実計算SHA一致。2027準1級範囲表p2、静的LaTeX、関連学習目的比較。main eee4bee2c06e09a7a3284b357b1e0ef0244438cb と候補HEAD 0c74ee9f3c349a079b6540a2ca6b5fb946abac38 の28レビュー・598行に相反なし。実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0170",
+    "question_sha256": "9d299387d4fc7479486f6e865d6237432610fae03ec07055626a693b36c19ea8",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1446-9b6d84e2-7253-4c51-b826-87ad1f0e49c3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "介入では処置前Zの構成を固定する。観測処置群の構成比は一般に交絡を残す。STAT-0226の式再生、0171のATT重み選択と異なる理由理解。 独立数理担当 math-20261212-1247-83b4e190-55ae-4a78-9a19-46cb983c621f-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643776532、教材担当 qa-20261212-1446-9b6d84e2-7253-4c51-b826-87ad1f0e49c3-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645745127。生成者・数理担当・教材担当の別コンテキストを照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、実計算SHA一致。2027準1級範囲表p2、静的LaTeX、関連学習目的比較。main eee4bee2c06e09a7a3284b357b1e0ef0244438cb と候補HEAD 0c74ee9f3c349a079b6540a2ca6b5fb946abac38 の28レビュー・598行に相反なし。実表示は未実施。",
+    "revision_plan": "不要"
+  }
+]
