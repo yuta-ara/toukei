@@ -1,0 +1,92 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0183",
+    "question_sha256": "0a56fa3c319991c2ea182ea540fc119d644184cea5dbe1aff092ac51e82d8a22",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "下位項閉包と別の二変数項追加の違い。 独立数理: math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646384666; 独立教材: qa-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827875。両工程の同一内容SHA-256一致、数学満点・各項目80%以上・合計90以上。main・候補・旧PR #12 の39レビューblob原本に同IDの相反なし。2027年版公式範囲p2確認、静的LaTeX確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0188",
+    "question_sha256": "52c4fd68da378f704b5aa44e3aa72d3eb296dc9623681b139cc58ee2a812ada6",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "補完済みデータの単純連結による非独立性。 独立数理: math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646384666; 独立教材: qa-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827875。両工程の同一内容SHA-256一致、数学満点・各項目80%以上・合計90以上。main・候補・旧PR #12 の39レビューblob原本に同IDの相反なし。2027年版公式範囲p2確認、静的LaTeX確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0193",
+    "question_sha256": "9788a08e114f6a3aa3b9febab95b57159f5e38f28990994c4c5974e1a9254988",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "固定観測終了時の右打ち切りの尤度寄与。 独立数理: math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646385172; 独立教材: qa-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646828410。両工程の同一内容SHA-256一致、数学満点・各項目80%以上・合計90以上。main・候補・旧PR #12 の39レビューblob原本に同IDの相反なし。2027年版公式範囲p2確認、静的LaTeX確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0196",
+    "question_sha256": "fc5ec2a3835c065cef13375bdcf5442ad896a1fcdb20e20ac012a12cfd5011cd",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "右打ち切り除外による短寿命側の偏り。 独立数理: math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646385172; 独立教材: qa-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646828410。両工程の同一内容SHA-256一致、数学満点・各項目80%以上・合計90以上。main・候補・旧PR #12 の39レビューblob原本に同IDの相反なし。2027年版公式範囲p2確認、静的LaTeX確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0198",
+    "question_sha256": "cf19030a1c7cceff9717227a9287afce0862a1d0956a023f48704732cbf21e2b",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "時系列の固定窓と拡張窓の比較。 独立数理: math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646385172; 独立教材: qa-20261212-1554-3c7f3ec1-93c4-4b02-8e9a-d5189fa2e784 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646828410。両工程の同一内容SHA-256一致、数学満点・各項目80%以上・合計90以上。main・候補・旧PR #12 の39レビューblob原本に同IDの相反なし。2027年版公式範囲p2確認、静的LaTeX確認。",
+    "revision_plan": "不要"
+  }
+]
