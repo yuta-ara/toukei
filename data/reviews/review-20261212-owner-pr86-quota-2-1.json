@@ -1,0 +1,308 @@
+[
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0021",
+    "question_sha256": "817cbe160b8d437316fe3c4d41efd93573efe4c3c12b934254b763e37a989db3",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 包含指示I_iの期待n/Nより E[N/n ΣI_i y_i]=Σy_i。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 母集団数・標本数・非復元単純無作為抽出を指定し、包含確率による拡大推定を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 母集団サイズと抽出方式を明示、包含確率による拡大の意味を説明。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0023",
+    "question_sha256": "ae7341c294c650650dde26b80db46cef8179c95effa980a30a6d812f116848af",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 上式を平方根にするとS/√nに掛かる√(1−n/N)。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 分母N−1規約を明示し分散と標準誤差の有限修正の平方根の違いを説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 分母N−1の規約があり、分散係数と標準誤差係数の違いを説明。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0024",
+    "question_sha256": "6eae373c907316f6f7f8c7e7551cfcce11810abb03115ade763a9a5cfcd5a2fb",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 母平均=層サイズ比で母層平均を加重、各標本平均不偏。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 層母集団比と標本数比を区別、層別平均の加重和が明瞭。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 母集団構成比を明示、標本構成比との誤用を防止。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0025",
+    "question_sha256": "c99d5db8db95ceb92b125ca3f42c5cfb882fbabd7d02d505359e2bcc474f3a75",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 独立な層平均の分散に各重みの二乗を乗じて総和。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 層ごとの独立抽出と分散規約を指定、重みの二乗を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 独立層、非復元、分散分母規約を明示し重み二乗の理由を説明。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0026",
+    "question_sha256": "2d588573d7413699add19c623c4ee995fb043e0383dada1997f15e7b654395c6",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 n_h/n=N_h/Nから比例配分、整数化別。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 比例配分・端数無視を明示し実務の整数制約を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 比例配分の意味と端数調整を説明。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0027",
+    "question_sha256": "c145c84c6802b257f0cfa9f826be8f0655f4abcc8a7766ce81a8623e0f8f5259",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 ΣW_h² S_h²/n_h のLagrange微分より n_h∝W_h S_h、内点条件あり。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 等費用・正の層標準偏差・内点を指定し整数制約と層上限を区別。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 等費用、正標準偏差、内点条件を明示し上限・整数制約の注意あり。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0029",
+    "question_sha256": "ad4d14a19dd212350462553e5fbe8ac0e8c387ef65c873168e02788044033715",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 超幾何の分散 nP(1−P)(N−n)/(N−1) をn²で割る。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 二値特性とN>1を指定し超幾何分散から復元時との差を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 母比率と非復元を明示し超幾何分散から導出。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0030",
+    "question_sha256": "a4a8d28b91189f1b53771efd94e09c5f461402ca762fff01c30691c9ec9564c4",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 拡大推定量N倍の分散はN²倍、E[s²]=S²。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 非復元抽出とn≥2、標本分散を指定し拡大係数の二乗を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 標本不偏分散とn≥2、拡大係数二乗の理由が明確。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0031",
+    "question_sha256": "59fa013ffeb43fa3a23fe49515ecf5c46879a1b4e1629a379e21facd6635d30c",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 全平均から群平均への偏差二乗を群サイズ回加算。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 群サイズ、群平均、全平均を指定し群間変動の重み付けを説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 群サイズで重み付けした群平均と全平均の差を問う。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0032",
+    "question_sha256": "47baecb85a0285006a3b662b88db31c3dddb7612602c0d6aa54b36e3487118d0",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 群平均からの個別偏差の二乗和、群ごとに加算。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 所属群内の偏差の二乗和を集計するという意味が明確。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 各観測と所属群平均の差、二重和の意味を説明。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0033",
+    "question_sha256": "4c7970cacd73295e1ba4d6b8604b98a361fb7b47941de17e050ee3f5f31c00bc",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 群間自由度a−1、群内N−a、独立正規等分散下で平方和の平均平方比。通常の一元配置は複数群。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 独立正規等分散・正の群内平方和・残差自由度を指定し帰無F分布も明示。群比較の文脈でa≥2。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 独立・正規・等分散と正誤差平方和、帰無下の自由度を明示。群数a≥2を明記するとよい。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0034",
+    "question_sha256": "29249c617551dd921ad2c38c48c204292f18722fa57beb7c0ad118b03d190991",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 交互作用は行・列の各対比空間の直積で(a−1)(b−1)。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 均衡反復と因子水準数を指定、交互作用と誤差自由度の区別が有用。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 反復ありの均衡二元配置と交互作用自由度、主効果との対応あり。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0035",
+    "question_sha256": "9dc9a53d41f27846bc65ff50d309e5751f093578705986f8c5206cd72a5a1c52",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 セルごとr−1、abセルの和。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | セル内誤差と明示しておりセル平均の推定自由度の説明が明瞭。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 各セルで平均1個を推定する根拠とセル数が明確。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0036",
+    "question_sha256": "d3660b54c1143aa4eaee64eb9c8e84bc2727cf667bb609a4ffaa4fa477b2da91",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 二重中心化したセル平均の二乗、均衡のため各セルr倍。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 周辺平均とセル平均を区別、加法主効果で説明できない成分を評価。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 四種の平均記号を定義、加法主効果を除いた残差の二乗和の意味。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0037",
+    "question_sha256": "c00bed62ed7061466acb4cdd8e2ccd5ea93a6cc28c7d471fbe4921b49279a6eb",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 ab−1−(a−1)−(b−1)=(a−1)(b−1)。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 加法乱塊モデル・各セル1観測を明示、交互作用が別推定できない点を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 一観測の加法乱塊、自由度減算と交互作用分離不能を説明。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0039",
+    "question_sha256": "a01b0754178e4eb4a22a5c7480e943b661451312444ece2a04326c48585e49c7",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 B+のA差からB−のA差を引く。±1符号化係数の4倍。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 高低差の差と回帰係数の尺度の相違を説明。通常の添字順でA,Bに対応。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 差の差と符号化係数の尺度を区別。第1符号がAと明記するとさらによい。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0040",
+    "question_sha256": "084bad0007043b0fa882c23fc422d27f6a3bc9a1d54941ee4dd2d9f78a57cd88",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-02.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649252143 分散分解SS_T=SS_B+SS_W、群間割合SS_B/SS_T。；独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290188 数理30 | 総平方和正を明示、群間変動割合と母効果不偏推定を区別。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649290734 総平方和正、説明割合と母効果不偏推定との区別。ANOVA効果量の関連公式。。候補blob 00cebda64b7ae4f4eb68c501e1d7a3b89959909b、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  }
+]
