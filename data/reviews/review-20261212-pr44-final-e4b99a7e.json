@@ -1,0 +1,344 @@
+[
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0001",
+    "question_sha256": "a33a4fb7ef1930faca96cbfd8bb92e5cdc0b533f08a2c702d0045330d75a23b2",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0001 | a33a4fb7ef1930faca96cbfd8bb92e5cdc0b533f08a2c702d0045330d75a23b2 | math_pass 30/30 | 因果的解はΣφ^j ε_(t−j)。無相関雑音の分散を加算するとσ²Σφ^(2j)=σ²/(1−φ²)。原答一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 AR(1)母分散の一般式。STAT-0065、STAT-76b0a902…0169は数値計算。因果性・雑音の無相関と定常分散の立式が説明される。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0002",
+    "question_sha256": "4c77c5c19241db5ff794b37b557f87a1974c33d1986cd32417650475f3df49fb",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0002 | 4c77c5c19241db5ff794b37b557f87a1974c33d1986cd32417650475f3df49fb | math_pass 30/30 | γ(h)=φγ(h−1)よりγ(h)/γ(0)=φ^h。φ=0,h=0は自己相関1という別記も正しい。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 任意ラグの理論ACFを再生。STAT-0236等はラグ1の数値、AP-A7F3-GP1-075は負係数の符号の理解。ゼロ係数・ラグ0の扱いも明記。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0003",
+    "question_sha256": "f5ff8ccf22e67a785efca64cb2ce5a0abd23500fd29e3b622f68a37da8dab2a1",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0003 | f5ff8ccf22e67a785efca64cb2ce5a0abd23500fd29e3b622f68a37da8dab2a1 | math_pass 30/30 | MAの異時点雑音共分散は0、分散はσ²Σθ_j²。原答一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 MA(q)母分散の一般式。R20261212-P1-082は自己共分散ラグ0の意味、同バッチ0004は非零ラグの交差項。係数・白色雑音と分散加算の理由が明確。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0004",
+    "question_sha256": "6c5ff9958e53f27e521127ab043bfd20e4518e49e5c06f0019e6b82970e1da53",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0004 | 6c5ff9958e53f27e521127ab043bfd20e4518e49e5c06f0019e6b82970e1da53 | math_pass 30/30 | Cov(X_t,X_(t−h))で共通する雑音添字の条件j=h+k。σ²Σ_{k=0}^{q−h}θ_kθ_(k+h)。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 非零ラグの一般MA(q)共分散。f3d7…0154はMA(1)数値計算、STAT-0222は次数超過のゼロのみ。共有雑音で和の範囲を説明。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0005",
+    "question_sha256": "01b4f7dd072282fa90f01e32628b1cb3ba770bbcac66eb69631094ff94fb8f9e",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0005 | 01b4f7dd072282fa90f01e32628b1cb3ba770bbcac66eb69631094ff94fb8f9e | math_pass 30/30 | 差分系列W_t=(1−B)^d X_tがARMAならΦ(B)W_t=Θ(B)ε_t。定数省略の条件下で一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 ARIMAの演算子式全体。AP-A7F3-GP1-079とUNDER1-A-0076はdの意味、#9 902-0164はp,qの意味。符号規約・定数項省略を明示。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0006",
+    "question_sha256": "6f72dce25507eca45f3dafbc870d64c6836c2e3faac1481723ecc1f42e5802eb",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0006 | 6f72dce25507eca45f3dafbc870d64c6836c2e3faac1481723ecc1f42e5802eb | math_pass 30/30 | 分子Σ_{t=h+1}^n(x_t−x̄)(x_(t−h)−x̄)、分母Σ_{t=1}^n(x_t−x̄)²。共通n規約で一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 標本ACFの観測値からの式。f3d7…0151や#8 0093は母自己共分散と分散の比。標本の分母規約、ラグ範囲、分母正を明示。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0007",
+    "question_sha256": "a8f46725ad706786981d4c7d19c9b00aeda76e3a695843668328eb4d806bf93c",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0007 | a8f46725ad706786981d4c7d19c9b00aeda76e3a695843668328eb4d806bf93c | math_pass 30/30 | 両端を中間点への線形射影で残差化すると共分散がγ(0)(ρ₂−ρ₁²)、各分散がγ(0)(1−ρ₁²)。分母正、比は原答。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 ラグ2 PACFの自己相関による表示。COVP1-20261212-0073とf3d7…0152は中間ラグ調整の意味。線形偏相関と正規性不要の説明、分母条件あり。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0008",
+    "question_sha256": "04bd0b67a8ed58f1987691e3871aa2fa88656be401c5252f310ef54f44f6a2dd",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0008 | 04bd0b67a8ed58f1987691e3871aa2fa88656be401c5252f310ef54f44f6a2dd | math_pass 30/30 | 絶対総和可能ならフーリエ級数f=(2π)⁻¹Σγ(h)e^(−iωh)。全区間積分でh=0のみ残りγ(0)。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 角周波数のスペクトル密度の定義式。c84d…0190は積分値の意味、#9 901-0102は白色雑音の平坦性。絶対総和可能性・規約・虚数単位を明示。advanced妥当。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0009",
+    "question_sha256": "d9bb169622acfc8be11ba7c8d13e740afc15f08cfee9ada7de97d4bd16f2c1af",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0009 | d9bb169622acfc8be11ba7c8d13e740afc15f08cfee9ada7de97d4bd16f2c1af | math_pass 30/30 | DFTの絶対値二乗に指定1/(2πn)を乗じる。符号反転は実数系列の絶対値では同じ。原答一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 ペリオドグラム自体の式。#9 901-0103/0104はピークの意味と誤解。スペクトルの母量（0008）と観測系列の統計量（0009）を区別。規約あり。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0010",
+    "question_sha256": "6d08c391e0502671d8ac2d6588efde808a5881ae7a376a9ad4dc81e529da0d30",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645955466 0010 | 6d08c391e0502671d8ac2d6588efde808a5881ae7a376a9ad4dc81e529da0d30 | math_pass 30/30 | DW=隣接残差差の二乗和/全残差二乗和、t=2からn。定義と一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645967971 DW比の一般式。#9 901-0105/0106は具体残差の数値、f3d7…0156は0近傍の意味。分母正と検定条件への注意がある。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0011",
+    "question_sha256": "e39f219b2c34a51e3ff7962eda6d956c9c2465a4368ea1af9d368d36427ffcc3",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0011 | e39f219b2c34a51e3ff7962eda6d956c9c2465a4368ea1af9d368d36427ffcc3 | math_pass 30/30 | 将来h個の雑音の重み付き和が予測誤差。独立性からσ²Σ_{j=0}^{h−1}φ^(2j)。有限等比和も一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 有限hのAR(1)予測誤差分散式。UNDER1-A-0078は長期極限の意味、0001は母分散。既知係数・将来雑音独立・推定不確実性除外が明確。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0012",
+    "question_sha256": "2b8e0fd6518d34e40813da462af6373b441d238756fbb5e94424cb7eb45bfe71",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0012 | 2b8e0fd6518d34e40813da462af6373b441d238756fbb5e94424cb7eb45bfe71 | math_pass 30/30 | 観測イノベーション分散P⁻+R、状態誤差との共分散P⁻。線形ガウス更新ゲインは比P⁻/(P⁻+R)。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 局所水準モデルのスカラーゲイン式。#9 901-0181/0182は雑音大小と追従性の解釈。状態予測分散・観測雑音・初期状態条件を説明。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0013",
+    "question_sha256": "51e05bad39d8034238ab703a884f5f4d48c22a980c20f737f0a6aab5fa4e9cf7",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0013 | 51e05bad39d8034238ab703a884f5f4d48c22a980c20f737f0a6aab5fa4e9cf7 | math_pass 30/30 | 状態遷移係数1で前状態誤差と新雑音は独立。予測分散P_(t−1)+Q。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 観測前分散の予測段階を問う。00012ゲイン、00014平均更新とは異なる。過去と独立な状態雑音、遷移係数1、更新前の区別がある。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0014",
+    "question_sha256": "b4f69f9a1d577aeaa9ff145993413e2a37a15b4506640c176150c73c335c1612",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0014 | b4f69f9a1d577aeaa9ff145993413e2a37a15b4506640c176150c73c335c1612 | math_pass 30/30 | 線形ガウスの条件付き平均は予測平均にゲイン×イノベーションを加える。原答一致。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 観測直後の平均更新式。#9 901-0184は欠測時に更新省略の概念、f3d7…0158は手法名。ゲイン・イノベーション・ガウス条件を解説。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0015",
+    "question_sha256": "f150c45d91ab3d94350f644a066f13f1e50b8eb54888b8c37b3f459201d6a38c",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0015 | f150c45d91ab3d94350f644a066f13f1e50b8eb54888b8c37b3f459201d6a38c | math_pass 30/30 | 中間状態kに条件付け、マルコフ性・時間一様性を用いるとΣ p_ik^(m)p_kj^(n)。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 Chapman–Kolmogorovの成分表示。STAT-0231は定常分布方程式。0016は初期分布全体の更新。有限状態・時間一様・中間状態の条件分けが明確。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0016",
+    "question_sha256": "16135552ed46eb35481891d4076133f1703b640f7e0453aa8c4854094519fa22",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0016 | 16135552ed46eb35481891d4076133f1703b640f7e0453aa8c4854094519fa22 | math_pass 30/30 | 分布を行ベクトルで表すためπ_(n+1)=π_nP、帰納法でπ_n=π_0P^n。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 初期行分布のnステップ更新式。0015は条件付き推移確率の成分、STAT-0231は定常性。行・列規約とn=0を説明。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0018",
+    "question_sha256": "25590b9c9a9d50093a122fc302b9bed641c3a54702b235e2f477daad87e2924f",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0018 | 25590b9c9a9d50093a122fc302b9bed641c3a54702b235e2f477daad87e2924f | math_pass 30/30 | ポアソン過程の定義で区間長hの増分はPoisson(λh)、確率質量e^(−λh)(λh)^k/k!。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 ポアソン過程の任意区間の増分PMF。2級#31の分布そのもののPMFと、区間長から母数λhを作る過程の式は異なる適用目的。f3d7…0077は数値平均分散。率と区間長の意味明確。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0019",
+    "question_sha256": "18296c88f0073831a8197446caaa7f2097a4df06e667fe699b07c1d74bda0e46",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0019 | 18296c88f0073831a8197446caaa7f2097a4df06e667fe699b07c1d74bda0e46 | math_pass 30/30 | 独立増分のPois(λs),Pois(λ(t−s))を和nで条件付け、質量の比をとるとBin(n,s/t)。正の率・条件付き事象の確率正という通常の前提。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 総到着数で条件付けた一般二項分布。#9 902-0085/0086は具体数値での分布・確率算出（0085のconcept分類は別途要再判定）。一般公式と非一様率への注意あり。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0020",
+    "question_sha256": "88a79e4d83c8c49c7bcabcae1b9034c6d1ce84d962dfa72bee6f1f2d35de7624",
+    "source": "data/staging/batch-20261212-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90.json",
+    "generator": "generate-20261212-1446-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-b",
+    "reviewer": "finalize-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645956126 0020 | 88a79e4d83c8c49c7bcabcae1b9034c6d1ce84d962dfa72bee6f1f2d35de7624 | math_pass 30/30 | Cov(B_s,B_t)=Var(B_s)=s、分散s,tなので相関s/√(st)=√(s/t)。; 独立教材 qa-20261212-1500-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r2 https://github.com/yuta-ara/toukei/pull/44#issuecomment-7645968601 ブラウン運動水準の相関式。f3d7…0079は共分散、#9 901-0203は独立性の判断。共分散と標準偏差積からの式導出、s>0条件あり。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表p2。main26レビュー560件および候補固有レビューなし、相反記録なし。",
+    "revision_plan": "不要"
+  }
+]
