@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0133",
+    "question_sha256": "1246b1b222e6ce9f20263579144dbb3fe8deb62265a0c007869a09374710113f",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335169：標本抽出による推定量の分布の変動と個体値の母集団分散は別。SRSなら前者は後者に抽出率とnを反映した量。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831955：総97。個体間変動と標本間の推定値の変動を明確に区別。抽出率や層内分散だけを問う既存STAT-COV2-20261212-0092とは別目的。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0136",
+    "question_sha256": "eadaa2ca9cab42a196636958ee8165bf1afb47440699edf49abade0fd94f72ae",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335169：低い標本SDから枠欠落の有無は推論できない。例えば観測枠内が同値でも枠外に別集団が存在し得る。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831955：総96。観測値のSDの小ささから抽出枠の欠落を否定できないという診断の誤解。#8-0127の全数調査でも欠落が消えない問いとは別の誤解。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0137",
+    "question_sha256": "40e3cc62f67449b27145b6e36c47340be6905e8343fb4ee90580365831758e6a",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335169：等確率の無作為開始点R∈{1,…,10}のうち各個体番号に対応する剰余は1個、包含確率1/10。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831955：総96。開始点の10通り中1通りが当該個体を含む根拠明示。STAT-AP-A7F3-G2-042の抽出法名称、c84-0084の無作為開始理由とは別の包含確率計算。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0139",
+    "question_sha256": "6c4a8210593eb93def6c45ff0be0e92ee08120aa14e802658a13347420394e56",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335169：SRSサイズ10なら異なる2個の同時包含確率10×9/(100×99)>0。系統抽出は隣接個体で0。一次包含確率が同じでも設計は異なる。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831955：総97。一次包含確率が同じでも同時包含確率が異なり設計が異なることを説明。0137/0138の数値計算と別の比較目的。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0140",
+    "question_sha256": "df54fda5ec7ad6ca5f2c6ba25cbcabc16494a726b28d92559b43148fc228e5d3",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335169：周期10等と間隔の共鳴で標本の代表性が悪くなり得る。名簿を無作為に並べ替えるか別設計を用いる。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831955：総95。周期性問題そのものを問うSTAT-COV2-20261212-0094、f3d7-0125と区別し、具体的な対策を選ぶ問題。名簿を無作為化又は設計変更の双方を許容。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0145",
+    "question_sha256": "652d2370873a47b857e584374608c6f8ff878ae5a706b5a530c39b27c77b963d",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335670：標準化X、スコアZ=vᵀXならCov(Xj,Z)=λv_j、SD(Z)=√λ、SD(Xj)=1。Corr=√2×0.5。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646832358：総96。相関として負荷量を定義し、固有ベクトル成分に固有値の平方根を掛ける短い代表計算。STAT-JP-BULK-0145の因子負荷量定義や#8の寄与率計算とは異なる。LaTeX括弧・sqrt静的正常。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0147",
+    "question_sha256": "780b7a3f5d893a729bf2c46a46576779ec3bbe7c27aa9bfa470c36bd1b66c8b2",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335670：主成分全体を−1倍すると負荷量も全て符号反転する。符号は関係方向であり良否の評価ではない。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646832358：総94。負荷量の負符号を変数の価値判断と誤解しないための問題。#6-0142の固有ベクトル符号反転と異なり負荷量の実質的意味を問う。冒頭正値から仮定の負値への転換は「なら」で区別される。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0148",
+    "question_sha256": "0ca4f43719b28b1e583dffb13476274c9c78fc73031359ec9d0ddbe4be32b3c6",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335670：絶対値の大きい負荷量と符号の相対関係を元変数の意味と比較し変動方向を解釈する。符号反転は同じ成分。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646832358：総94。負荷量と元変数の意味を合わせ主成分に命名する実務判断。STAT-JP-BULK-0146は因子負荷量の解釈、STAT-AP-A7F3-GP1-058は予測で成分を捨てる判断であり区別。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0149",
+    "question_sha256": "22f4fe987aa568cdb6fe71466b35728659c1ce20638abbe729f9d5b8593332ef",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-0ea3918d-4cb6-48f5-8b4a-8d56213a51c7-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646335670：X1=.8F+e1、X2=.5F+e2、共通因子分散1・無相関条件からCov=.8×.5=0.4。 独立教材担当 qa-20261212-1554-9a1c78f4-0d63-4b83-8ad2-c9f72e6b0341-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646832358：総96。独自因子と共通因子の無相関を明記して共分散を負荷量積×因子分散として求める。c84-0165の符号解釈、STAT-0219の行列式再生とは別の短い代表計算。 内容SHA-256一致、準1級2027-01-01版p2、39有効レビュー原本（main・候補・#12）対象ID相反なし。数学担当・教材担当・生成者は別コンテキスト。",
+    "revision_plan": "不要"
+  }
+]
