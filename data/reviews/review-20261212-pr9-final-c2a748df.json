@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0162",
+    "question_sha256": "112af1e08fa6cde17e4b2913b866f08bf9ba0578d50d3d4576fd3aa6cb289193",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646357658 Y_{T+h}=Y_T+Σ_{j=1}^h ΔY_{T+j}。条件付き期待値の線形性により予測差分の累積で水準予測。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557128 総96。差分予測を元水準へ戻す操作、dの意味やARIMA式再生とは別。累積の理由も日本語で明記。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0164",
+    "question_sha256": "4af8895f67d19ca9506c2f28188083d5b5b533a0a754c21f319bef53cc2e6b89",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646357658 pは差分系列のAR次数、qは過去誤差のMA次数。本例では両方1。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557128 総94。ARIMAのp,qの対応という記号解釈。AP-A7F3-GP1-079はdのみ、#44-0005はモデル式再生。d=1の文脈で差分値と説明するため整合。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0167",
+    "question_sha256": "3b62c7774ee45d9cc992b7221f46f5d608b3910c86abb4083b18802d2a7da5f0",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646357658 無相関は独立を意味しない。例えば条件付き分散依存を持つARCHでも線形自己相関はゼロとなり得る。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557128 総95。小さい標本自己相関で非線形依存まで排除できるかという一般的誤解。JP-APPLIED-P1-048は二乗値の相関を観察したときの具体的診断。別目的として区別。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0170",
+    "question_sha256": "b4fc62f6af72c94ab1f2f93e72b940e56e4d5523bbda848f003bf1d1c2eaeeb7",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646357658 ρ(k)=0.6^|k|、ρ(2)=0.36。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557128 総93。既存STAT-0065はラグ1係数の読み取り、こちらはラグ2の乗算を理解。#44-0002は式再生。短い代表計算として別目的。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0172",
+    "question_sha256": "bd56ed359dc7c3a87ee89cf2a75f6ae42fef6e2086487ee5bfa3074801bfa1d1",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646358118 通常の因果的定常ARは|φ|<1。|φ|>1には非因果的定常解の可能性があるが設問は因果的と限定。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557741 総94。因果的定常解の条件違反の判断、既存の係数大小と減衰速度の比較とは別。因果的限定があるため非因果解と混同しない。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0173",
+    "question_sha256": "5e2701deda5230a1c686e5fed9181d5be95f443cb3d0e556dc3030990e516095",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646358118 雑音間共分散0より4+(−0.5)^2×4=5。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557741 総95。MA(1)分散の代表計算、雑音の無相関と係数二乗が明示。904-0121は先行#7645551869で同論点としてfail、こちらを代表にする。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0174",
+    "question_sha256": "821f7b106e47bca0a1527a868a5bee032286eb25d043394f3af396a970c867e3",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646358118 γ(1)=−0.5×4=−2、γ(0)=5、ρ(1)=−0.4。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557741 総95。MA(1)の自己共分散を分散で割る計算。f3d7-0154は共分散のみ、0173は分散のみ。904-0123は先行#7645551869で同論点fail、代表として維持。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0175",
+    "question_sha256": "95cdcb743079c0ba28748b4f71f00fdbcb7e6b562dc72ad3bd5c84ff34558a54",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646358118 ε_sはX_sに係数1、X_{s+1}に係数−0.5で現れ、その後の直接項は0。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557741 総94。単一ショックの直接影響の有限期間を問う。既存MAのラグ共分散ゼロという性質と別目的、説明は二項の出現に根拠。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0176",
+    "question_sha256": "3cbbf198e87cb220ed81e2cb563617737ee745a78c54b2e6e2f00c79e961d027",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1530-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c92: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646358118 有限MAの平均・分散一定、自己共分散はラグのみ依存。負係数でも弱定常、可逆性とは別。。独立教材担当 qa-20261212-c2a748df-5839-4a1c-a471-12a59cb6b21f-b: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646557741 総95。負MA係数と非定常性の混同防止。#8-0097は可逆性条件であり別。白色雑音からの有限構成と可逆性の区別を明記。。同一SHA256実計算一致、main371b4bcの34レビュー＋候補固有3レビュー＋#12差分に相反なし、準1級概念6・計算3の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  }
+]
