@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "STAT-UNDER2-A-0001",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "尺度水準",
+    "type": "concept",
+    "question": "満足度を「不満・普通・満足」の3段階で記録した。隣接する段階の差は等しいと仮定できるか。",
+    "answer": "できない。",
+    "explanation": "順序尺度では大小関係は分かるが、段階間の距離は定義されない。数値化しても等間隔とは限らない。",
+    "tags": [
+      "記述統計",
+      "尺度水準",
+      "概念理解"
+    ],
+    "family_id": "記述統計/尺度水準",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0002",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "比率尺度",
+    "type": "concept",
+    "question": "重量をkgからgへ変えても2製品の重量比は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "原点が意味を持つ比率尺度では、正の定数倍による単位変換で比が保たれる。",
+    "tags": [
+      "記述統計",
+      "比率尺度",
+      "概念理解"
+    ],
+    "family_id": "記述統計/比率尺度",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0003",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "concept",
+    "question": "全員の平均との差を合計するといくらになるか。",
+    "answer": "0。",
+    "explanation": "\\(\\sum_i(x_i-\\bar x)=\\sum_i x_i-n\\bar x=0\\)。平均は偏差の釣り合う点である。",
+    "tags": [
+      "記述統計",
+      "平均",
+      "概念理解"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0004",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "concept",
+    "question": "平均が50の集団に50の観測値を追加した。平均はどうなるか。",
+    "answer": "変わらない。",
+    "explanation": "追加値が旧平均と一致するので、合計と件数の増加が同じ割合となる。",
+    "tags": [
+      "記述統計",
+      "平均",
+      "概念理解"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0005",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "中央値",
+    "type": "concept",
+    "question": "観測値が偶数個で中央2値が異なる場合、通常の標本中央値はどう決めるか。",
+    "answer": "中央2値の平均。",
+    "explanation": "昇順に並べた中央2値を用いる。実際の観測値である必要はない。",
+    "tags": [
+      "記述統計",
+      "中央値",
+      "概念理解"
+    ],
+    "family_id": "記述統計/中央値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0006",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "最頻値",
+    "type": "concept",
+    "question": "度数の最大値をとる値が二つある場合、最頻値は一つに決まるか。",
+    "answer": "決まらない。",
+    "explanation": "同じ最大度数を持つ二つの値はいずれも最頻値であり、二峰性の可能性がある。",
+    "tags": [
+      "記述統計",
+      "最頻値",
+      "概念理解"
+    ],
+    "family_id": "記述統計/最頻値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0007",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "範囲",
+    "type": "concept",
+    "question": "最小値と最大値が同じ二つのデータ集合は、ばらつきも同じといえるか。",
+    "answer": "いえない。",
+    "explanation": "範囲は両端しか見ない。内部の値が中心に集中するか両端に集まるかで分散は変わる。",
+    "tags": [
+      "記述統計",
+      "範囲",
+      "概念理解"
+    ],
+    "family_id": "記述統計/範囲",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0008",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "箱ひげ図",
+    "type": "concept",
+    "question": "箱ひげ図で二つの箱が重なっているだけで母平均に有意差がないと判断できるか。",
+    "answer": "できない。",
+    "explanation": "箱は通常四分位範囲であり、平均の信頼区間ではない。検定には別の情報が必要。",
+    "tags": [
+      "記述統計",
+      "箱ひげ図",
+      "概念理解"
+    ],
+    "family_id": "記述統計/箱ひげ図",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0009",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "ヒストグラム",
+    "type": "concept",
+    "question": "ヒストグラムの階級境界をずらすと形が変わることはあるか。",
+    "answer": "ある。",
+    "explanation": "同じ観測値でも所属する階級が変わるため、見かけの山の数などが変化し得る。",
+    "tags": [
+      "記述統計",
+      "ヒストグラム",
+      "概念理解"
+    ],
+    "family_id": "記述統計/ヒストグラム",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0010",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準化",
+    "type": "concept",
+    "question": "標準偏差が0のデータを通常のz得点に変換できるか。",
+    "answer": "できない。",
+    "explanation": "全値が等しいため分母が0となり、\\(z=(x-\\bar x)/s\\) は定義できない。",
+    "tags": [
+      "記述統計",
+      "標準化",
+      "概念理解"
+    ],
+    "family_id": "記述統計/標準化",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0011",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "concept",
+    "question": "気温を摂氏から華氏へ変えたとき、売上とのピアソン相関は変化するか。",
+    "answer": "変化しない。",
+    "explanation": "正の傾きを持つ線形変換では共分散と標準偏差の尺度変化が相殺される。",
+    "tags": [
+      "記述統計",
+      "相関係数",
+      "概念理解"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0012",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "concept",
+    "question": "同じ対象を測った二変数の片方が全員同じ値の場合、ピアソン相関は0か。",
+    "answer": "0ではなく未定義。",
+    "explanation": "相関係数の分母に標準偏差の積があり、その一方が0になる。",
+    "tags": [
+      "記述統計",
+      "相関係数",
+      "概念理解"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0013",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "concept",
+    "question": "強い負の相関は弱い正の相関より関係が弱いという意味か。",
+    "answer": "いいえ。",
+    "explanation": "直線的関係の強さは絶対値で、符号は方向を表す。",
+    "tags": [
+      "記述統計",
+      "相関係数",
+      "概念理解"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0014",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "散布図",
+    "type": "concept",
+    "question": "二つの集団を一緒に描くと強い相関が現れ、各集団内では相関がない。何を確認すべきか。",
+    "answer": "集団別の関係。",
+    "explanation": "集団間の平均の違いだけで全体相関が生じることがある。層別の散布図を確認する。",
+    "tags": [
+      "記述統計",
+      "散布図",
+      "概念理解"
+    ],
+    "family_id": "記述統計/散布図",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0015",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "concept",
+    "question": "二集団の内部で全員が同じ値でも、併合後の分散が正になることはあるか。",
+    "answer": "ある。",
+    "explanation": "集団間の平均が異なれば、併合平均からの偏差が発生する。",
+    "tags": [
+      "記述統計",
+      "分散",
+      "概念理解"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0016",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "不偏分散",
+    "type": "concept",
+    "question": "観測値が1個しかないとき通常の不偏分散を計算できるか。",
+    "answer": "できない。",
+    "explanation": "平均推定後の自由度が0で、分母の \\(n-1\\) が0になる。",
+    "tags": [
+      "記述統計",
+      "不偏分散",
+      "概念理解"
+    ],
+    "family_id": "記述統計/不偏分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0017",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "指数",
+    "type": "concept",
+    "question": "基準年の価格指数100が翌年120、その翌年100に戻った。2年目の下落率は20%か。",
+    "answer": "約16.7%。",
+    "explanation": "下落率の分母は直前の120であり、\\(20/120=1/6\\) となる。",
+    "tags": [
+      "記述統計",
+      "指数",
+      "概念理解"
+    ],
+    "family_id": "記述統計/指数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0018",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "時系列",
+    "type": "concept",
+    "question": "移動平均で平滑化すると短期的な急変はどう見えるか。",
+    "answer": "弱まって見えることがある。",
+    "explanation": "近隣時点との平均をとるため、一時的な変動をならす一方で急変も薄める。",
+    "tags": [
+      "記述統計",
+      "時系列",
+      "概念理解"
+    ],
+    "family_id": "記述統計/時系列",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0019",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "代表値",
+    "type": "concept",
+    "question": "月給と年間賞与を合算して一人当たり年間収入を求めたい。別々の平均を足してよいのはどんな場合か。",
+    "answer": "同じ対象集団の平均である場合。",
+    "explanation": "同じ分母・同じ対象なら合計の平均は各成分の平均の和に等しい。",
+    "tags": [
+      "記述統計",
+      "代表値",
+      "概念理解"
+    ],
+    "family_id": "記述統計/代表値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0020",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "グラフ",
+    "type": "concept",
+    "question": "棒グラフの縦軸を途中から始めると何が問題になるか。",
+    "answer": "差が過大に見えることがある。",
+    "explanation": "棒の長さが数量を表す図ではゼロ基準が重要で、切断すると視覚的な比率が変わる。",
+    "tags": [
+      "記述統計",
+      "グラフ",
+      "概念理解"
+    ],
+    "family_id": "記述統計/グラフ",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0021",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "concept",
+    "question": "必ず起こる事象の余事象は何か。",
+    "answer": "空事象。",
+    "explanation": "標本空間全体の補集合は空集合であり、その確率は0である。",
+    "tags": [
+      "確率",
+      "事象",
+      "概念理解"
+    ],
+    "family_id": "確率/事象",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0022",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "concept",
+    "question": "事象AがBに含まれるとき、AまたはBが起こる事象は何か。",
+    "answer": "B。",
+    "explanation": "\\(A\\subseteq B\\) なら \\(A\\cup B=B\\)。Aの結果は全てBに含まれる。",
+    "tags": [
+      "確率",
+      "事象",
+      "概念理解"
+    ],
+    "family_id": "確率/事象",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0023",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "concept",
+    "question": "確率0の事象Bに対し、通常の比による \\(P(A\\mid B)\\) は計算できるか。",
+    "answer": "できない。",
+    "explanation": "定義の分母 \\(P(B)\\) が0になるためである。",
+    "tags": [
+      "確率",
+      "条件付き確率",
+      "概念理解"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0024",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "独立",
+    "type": "concept",
+    "question": "AとBが独立なら、AとBの余事象も独立か。",
+    "answer": "独立。",
+    "explanation": "\\(P(A\\cap B^c)=P(A)-P(A\\cap B)=P(A)(1-P(B))\\)。",
+    "tags": [
+      "確率",
+      "独立",
+      "概念理解"
+    ],
+    "family_id": "確率/独立",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0025",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "独立",
+    "type": "concept",
+    "question": "二つの事象の同時確率がそれぞれの確率の積より大きい。独立か。",
+    "answer": "独立ではない。",
+    "explanation": "独立なら積と同時確率が一致する。ここでは同時発生が積より多い。",
+    "tags": [
+      "確率",
+      "独立",
+      "概念理解"
+    ],
+    "family_id": "確率/独立",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0026",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "確率",
+    "type": "concept",
+    "question": "AとBの発生確率がともに0.8なら排反になれるか。",
+    "answer": "なれない。",
+    "explanation": "排反なら和事象の確率は1.6となり、確率の上限1に反する。",
+    "tags": [
+      "確率",
+      "確率",
+      "概念理解"
+    ],
+    "family_id": "確率/確率",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0027",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "組合せ",
+    "type": "concept",
+    "question": "5人から委員長と副委員長を選ぶとき、2人の組合せだけ数えて十分か。",
+    "answer": "不十分。",
+    "explanation": "役割が異なるので順序が重要であり、順列として数える。",
+    "tags": [
+      "確率",
+      "組合せ",
+      "概念理解"
+    ],
+    "family_id": "確率/組合せ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0028",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "組合せ",
+    "type": "concept",
+    "question": "同じ5人から役割のない代表2人を選ぶ場合、ABとBAは別に数えるか。",
+    "answer": "数えない。",
+    "explanation": "選ぶ人の集合が同じなら一通り。組合せを用いる。",
+    "tags": [
+      "確率",
+      "組合せ",
+      "概念理解"
+    ],
+    "family_id": "確率/組合せ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0029",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "確率",
+    "type": "concept",
+    "question": "確率の合計が1になるのはどのような事象の集まりか。",
+    "answer": "互いに排反で全結果を尽くす集まり。",
+    "explanation": "標本空間を分割していれば、加法性により確率の総和が1となる。",
+    "tags": [
+      "確率",
+      "確率",
+      "概念理解"
+    ],
+    "family_id": "確率/確率",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0030",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "concept",
+    "question": "同じ診断結果でも年齢群によって病気の事後確率が違う理由を一つ述べよ。",
+    "answer": "事前の有病率が異なるため。",
+    "explanation": "検査性能が同じでも事前確率が違えば、ベイズ更新の結果が異なる。",
+    "tags": [
+      "確率",
+      "ベイズの定理",
+      "概念理解"
+    ],
+    "family_id": "確率/ベイズの定理",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0031",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "期待値",
+    "type": "concept",
+    "question": "損失を負、利益を正で表すゲームの期待利益が0なら毎回損益0になるか。",
+    "answer": "ならない。",
+    "explanation": "期待値は繰り返しの平均的な水準であり、各回の実現値の保証ではない。",
+    "tags": [
+      "確率分布",
+      "期待値",
+      "概念理解"
+    ],
+    "family_id": "確率分布/期待値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0032",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "期待値",
+    "type": "concept",
+    "question": "非負の確率変数の期待値が0なら、その変数はどのような値をとるか。",
+    "answer": "確率1で0。",
+    "explanation": "正の値を正の確率で取れば非負性により期待値は正になる。",
+    "tags": [
+      "確率分布",
+      "期待値",
+      "概念理解"
+    ],
+    "family_id": "確率分布/期待値",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0033",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "分散",
+    "type": "concept",
+    "question": "同じ確率変数Xを自分自身から引いた変数の分散はいくらか。",
+    "answer": "0。",
+    "explanation": "\\(X-X=0\\) が常に成立する。独立な二変数の差と混同してはいけない。",
+    "tags": [
+      "確率分布",
+      "分散",
+      "概念理解"
+    ],
+    "family_id": "確率分布/分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0034",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "分散",
+    "type": "concept",
+    "question": "二つの独立な確率変数の差の分散は、分散の差になるか。",
+    "answer": "ならない。和になる。",
+    "explanation": "\\(V(X-Y)=V(X)+V(Y)\\)。独立なら共分散項が0で、負号は二乗で消える。",
+    "tags": [
+      "確率分布",
+      "分散",
+      "概念理解"
+    ],
+    "family_id": "確率分布/分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0035",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "共分散",
+    "type": "concept",
+    "question": "二変数の共分散が負なら、合計の分散は各分散の和より大きいか。",
+    "answer": "小さい。",
+    "explanation": "\\(V(X+Y)=V(X)+V(Y)+2\\operatorname{Cov}(X,Y)\\) で最後の項が負になる。",
+    "tags": [
+      "確率分布",
+      "共分散",
+      "概念理解"
+    ],
+    "family_id": "確率分布/共分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0036",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "累積分布関数",
+    "type": "concept",
+    "question": "離散分布の累積分布関数が跳ぶ高さは何を表すか。",
+    "answer": "その点の確率質量。",
+    "explanation": "\\(F(x)-F(x-) = P(X=x)\\)。点に集中する確率が段差になる。",
+    "tags": [
+      "確率分布",
+      "累積分布関数",
+      "概念理解"
+    ],
+    "family_id": "確率分布/累積分布関数",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0037",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "確率密度",
+    "type": "concept",
+    "question": "連続分布の確率密度が1を超えることは許されるか。",
+    "answer": "許される。",
+    "explanation": "密度の積分が1であればよい。例えば区間 \\((0,0.5)\\) の一様密度は2。",
+    "tags": [
+      "確率分布",
+      "確率密度",
+      "概念理解"
+    ],
+    "family_id": "確率分布/確率密度",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0038",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "確率密度",
+    "type": "concept",
+    "question": "連続分布の下で \\(P(a<X<b)\\) と \\(P(a\\le X\\le b)\\) は異なるか。",
+    "answer": "等しい。",
+    "explanation": "端点だけの確率が0なので、含めるかどうかで積分値は変わらない。",
+    "tags": [
+      "確率分布",
+      "確率密度",
+      "概念理解"
+    ],
+    "family_id": "確率分布/確率密度",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0039",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "確率変数",
+    "type": "concept",
+    "question": "同じサイコロの出目を「偶数なら1、奇数なら0」に変換すると何分布になるか。",
+    "answer": "ベルヌーイ分布。",
+    "explanation": "成功を偶数と定義すれば0と1を取る変数になり、成功確率は1/2である。",
+    "tags": [
+      "確率分布",
+      "確率変数",
+      "概念理解"
+    ],
+    "family_id": "確率分布/確率変数",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0040",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "concept",
+    "question": "独立な同一確率の成功回数Xが二項分布に従うとき、失敗回数の分布は？",
+    "answer": "\\(n-X\\sim B(n,1-p)\\)。",
+    "explanation": "失敗を新しい成功と見なすと、試行数は同じで成功確率が補数になる。",
+    "tags": [
+      "確率分布",
+      "二項分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0041",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "concept",
+    "question": "二項分布で試行回数を固定し成功確率をpから1-pに変えると分散は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "分散 \\(np(1-p)\\) はpと1-pを入れ替えても同じ。",
+    "tags": [
+      "確率分布",
+      "二項分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0042",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "concept",
+    "question": "試行回数を固定した二項分布で、分散が最大となる成功確率は？",
+    "answer": "\\(p=0.5\\)。",
+    "explanation": "\\(p(1-p)=1/4-(p-1/2)^2\\) なので両結果が同程度に起きるとき最もばらつく。",
+    "tags": [
+      "確率分布",
+      "二項分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0043",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン分布",
+    "type": "concept",
+    "question": "1時間の故障回数がポアソン分布で平均2なら、故障が一度もない確率は？",
+    "answer": "\\(e^{-2}\\)。",
+    "explanation": "ポアソン確率質量のk=0では \\(2^0/0!=1\\) となる。",
+    "tags": [
+      "確率分布",
+      "ポアソン分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/ポアソン分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0044",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン分布",
+    "type": "concept",
+    "question": "独立な二つのポアソン回数を合計したとき、平均だけでなく分布族も保たれるか。",
+    "answer": "保たれる。",
+    "explanation": "\\(X+Y\\sim\\operatorname{Poisson}(\\lambda_X+\\lambda_Y)\\)。独立性が重要。",
+    "tags": [
+      "確率分布",
+      "ポアソン分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/ポアソン分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0045",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "concept",
+    "question": "平均が同じ正規分布を二つ比べるとき、標準偏差が大きい方は平均のすぐ近くの密度が高いか。",
+    "answer": "低い。",
+    "explanation": "全体の面積は1なので、広がりが大きいほど中心付近のピークは低くなる。",
+    "tags": [
+      "確率分布",
+      "正規分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0046",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "concept",
+    "question": "正規分布で平均から上下1標準偏差以内に入る確率はおよそ何%か。",
+    "answer": "約68%。",
+    "explanation": "標準化すると \\(P(-1<Z<1)\\) となり、標準正規表から約0.683。",
+    "tags": [
+      "確率分布",
+      "正規分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0047",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "concept",
+    "question": "正規分布の上側2.5%点と下側2.5%点は平均に対してどう配置されるか。",
+    "answer": "左右対称。",
+    "explanation": "正規分布は平均を中心に対称なので、両点の平均からの距離は等しい。",
+    "tags": [
+      "確率分布",
+      "正規分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0048",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "concept",
+    "question": "独立な正規変数の線形結合は何分布に従うか。ただし分散は正とする。",
+    "answer": "正規分布。",
+    "explanation": "正規分布は独立な線形結合について閉じている。重みや平均が違ってもよい。",
+    "tags": [
+      "確率分布",
+      "正規分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0049",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "一様分布",
+    "type": "concept",
+    "question": "区間0から10の連続一様分布で、2から4と6から8に入る確率はどちらが大きいか。",
+    "answer": "等しい。",
+    "explanation": "密度が一定なので確率は区間長だけで決まる。どちらも長さ2。",
+    "tags": [
+      "確率分布",
+      "一様分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/一様分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0050",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "確率分布",
+    "type": "concept",
+    "question": "連続的な身長と一日に来た客数のどちらを離散分布で表すのが自然か。",
+    "answer": "客数。",
+    "explanation": "客数は非負整数であり、身長は測定精度を別にすれば連続量として扱える。",
+    "tags": [
+      "確率分布",
+      "確率分布",
+      "概念理解"
+    ],
+    "family_id": "確率分布/確率分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0051",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "concept",
+    "question": "母集団から独立に抽出する人数を4倍にすると標本平均の分散は何倍になるか。",
+    "answer": "1/4倍。",
+    "explanation": "\\(V(\\bar X)=\\sigma^2/n\\) なので標本数に反比例する。",
+    "tags": [
+      "標本分布",
+      "標本平均",
+      "概念理解"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0052",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "concept",
+    "question": "正規母集団から独立に2個だけ抽出した標本平均は正規分布か。",
+    "answer": "正規分布。",
+    "explanation": "元が正規なら独立な線形結合も正規であり、大標本近似は不要。",
+    "tags": [
+      "標本分布",
+      "標本平均",
+      "概念理解"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0053",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本分布",
+    "type": "concept",
+    "question": "同じ母集団から同じ人数を何度も無作為抽出すると、標本平均は毎回同じになるか。",
+    "answer": "一般にはならない。",
+    "explanation": "抽出結果が変わるため、統計量にも標本変動がある。",
+    "tags": [
+      "標本分布",
+      "標本分布",
+      "概念理解"
+    ],
+    "family_id": "標本分布/標本分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0054",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "中心極限定理",
+    "type": "concept",
+    "question": "標本数を増やすと元の観測データのヒストグラム自体が正規分布に近づくか。",
+    "answer": "必ずしも近づかない。",
+    "explanation": "定理が述べるのは適切に中心化・標準化した標本平均などの分布であり、元の母分布は変わらない。",
+    "tags": [
+      "標本分布",
+      "中心極限定理",
+      "概念理解"
+    ],
+    "family_id": "標本分布/中心極限定理",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0055",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "中心極限定理",
+    "type": "concept",
+    "question": "有限分散の独立同分布標本でも、極端に歪んだ母集団の少数標本に正規近似を機械的に使ってよいか。",
+    "answer": "よくない。",
+    "explanation": "漸近定理であって有限標本の近似精度は母分布にも依存する。",
+    "tags": [
+      "標本分布",
+      "中心極限定理",
+      "概念理解"
+    ],
+    "family_id": "標本分布/中心極限定理",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0056",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標準誤差",
+    "type": "concept",
+    "question": "観測値の単位をcmからmmに変えると標本平均の標準誤差は何倍になるか。",
+    "answer": "10倍。",
+    "explanation": "標準誤差も標準偏差の一種で、測定単位の倍率に比例する。",
+    "tags": [
+      "標本分布",
+      "標準誤差",
+      "概念理解"
+    ],
+    "family_id": "標本分布/標準誤差",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0057",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "t分布",
+    "type": "concept",
+    "question": "自由度が増えるにつれてt分布は何に近づくか。",
+    "answer": "標準正規分布。",
+    "explanation": "分母の分散推定の相対変動が小さくなり、裾の厚さが正規分布に近づく。",
+    "tags": [
+      "標本分布",
+      "t分布",
+      "概念理解"
+    ],
+    "family_id": "標本分布/t分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0058",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "t分布",
+    "type": "concept",
+    "question": "同じ上側確率について自由度が小さいt分布の正の臨界値は標準正規より通常どうなるか。",
+    "answer": "大きくなる。",
+    "explanation": "母分散の推定に伴う不確実性で裾が厚いので、同じ上側確率の境界は外側にある。",
+    "tags": [
+      "標本分布",
+      "t分布",
+      "概念理解"
+    ],
+    "family_id": "標本分布/t分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0059",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "カイ二乗分布",
+    "type": "concept",
+    "question": "独立な標準正規変数を3個二乗して足すと何分布か。",
+    "answer": "自由度3のカイ二乗分布。",
+    "explanation": "独立な標準正規変数の二乗和がカイ二乗分布の構成である。",
+    "tags": [
+      "標本分布",
+      "カイ二乗分布",
+      "概念理解"
+    ],
+    "family_id": "標本分布/カイ二乗分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0060",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "F分布",
+    "type": "concept",
+    "question": "自由度がそれぞれd1,d2のF変数の逆数は何分布か。",
+    "answer": "\\(F(d_2,d_1)\\)。",
+    "explanation": "独立なカイ二乗変数を自由度で割った比を逆にすると、分子と分母の自由度が入れ替わる。",
+    "tags": [
+      "標本分布",
+      "F分布",
+      "概念理解"
+    ],
+    "family_id": "標本分布/F分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0061",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "点推定",
+    "type": "concept",
+    "question": "推定量と推定値を区別せよ。",
+    "answer": "推定量は計算規則、推定値は実際の結果。",
+    "explanation": "標本平均は抽出前には確率変数、観測後には具体的な数値となる。",
+    "tags": [
+      "推定",
+      "点推定",
+      "概念理解"
+    ],
+    "family_id": "推定/点推定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0062",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "不偏性",
+    "type": "concept",
+    "question": "不偏推定量が真値を上回ることはあるか。",
+    "answer": "ある。",
+    "explanation": "不偏とは繰り返しの期待値が真値に等しいことであり、個々の推定値の誤差が0という意味ではない。",
+    "tags": [
+      "推定",
+      "不偏性",
+      "概念理解"
+    ],
+    "family_id": "推定/不偏性",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0063",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "不偏分散",
+    "type": "concept",
+    "question": "母平均が未知のとき、標本平均との差の二乗和をnで割ると母分散を平均的に過大評価するか。",
+    "answer": "過小評価する。",
+    "explanation": "標本平均は二乗和を最小にするため、期待値は \\((n-1)\\sigma^2/n\\) になる。",
+    "tags": [
+      "推定",
+      "不偏分散",
+      "概念理解"
+    ],
+    "family_id": "推定/不偏分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0064",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "信頼区間",
+    "type": "concept",
+    "question": "同じ標本数で母標準偏差が大きいと、既知分散の母平均信頼区間の幅はどうなるか。",
+    "answer": "広くなる。",
+    "explanation": "幅は \\(2z\\sigma/\\sqrt n\\) なので標準偏差に比例する。",
+    "tags": [
+      "推定",
+      "信頼区間",
+      "概念理解"
+    ],
+    "family_id": "推定/信頼区間",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0065",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "信頼区間",
+    "type": "concept",
+    "question": "同じ信頼水準で標本数を9倍にしたとき、既知分散の信頼区間の幅は何倍か。",
+    "answer": "1/3倍。",
+    "explanation": "幅は標本数の平方根に反比例する。9倍の平方根は3である。",
+    "tags": [
+      "推定",
+      "信頼区間",
+      "概念理解"
+    ],
+    "family_id": "推定/信頼区間",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0066",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "信頼区間",
+    "type": "concept",
+    "question": "母平均の信頼区間と個々の観測値が入る範囲を同一視できるか。",
+    "answer": "できない。",
+    "explanation": "前者は平均推定の不確実性、後者は個体差も含む。大標本では平均区間が非常に狭くなる。",
+    "tags": [
+      "推定",
+      "信頼区間",
+      "概念理解"
+    ],
+    "family_id": "推定/信頼区間",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0067",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母比率",
+    "type": "concept",
+    "question": "標本比率が0だった場合、単純なWald区間の幅が0になることを信用してよいか。",
+    "answer": "よくない。",
+    "explanation": "推定標準誤差が0になる境界問題がある。未観測の成功が不可能という意味ではない。",
+    "tags": [
+      "推定",
+      "母比率",
+      "概念理解"
+    ],
+    "family_id": "推定/母比率",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0068",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母平均",
+    "type": "concept",
+    "question": "母標準偏差既知の母平均推定で、同じ標本平均でも標本数が異なると区間が違う理由は？",
+    "answer": "推定精度が異なるから。",
+    "explanation": "標準誤差は \\(\\sigma/\\sqrt n\\) で、観測数が多いほど小さい。",
+    "tags": [
+      "推定",
+      "母平均",
+      "概念理解"
+    ],
+    "family_id": "推定/母平均",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0069",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "標本調査",
+    "type": "concept",
+    "question": "対象者を多く集めれば選択バイアスは必ず解消するか。",
+    "answer": "解消しない。",
+    "explanation": "大標本はランダム誤差を減らすが、抽出方法の系統的な偏りは残る。",
+    "tags": [
+      "推定",
+      "標本調査",
+      "概念理解"
+    ],
+    "family_id": "推定/標本調査",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0070",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "標本調査",
+    "type": "concept",
+    "question": "対象となる住民全員の名簿がなく、一部の住民しか抽出対象にならない。この誤差を何と呼ぶか。",
+    "answer": "カバレッジ誤差。",
+    "explanation": "抽出枠が母集団を十分に覆っておらず、含まれない対象の特徴が推定を偏らせ得る。",
+    "tags": [
+      "推定",
+      "標本調査",
+      "概念理解"
+    ],
+    "family_id": "推定/標本調査",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0071",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対立仮説",
+    "type": "concept",
+    "question": "工程の平均が基準値から上下どちらにずれても問題なら、どの検定方向が自然か。",
+    "answer": "両側検定。",
+    "explanation": "増加・減少のいずれも検出対象なので対立仮説は基準値と異なること。",
+    "tags": [
+      "仮説検定",
+      "対立仮説",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/対立仮説",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0072",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "p値",
+    "type": "concept",
+    "question": "片側検定で検定統計量が対立仮説と逆方向に極端だった場合、一般にp値は小さくなるか。",
+    "answer": "ならない。",
+    "explanation": "片側p値は指定された方向の極端さを測るため、逆方向では通常大きい。",
+    "tags": [
+      "仮説検定",
+      "p値",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/p値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0073",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "p値",
+    "type": "concept",
+    "question": "同じ検定でp値0.03なら、有意水準1%と5%で結論はどう異なるか。",
+    "answer": "5%では棄却、1%では棄却しない。",
+    "explanation": "p値を事前に定めた有意水準と比較する。0.03は0.05以下だが0.01を超える。",
+    "tags": [
+      "仮説検定",
+      "p値",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/p値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0074",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "検出力",
+    "type": "concept",
+    "question": "真の平均差の大きさが増すと、他条件を固定した通常の両側平均検定の検出力はどうなるか。",
+    "answer": "高くなる。",
+    "explanation": "帰無仮説での分布から対立仮説下の分布が離れ、棄却域に入りやすくなる。",
+    "tags": [
+      "仮説検定",
+      "検出力",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/検出力",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0075",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "検出力",
+    "type": "concept",
+    "question": "標本数を増やすことは、同じ有意水準で小さな差を検出するのに有利か。",
+    "answer": "有利。",
+    "explanation": "標準誤差が減るため、同じ差が標本変動に埋もれにくくなる。",
+    "tags": [
+      "仮説検定",
+      "検出力",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/検出力",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0076",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "検定統計量",
+    "type": "concept",
+    "question": "母分散既知の平均のz検定で、観測平均と仮説平均との差が同じでも標準誤差が小さいとどうなるか。",
+    "answer": "統計量の絶対値は大きくなる。",
+    "explanation": "\\(z=(\\bar x-\\mu_0)/SE\\) は差を標準誤差単位で測る。",
+    "tags": [
+      "仮説検定",
+      "検定統計量",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/検定統計量",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0077",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対応のある検定",
+    "type": "concept",
+    "question": "同じ人の2測定値を独立な別人として扱うと何を失うか。",
+    "answer": "個人内の対応情報。",
+    "explanation": "差を取れば個人間の基礎的な違いを除ける場合がある。独立性の仮定も満たさないことがある。",
+    "tags": [
+      "仮説検定",
+      "対応のある検定",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/対応のある検定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0078",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "母平均の検定",
+    "type": "concept",
+    "question": "独立な二群の平均を比較し、分散が等しいと仮定できない場合の代表的なt検定は？",
+    "answer": "Welchのt検定。",
+    "explanation": "等分散を要求せず、群ごとの分散と標本数から標準誤差・自由度を近似する。",
+    "tags": [
+      "仮説検定",
+      "母平均の検定",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/母平均の検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0079",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "独立性の検定",
+    "type": "concept",
+    "question": "分割表の独立性検定が有意なら、その表の全てのセルが期待度数から大きくずれているか。",
+    "answer": "そうとは限らない。",
+    "explanation": "統計量は各セルの寄与の総和なので、一部のセルが主に差を生むことがある。",
+    "tags": [
+      "仮説検定",
+      "独立性の検定",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/独立性の検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0080",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "適合度検定",
+    "type": "concept",
+    "question": "観測度数が全カテゴリーで期待度数と一致したとき、Pearsonのカイ二乗統計量は？",
+    "answer": "0。",
+    "explanation": "各項 \\((O-E)^2/E\\) が0となる。ただし期待度数は正とする。",
+    "tags": [
+      "仮説検定",
+      "適合度検定",
+      "概念理解"
+    ],
+    "family_id": "仮説検定/適合度検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0081",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "単回帰",
+    "type": "concept",
+    "question": "切片を含む単回帰の最小二乗直線は、説明変数と目的変数の標本平均の交点を通るか。",
+    "answer": "通る。",
+    "explanation": "切片の正規方程式により \\(\\bar y=\\hat a+\\hat b\\bar x\\) が成り立つ。",
+    "tags": [
+      "回帰分析",
+      "単回帰",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/単回帰",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0082",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "最小二乗法",
+    "type": "concept",
+    "question": "最小二乗回帰は残差の絶対値の合計を最小化する手法か。",
+    "answer": "違う。",
+    "explanation": "最小化するのは残差平方和。絶対値和を最小化する方法とは異なる。",
+    "tags": [
+      "回帰分析",
+      "最小二乗法",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0083",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "残差",
+    "type": "concept",
+    "question": "切片あり最小二乗回帰で残差の総和はどうなるか。",
+    "answer": "0。",
+    "explanation": "切片に関する最小化条件から \\(\\sum_i(y_i-\\hat y_i)=0\\) となる。",
+    "tags": [
+      "回帰分析",
+      "残差",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/残差",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0084",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "回帰係数",
+    "type": "concept",
+    "question": "単回帰で説明変数の単位をmからcmへ変更すると傾きは何倍になるか。",
+    "answer": "1/100倍。",
+    "explanation": "1cmあたりの目的変数変化は1mあたりの変化の100分の1。",
+    "tags": [
+      "回帰分析",
+      "回帰係数",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/回帰係数",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0085",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "単回帰",
+    "type": "concept",
+    "question": "相関係数が負で両変数の標準偏差が正なら、切片あり単回帰の傾きの符号は？",
+    "answer": "負。",
+    "explanation": "傾きは \\(r s_y/s_x\\) であり標準偏差の比は正。",
+    "tags": [
+      "回帰分析",
+      "単回帰",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/単回帰",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0086",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "決定係数",
+    "type": "concept",
+    "question": "目的変数の分散が正の切片あり単回帰で、傾きが0なら決定係数は？",
+    "answer": "0。",
+    "explanation": "予測値は目的変数の平均と同じで、平均だけのモデルから平方和を改善していない。",
+    "tags": [
+      "回帰分析",
+      "決定係数",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/決定係数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0087",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "決定係数",
+    "type": "concept",
+    "question": "切片あり単回帰で説明変数と目的変数を入れ替えると決定係数は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "どちらもピアソン相関の二乗 \\(r^2\\)。ただし回帰直線自体は一般に変わる。",
+    "tags": [
+      "回帰分析",
+      "決定係数",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/決定係数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0088",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "予測",
+    "type": "concept",
+    "question": "回帰直線による平均応答の予測と、新しい1個体の予測のどちらが通常不確実か。",
+    "answer": "新しい1個体。",
+    "explanation": "係数推定の不確実性に加えて、個体固有の誤差が加わる。",
+    "tags": [
+      "回帰分析",
+      "予測",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/予測",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0089",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "残差図",
+    "type": "concept",
+    "question": "残差図で説明変数が増えるにつれて残差の散らばりが広がる。何が疑われるか。",
+    "answer": "不均一分散。",
+    "explanation": "誤差分散が説明変数によって変わる可能性があり、通常の標準誤差の計算に注意が必要。",
+    "tags": [
+      "回帰分析",
+      "残差図",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/残差図",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0090",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "回帰分析",
+    "type": "concept",
+    "question": "観測データの回帰傾きが有意であれば、説明変数を操作することで必ず目的変数が変化するか。",
+    "answer": "いえない。",
+    "explanation": "回帰は関連を示す。交絡や逆因果があれば介入の効果とは一致しない。",
+    "tags": [
+      "回帰分析",
+      "回帰分析",
+      "概念理解"
+    ],
+    "family_id": "回帰分析/回帰分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0091",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "単純無作為抽出",
+    "type": "concept",
+    "question": "抽出確率が各人同じでも、毎回の標本構成が母集団の構成と完全一致するか。",
+    "answer": "一致するとは限らない。",
+    "explanation": "無作為抽出でも偶然の偏りが生じる。抽出確率の公平性と実現標本の一致は別。",
+    "tags": [
+      "標本調査",
+      "単純無作為抽出",
+      "概念理解"
+    ],
+    "family_id": "標本調査/単純無作為抽出",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0092",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "系統抽出",
+    "type": "concept",
+    "question": "名簿から10人おきに抽出する方法で特に注意すべき名簿の性質は？",
+    "answer": "周期性。",
+    "explanation": "名簿の並びに10人周期などの規則があると特定の種類の対象が過剰に選ばれ得る。",
+    "tags": [
+      "標本調査",
+      "系統抽出",
+      "概念理解"
+    ],
+    "family_id": "標本調査/系統抽出",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0093",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "集落抽出",
+    "type": "concept",
+    "question": "学校を無作為抽出し、選ばれた学校の生徒全員を調査する抽出法は？",
+    "answer": "集落抽出。",
+    "explanation": "自然な集団を抽出単位とする。各校内の生徒が似る場合、独立抽出より精度が下がり得る。",
+    "tags": [
+      "標本調査",
+      "集落抽出",
+      "概念理解"
+    ],
+    "family_id": "標本調査/集落抽出",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0094",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "層化抽出",
+    "type": "concept",
+    "question": "地域ごとの母集団比率と異なる割合で標本を取った。全国平均を推定するとき何に注意するか。",
+    "answer": "母集団の層比率による重み付け。",
+    "explanation": "各地域の標本平均を人口比で加重する。標本数の比で単純に合算すると偏る可能性がある。",
+    "tags": [
+      "標本調査",
+      "層化抽出",
+      "概念理解"
+    ],
+    "family_id": "標本調査/層化抽出",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0095",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "標本調査",
+    "type": "concept",
+    "question": "全数調査なら測定ミスも回答漏れもなくなるか。",
+    "answer": "ならない。",
+    "explanation": "全数調査で除けるのは抽出による標本誤差であり、非標本誤差は残る。",
+    "tags": [
+      "標本調査",
+      "標本調査",
+      "概念理解"
+    ],
+    "family_id": "標本調査/標本調査",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0096",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "調査設計",
+    "type": "concept",
+    "question": "質問文が回答者を特定の答えへ誘導すると、何が問題になるか。",
+    "answer": "回答バイアス。",
+    "explanation": "回答者の真の意見ではなく質問の表現に反応するため、測定結果が系統的に偏る。",
+    "tags": [
+      "標本調査",
+      "調査設計",
+      "概念理解"
+    ],
+    "family_id": "標本調査/調査設計",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0097",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "実験計画",
+    "type": "concept",
+    "question": "新薬試験で見た目の同じプラセボを使う主な理由は？",
+    "answer": "期待による影響を比較から除くため。",
+    "explanation": "投薬されるという心理的・行動的効果を両群でそろえ、薬の効果を分離しやすくする。",
+    "tags": [
+      "標本調査",
+      "実験計画",
+      "概念理解"
+    ],
+    "family_id": "標本調査/実験計画",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0098",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "実験計画",
+    "type": "concept",
+    "question": "測定担当者が処置群を知らないようにすることの利点は？",
+    "answer": "測定者の期待による偏りを減らす。",
+    "explanation": "群を知っていると測定・評価の仕方が意図せず変わる可能性がある。",
+    "tags": [
+      "標本調査",
+      "実験計画",
+      "概念理解"
+    ],
+    "family_id": "標本調査/実験計画",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0099",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "実験計画",
+    "type": "concept",
+    "question": "同じ製品を何度も測ることと、独立に製造した製品を測ることは同じ反復か。",
+    "answer": "同じではない。",
+    "explanation": "前者は測定の再現性、後者は製品間変動も評価する。独立な実験単位の数を混同しない。",
+    "tags": [
+      "標本調査",
+      "実験計画",
+      "概念理解"
+    ],
+    "family_id": "標本調査/実験計画",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-UNDER2-A-0100",
+    "grade": "2級",
+    "category": "標本調査",
+    "subcategory": "調査設計",
+    "type": "concept",
+    "question": "横断調査だけで原因と結果の時間的順序を確定できるか。",
+    "answer": "一般にはできない。",
+    "explanation": "同時点の測定では原因が先に起きたか分からず、逆因果の可能性が残る。",
+    "tags": [
+      "標本調査",
+      "調査設計",
+      "概念理解"
+    ],
+    "family_id": "標本調査/調査設計",
+    "variant": "application",
+    "difficulty": "standard"
+  }
+]
