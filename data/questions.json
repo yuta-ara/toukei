@@ -5240,5 +5240,328 @@
     "family_id": "多変量解析/対応分析",
     "variant": "interpretation",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0001",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "formula",
+    "question": "因果的な定常AR(1)モデル \\(X_t=\\phi X_{t-1}+\\varepsilon_t\\)（\\(|\\phi|<1\\)、白色雑音の分散 \\(\\sigma^2>0\\)）の母分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X_t)=\\frac{\\sigma^2}{1-\\phi^2}\\)",
+    "explanation": "因果的なモデルでは現在の雑音は過去の系列と無相関。定常分散を \\(v\\) とすると \\(v=\\phi^2v+\\sigma^2\\) になるのでこの式が得られる。分母が正になるには \\(|\\phi|<1\\) が必要。",
+    "tags": [
+      "ARモデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "formula_recall_ar1_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0002",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "formula",
+    "question": "因果的な定常AR(1)モデル \\(X_t=\\phi X_{t-1}+\\varepsilon_t\\)（\\(|\\phi|<1\\)、白色雑音の分散は正）のラグ \\(h\\ge0\\) の理論自己相関を表せ。",
+    "answer": "\\(\\rho(h)=\\phi^h\\)",
+    "explanation": "自己共分散は1期ずれるごとに \\(\\phi\\) 倍されるため、分散で割った自己相関も同じ比率で変化する。負の係数なら奇数ラグで負、偶数ラグで正となる（係数0のラグ0では自己相関1）。",
+    "tags": [
+      "ARモデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "formula_recall_ar1_acf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0003",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "formula",
+    "question": "白色雑音 \\(\\varepsilon_t\\) の分散を \\(\\sigma^2\\) とし、MA(q)モデルを \\(X_t=\\sum_{j=0}^q\\theta_j\\varepsilon_{t-j}\\)（\\(\\theta_0=1\\)）とする。母分散を係数と雑音分散で表せ。",
+    "answer": "\\(\\operatorname{Var}(X_t)=\\sigma^2\\sum_{j=0}^q\\theta_j^2\\)",
+    "explanation": "異なる時点の白色雑音は無相関なので、和の分散には交差項が残らない。各係数は二乗して寄与を足す。平均0や正の分散という通常の白色雑音の条件の下で用いる。",
+    "tags": [
+      "MAモデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "formula_recall_ma_q_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0004",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "formula",
+    "question": "MA(q)モデル \\(X_t=\\sum_{j=0}^q\\theta_j\\varepsilon_{t-j}\\)（\\(\\theta_0=1\\)、白色雑音の分散 \\(\\sigma^2\\)）で、整数 \\(1\\le h\\le q\\) の自己共分散 \\(\\gamma(h)\\) を表せ。",
+    "answer": "\\(\\gamma(h)=\\sigma^2\\sum_{j=0}^{q-h}\\theta_j\\theta_{j+h}\\)",
+    "explanation": "時点 \\(t\\) と \\(t-h\\) の式に共通して現れる雑音だけが共分散に寄与する。共通項は \\(q-h+1\\) 個あり、異なる時点の雑音の共分散は0。ラグが次数を超える場合は共通項がなく0になる。",
+    "tags": [
+      "MAモデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "formula_recall_ma_q_autocovariance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0005",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARIMAモデル",
+    "type": "formula",
+    "question": "平均構造・定数項を省いたARIMA(p,d,q)を後退演算子 \\(B\\)（\\(BX_t=X_{t-1}\\)）、AR多項式 \\(\\Phi(B)\\)、MA多項式 \\(\\Theta(B)\\)、白色雑音 \\(\\varepsilon_t\\) を使って表せ。",
+    "answer": "\\(\\Phi(B)(1-B)^d X_t=\\Theta(B)\\varepsilon_t\\)",
+    "explanation": "\\(d\\) は差分の回数。差分した系列にARMA(p,q)を当てはめる。多項式の符号は係数の定義によるが、差分演算子は \\((1-B)^d\\) である。定数やドリフトを含むモデルでは対応する項が追加される。",
+    "tags": [
+      "ARIMAモデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/ARIMAモデル",
+    "variant": "formula_recall_arima_lag_equation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0006",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "自己相関",
+    "type": "formula",
+    "question": "実数値の時系列 \\(x_1,\\ldots,x_n\\) の標本平均を \\(\\bar x\\) とする。分母を全期間の偏差平方和とする標本自己相関 \\(r_h\\)（\\(0<h<n\\)、偏差平方和は正）の式を表せ。",
+    "answer": "\\(r_h=\\frac{\\sum_{t=h+1}^n(x_t-\\bar x)(x_{t-h}-\\bar x)}{\\sum_{t=1}^n(x_t-\\bar x)^2}\\)",
+    "explanation": "分子は \\(h\\) 期離れた観測値の偏差積を全て足したもの。分母は全観測値の偏差平方和。これは自己共分散の分母を各ラグで共通の \\(n\\) とする定義で、別の標本自己相関の規約と混同しない。",
+    "tags": [
+      "自己相関",
+      "公式暗記"
+    ],
+    "family_id": "時系列/自己相関",
+    "variant": "formula_recall_sample_acf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0007",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "偏自己相関",
+    "type": "formula",
+    "question": "実数値の弱定常過程で母自己相関を \\(\\rho(h)\\) とし、\\(|\\rho(1)|<1\\) とする。ラグ2の偏自己相関を \\(\\rho(1),\\rho(2)\\) で表せ。",
+    "answer": "\\(\\frac{\\rho(2)-\\rho(1)^2}{1-\\rho(1)^2}\\)",
+    "explanation": "ラグ1の観測値への線形回帰で説明される部分を両端の変数から取り除き、残り同士の相関を求めた式。分母が0の場合は定義できない。正規分布を仮定しなくても線形偏相関として成立する。",
+    "tags": [
+      "偏自己相関",
+      "公式暗記"
+    ],
+    "family_id": "時系列/偏自己相関",
+    "variant": "formula_recall_pacf_lag2",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0008",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "スペクトル",
+    "type": "formula",
+    "question": "実数値の弱定常系列の自己共分散 \\(\\gamma(h)\\) が絶対総和可能とする。角周波数 \\(-\\pi\\le\\omega\\le\\pi\\) で、積分すると分散になる規約のスペクトル密度を表せ。",
+    "answer": "\\(f(\\omega)=\\frac{1}{2\\pi}\\sum_{h=-\\infty}^{\\infty}\\gamma(h)e^{-i\\omega h}\\)",
+    "explanation": "自己共分散関数をフーリエ変換すると、各周波数の変動の強さが得られる。\\(i\\) は虚数単位。実数値系列では自己共分散が偶関数なので密度は実数となる。この規約では全周波数で積分すると \\(\\gamma(0)\\) になる。",
+    "tags": [
+      "スペクトル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/スペクトル",
+    "variant": "formula_recall_spectral_density",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0009",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ペリオドグラム",
+    "type": "formula",
+    "question": "平均を引いた等間隔の観測値 \\(z_1,\\ldots,z_n\\) に対し、角周波数 \\(\\omega\\) のペリオドグラムを正規化係数 \\(1/(2\\pi n)\\) の規約で表せ。",
+    "answer": "\\(I(\\omega)=\\frac{1}{2\\pi n}\\left|\\sum_{t=1}^n z_t e^{-i\\omega t}\\right|^2\\)",
+    "explanation": "観測系列の離散フーリエ変換の絶対値を二乗して正規化する。\\(i\\) は虚数単位で、絶対値は複素数の大きさを表す。強い周期成分がある周波数では大きくなりやすい。",
+    "tags": [
+      "ペリオドグラム",
+      "公式暗記"
+    ],
+    "family_id": "時系列/ペリオドグラム",
+    "variant": "formula_recall_periodogram",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0010",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ダービンワトソン比",
+    "type": "formula",
+    "question": "時間順に並んだ回帰残差 \\(e_1,\\ldots,e_n\\)（\\(n\\ge2\\)、残差平方和は正）から計算するDurbin–Watson比の式を表せ。",
+    "answer": "\\(D=\\frac{\\sum_{t=2}^n(e_t-e_{t-1})^2}{\\sum_{t=1}^n e_t^2}\\)",
+    "explanation": "分子は隣り合う残差の差の二乗和、分母は残差平方和。隣接残差が似ていると小さくなりやすい。正の1次系列相関を疑う手掛かりだが、検定にはモデルに応じた条件や臨界値が必要。",
+    "tags": [
+      "ダービンワトソン比",
+      "公式暗記"
+    ],
+    "family_id": "時系列/ダービンワトソン比",
+    "variant": "formula_recall_dw_statistic",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0011",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "formula",
+    "question": "因果的な定常AR(1) \\(X_t=\\phi X_{t-1}+\\varepsilon_t\\)（\\(|\\phi|<1\\)）で、雑音は独立・平均0・分散 \\(\\sigma^2\\)、係数は既知とする。時点 \\(t\\) までを用いる条件付き平均予測の \\(h\\ge1\\) 期先予測誤差分散を表せ。",
+    "answer": "\\(\\sigma^2\\sum_{j=0}^{h-1}\\phi^{2j}=\\sigma^2\\frac{1-\\phi^{2h}}{1-\\phi^2}\\)",
+    "explanation": "予測誤差は未来の \\(h\\) 個の雑音の重み付き和。独立性から係数の二乗を足す。予測期間が長いほど、分散は定常分散に近づく。係数推定の不確実性は含めない。",
+    "tags": [
+      "ARモデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "formula_recall_ar1_forecast_error_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0012",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "状態空間モデル",
+    "type": "formula",
+    "question": "局所水準モデル \\(x_t=x_{t-1}+w_t,\\ y_t=x_t+v_t\\) で、独立なガウス雑音を仮定する。観測前の状態予測分散が \\(P_t^-\\)、観測雑音分散が \\(R>0\\) のときカルマンゲインを表せ。",
+    "answer": "\\(K_t=\\frac{P_t^-}{P_t^-+R}\\)",
+    "explanation": "観測値と予測値の差をどれだけ状態推定へ反映するかを決める係数。予測分散が大きいほど観測値を重視し、観測雑音が大きいほど予測を重視する。初期状態もガウスで雑音から独立とする通常の線形ガウスモデルで用いる。",
+    "tags": [
+      "状態空間モデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/状態空間モデル",
+    "variant": "formula_recall_kalman_gain_scalar",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0013",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "状態空間モデル",
+    "type": "formula",
+    "question": "局所水準モデル \\(x_t=x_{t-1}+w_t\\) で、状態雑音 \\(w_t\\) は過去と独立で分散 \\(Q\\) とする。前時点の観測後状態分散 \\(P_{t-1}\\) から現時点の観測前予測分散 \\(P_t^-\\) を表せ。",
+    "answer": "\\(P_t^-=P_{t-1}+Q\\)",
+    "explanation": "前時点の状態の不確実性に新たな状態雑音の分散が加わる。新しい観測値による更新はまだ行っていない。局所水準モデルでは状態遷移係数が1なのでこの単純な足し算になる。",
+    "tags": [
+      "状態空間モデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/状態空間モデル",
+    "variant": "formula_recall_kalman_prediction_variance",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0014",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "状態空間モデル",
+    "type": "formula",
+    "question": "観測式が \\(y_t=x_t+v_t\\) の局所水準モデルで、状態の観測前予測平均を \\(m_t^-\\)、カルマンゲインを \\(K_t\\) とする。観測値 \\(y_t\\) を得た直後の状態推定平均 \\(m_t\\) を表せ。",
+    "answer": "\\(m_t=m_t^-+K_t(y_t-m_t^-)\\)",
+    "explanation": "観測と予測の差（イノベーション）のうちゲイン倍だけ予測平均を修正する。独立ガウス雑音とガウス初期状態の線形モデルでは条件付き平均の更新式となる。観測がない時点ではこの更新を行わない。",
+    "tags": [
+      "状態空間モデル",
+      "公式暗記"
+    ],
+    "family_id": "時系列/状態空間モデル",
+    "variant": "formula_recall_kalman_mean_update",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0015",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "マルコフ連鎖",
+    "type": "formula",
+    "question": "有限状態の時間一様マルコフ連鎖で \\(p_{ij}^{(n)}\\) を状態 \\(i\\) から \\(n\\) ステップ後に \\(j\\) にいる確率とする。\\(m+n\\) ステップ推移確率を途中の状態 \\(k\\) についての和で表せ。",
+    "answer": "\\(p_{ij}^{(m+n)}=\\sum_k p_{ik}^{(m)}p_{kj}^{(n)}\\)",
+    "explanation": "\\(m\\) ステップ後にいる状態で場合分けする。マルコフ性と時間一様性から、その先の \\(n\\) ステップの確率は途中の状態だけで決まる。全状態について足した式がChapman–Kolmogorovの関係である。",
+    "tags": [
+      "マルコフ連鎖",
+      "公式暗記"
+    ],
+    "family_id": "確率過程/マルコフ連鎖",
+    "variant": "formula_recall_chapman_kolmogorov",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0016",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "マルコフ連鎖",
+    "type": "formula",
+    "question": "有限状態の時間一様マルコフ連鎖で、行が現在状態の推移行列を \\(P\\)、初期状態確率の行ベクトルを \\(\\pi_0\\) とする。\\(n\\) ステップ後の状態確率ベクトルを表せ。",
+    "answer": "\\(\\pi_n=\\pi_0 P^n\\)",
+    "explanation": "1ステップの分布更新は右から \\(P\\) を掛ける操作。\\(n\\) 回繰り返せば行列の \\(n\\) 乗となる。列ベクトルを用いる別の規約では転置が必要。\\(n=0\\) のときは \\(P^0=I\\) で初期分布に戻る。",
+    "tags": [
+      "マルコフ連鎖",
+      "公式暗記"
+    ],
+    "family_id": "確率過程/マルコフ連鎖",
+    "variant": "formula_recall_state_distribution_n",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0018",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "ポアソン過程",
+    "type": "formula",
+    "question": "一定率 \\(\\lambda>0\\) のポアソン過程 \\(N(t)\\) で、長さ \\(h>0\\) の時間区間の到着回数 \\(N(t+h)-N(t)\\) が非負整数 \\(k\\) となる確率を表せ。",
+    "answer": "\\(P(N(t+h)-N(t)=k)=e^{-\\lambda h}\\frac{(\\lambda h)^k}{k!}\\)",
+    "explanation": "一定率のポアソン過程の増分はポアソン分布に従う。率 \\(\\lambda\\) は単位時間当たりの平均件数であり、区間長 \\(h\\) を掛けた \\(\\lambda h\\) が区間内の期待件数になる。時点 \\(t\\) には依存しない。",
+    "tags": [
+      "ポアソン過程",
+      "公式暗記"
+    ],
+    "family_id": "確率過程/ポアソン過程",
+    "variant": "formula_recall_poisson_increment_pmf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0019",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "ポアソン過程",
+    "type": "formula",
+    "question": "一定率のポアソン過程 \\(N(t)\\) で \\(0<s<t\\)、全期間の到着回数が \\(N(t)=n\\) と分かっている。前半区間 \\([0,s]\\) の回数 \\(N(s)\\) の条件付き分布を \\(n,s,t\\) で表せ。",
+    "answer": "\\(N(s)\\mid N(t)=n\\sim\\operatorname{Binomial}(n,s/t)\\)",
+    "explanation": "到着時刻を全期間の件数で条件付けると、各到着が前半区間に入る確率は長さの比 \\(s/t\\) になる。全件数は固定なので二項分布になる。一定率が条件で、時間により率が変わる場合には単純な長さの比は使えない。",
+    "tags": [
+      "ポアソン過程",
+      "公式暗記"
+    ],
+    "family_id": "確率過程/ポアソン過程",
+    "variant": "formula_recall_conditional_count_distribution",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b7d902e4-63a1-4f9c-8b2d-1e67c4a53f90-0020",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "ブラウン運動",
+    "type": "formula",
+    "question": "標準ブラウン運動 \\(B(t)\\) について \\(0<s<t\\) とする。時点 \\(s,t\\) の値の相関係数を \\(s,t\\) で表せ。",
+    "answer": "\\(\\operatorname{Corr}(B(s),B(t))=\\sqrt{\\frac{s}{t}}\\)",
+    "explanation": "\\(B(t)=B(s)+(B(t)-B(s))\\) で後半の増分は独立だから共分散は \\(s\\)。それぞれの分散は \\(s,t\\) なので、共分散を標準偏差の積 \\(\\sqrt{st}\\) で割る。増分の独立性と水準の独立性を混同しない。",
+    "tags": [
+      "ブラウン運動",
+      "公式暗記"
+    ],
+    "family_id": "確率過程/ブラウン運動",
+    "variant": "formula_recall_brownian_correlation",
+    "difficulty": "standard"
   }
 ]
