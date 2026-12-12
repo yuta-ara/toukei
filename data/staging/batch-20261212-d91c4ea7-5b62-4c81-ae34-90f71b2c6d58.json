@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0001",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "標本の観測値 \\(x_1,\\ldots,x_n\\) の算術平均を総和で表せ。",
+    "answer": "\\(\\bar x=\\frac1n\\sum_{i=1}^n x_i\\)",
+    "explanation": "各観測値を等しい重みで足し合わせて個数で割る。\\(n\\) は観測数で、単位は元のデータと同じ。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0002",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "値 \\(x_j\\) の度数が \\(f_j\\) の度数表から算術平均を求める式は？",
+    "answer": "\\(\\bar x=\\frac{\\sum_j f_jx_j}{\\sum_j f_j}\\)",
+    "explanation": "各値を度数回だけ数えた総和を総度数で割る。階級値を代入する場合は近似値になる。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0003",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "formula",
+    "question": "観測値 \\(x_i\\) の不偏分散を、標本平均 \\(\\bar x\\) と標本サイズ \\(n>1\\) で表せ。",
+    "answer": "\\(s^2=\\frac{\\sum_{i=1}^n(x_i-\\bar x)^2}{n-1}\\)",
+    "explanation": "独立同分布で母分散が有限なら期待値は母分散となる。平均を推定したため自由度は \\(n-1\\)。",
+    "tags": [
+      "分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0004",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "formula",
+    "question": "観測値の不偏分散 \\(s^2\\) を、\\(\\sum_i x_i^2,\\bar x,n>1\\) だけを使って表せ。",
+    "answer": "\\(s^2=\\frac{\\sum_{i=1}^n x_i^2-n\\bar x^2}{n-1}\\)",
+    "explanation": "偏差平方和を展開すると分子になる。分母を \\(n\\) にした記述的分散と混同しない。",
+    "tags": [
+      "分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0005",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準偏差",
+    "type": "formula",
+    "question": "不偏分散を \\(s^2\\) とする場合、対応する標本標準偏差 \\(s\\) の式は？",
+    "answer": "\\(s=\\sqrt{s^2}\\)",
+    "explanation": "分散の非負平方根を取ると元のデータと同じ単位になる。平方根そのものが母標準偏差の不偏推定量とは限らない。",
+    "tags": [
+      "標準偏差",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準偏差",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0006",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "四分位数",
+    "type": "formula",
+    "question": "第1四分位数 \\(Q_1\\) と第3四分位数 \\(Q_3\\) から四分位範囲を表せ。",
+    "answer": "\\(IQR=Q_3-Q_1\\)",
+    "explanation": "中央付近の50%の広がりを表す指標。最大値と最小値の差ではない。",
+    "tags": [
+      "四分位数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/四分位数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0007",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "箱ひげ図",
+    "type": "formula",
+    "question": "箱ひげ図で1.5 IQR規則を使う場合、下側外れ値判定の境界式は？",
+    "answer": "\\(Q_1-1.5IQR\\)",
+    "explanation": "第1四分位数から四分位範囲の1.5倍を引く。この境界未満を外れ値候補とする規則で、真の異常を保証しない。",
+    "tags": [
+      "箱ひげ図",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/箱ひげ図",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0008",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "箱ひげ図",
+    "type": "formula",
+    "question": "1.5 IQR規則で上側の外れ値候補を判定する境界式は？",
+    "answer": "\\(Q_3+1.5IQR\\)",
+    "explanation": "第3四分位数に四分位範囲の1.5倍を足す。境界を超える観測値が外れ値候補であり、ひげの端は通常境界内の最大観測値。",
+    "tags": [
+      "箱ひげ図",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/箱ひげ図",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0009",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準化",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\)、標準偏差 \\(\\sigma>0\\) を基準とする観測値 \\(x\\) の標準得点を表せ。",
+    "answer": "\\(z=\\frac{x-\\mu}{\\sigma}\\)",
+    "explanation": "平均からの距離を標準偏差の個数で表す。負の値は平均より小さいことを意味する。",
+    "tags": [
+      "標準化",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準化",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0010",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準化",
+    "type": "formula",
+    "question": "標準得点 \\(z\\)、基準平均 \\(\\mu\\)、基準標準偏差 \\(\\sigma>0\\) から元の値 \\(x\\) を復元する式は？",
+    "answer": "\\(x=\\mu+\\sigma z\\)",
+    "explanation": "標準化の逆変換。標準得点に元の尺度を掛け、中心を戻す。",
+    "tags": [
+      "標準化",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準化",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0011",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "変動係数",
+    "type": "formula",
+    "question": "正の平均 \\(\\bar x\\) と標準偏差 \\(s\\) による変動係数を比として表せ。",
+    "answer": "\\(CV=\\frac{s}{\\bar x}\\)",
+    "explanation": "平均に対する相対的な散らばり。百分率表示なら100倍する。意味のあるゼロ点を持つ比率尺度で用いる。",
+    "tags": [
+      "変動係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/変動係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0012",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "共分散",
+    "type": "formula",
+    "question": "対応する \\(n>1\\) 組の観測値について、分母 \\(n-1\\) の標本共分散を偏差で表せ。",
+    "answer": "\\(s_{xy}=\\frac{\\sum_{i=1}^n(x_i-\\bar x)(y_i-\\bar y)}{n-1}\\)",
+    "explanation": "各組の偏差の積を足し、自由度で割る。正なら同方向、負なら逆方向に動く傾向がある。",
+    "tags": [
+      "共分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/共分散",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0013",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "標本共分散 \\(s_{xy}\\) と正の標本標準偏差 \\(s_x,s_y\\) からピアソン相関係数を表せ。",
+    "answer": "\\(r=\\frac{s_{xy}}{s_xs_y}\\)",
+    "explanation": "共分散を両尺度の積で標準化するため無次元となる。同じ分母の定義でそろえる。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0014",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "3変数の相関係数 \\(r_{xy},r_{xz},r_{yz}\\) から、分母が正の場合の偏相関 \\(r_{xy\\cdot z}\\) を表せ。",
+    "answer": "\\(r_{xy\\cdot z}=\\frac{r_{xy}-r_{xz}r_{yz}}{\\sqrt{(1-r_{xz}^2)(1-r_{yz}^2)}}\\)",
+    "explanation": "各変数から \\(z\\) への線形関係を取り除いた残差の相関に等しい。因果効果を直接表すわけではない。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0015",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "幾何平均",
+    "type": "formula",
+    "question": "正の観測値 \\(x_1,\\ldots,x_n\\) の幾何平均を積で表せ。",
+    "answer": "\\(G=\\left(\\prod_{i=1}^n x_i\\right)^{1/n}\\)",
+    "explanation": "積の \\(n\\) 乗根を取る。複利のように倍率が積み重なる場合に適する。",
+    "tags": [
+      "幾何平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/幾何平均",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0016",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "成長率",
+    "type": "formula",
+    "question": "正の前年値 \\(x_{t-1}\\) と当年値 \\(x_t\\) から成長率を小数で表せ。",
+    "answer": "\\(g_t=\\frac{x_t-x_{t-1}}{x_{t-1}}\\)",
+    "explanation": "変化量を基準となる前年値で割る。百分率なら100倍する。",
+    "tags": [
+      "成長率",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/成長率",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0017",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "成長率",
+    "type": "formula",
+    "question": "正の初期値 \\(x_0\\) から \\(T>0\\) 期間後の値 \\(x_T>0\\) に至る一定の期間成長率を表せ。",
+    "answer": "\\(g=\\left(\\frac{x_T}{x_0}\\right)^{1/T}-1\\)",
+    "explanation": "\\(x_T=x_0(1+g)^T\\) を解くと得られる。各年の成長率の算術平均ではない。",
+    "tags": [
+      "成長率",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/成長率",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0018",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "指数化",
+    "type": "formula",
+    "question": "基準時点の正の値 \\(x_0\\) を100とした時点 \\(t\\) の指数を表せ。",
+    "answer": "\\(I_t=100\\frac{x_t}{x_0}\\)",
+    "explanation": "基準値に対する比を100倍する。指数120なら基準の1.2倍を示す。",
+    "tags": [
+      "指数化",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/指数化",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0019",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "移動平均",
+    "type": "formula",
+    "question": "時系列 \\(x_t\\) の時点 \\(t\\) までの直近 \\(m\\) 期の単純移動平均を表せ。",
+    "answer": "\\(M_t=\\frac1m\\sum_{j=0}^{m-1}x_{t-j}\\)",
+    "explanation": "直近の \\(m\\) 観測を等重みで平均して短期的な変動をならす。中心化移動平均とは区別する。",
+    "tags": [
+      "移動平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/移動平均",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0020",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "範囲",
+    "type": "formula",
+    "question": "観測値 \\(x_1,\\ldots,x_n\\) のレンジを最大値と最小値で表せ。",
+    "answer": "\\(R=\\max_i x_i-\\min_i x_i\\)",
+    "explanation": "最も大きい値と最も小さい値の差であり、極端な観測値に敏感な散らばり指標。",
+    "tags": [
+      "範囲",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/範囲",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  }
+]
