@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0207",
+    "question_sha256": "6ba14d554e6287750d29a0bb4d4777d520e3f62a649da53ab7ba20d7ec2a321d",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : y=Xβ+εの左にWを掛けWy=WXβ+Wε。応答と設計行列の両方。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827262 : 応答だけの変換という誤解を排除する手順選択。0206の条件式、0205の効率性、f3d7-0034の目的関数とは異なる。回帰式全体に左乗する理由が短く明示される。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0208",
+    "question_sha256": "0f5f2d5ef09387d8d4b0e1c235a87e109072c92f12645645ba4413d208ccd4be",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : 誤指定された正定値重みでは真の分散に対するBLUE保証なし。例えば真の誤差共分散I、切片のみ、誤った重み1,2なら加重平均分散5/9>OLSの1/2。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827262 : GLS効率性の誤指定リスクを問う。既存GLSの共分散利用やOLSへの帰着とは異なる。数値導入は不要だが、正しい共分散が効率性の条件と答解が一致。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0209",
+    "question_sha256": "dfef20e30a9c8731d09b0ebed69c8c383bf9204103b94a9cb2b6c19bafd27723",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : 全分散=E Var(Y|機械)+Var E(Y|機械)=.5×4+.5×16+0=10。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827262 : 同じ群平均の場合の全分散の具体計算。STAT-0211の公式再生、COVP1-0004の群内分散ゼロ例とは学習目的が別。重み0.5、群間0、計算10を明示。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0210",
+    "question_sha256": "d0464d704c0f72d95349c9ab439d72d97f70d348b39d8b1b32d635566a0cd064",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : 分布が同一なら有限分散も同じはず。4≠16なので条件付き分布は異なる。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827262 : 同じ平均から同一分布と誤認しないことを問う。分散が異なるため分布が異なるという短い理由が明確。0211のモデル選択と区別。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0211",
+    "question_sha256": "1671650645b59fae43dff3d70d5e7de3fcfac6441b59e5f457b1b9a44f8334d5",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : 条件付き分散を機械別σ_A²,σ_B²とする異分散モデル。平均が共通でも可能。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827262 : 機械別に異分散をモデル化する手法選択。0210の分布比較、0212の予測区間の妥当性とは目的が異なる。平均共通でも別分散という説明が有用。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0212",
+    "question_sha256": "ef575906aa278f41fd0314b32f87b2bb92a629071ea16e3ffeb88225cec6b504",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : 例えば各機械の条件付き正規分布で共通標準偏差√10を使うとAでは幅過大、Bでは幅過小。個別被覆は保証されない。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827262 : 混合分散で機械別予測区間を作る危険性を問う。狭すぎる・広すぎるという具体的帰結があり、0211のモデル選択と別。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0213",
+    "question_sha256": "2cc1fe048255fdd0f00ab9648f0694acf7c6c3f55d6906ce12077c2549d9a0c7",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : 正則行列A,BならaᵀAX=(Aᵀa)ᵀXで係数空間を全単射するため、正準相関の最大化集合は同一（非退化線形結合）。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827262 : 正則変換下の最大正準相関の不変性。線形結合の集合が同じという理由が正確。BULK-0159の定義、CX-0015のPCAとの比較と別目的。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0216",
+    "question_sha256": "08c37d9a18c08ee7436da3acb1eeb99e2522b43b394dbfe4703f073ac5c8a1a2",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : サンプルの相関を最大化して選ぶため偶然の共変動にも適合しやすく、標本次元に近いと共分散特異化や見かけ上の相関1も起こり得る。独立データ検証が有効。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827675 : 標本次元が大きい場合の過適合という実務上の誤解を防ぐ。最大化による偶然の相関と独立標本評価まで説明。定義・不変性とは異なる。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0218",
+    "question_sha256": "1d1363b9e46d3586a5b03591b561af9f33934a2b80ee7357779285905c4a0ded",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別コンテキストの数理担当 math-20261212-1522-5c4b82d1-73a9-4ef2-b690-4d2e81f63a17-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318464 : Var(X+Y)=4+9+2(−2)=9。。独立教材担当 qa-20261212-1554-7fa2b8c3-1d6e-4ca9-a580-4c1ec5c7b2e3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646827675 : 負の共分散を含む和の分散計算。STAT-UNDER2-A-0035の方向判断と異なり共分散2倍の具体代入を練習できる。式4+9+2(-2)を示す。0219は近接として保留。。候補blob 1ae2bddc156bea1a3241d34521315aff294519c5、両証跡の実SHA一致、正式照合にてmain/候補の有効レビュー原本41個＋#12に対象IDの相反記録なし。",
+    "revision_plan": "不要"
+  }
+]
