@@ -7382,5 +7382,345 @@
     "family_id": "標本分布/中心極限定理",
     "variant": "error_identification",
     "difficulty": "basic"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0001",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "calculation",
+    "question": "病気Aの割合が0.02、検査感度0.9、特異度0.95である。 病気でかつ陰性となる確率は？",
+    "answer": "0.002。",
+    "explanation": "病気の割合に偽陰性率0.1を掛ける。",
+    "tags": [
+      "確率",
+      "条件付き確率"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0002",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "calculation",
+    "question": "病気Aの割合が0.02、検査感度0.9、特異度0.95である。 陰性となる全確率は？",
+    "answer": "0.933。",
+    "explanation": "病気の陰性0.002と健康の陰性0.98×0.95=0.931を足す。",
+    "tags": [
+      "確率",
+      "条件付き確率"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0004",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "concept",
+    "question": "病気Aの割合が0.02、検査感度0.9、特異度0.95である。 検査性能が同じで病気の割合だけ高い集団に変わると、陰性者の中の病気割合は？",
+    "answer": "増える。",
+    "explanation": "病気の事前オッズが増し、同一の陰性尤度比で更新するため。",
+    "tags": [
+      "確率",
+      "条件付き確率"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0008",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "分布の特性値",
+    "type": "concept",
+    "question": "有限4次モーメントを持つ変数XをY=3X-7へ変換する。 平均0、標準偏差1にそろえた2分布で尖度が異なることは可能か。",
+    "answer": "可能。",
+    "explanation": "平均・分散が同じでも分布形状は決まらず4次モーメントが異なり得る。",
+    "tags": [
+      "確率",
+      "分布の特性値"
+    ],
+    "family_id": "確率/分布の特性値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0009",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "calculation",
+    "question": "成功確率0.25の独立試行を初成功まで続け、試行数Nを記録する。 初成功がちょうど2回目である確率は？",
+    "answer": "3/16。",
+    "explanation": "初回失敗0.75と次回成功0.25の積。",
+    "tags": [
+      "確率分布",
+      "幾何分布"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0010",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "concept",
+    "question": "成功確率0.25の独立試行を初成功まで続け、試行数Nを記録する。 既に5回失敗した後、さらに初成功までに必要な試行数の分布は？",
+    "answer": "元と同じ幾何分布。",
+    "explanation": "各試行の成功確率が一定で独立なので過去の失敗は将来に影響しない。",
+    "tags": [
+      "確率分布",
+      "幾何分布"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0012",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "concept",
+    "question": "成功確率0.25の独立試行を初成功まで続け、試行数Nを記録する。 学習により試行ごとの成功確率が増える状況にも同じ幾何分布を適用できるか。",
+    "answer": "一般にはできない。",
+    "explanation": "成功確率一定というモデル条件が成立しない。",
+    "tags": [
+      "確率分布",
+      "幾何分布"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0015",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "カイ二乗分布",
+    "type": "concept",
+    "question": "互いに独立な標準正規Z1,Z2,Z3の二乗和Wを考える。 Z1,Z2,Z3が互いに独立でないとき、各周辺が標準正規ならWは必ずカイ二乗3か。",
+    "answer": "必ずではない。",
+    "explanation": "例えば全て同じZならW=3Z²で分布が違う。",
+    "tags": [
+      "確率分布",
+      "カイ二乗分布"
+    ],
+    "family_id": "確率分布/カイ二乗分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0019",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "標本分布",
+    "type": "concept",
+    "question": "独立正規標本で平均と不偏分散を計算する。 母平均と母分散を同時に推定する際、この独立性は何に役立つか。",
+    "answer": "t統計量などの厳密な標本分布の導出。",
+    "explanation": "分子と分母の独立性がt分布の構成に用いられる。",
+    "tags": [
+      "確率分布",
+      "標本分布"
+    ],
+    "family_id": "確率分布/標本分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0021",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "一致性",
+    "type": "concept",
+    "question": "母平均μの独立同分布標本平均を \\(\\bar X_n\\) とし母分散は有限とする。 推定量 \\(T_n=\\bar X_n+1/n\\) は一致性を持つか。",
+    "answer": "持つ。",
+    "explanation": "標本平均は確率収束し、加えた定数が0に収束する。",
+    "tags": [
+      "統計的推測",
+      "一致性"
+    ],
+    "family_id": "統計的推測/一致性",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0023",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "一致性",
+    "type": "concept",
+    "question": "母平均μの独立同分布標本平均を \\(\\bar X_n\\) とし母分散は有限とする。 推定量 \\(S_n=X_1\\) は不偏なら一致でもあるか。",
+    "answer": "一般には一致でない。",
+    "explanation": "非退化な母分布では最初の観測の変動が標本数を増やしても縮まらない。",
+    "tags": [
+      "統計的推測",
+      "一致性"
+    ],
+    "family_id": "統計的推測/一致性",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0026",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ガウス・マルコフの定理",
+    "type": "concept",
+    "question": "設計行列がフルランクで、誤差の条件付き平均0、共分散σ²Iの線形モデルである。 BLUEは非線形な偏り付き推定量まで含めMSE最小を保証するか。",
+    "answer": "保証しない。",
+    "explanation": "比較対象は線形かつ不偏な推定量である。",
+    "tags": [
+      "統計的推測",
+      "ガウス・マルコフの定理"
+    ],
+    "family_id": "統計的推測/ガウス・マルコフの定理",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0028",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ガウス・マルコフの定理",
+    "type": "concept",
+    "question": "設計行列がフルランクで、誤差の条件付き平均0、共分散σ²Iの線形モデルである。 誤差と説明変数が相関して条件付き平均0が破れると何が失われ得るか。",
+    "answer": "OLSの不偏性。",
+    "explanation": "設計行列に依存した系統的誤差が係数に混入し得る。",
+    "tags": [
+      "統計的推測",
+      "ガウス・マルコフの定理"
+    ],
+    "family_id": "統計的推測/ガウス・マルコフの定理",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0029",
+    "grade": "準1級",
+    "category": "推定",
+    "subcategory": "片側信頼限界",
+    "type": "concept",
+    "question": "規格上限100に対し工程平均の上側95%信頼限界が98と得られた。 平均が上限100未満だという対応する片側検定の判断は？",
+    "answer": "有意水準5%で平均100以上の帰無を棄却できる。",
+    "explanation": "同じ手続きに対応する上側信頼限界が100未満である。",
+    "tags": [
+      "推定",
+      "片側信頼限界"
+    ],
+    "family_id": "推定/片側信頼限界",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0031",
+    "grade": "準1級",
+    "category": "推定",
+    "subcategory": "片側信頼限界",
+    "type": "concept",
+    "question": "規格上限100に対し工程平均の上側95%信頼限界が98と得られた。 個別製品の規格超過を評価するには何を別に推定するか。",
+    "answer": "個別分布の上側確率や予測・許容限界。",
+    "explanation": "平均の信頼限界だけでは個体の変動が分からない。",
+    "tags": [
+      "推定",
+      "片側信頼限界"
+    ],
+    "family_id": "推定/片側信頼限界",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0033",
+    "grade": "準1級",
+    "category": "推定",
+    "subcategory": "区間推定",
+    "type": "calculation",
+    "question": "独立な2標本平均の分散推定値が0.04と0.09である。 平均差の標準誤差は？",
+    "answer": "\\(\\sqrt{0.13}\\)。",
+    "explanation": "独立な推定値の差の分散は両分散の和。",
+    "tags": [
+      "推定",
+      "区間推定"
+    ],
+    "family_id": "推定/区間推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0035",
+    "grade": "準1級",
+    "category": "推定",
+    "subcategory": "区間推定",
+    "type": "concept",
+    "question": "独立な2標本平均の分散推定値が0.04と0.09である。 個別の95%信頼区間が少し重なれば、差の5%検定は必ず非有意か。",
+    "answer": "必ずではない。",
+    "explanation": "差の標準誤差は個別区間の半幅の単純和ではない。",
+    "tags": [
+      "推定",
+      "区間推定"
+    ],
+    "family_id": "推定/区間推定",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0036",
+    "grade": "準1級",
+    "category": "推定",
+    "subcategory": "区間推定",
+    "type": "concept",
+    "question": "独立な2標本平均の分散推定値が0.04と0.09である。 2平均が同一対象から得られた場合は何を保存して推定すべきか。",
+    "answer": "ペア対応または共分散情報。",
+    "explanation": "独立2群として扱うと差の分散推定が誤る場合がある。",
+    "tags": [
+      "推定",
+      "区間推定"
+    ],
+    "family_id": "推定/区間推定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0037",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "二項分布",
+    "type": "calculation",
+    "question": "不良確率の帰無値0.1の独立検査を10件行い、不良が0件だった。 帰無下で不良0件の確率は？",
+    "answer": "\\(0.9^{10}\\)。",
+    "explanation": "10件全て良品になる確率。",
+    "tags": [
+      "仮説検定",
+      "二項分布"
+    ],
+    "family_id": "仮説検定/二項分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0040",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "二項分布",
+    "type": "concept",
+    "question": "不良確率の帰無値0.1の独立検査を10件行い、不良が0件だった。 ゼロ不良での推論を精密にしたい場合、独立検査数を増やすと何が変わるか。",
+    "answer": "帰無下のゼロ不良確率が小さくなる。",
+    "explanation": "不良率0.1が真なら全件良品は標本数増加とともに起こりにくい。",
+    "tags": [
+      "仮説検定",
+      "二項分布"
+    ],
+    "family_id": "仮説検定/二項分布",
+    "variant": "application",
+    "difficulty": "standard"
   }
 ]
