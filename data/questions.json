@@ -5818,5 +5818,158 @@
     "family_id": "多変量解析/主成分分析",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0061",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "MallowsのCp",
+    "type": "calculation",
+    "question": "同じn=30観測で候補OLSの係数数p=3、残差平方和80、フルモデル由来の誤差分散推定値4を使う。 \\(C_p=RSS_p/\\hat\\sigma^2-n+2p\\) の値は？",
+    "answer": "-4。",
+    "explanation": "80/4-30+6=-4。負の値も代数上あり得る。",
+    "tags": [
+      "回帰分析",
+      "MallowsのCp"
+    ],
+    "family_id": "回帰分析/MallowsのCp",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0063",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "MallowsのCp",
+    "type": "concept",
+    "question": "同じn=30観測で候補OLSの係数数p=3、残差平方和80、フルモデル由来の誤差分散推定値4を使う。 係数追加によってRSSが減ったのにCpが増えた。どう解釈するか。",
+    "answer": "適合改善より複雑さへの罰則が大きかった。",
+    "explanation": "Cpは残差平方和だけでなく係数数も比較する。",
+    "tags": [
+      "回帰分析",
+      "MallowsのCp"
+    ],
+    "family_id": "回帰分析/MallowsのCp",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0064",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "MallowsのCp",
+    "type": "concept",
+    "question": "同じn=30観測で候補OLSの係数数p=3、残差平方和80、フルモデル由来の誤差分散推定値4を使う。 候補ごとに別々の分散推定値を分母に使っても通常のCpの比較になるか。",
+    "answer": "ならない。",
+    "explanation": "共通の誤差分散尺度で候補モデルを比較することが前提である。",
+    "tags": [
+      "回帰分析",
+      "MallowsのCp"
+    ],
+    "family_id": "回帰分析/MallowsのCp",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0066",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "レバレッジ",
+    "type": "concept",
+    "question": "切片付き単回帰で説明変数xがほとんど0付近に集中し、1件だけx=100である。 高レバレッジであることだけで測定値の誤りと断定できるか。",
+    "answer": "断定できない。",
+    "explanation": "珍しい説明変数値と誤測定は異なる。データ取得経緯と影響を調べる。",
+    "tags": [
+      "回帰分析",
+      "レバレッジ"
+    ],
+    "family_id": "回帰分析/レバレッジ",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0067",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "レバレッジ",
+    "type": "concept",
+    "question": "切片付き単回帰で説明変数xがほとんど0付近に集中し、1件だけx=100である。 同じxデータでyをすべて変更した場合、ハット行列対角要素は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "ハット行列は \\(X(X^\\top X)^{-1}X^\\top\\) であり応答yを含まない。",
+    "tags": [
+      "回帰分析",
+      "レバレッジ"
+    ],
+    "family_id": "回帰分析/レバレッジ",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0068",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "レバレッジ",
+    "type": "concept",
+    "question": "切片付き単回帰で説明変数xがほとんど0付近に集中し、1件だけx=100である。 x=100の点を外したら傾きが激変した。この変化を検討する上で何を確認するか。",
+    "answer": "削除前後の係数・予測値と観測の妥当性。",
+    "explanation": "影響の大きい点でも正当な情報かもしれない。自動削除でなく感度分析を行う。",
+    "tags": [
+      "回帰分析",
+      "レバレッジ"
+    ],
+    "family_id": "回帰分析/レバレッジ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0070",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "正規Q-Qプロット",
+    "type": "concept",
+    "question": "縦軸に観測残差分位点、横軸に標準正規理論分位点を置く。 左端が基準直線より下、右端が上に大きく外れた場合の典型的な解釈は？",
+    "answer": "正規分布より重い裾。",
+    "explanation": "両側の極端な分位点が理論分位点より外側に広がっている。",
+    "tags": [
+      "回帰分析",
+      "正規Q-Qプロット"
+    ],
+    "family_id": "回帰分析/正規Q-Qプロット",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0071",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "正規Q-Qプロット",
+    "type": "concept",
+    "question": "縦軸に観測残差分位点、横軸に標準正規理論分位点を置く。 点が概ね直線なら時系列誤差の独立性も確認できたか。",
+    "answer": "確認できていない。",
+    "explanation": "Q-Q図は周辺分布の形を調べる。系列相関には残差の時系列図などが必要。",
+    "tags": [
+      "回帰分析",
+      "正規Q-Qプロット"
+    ],
+    "family_id": "回帰分析/正規Q-Qプロット",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0080",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "二次判別",
+    "type": "concept",
+    "question": "2群は多変量正規に従うが群ごとの正定値共分散行列が異なる。 群の共分散差が小さく標本数が少ない場合、LDAの方が良い予測性能を持つことはあるか。",
+    "answer": "ある。",
+    "explanation": "推定母数を減らすことで推定分散が下がり、共通共分散近似の偏りを上回る改善が起こり得る。",
+    "tags": [
+      "多変量解析",
+      "二次判別"
+    ],
+    "family_id": "多変量解析/二次判別",
+    "variant": "application",
+    "difficulty": "standard"
   }
 ]
