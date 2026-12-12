@@ -313,7 +313,7 @@
     "type": "calculation",
     "question": "正の有限分散の分布で平均から2標準偏差以上離れる確率のChebyshev上限は何か。",
     "answer": "1/4。",
-    "explanation": "\\(P(",
+    "explanation": "Chebyshevの不等式より \\(P(\\lvert X-\\mu\\rvert\\ge2\\sigma)\\le1/2^2=1/4\\)。正規性は必要ない。",
     "tags": [
       "確率分布",
       "確率不等式"
