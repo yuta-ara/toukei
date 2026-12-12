@@ -1,0 +1,402 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0001",
+    "question_sha256": "4a3a67b2bd3ee4e6d649e60867b2dfe94b6fd9382d3fe0814e371a27323a4cad",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "CV=2/10=0.2=20%。正の平均、比率尺度の条件を解説に補う。0002と同じ計算を含むため学習目的の差を再確認。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "比率尺度・正の平均を説明し、比較問題との独立性を確認。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0002",
+    "question_sha256": "b5061b48a36b6b03d2f554cdef257b9831f5a4eb4c05349aac7da172f9ba188c",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "SDはA=2,B=5、CVはA=0.2,B=0.05。尺度で結論逆転。0001の単独計算とは比較目的が異なるが重複の最終確認が必要。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "絶対比較は同単位、相対比較は比率尺度という条件を説明。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0003",
+    "question_sha256": "a4ff9cca1dac13bcd5e73504d67f1c745c3ddadb3cf382bd08429e1bb8847591",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "加算後CVは2/110と5/200であり元の0.2と0.05から変化。SDは平行移動不変。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "A・Bそれぞれの数値を示すと理解しやすい。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0004",
+    "question_sha256": "8e7436fdbdc2f9ce8cd29bed3ec809d64a7adea85ac099524f16071090b6ee8a",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "X'=X/1000ならSDと平均が共に1/1000、比不変。0003の加算との区別は学習上有用。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "正の比例変換と平行移動の違いを明示。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0006",
+    "question_sha256": "af0a569eb812448c7c4bcf72b23b5a817ef7139ab3acf1200dbca015341fc6f0",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "密度の偶対称性からP(X≤0)=1/2、中央値0。ただし最頻値も0で代表値という問いには複数の妥当な解がある。STAT-UNDER1-A-0018との目的の差を確認。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "分位点に基づく代表値を問うよう限定、母平均が存在しない理由も補う。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0007",
+    "question_sha256": "1bb63635c4a3f4e60757cfc3a978d78b44b9d5f1ece1b966b69a26d941110ab6",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "密度は偶関数でP(X=0)=0、したがってP(X>0)=1/2。0006と同じ対称性を使うため学習目的の差は薄い可能性。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "中央値と連続分布の点確率を区別する問いにするか0006と整理。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0008",
+    "question_sha256": "e581ae07bc092580766eacc86f7adabcf20aee1b417262e83a10cfc4ca59a06b",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "独立な標準Cauchyの特性関数はexp(-|t|)。平均の特性関数はexp(-n|t/n|)=exp(-|t|)で標本数によらない。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "特性関数の証明を必須とせず、有限平均・有限分散を仮定できないことを説明。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0009",
+    "question_sha256": "d450abb12d0765363114b8f745d091d59f57344ac109085a8f80b3007c32edbe",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "偶数の目は2,4,6の3個、各1/6、合計1/2。準1級としては単純な古典確率で学習負荷が低い。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "公式範囲・級の適切さを独立確認。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0010",
+    "question_sha256": "20f335f68e994ecd0bdf0cdeb6cff43becf02c67375fddb57af44183a6b21528",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "F(k)-F(k-)=P(X=k)=1/6 (k=1,…,6)、整数の間では一定。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "累積確率の定義と跳びの大きさを説明。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0011",
+    "question_sha256": "eef2bfae2faf74dacb8e7fa216d9c6f5062aa850598e9de720112bb502f50786",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "P(X=x|偶数)=1/3 (x=2,4,6) より E=(2+4+6)/3=4。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "条件付き期待値の立式を補足し、級の適切さを確認。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0012",
+    "question_sha256": "d6e4a57b6a7b95695a214397439a8bb27d7117779dcf22c386e198f029eca711",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "独立な2回の和ではP(S=2)=1/36、P(S=7)=6/36。正答だがSTAT-AR2-20261212-027と同じサイコロ・同じ判定・同じ解法で意味重複。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "既存候補を優先。別学習目的（例えば和の分散）に変更するなら新ハッシュで再審査。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0013",
+    "question_sha256": "0901fc95d8c16443a85f883cabd15f03a2446baf818a5196c48e8ef4c1527e97",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "有限三次中心モーメント・正のSDの下で右側偏差の三乗は正。STAT-AR2-20261212-020と実質同じ右裾の三次モーメントへの寄与を問う。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "代表候補に一本化。残す場合は有限モーメント条件を明示した別論点へ。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0014",
+    "question_sha256": "67224f96589b661f9830ca443f875d45003cebe256319e6a494cb01bff88ec3b",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "μY=-μX、σY=σX、E[(Y-μY)^3]=-E[(X-μX)^3]なので歪度は符号反転。ただし母歪度の存在条件が明記されていない。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "有限な三次絶対モーメントと正の分散を明示。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0016",
+    "question_sha256": "1bd2fa5e76babeace53f50ba5c782d23605949c1f27e774526c97d2fc91ab215",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "a>0なら三次中心モーメントはa^3倍、SD^3もa^3倍で相殺。歪度存在条件は不足。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "有限な三次絶対モーメント・正の分散を明示。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0017",
+    "question_sha256": "4cf9391daeedcf3f7186e3de891a0e2b7e53f7e0667dbbdc039dafd5c9c5f123",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "最大値min(3,2)=2。STAT-AR2-20261212-035も非復元抽出の成功数上限を問う同じ学習目的で数値変更。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "代表候補を残す。別目的として下限も含む支持集合の一般式を問う等。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0018",
+    "question_sha256": "37aac8b09baebe94c686a77a1571de106dca64697c257278d292e812cd58b53c",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "初回不良なら残り9個に不良1個、次の確率1/9<2/10。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "条件付き確率を明示し、非復元抽出による従属性と関連づける。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0019",
+    "question_sha256": "2046ea0246b83512dc0db09bc54b0ec5e9953824111ccd78e6d9b9cf186f1d38",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "各抽出位置の不良指標の期待値は2/10、線形性からE(X)=3×0.2=0.6。独立性は不要。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "独立性不要と一般式nK/Nを解説に明記。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0020",
+    "question_sha256": "688c06023eebc451137f2ef72c872eeb21bca15a26bd33bfe275422787bf9f52",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "標本サイズ固定、Nが大きくK/N一定ならHypergeomはBin(n,p)へ近づく。STAT-AP-A7F3-G2-035と同一の非復元・低抽出率の二項近似という学習目的。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "級をまたいだ重複を整理し、別目的として近似精度の条件を検討する。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0021",
+    "question_sha256": "5c11533fe4dfb625ccdba368cca66a0d80db07bdf5dab4663661937bd6fb4a5d",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "公式範囲・意味的重複最終判定・独立教材監査未完了"
+    ],
+    "reason": "各試行で欠陥AまたはBとなる確率0.1+0.2=0.3、独立100試行なのでBin(100,0.3)。STAT-JP-APPLIED-P1-20261212-002はカテゴリ結合確率だけを問うため、分布まで答える差を確認。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "分類が排反・網羅的である条件を明記。"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0022",
+    "question_sha256": "bddaf1b17bbb394576a7e81f603b49952a62c0cd360ea9467c08ccdfa2875e87",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9 (PR #9)",
+    "reviewer": "review-20261212-1111-87c1e6b4",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "N_A+N_B+N_C=100が定数、Cov(N)·1=0。STAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0111と同じ特異性の理由を問う。 数理解答を確認したが、残り4評価軸の最終採点、公式範囲表の小項目照合、MathJax実表示、第二品質確認は未実施。",
+    "revision_plan": "既存候補を優先し、別目的なら階数や固有ベクトルを問う。"
+  }
+]
