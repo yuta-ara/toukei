@@ -2254,20 +2254,6 @@
     "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
   },
   {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0162",
-    "question_sha256": "d316f95d6a3ae6e199537d67eddcfbfc4cecc28f0fe4f062bcc12d312a5ba915",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
-  },
-  {
     "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0163",
     "question_sha256": "0f3b8b8fbcacd44de4a36e1adb0326aa1a851037152f597694a6f417f774739e",
     "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
@@ -2280,34 +2266,6 @@
     ],
     "reason": "既存『白色雑音は必ず独立か。』と同じ無相関と独立の区別。",
     "revision_plan": "既存問を優先。"
-  },
-  {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0164",
-    "question_sha256": "b0fc01ad2c0e211cf5f5e9b1701ff8b2d7aea0c272df3f5c14b073019a621e30",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
-  },
-  {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0165",
-    "question_sha256": "ee9417f4ebf778dbc38769e4ed927e57d9d26da645b0c24fd7155df6e9841b49",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
   },
   {
     "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0166",
@@ -2380,64 +2338,8 @@
     "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
   },
   {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0171",
-    "question_sha256": "cdbf17d774719c843aeea689ff4e73c1699e9a13636775ad3139f4dfe52888ad",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
-  },
-  {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0172",
-    "question_sha256": "16a7679b9728ad0be224d9bec16bc5d892174d321e606f7a86a69d1db5b3faa5",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
-  },
-  {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0173",
-    "question_sha256": "36e502fd6fa269cf931e7849a1b4c1cbe892cf7ac57bdc24366dacac6e90ed3e",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
-  },
-  {
     "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0174",
     "question_sha256": "cec0c0a6d6fb6d35804d1ddd745c8408159b21ed59de098b38979947937ba69b",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
-  },
-  {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0175",
-    "question_sha256": "f298743475063725e0dc585860a6c1578c9e8665d62d3bd3f60040a2e9a5c446",
     "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
     "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
     "reviewer": "independent-review-20261212-1018-pr6",
@@ -2476,20 +2378,6 @@
     ],
     "reason": "標準誤差は独立時にも標本分散/nの平方根。質問が標準誤差と分散を混同している。相関下では長期分散/nの平方根が必要。",
     "revision_plan": "標準誤差と平均の分散を区別し、自己共分散の寄与を明示。"
-  },
-  {
-    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0178",
-    "question_sha256": "b3a25db4b3dc0c4f84b1a20d73649f30f9d34b8385bba83703db5584efd264d2",
-    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
-    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
-    "reviewer": "independent-review-20261212-1018-pr6",
-    "verdict": "hold",
-    "scores": null,
-    "blockers": [
-      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
-    ],
-    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
-    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
   },
   {
     "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0179",
