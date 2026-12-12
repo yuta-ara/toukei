@@ -6141,5 +6141,192 @@
     "family_id": "時系列/ペリオドグラム",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0081",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準判別",
+    "type": "calculation",
+    "question": "説明変数がp=6、クラス数g=4の判別分析を考える。 正準判別で群平均差を表す独立な判別軸の最大数は？",
+    "answer": "3。",
+    "explanation": "群間散布行列の階数はg-1以下。軸数は \\(\\min(p,g-1)\\) 以下である。",
+    "tags": [
+      "多変量解析",
+      "正準判別"
+    ],
+    "family_id": "多変量解析/正準判別",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0082",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準判別",
+    "type": "concept",
+    "question": "説明変数がp=6、クラス数g=4の判別分析を考える。 最初の正準判別軸はどのような方向を優先するか。",
+    "answer": "群内変動に対し群間変動が大きい方向。",
+    "explanation": "分類ラベルを使って群を分離する方向を選ぶ。",
+    "tags": [
+      "多変量解析",
+      "正準判別"
+    ],
+    "family_id": "多変量解析/正準判別",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0083",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準判別",
+    "type": "concept",
+    "question": "説明変数がp=6、クラス数g=4の判別分析を考える。 正準判別と正準相関の入力の違いは？",
+    "answer": "判別は群ラベル、相関は2つの量的変数群を利用する。",
+    "explanation": "目的に応じて最大化する基準が異なる。群ラベルを無視するPCAとも違う。",
+    "tags": [
+      "多変量解析",
+      "正準判別"
+    ],
+    "family_id": "多変量解析/正準判別",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0084",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準判別",
+    "type": "concept",
+    "question": "説明変数がp=6、クラス数g=4の判別分析を考える。 全体分散が最も大きい方向が必ず正準判別第1軸となるか。",
+    "answer": "ならない。",
+    "explanation": "群内ばらつきが大きいだけの方向は判別に役立たない場合がある。",
+    "tags": [
+      "多変量解析",
+      "正準判別"
+    ],
+    "family_id": "多変量解析/正準判別",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0085",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "距離行列",
+    "type": "concept",
+    "question": "3対象の距離行列でA-B=2、B-C=2、A-C=5となった。 この値を通常のユークリッド距離とみなす際にどんな問題があるか。",
+    "answer": "三角不等式に違反する。",
+    "explanation": "A-CはA-B+B-C=4以下である必要があるが5になっている。",
+    "tags": [
+      "多変量解析",
+      "距離行列"
+    ],
+    "family_id": "多変量解析/距離行列",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0087",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "距離行列",
+    "type": "concept",
+    "question": "3対象の距離行列でA-B=2、B-C=2、A-C=5となった。 対称な非負行列で対角が0なら必ず距離の公理を全て満たすか。",
+    "answer": "満たすとは限らない。",
+    "explanation": "三角不等式や異なる対象の正距離性なども必要になる。",
+    "tags": [
+      "多変量解析",
+      "距離行列"
+    ],
+    "family_id": "多変量解析/距離行列",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0091",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "構造方程式モデル",
+    "type": "concept",
+    "question": "潜在的な満足度Fを、複数の質問項目Yで測定する。 適合度が高ければ測定モデルの因果方向も確定するか。",
+    "answer": "確定しない。",
+    "explanation": "異なるモデルが同じ観測共分散を再現する場合がある。",
+    "tags": [
+      "多変量解析",
+      "構造方程式モデル"
+    ],
+    "family_id": "多変量解析/構造方程式モデル",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0092",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "構造方程式モデル",
+    "type": "concept",
+    "question": "潜在的な満足度Fを、複数の質問項目Yで測定する。 質問文が似ている項目間の残差相関が大きい場合、何を示唆するか。",
+    "answer": "共通因子だけでは説明されない共有要因の可能性。",
+    "explanation": "文言効果などを検討する。ただし事後に無制限な相関を追加すると過適合になる。",
+    "tags": [
+      "多変量解析",
+      "構造方程式モデル"
+    ],
+    "family_id": "多変量解析/構造方程式モデル",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0093",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "グラフィカルモデル",
+    "type": "concept",
+    "question": "正のセル確率を持つ3変数X,Y,Zについて、無向グラフにX-ZとY-Zの辺だけがある。 グラフが表す典型的な条件付き独立関係は？",
+    "answer": "\\(X\\perp Y\\mid Z\\)。",
+    "explanation": "ZがXとYを分離するので、グラフのマルコフ性のもとで条件付き独立が成立する。",
+    "tags": [
+      "分割表",
+      "グラフィカルモデル"
+    ],
+    "family_id": "分割表/グラフィカルモデル",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0095",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "グラフィカルモデル",
+    "type": "concept",
+    "question": "正のセル確率を持つ3変数X,Y,Zについて、無向グラフにX-ZとY-Zの辺だけがある。 対応する階層的対数線形モデルで必要な最大生成項は？",
+    "answer": "XZとYZ。",
+    "explanation": "両辺の相互作用を許し、XYおよびXYZは含めない。",
+    "tags": [
+      "分割表",
+      "グラフィカルモデル"
+    ],
+    "family_id": "分割表/グラフィカルモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0099",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "残差分析",
+    "type": "concept",
+    "question": "ある2×3表の独立モデルで対象セルの観測度数18、期待度数9とする。 行列の合計に制約があるため、各セルの残差を独立な検定結果として扱えない理由は？",
+    "answer": "1セルの増減が他セルの度数制約に関係するため。",
+    "explanation": "残差は周辺合計から期待度数を推定することで依存する。",
+    "tags": [
+      "分割表",
+      "残差分析"
+    ],
+    "family_id": "分割表/残差分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
   }
 ]
