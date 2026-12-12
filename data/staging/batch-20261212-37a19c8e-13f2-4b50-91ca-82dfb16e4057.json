@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0081",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2正規母集団の標本平均を \\(\\bar x_1,\\bar x_2\\)、サイズを \\(n_1,n_2\\)、既知母分散を \\(\\sigma_1^2,\\sigma_2^2>0\\) とする。母平均差の両側 \\(1-\\alpha\\) 信頼区間を標準正規下側分位点 \\(z_{1-\\alpha/2}\\) で表せ。",
+    "answer": "\\(\\bar x_1-\\bar x_2\\pm z_{1-\\alpha/2}\\sqrt{\\sigma_1^2/n_1+\\sigma_2^2/n_2}\\)",
+    "explanation": "独立な標本平均の差の分散を足し合わせて標準誤差を作る。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall_difference_known",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0082",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2正規母集団の母分散は共通で未知とする。プール不偏分散の平方根 \\(s_p\\)、標本サイズ \\(n_1,n_2>1\\)、t下側分位点 \\(t_{\\nu,1-\\alpha/2}\\)（\\(\\nu=n_1+n_2-2\\)）で母平均差の両側信頼区間を表せ。",
+    "answer": "\\(\\bar x_1-\\bar x_2\\pm t_{\\nu,1-\\alpha/2}s_p\\sqrt{1/n_1+1/n_2}\\)",
+    "explanation": "等分散を仮定するため両群の情報で分散を推定する。異分散ならWelch法を使う。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall_difference_pooled",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0083",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2正規母集団の不偏分散を \\(s_1^2,s_2^2>0\\) とする。\\(f_p\\) を自由度 \\((n_1-1,n_2-1)\\) のF分布の下側p分位点とするとき、母分散比 \\(\\sigma_1^2/\\sigma_2^2\\) の両側 \\(1-\\alpha\\) 信頼区間は？",
+    "answer": "\\(\\left[\\frac{s_1^2/s_2^2}{f_{1-\\alpha/2}},\\frac{s_1^2/s_2^2}{f_{\\alpha/2}}\\right]\\)",
+    "explanation": "標本分散比を真の母分散比で割るとF分布に従うため、正の母分散比について逆算する。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall_variance_ratio",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0084",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2群のベルヌーイ標本で標本比率 \\(\\hat p_1,\\hat p_2\\)、サイズ \\(n_1,n_2\\) を得た。各群の成功・失敗数が十分多いとき、母比率差の両側 \\(1-\\alpha\\) Wald型近似信頼区間を標準正規下側分位点 \\(z_{1-\\alpha/2}\\) で表せ。",
+    "answer": "\\(\\hat p_1-\\hat p_2\\pm z_{1-\\alpha/2}\\sqrt{\\frac{\\hat p_1(1-\\hat p_1)}{n_1}+\\frac{\\hat p_2(1-\\hat p_2)}{n_2}}\\)",
+    "explanation": "各群の比率分散を個別推定して加える。等比率の帰無仮説を置く検定のプール推定とは異なる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall_proportion_difference",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0085",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母比率の差の検定",
+    "type": "formula",
+    "question": "独立な2群のベルヌーイ標本で成功数 \\(x_1,x_2\\)、サイズ \\(n_1,n_2\\) とする。等母比率の帰無仮説の下で用いる共通比率の推定式は？",
+    "answer": "\\(\\hat p=\\frac{x_1+x_2}{n_1+n_2}\\)",
+    "explanation": "帰無仮説では両群の母比率が同じため全成功数を全試行数で割る。",
+    "tags": [
+      "母比率の差の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母比率の差の検定",
+    "variant": "formula_recall_pooled_proportion",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0086",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母比率の差の検定",
+    "type": "formula",
+    "question": "独立な2群のベルヌーイ標本のサイズを \\(n_1,n_2\\)、標本比率を \\(\\hat p_1,\\hat p_2\\)、プール比率を \\(\\hat p\\)（0と1の間）とする。各群の期待成功・失敗数が十分多いとき、等母比率のZ検定統計量を表せ。",
+    "answer": "\\(Z=\\frac{\\hat p_1-\\hat p_2}{\\sqrt{\\hat p(1-\\hat p)(1/n_1+1/n_2)}}\\)",
+    "explanation": "等比率の帰無仮説に基づく共通比率から標準誤差を推定する。",
+    "tags": [
+      "母比率の差の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母比率の差の検定",
+    "variant": "formula_recall_z_stat",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0087",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "独立性の検定",
+    "type": "formula",
+    "question": "総度数 \\(N>0\\)、行合計 \\(R_i\\)、列合計 \\(C_j\\) の分割表で、独立性の帰無仮説の下でのセル \\((i,j)\\) の期待度数は？",
+    "answer": "\\(E_{ij}=\\frac{R_iC_j}{N}\\)",
+    "explanation": "行・列の周辺比率を掛け合わせた同時確率に総度数を掛ける。",
+    "tags": [
+      "独立性の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/独立性の検定",
+    "variant": "formula_recall_expected_count",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0088",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "独立性の検定",
+    "type": "formula",
+    "question": "分割表の観測度数 \\(O_{ij}\\)、独立性の下での正の期待度数 \\(E_{ij}\\) を用いて、ピアソンのカイ二乗検定統計量を答えよ。",
+    "answer": "\\(Q=\\sum_{i,j}\\frac{(O_{ij}-E_{ij})^2}{E_{ij}}\\)",
+    "explanation": "期待度数に対するずれを全セルで加える。独立標本・十分な期待度数でカイ二乗近似を使う。",
+    "tags": [
+      "独立性の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/独立性の検定",
+    "variant": "formula_recall_chi_stat",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0089",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "独立性の検定",
+    "type": "formula",
+    "question": "構造的ゼロのない \\(r\\times c\\) 分割表（\\(r,c\\ge2\\)、各周辺度数正）に対する通常の独立性検定のカイ二乗近似自由度は？",
+    "answer": "\\(\\nu=(r-1)(c-1)\\)",
+    "explanation": "行・列の周辺度数が制約となり、独立に変動できるセル数がこの数になる。",
+    "tags": [
+      "独立性の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/独立性の検定",
+    "variant": "formula_recall_df",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0090",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "適合度検定",
+    "type": "formula",
+    "question": "正の確率が指定された \\(k\\ge2\\) 個の排反なカテゴリの多項標本で、データから母数を推定しない適合度検定のカイ二乗近似自由度を答えよ。",
+    "answer": "\\(\\nu=k-1\\)",
+    "explanation": "総度数が固定されるため自由度を1失う。母数を同じ標本から推定する場合は一般に調整が必要。",
+    "tags": [
+      "適合度検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/適合度検定",
+    "variant": "formula_recall_df",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0091",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰の最小二乗法で、説明変数が定数でないときの傾きの推定値を \\((x_i,y_i)\\) の偏差和で表せ。",
+    "answer": "\\(\\hat\\beta_1=\\frac{\\sum_i(x_i-\\bar x)(y_i-\\bar y)}{\\sum_i(x_i-\\bar x)^2}\\)",
+    "explanation": "説明変数の偏差平方和で共偏差積和を割る。傾きは相関係数とは異なり単位を持つ。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall_slope",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0092",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で最小二乗傾き \\(\\hat\\beta_1\\) と両標本平均 \\(\\bar x,\\bar y\\) が既知のとき、切片推定値を表せ。",
+    "answer": "\\(\\hat\\beta_0=\\bar y-\\hat\\beta_1\\bar x\\)",
+    "explanation": "切片付きOLSの回帰直線は標本平均の点を通る。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall_intercept",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0093",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "回帰モデルの観測値 \\(y_i\\) と適合値 \\(\\hat y_i\\) から残差を求める公式は？",
+    "answer": "\\(e_i=y_i-\\hat y_i\\)",
+    "explanation": "観測値から予測値を引く。正の残差はモデルがその観測値を過小予測したことを示す。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall_residual",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0094",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰で応答の全平方和を \\(\\mathrm{SST}>0\\)、残差平方和を \\(\\mathrm{SSE}\\) とする。訓練データの決定係数を表せ。",
+    "answer": "\\(R^2=1-\\frac{\\mathrm{SSE}}{\\mathrm{SST}}\\)",
+    "explanation": "平均だけの予測に比べ、残差平方和がどれだけ減ったかを割合で示す。因果関係を意味しない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall_r_squared",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0095",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付きOLSで標本サイズ \\(n\\)、切片を除く説明変数数 \\(p\\)、\\(n>p+1\\)、通常の決定係数 \\(R^2\\) とする。自由度調整済み決定係数を表せ。",
+    "answer": "\\(\\bar R^2=1-(1-R^2)\\frac{n-1}{n-p-1}\\)",
+    "explanation": "残差と全変動をそれぞれの自由度で割って比較する。変数追加で必ず増えるとは限らない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall_adjusted",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0096",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "切片付き単回帰で説明変数が定数でなく \\(n>2\\) とする。独立・等分散・平均0の誤差を仮定したとき、残差平方和 \\(\\mathrm{SSE}\\) による誤差分散の不偏推定量を表せ。",
+    "answer": "\\(s_e^2=\\frac{\\mathrm{SSE}}{n-2}\\)",
+    "explanation": "切片と傾きの2係数を推定するため残差の自由度はn−2。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/最小二乗法",
+    "variant": "formula_recall_residual_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0097",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で説明変数 \\(x_i\\) は固定で非定数、独立等分散誤差、\\(n>2\\) とする。誤差標準偏差推定値 \\(s_e\\) による傾き推定値の標準誤差推定式を答えよ。",
+    "answer": "\\(\\widehat{\\operatorname{SE}}(\\hat\\beta_1)=\\frac{s_e}{\\sqrt{\\sum_i(x_i-\\bar x)^2}}\\)",
+    "explanation": "説明変数の散らばりが大きいほど傾きの推定精度が高まる。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall_slope_se",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0098",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で固定された非定数の説明変数、独立正規等分散誤差、\\(n>2\\) とする。帰無仮説 \\(H_0:\\beta_1=0\\) のt統計量を推定傾きとその標準誤差推定値で表せ。",
+    "answer": "\\(T=\\frac{\\hat\\beta_1}{\\widehat{\\operatorname{SE}}(\\hat\\beta_1)}\\)",
+    "explanation": "帰無仮説の下で自由度n−2のt分布。相関の強さだけでなく推定誤差も考慮する。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall_slope_test",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0099",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "分散分析",
+    "type": "formula",
+    "question": "一元配置分散分析で群 \\(j\\) の標本数 \\(n_j\\)、平均 \\(\\bar y_j\\)、全体平均 \\(\\bar y\\) とする。群間平方和を表せ。",
+    "answer": "\\(\\mathrm{SSB}=\\sum_j n_j(\\bar y_j-\\bar y)^2\\)",
+    "explanation": "群平均の全体平均からのずれを各群の人数で重み付けする。群内の個々の散らばりとは異なる。",
+    "tags": [
+      "分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/分散分析",
+    "variant": "formula_recall_between_ss",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0100",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "分散分析",
+    "type": "formula",
+    "question": "独立正規等分散誤差の一元配置分散分析で群数 \\(k\\ge2\\)、総標本数 \\(N>k\\)、群間平方和 \\(\\mathrm{SSB}\\)、正の群内平方和 \\(\\mathrm{SSW}\\) とする。全群平均が等しいかを検定するF統計量を表せ。",
+    "answer": "\\(F=\\frac{\\mathrm{SSB}/(k-1)}{\\mathrm{SSW}/(N-k)}\\)",
+    "explanation": "群間平均平方を群内平均平方で割る。帰無仮説の下では自由度(k−1,N−k)のF分布に従う。",
+    "tags": [
+      "分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/分散分析",
+    "variant": "formula_recall_f_stat",
+    "difficulty": "standard"
+  }
+]
