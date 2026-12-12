@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-12",
+  "generator": "image_gen",
+  "master": {
+    "file": "owl-demon-master-2x2-20261212.png",
+    "drive_id": "1p8-as7vTbdZEAEBYuGa4XuNOQTTMIFFs",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 3033983
+  },
+  "theme": "緑金、鳥の魔王、ファンタジーゲーム",
+  "folder": "toukei-image-masters-20261212",
+  "assets": [
+    {
+      "file": "owl-demon-title.webp",
+      "name": "title",
+      "width": 625,
+      "height": 625,
+      "drive_id": "1Zx0oS0e6T5gfMq_YM_8P3DS2qMm0cuO7",
+      "bytes": 113776,
+      "sha256": "4675c39aad2dcec414e3b256609066d5d4f486a5e183228c770661d84d2977d9",
+      "public_ref": "index.html#demon-title-art"
+    },
+    {
+      "file": "owl-demon-rank.webp",
+      "name": "rank",
+      "width": 625,
+      "height": 625,
+      "drive_id": "1eYiOyx33kvnuLkK7e7EmsxRaT-T_kHNF",
+      "bytes": 96672,
+      "sha256": "bb4ab21a95fbc88390a0b31092366aeb52698add8f4f857f26375c1ecd4ac863",
+      "public_ref": null
+    },
+    {
+      "file": "owl-demon-battle.webp",
+      "name": "battle",
+      "width": 625,
+      "height": 625,
+      "drive_id": "1XFfkObPwkrcJ_6tVgz_CEbdlntP7PARM",
+      "bytes": 99482,
+      "sha256": "e4554a045a669ca7a71376fa2f11b88bf4867ba490c200de2b9633ada8b5f3f4",
+      "public_ref": null
+    },
+    {
+      "file": "owl-demon-result.webp",
+      "name": "result",
+      "width": 625,
+      "height": 625,
+      "drive_id": "1_6YA3MbdJ2bFiJYw1qcH9rUPW0OxwjY0",
+      "bytes": 98938,
+      "sha256": "2ebe439c55b2215f50c08c6d3852037db6194028ff0a2768497cb075af030184",
+      "public_ref": null
+    }
+  ],
+  "readback": "title image Drive raw base64 151704 characters; 113776 bytes; other 3 Drive metadata verified",
+  "sharing": "existing permissions unchanged",
+  "notes": "原本と四素材保存。タイトルのみ今回公開。残り3枚は用途別保管、未組込。"
+}
