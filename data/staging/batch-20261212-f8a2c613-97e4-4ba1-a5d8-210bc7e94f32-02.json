@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0021",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "単純無作為抽出",
+    "type": "formula",
+    "question": "大きさ \\(N\\) の有限母集団の値 \\(y_i\\) から \\(n\\) 個を単純無作為非復元抽出する。母総計の不偏推定量を標本平均 \\(\\bar y_s\\) で表せ。",
+    "answer": "\\(\\hat T=N\\bar y_s\\)",
+    "explanation": "各要素の包含確率が \\(n/N\\) なので拡大推定で総計を得る。",
+    "tags": [
+      "単純無作為抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/単純無作為抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0022",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "有限修正",
+    "type": "formula",
+    "question": "有限母集団分散を \\(S^2=\\sum_{i=1}^N(y_i-\\bar Y)^2/(N-1)\\) と定義する。単純無作為非復元抽出の標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar y_s)=(1-n/N)S^2/n\\)",
+    "explanation": "非復元抽出では抽出値が独立でない。全数抽出なら分散は0。",
+    "tags": [
+      "有限修正",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/有限修正",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0023",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "有限修正",
+    "type": "formula",
+    "question": "母集団サイズ \\(N\\)、標本サイズ \\(n\\) の単純無作為非復元抽出で、母分散を分母 \\(N-1\\) で定義したとき標本平均の標準誤差に掛かる有限修正係数は？",
+    "answer": "\\(\\sqrt{1-n/N}\\)",
+    "explanation": "分散に掛かる係数は \\(1-n/N\\)。標準誤差では平方根を用いる。",
+    "tags": [
+      "有限修正",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/有限修正",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0024",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "層サイズ \\(N_h\\)、総サイズ \\(N=\\sum_hN_h\\)、各層の標本平均 \\(\\bar y_h\\) の層化無作為抽出で母平均の不偏推定量を表せ。",
+    "answer": "\\(\\sum_h(N_h/N)\\bar y_h\\)",
+    "explanation": "層の母集団構成比で重み付けする。標本数比で重み付けするとは限らない。",
+    "tags": [
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0025",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "層ごと独立に単純無作為非復元抽出し、層重み \\(W_h=N_h/N\\)、層標本数 \\(n_h\\)、分母 \\(N_h-1\\) の層母分散 \\(S_h^2\\) とする。層化平均の分散を表せ。",
+    "answer": "\\(\\sum_h W_h^2(1-n_h/N_h)S_h^2/n_h\\)",
+    "explanation": "独立な層別平均の加重和の分散。重みは二乗して足す。",
+    "tags": [
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0026",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "総標本数 \\(n\\) を層サイズ \\(N_h\\) に比例配分する。端数を無視した層標本数を表せ。",
+    "answer": "\\(n_h=nN_h/\\sum_jN_j\\)",
+    "explanation": "層の構成比と抽出数の構成比を一致させる。実際には整数調整を要する。",
+    "tags": [
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0027",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "単位当たり調査費用が全層等しく、層サイズ \\(N_h\\)、層標準偏差 \\(S_h>0\\) が既知とする。総標本数 \\(n\\) に対する内点のNeyman配分を表せ。",
+    "answer": "\\(n_h=n\\frac{N_hS_h}{\\sum_jN_jS_j}\\)",
+    "explanation": "分散最小化により規模とばらつきの積に比例配分する。整数制約と層上限は別途調整。",
+    "tags": [
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0028",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "不等確率抽出",
+    "type": "formula",
+    "question": "有限母集団で各要素の1次包含確率を \\(\\pi_i>0\\)、抽出集合を \\(s\\) とする。母総計のHorvitz–Thompson推定量を表せ。",
+    "answer": "\\(\\hat T=\\sum_{i\\in s}y_i/\\pi_i\\)",
+    "explanation": "各包含指示変数の期待値は \\(\\pi_i\\) なので、逆確率重み付けで総計に対して不偏となる。",
+    "tags": [
+      "不等確率抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/不等確率抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0029",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "単純無作為抽出",
+    "type": "formula",
+    "question": "大きさ \\(N>1\\) の母集団に占める二値特性の母比率を \\(P\\) とする。大きさ \\(n\\) の単純無作為非復元標本の標本比率の分散を表せ。",
+    "answer": "\\(\\frac{N-n}{N-1}\\frac{P(1-P)}{n}\\)",
+    "explanation": "当たり数の超幾何分散を \\(n^2\\) で割る。復元抽出の分散に有限修正を加えた形。",
+    "tags": [
+      "単純無作為抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/単純無作為抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0030",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "有限修正",
+    "type": "formula",
+    "question": "単純無作為非復元抽出で \\(n\\ge2\\)、標本不偏分散 \\(s^2\\)、母集団サイズ \\(N\\) とする。母総計の拡大推定量の分散の不偏推定式は？",
+    "answer": "\\(N^2(1-n/N)s^2/n\\)",
+    "explanation": "標本平均の推定分散に拡大係数の二乗を掛ける。",
+    "tags": [
+      "有限修正",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/有限修正",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0031",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "一元配置",
+    "type": "formula",
+    "question": "一元配置で群 \\(i\\) の標本数 \\(n_i\\)、群平均 \\(\\bar y_i\\)、全平均 \\(\\bar y\\) とする。群間平方和を表せ。",
+    "answer": "\\(SS_B=\\sum_i n_i(\\bar y_i-\\bar y)^2\\)",
+    "explanation": "群平均の全平均からのずれを群サイズで重み付けする。",
+    "tags": [
+      "一元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/一元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0032",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "一元配置",
+    "type": "formula",
+    "question": "一元配置で群 \\(i\\) の観測 \\(y_{ij}\\)、群平均 \\(\\bar y_i\\) とする。群内平方和を表せ。",
+    "answer": "\\(SS_W=\\sum_i\\sum_j(y_{ij}-\\bar y_i)^2\\)",
+    "explanation": "各観測の所属群平均からの偏差を二乗して集計する。",
+    "tags": [
+      "一元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/一元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0033",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "一元配置",
+    "type": "formula",
+    "question": "独立・正規・等分散誤差を仮定する一元配置で群数 \\(a\\)、総観測数 \\(N>a\\)、群間平方和 \\(SS_B\\)、群内平方和 \\(SS_W>0\\) とする。等平均のF統計量を表せ。",
+    "answer": "\\(F=\\frac{SS_B/(a-1)}{SS_W/(N-a)}\\)",
+    "explanation": "平均平方の比。帰無仮説の下で自由度 \\((a-1,N-a)\\) のF分布に従う。",
+    "tags": [
+      "一元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/一元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0034",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "二元配置",
+    "type": "formula",
+    "question": "因子Aが \\(a\\) 水準、因子Bが \\(b\\) 水準で各セルに \\(r\\ge2\\) 反復の均衡二元配置とする。交互作用の自由度は？",
+    "answer": "\\((a-1)(b-1)\\)",
+    "explanation": "各因子の主効果に使う自由度の積。誤差自由度とは別。",
+    "tags": [
+      "二元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/二元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0035",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "二元配置",
+    "type": "formula",
+    "question": "各セル \\(r\\) 回反復の均衡二元配置で因子Aが \\(a\\) 水準、Bが \\(b\\) 水準とする。セル内誤差平方和の自由度は？",
+    "answer": "\\(ab(r-1)\\)",
+    "explanation": "各セル内で平均を1個推定するためセル当たり \\(r-1\\) 自由度。",
+    "tags": [
+      "二元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/二元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0036",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "二元配置",
+    "type": "formula",
+    "question": "均衡二元配置で各セル \\(r\\) 反復、セル平均 \\(\\bar y_{ij\\cdot}\\)、行平均 \\(\\bar y_{i\\cdot\\cdot}\\)、列平均 \\(\\bar y_{\\cdot j\\cdot}\\)、総平均 \\(\\bar y_{\\cdot\\cdot\\cdot}\\) とする。交互作用平方和を表せ。",
+    "answer": "\\(r\\sum_i\\sum_j(\\bar y_{ij\\cdot}-\\bar y_{i\\cdot\\cdot}-\\bar y_{\\cdot j\\cdot}+\\bar y_{\\cdot\\cdot\\cdot})^2\\)",
+    "explanation": "加法主効果だけで説明できないセル平均のずれを集計する。",
+    "tags": [
+      "二元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/二元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0037",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "乱塊法",
+    "type": "formula",
+    "question": "処理数 \\(a\\)、ブロック数 \\(b\\)、各組合せに1観測の加法的乱塊モデルで残差の自由度を表せ。",
+    "answer": "\\((a-1)(b-1)\\)",
+    "explanation": "総自由度 \\(ab-1\\) から処理・ブロック自由度を引く。交互作用は独立に推定できない。",
+    "tags": [
+      "乱塊法",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/乱塊法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0038",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "要因計画",
+    "type": "formula",
+    "question": "均衡2水準要因計画で因子Aの高水準・低水準に属する全応答の平均を \\(\\bar y_+,\\bar y_-\\) とする。Aの主効果の高低差を表せ。",
+    "answer": "\\(\\bar y_+-\\bar y_-\\)",
+    "explanation": "他因子の水準を均等に平均した効果。符号化回帰の係数はこの差の半分。",
+    "tags": [
+      "要因計画",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/要因計画",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0039",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "二元配置",
+    "type": "formula",
+    "question": "2×2要因計画の4セル母平均を \\(\\mu_{++},\\mu_{+-},\\mu_{-+},\\mu_{--}\\) とする。Aの高低差がBの高低でどれだけ変化するかを表せ。",
+    "answer": "\\((\\mu_{++}-\\mu_{-+})-(\\mu_{+-}-\\mu_{--})\\)",
+    "explanation": "差の差が交互作用のコントラスト。符号化した回帰交互作用係数そのものとは尺度が異なる。",
+    "tags": [
+      "二元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/二元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0040",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "一元配置",
+    "type": "formula",
+    "question": "一元配置で総平方和 \\(SS_T>0\\)、群間平方和 \\(SS_B\\) を用い、標本の効果量イータ二乗を表せ。",
+    "answer": "\\(\\eta^2=SS_B/SS_T\\)",
+    "explanation": "全変動のうち群間変動が占める割合。母効果の不偏推定量とは限らない。",
+    "tags": [
+      "一元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/一元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
