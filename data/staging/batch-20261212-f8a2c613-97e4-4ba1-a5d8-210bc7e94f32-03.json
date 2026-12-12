@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0041",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "formula",
+    "question": "二値処置の潜在結果を \\(Y(1),Y(0)\\) とし、期待値が有限とする。平均処置効果ATEを表せ。",
+    "answer": "\\(E[Y(1)-Y(0)]\\)",
+    "explanation": "同一対象の二つの潜在結果の差を母集団で平均する。観測群平均差と一般には一致しない。",
+    "tags": [
+      "因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0042",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "formula",
+    "question": "二値処置 \\(A\\)、潜在結果 \\(Y(1),Y(0)\\) とする。実際に処置を受けた集団（\\(P(A=1)>0\\)）での平均処置効果ATTを表せ。",
+    "answer": "\\(E[Y(1)-Y(0)\\mid A=1]\\)",
+    "explanation": "処置群という部分母集団で平均するため、効果が異質ならATEと異なり得る。",
+    "tags": [
+      "因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0043",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "formula",
+    "question": "二値処置 \\(A\\) と潜在結果 \\(Y(a)\\) がある。処置の整合性を観測結果 \\(Y\\) と潜在結果で表せ。",
+    "answer": "\\(Y=AY(1)+(1-A)Y(0)\\)",
+    "explanation": "観測される結果は実際に受けた処置に対応する潜在結果。整合性は交絡不存在を意味しない。",
+    "tags": [
+      "因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0044",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア基準",
+    "type": "formula",
+    "question": "離散共変量 \\(Z\\) が処置 \\(A\\) と結果 \\(Y\\) のバックドア調整集合で、必要な条件付き確率が正とする。介入後の結果確率 \\(P(Y=y\\mid do(A=a))\\) を表せ。",
+    "answer": "\\(\\sum_z P(Y=y\\mid A=a,Z=z)P(Z=z)\\)",
+    "explanation": "処置群内の共変量分布ではなく母集団分布で標準化する。",
+    "tags": [
+      "バックドア基準",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/バックドア基準",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0045",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア基準",
+    "type": "formula",
+    "question": "二値処置 \\(A\\) について離散共変量 \\(Z\\) で調整可能で、正値性・整合性が成立する。平均処置効果を条件付き観測平均で表せ。",
+    "answer": "\\(\\sum_z [E(Y\\mid A=1,Z=z)-E(Y\\mid A=0,Z=z)]P(Z=z)\\)",
+    "explanation": "各層の条件付き平均差を母集団の層比率で平均する。",
+    "tags": [
+      "バックドア基準",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/バックドア基準",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0046",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "フロントドア基準",
+    "type": "formula",
+    "question": "離散変数 \\(A,M,Y\\) で媒介変数 \\(M\\) がフロントドア基準を満たし、必要な条件付き確率が正とする。介入後の結果確率を表せ。",
+    "answer": "\\(P(y\\mid do(a))=\\sum_mP(m\\mid a)\\sum_{a'}P(y\\mid m,a')P(a')\\)",
+    "explanation": "処置から媒介への分布と、処置で交絡調整した媒介から結果への分布を合成する。",
+    "tags": [
+      "フロントドア基準",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/フロントドア基準",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0047",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "構造方程式モデル",
+    "type": "formula",
+    "question": "線形加法的な構造方程式で \\(M=\\alpha A+u\\)、\\(Y=\\tau A+\\beta M+v\\) とし、交互作用なしで介入が誤差分布を変えない。AからYへの媒介経路の間接効果（Aの1単位変化）を表せ。",
+    "answer": "\\(\\alpha\\beta\\)",
+    "explanation": "AからMへの変化にMからYへの変化を掛ける。直接経路の係数は含まない。",
+    "tags": [
+      "構造方程式モデル",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/構造方程式モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0048",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "構造方程式モデル",
+    "type": "formula",
+    "question": "線形加法モデル \\(M=\\alpha A+u\\)、\\(Y=\\tau A+\\beta M+v\\) で、介入が誤差を変えないとする。Aの1単位介入変化によるYの総効果を表せ。",
+    "answer": "\\(\\tau+\\alpha\\beta\\)",
+    "explanation": "Mの式をYへ代入するとAの係数が直接経路と媒介経路の和になる。",
+    "tags": [
+      "構造方程式モデル",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/構造方程式モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0049",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "グラフィカルモデル",
+    "type": "formula",
+    "question": "離散DAGの変数 \\(X_1,\\ldots,X_p\\) がDAGに関してマルコフ性を満たす。親集合を \\(Pa_i\\) として同時確率の因子分解を表せ。",
+    "answer": "\\(P(x_1,\\ldots,x_p)=\\prod_{i=1}^pP(x_i\\mid x_{Pa_i})\\)",
+    "explanation": "各節点の条件付き分布を掛ける。親を持たない節点は周辺分布を用いる。",
+    "tags": [
+      "グラフィカルモデル",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/グラフィカルモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0050",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "操作変数",
+    "type": "formula",
+    "question": "切片付き線形構造モデル \\(Y=\\beta A+u\\)（切片は省略表示）で、操作変数 \\(Z\\) が \\(\\operatorname{Cov}(Z,u)=0\\) かつ \\(\\operatorname{Cov}(Z,A)\\ne0\\) を満たす。母係数 \\(\\beta\\) を共分散の比で表せ。",
+    "answer": "\\(\\beta=\\operatorname{Cov}(Z,Y)/\\operatorname{Cov}(Z,A)\\)",
+    "explanation": "構造式の両辺とZの共分散をとると誤差項が消える。操作変数の妥当性を要する。",
+    "tags": [
+      "操作変数",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/操作変数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0051",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "分布 \\(p\\) から独立同分布に生成した \\(X_1,\\ldots,X_M\\) で、有限な期待値 \\(E_p[g(X)]\\) を推定するモンテカルロ平均を表せ。",
+    "answer": "\\(\\hat\\mu=M^{-1}\\sum_{i=1}^M g(X_i)\\)",
+    "explanation": "独立標本の算術平均であり期待値に対して不偏。有限分散なら標準誤差は標本数の平方根に反比例。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/モンテカルロ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0052",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立なシミュレーション結果 \\(g(X_i)\\) の不偏標本分散を \\(s_g^2\\)、反復数を \\(M\\ge2\\) とする。モンテカルロ平均の推定標準誤差を表せ。",
+    "answer": "\\(s_g/\\sqrt M\\)",
+    "explanation": "独立平均の分散は1回分の分散のM分の1。MCMCでは自己相関の補正が必要。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/モンテカルロ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0053",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立な試行 \\(M\\) 回の事象発生指示変数を \\(I_i\\in\\{0,1\\}\\) とする。事象確率のモンテカルロ推定量は？",
+    "answer": "\\(\\hat p=M^{-1}\\sum_{i=1}^MI_i\\)",
+    "explanation": "発生割合が確率の不偏推定量となる。希少事象では相対誤差が大きくなり得る。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/モンテカルロ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0054",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "採択・棄却法",
+    "type": "formula",
+    "question": "正規化済み目標密度 \\(f\\) と提案密度 \\(g\\) に対し \\(f(x)\\le Cg(x)\\) が成立し、\\(g(x)>0\\) の候補点xを得た。採択・棄却法の条件付き採択確率を表せ。",
+    "answer": "\\(f(x)/(Cg(x))\\)",
+    "explanation": "上界Cにより1以下。独立一様乱数がこの確率以下なら採択する。",
+    "tags": [
+      "採択・棄却法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/採択・棄却法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0055",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "採択・棄却法",
+    "type": "formula",
+    "question": "正規化済み密度 \\(f,g\\) が \\(f\\le Cg\\) を満たし、提案分布gから採択・棄却法を行う。1回の提案が採択される無条件確率を表せ。",
+    "answer": "\\(1/C\\)",
+    "explanation": "提案密度に採択確率を掛け積分すると \\(\\int f(x)dx/C=1/C\\)。",
+    "tags": [
+      "採択・棄却法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/採択・棄却法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0056",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "乱数",
+    "type": "formula",
+    "question": "連続で狭義単調増加な分布関数 \\(F\\) の逆関数と標準一様乱数 \\(U\\sim U(0,1)\\) を使い、分布関数Fに従う乱数Xを構成せよ。",
+    "answer": "\\(X=F^{-1}(U)\\)",
+    "explanation": "逆関数変換により \\(P(X\\le x)=P(U\\le F(x))=F(x)\\) となる。",
+    "tags": [
+      "乱数",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/乱数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0057",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ブートストラップ法",
+    "type": "formula",
+    "question": "元標本から復元抽出をB回行い、各回の統計量を \\(T_b^*\\)、その平均を \\(\\bar T^*\\) とする。通常のブートストラップ標準誤差推定式を表せ。",
+    "answer": "\\(\\sqrt{\\frac1{B-1}\\sum_{b=1}^B(T_b^*-\\bar T^*)^2}\\)",
+    "explanation": "再標本化された統計量のばらつきを標本標準偏差で推定する。\\(B\\ge2\\) が必要。",
+    "tags": [
+      "ブートストラップ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ブートストラップ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0058",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ブートストラップ法",
+    "type": "formula",
+    "question": "元標本の統計量を \\(\\hat\\theta\\)、ブートストラップ統計量の平均を \\(\\bar\\theta^*\\) とする。ブートストラップによるバイアス推定式は？",
+    "answer": "\\(\\bar\\theta^*-\\hat\\theta\\)",
+    "explanation": "再標本化平均の中心と元標本の推定値の差を使う。符号を逆にしない。",
+    "tags": [
+      "ブートストラップ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ブートストラップ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0059",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "標本数 \\(n\\ge2\\) の統計量を \\(T\\)、1件ずつ除いた統計量を \\(T_{(-i)}\\)、それらの平均を \\(\\bar T_{(-\\cdot)}\\) とする。通常のジャックナイフ分散推定式を表せ。",
+    "answer": "\\(\\frac{n-1}{n}\\sum_{i=1}^n(T_{(-i)}-\\bar T_{(-\\cdot)})^2\\)",
+    "explanation": "除去標本は独立でないので通常の標本分散の係数ではなくジャックナイフ係数を使う。滑らかな統計量に適する。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ジャックナイフ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0060",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "元標本の統計量を \\(T\\)、n個の1件除去統計量の平均を \\(\\bar T_{(-\\cdot)}\\) とする。通常のジャックナイフ・バイアス補正推定量を表せ。",
+    "answer": "\\(nT-(n-1)\\bar T_{(-\\cdot)}\\)",
+    "explanation": "推定バイアス \\((n-1)(\\bar T_{(-\\cdot)}-T)\\) をTから引く。主要な1/nバイアスを除く目的。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ジャックナイフ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
