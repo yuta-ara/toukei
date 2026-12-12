@@ -1,0 +1,110 @@
+[
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0041",
+    "question_sha256": "686e4542cc982273d924011ac6f7aa95821d3776fafd3e99e2cbd8094ffa94f6",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-03.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649262347 個体の潜在結果差の期待値、有限性あり。観測差とは限らない。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649335663 有限期待値、同一対象の潜在結果差、観測群平均差との区別。。候補blob 6a7bf6580ddfce5f7bf7c5760750c8c7ad605eeb、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0042",
+    "question_sha256": "99d81e40d15a245e003a60641392c70c10d90c4583983247ef2120141c32bdf3",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-03.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649262347 処置群に条件づけた潜在結果差の平均。条件事象正。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649335663 処置群確率正、ATTとATEの違いを説明。条件付き期待値の有限性を添えるとよい。。候補blob 6a7bf6580ddfce5f7bf7c5760750c8c7ad605eeb、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0043",
+    "question_sha256": "db59d73168ed66ec393b5431c7fd05d5a1c13278c90367f42761a5957612f3dc",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-03.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649262347 A=0,1の指示に応じ潜在結果を選択する恒等式。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649335663 二値処置の整合性を観測値の選択式で表す。無交絡とは区別。。候補blob 6a7bf6580ddfce5f7bf7c5760750c8c7ad605eeb、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0044",
+    "question_sha256": "d7ef0191d12be0aeb9eaf104aaca5e4d27c86ed227857a8ec3fdce31992d38ce",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-03.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649262347 バックドア基準により介入下の条件付き結果を観測条件付き確率で置換し、Zの周辺分布で平均。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649335663 離散バックドア集合と正値条件、母集団分布での標準化を説明。。候補blob 6a7bf6580ddfce5f7bf7c5760750c8c7ad605eeb、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0045",
+    "question_sha256": "fef1dc16f2a58e01abde9221173d6c83913f93ece37b48577b564073ac40276a",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-03.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649262347 調整公式の各処置の期待値を引き、共通のZ分布で加重。ただし期待値の有限性が暗黙、調整可能は交換可能性を含む。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649335663 調整可能という条件、正値性と整合性、層比率を説明。交換可能性の用語と有限平均を明記するとよい。。候補blob 6a7bf6580ddfce5f7bf7c5760750c8c7ad605eeb、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0046",
+    "question_sha256": "0e9b3d09b7de0833e5c3905724c5a2559ddcddc047a7be0bcf635c0201fd16ea",
+    "source": "data/staging/batch-20261212-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-03.json",
+    "generator": "generate-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649262347 フロントドアの2段階調整：P(m|a)で媒介を平均し、P(y|m,a')をP(a')で平均。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/86#issuecomment-7649335663 フロントドア基準と離散条件、二段階の調整の意味を示す。。候補blob 6a7bf6580ddfce5f7bf7c5760750c8c7ad605eeb、実SHA256・現行本番完全一致・有効レビュー照合。",
+    "revision_plan": "不要"
+  }
+]
