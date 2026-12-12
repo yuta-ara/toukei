@@ -7246,5 +7246,141 @@
     "family_id": "多変量解析/因子分析",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0143",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "信頼区間",
+    "type": "concept",
+    "question": "95%信頼区間から外れた母平均は、絶対に真の値ではあり得ないと考えてよいか。",
+    "answer": "よくない",
+    "explanation": "95%信頼区間は誤って真値を含まない場合もある推定手続きである。",
+    "tags": [
+      "推定",
+      "信頼区間"
+    ],
+    "family_id": "推定/信頼区間",
+    "variant": "error_identification",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0145",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母比率の信頼区間",
+    "type": "concept",
+    "question": "独立な二値データで成功率を区間推定する。標本比率が0または1で通常のWald区間を用いる問題点は何か。",
+    "answer": "区間幅が0になる",
+    "explanation": "プラグイン標準誤差が0になるが、有限標本で母比率が確定したわけではない。別の区間推定法を検討する。",
+    "tags": [
+      "推定",
+      "母比率の信頼区間"
+    ],
+    "family_id": "推定/母比率の信頼区間",
+    "variant": "application",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0156",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母平均の信頼区間",
+    "type": "calculation",
+    "question": "標本数25、標本平均70、不偏分散100、t臨界値2.064とする。平均の95%信頼区間の半幅はいくらか。",
+    "answer": "4.128",
+    "explanation": "標準誤差は \\(10/\\sqrt{25}=2\\)。臨界値を掛けて4.128。",
+    "tags": [
+      "推定",
+      "母平均の信頼区間"
+    ],
+    "family_id": "推定/母平均の信頼区間",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0157",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母比率の信頼区間",
+    "type": "calculation",
+    "question": "400個中100個が成功した。通常の正規近似区間に用いる標準誤差を小数第4位まで求めよ。",
+    "answer": "0.0217",
+    "explanation": "標本比率0.25を使い \\(\\sqrt{0.25(0.75)/400}\\approx0.02165\\)。",
+    "tags": [
+      "推定",
+      "母比率の信頼区間"
+    ],
+    "family_id": "推定/母比率の信頼区間",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0158",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "標本数設計",
+    "type": "calculation",
+    "question": "母標準偏差10、平均の95%信頼区間半幅を2以下にしたい。臨界値1.96として最小標本数はいくつか。",
+    "answer": "97",
+    "explanation": "必要条件は \\(n\\ge(1.96\\times10/2)^2=96.04\\)。整数に切り上げる。",
+    "tags": [
+      "推定",
+      "標本数設計"
+    ],
+    "family_id": "推定/標本数設計",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0159",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "母分散の信頼区間",
+    "type": "calculation",
+    "question": "正規母集団の標本数11、不偏分散9。カイ二乗分位点が下側2.5%で3.247、上側2.5%で20.483とする。母分散95%区間の下限を小数第2位まで求めよ。",
+    "answer": "4.39",
+    "explanation": "下限は大きい方の分位点で割るので \\(10\\times9/20.483\\approx4.39\\)。",
+    "tags": [
+      "推定",
+      "母分散の信頼区間"
+    ],
+    "family_id": "推定/母分散の信頼区間",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0160",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "区間推定",
+    "type": "calculation",
+    "question": "独立2群の平均差推定値5、標準誤差2、t臨界値2.1とする。差の信頼区間を求めよ。",
+    "answer": "[0.8, 9.2]",
+    "explanation": "半幅は \\(2.1\\times2=4.2\\)。5に加減する。",
+    "tags": [
+      "推定",
+      "区間推定"
+    ],
+    "family_id": "推定/区間推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0165",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "中心極限定理",
+    "type": "concept",
+    "question": "標本数が十分大きければ、元の分布の分散が無限大でも通常の中心極限定理を無条件に使えるか。",
+    "answer": "使えない",
+    "explanation": "古典的な独立同分布の中心極限定理は有限の分散を仮定する。",
+    "tags": [
+      "標本分布",
+      "中心極限定理"
+    ],
+    "family_id": "標本分布/中心極限定理",
+    "variant": "error_identification",
+    "difficulty": "basic"
   }
 ]
