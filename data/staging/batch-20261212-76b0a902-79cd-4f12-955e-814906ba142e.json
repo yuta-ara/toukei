@@ -2669,23 +2669,6 @@
     "difficulty": "standard"
   },
   {
-    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0158",
-    "grade": "準1級",
-    "category": "多変量解析",
-    "subcategory": "対応分析",
-    "type": "calculation",
-    "question": "2×2表で行1の度数が(30,10)、行2が(15,45)である。 行2の行プロファイルは？",
-    "answer": "(0.25,0.75)。",
-    "explanation": "行合計60で各セルを割る。",
-    "tags": [
-      "多変量解析",
-      "対応分析"
-    ],
-    "family_id": "多変量解析/対応分析",
-    "variant": "direct",
-    "difficulty": "standard"
-  },
-  {
     "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0159",
     "grade": "準1級",
     "category": "多変量解析",
@@ -3833,23 +3816,6 @@
     "question": "DAGが \\(X\\leftarrow Z\\to Y\\to W\\) のみとする。 Zを条件付ければXとWはd分離されるか。",
     "answer": "される。",
     "explanation": "唯一の経路上の非合流点Zが固定される。",
-    "tags": [
-      "統計的因果推論",
-      "有向分離"
-    ],
-    "family_id": "統計的因果推論/有向分離",
-    "variant": "application",
-    "difficulty": "standard"
-  },
-  {
-    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0227",
-    "grade": "準1級",
-    "category": "統計的因果推論",
-    "subcategory": "有向分離",
-    "type": "concept",
-    "question": "DAGが \\(X\\leftarrow Z\\to Y\\to W\\) のみとする。 Yを条件付けてもXとWはd分離されるか。",
-    "answer": "される。",
-    "explanation": "唯一の経路の途中の非合流点Yが固定される。",
     "tags": [
       "統計的因果推論",
       "有向分離"
