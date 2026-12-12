@@ -1,0 +1,110 @@
+[
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0042",
+    "question_sha256": "97b12f941a3a30686c377424863df033ac2f5c30d44a53d32585e9410c89109c",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "離散非無作為化検定の棄却確率は名目α以下となり等号は必ずしも成立しない。名称への誤解を防ぎ、a901-0172の漸近補正とは別論点。 独立数理担当 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643657691、独立教材担当 qa-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645571951。別コンテキストの両担当・生成者の分離を照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、正規化SHA-256実計算一致。公式2027-01-01準1級範囲表p1/p2、静的LaTeX、関連学習目的比較。main 991cb6fcc2c9868653213a82cfb7ebf80fbe2c21 および候補の有効記録に相反なし。MathJax実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0046",
+    "question_sha256": "abf1af2d9ef8aaa662cdae0c29e0453204ab96564a62b9731e046eb654eb1b1a",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "鋭い帰無では各個人の潜在結果が割付で変わらず、結果固定・割付列挙で帰無分布を構成する。f3d7-0067のペア内交換、PR6-0184の乱数近似要否と異なる。 独立数理担当 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643657691、独立教材担当 qa-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645571951。別コンテキストの両担当・生成者の分離を照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、正規化SHA-256実計算一致。公式2027-01-01準1級範囲表p1/p2、静的LaTeX、関連学習目的比較。main 991cb6fcc2c9868653213a82cfb7ebf80fbe2c21 および候補の有効記録に相反なし。MathJax実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0048",
+    "question_sha256": "51197b8573440451b1972583e61091f5bbf61a52863f82564e614ee2650c3176",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "観察研究では交絡により群の交換可能性が失われ得るので任意置換不可。STAT-CX-0019の一般的定義、STAT-AR1-20261212-089のペア依存構造と異なる適用限界。 独立数理担当 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643657691、独立教材担当 qa-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645571951。別コンテキストの両担当・生成者の分離を照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、正規化SHA-256実計算一致。公式2027-01-01準1級範囲表p1/p2、静的LaTeX、関連学習目的比較。main 991cb6fcc2c9868653213a82cfb7ebf80fbe2c21 および候補の有効記録に相反なし。MathJax実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0050",
+    "question_sha256": "32afe76fca50c3153437b87b8e3486925af4f4bb4bda1458d95fac44e91d5b27",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "各閉既約クラスの定常分布を零拡張し非負かつ和1の重みで混合するとπP=π。STAT-0231の定義、PR8-0102の定常性の意味とは異なる構成目的。0051は重複除外。 独立数理担当 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643657691、独立教材担当 qa-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645571951。別コンテキストの両担当・生成者の分離を照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、正規化SHA-256実計算一致。公式2027-01-01準1級範囲表p1/p2、静的LaTeX、関連学習目的比較。main 991cb6fcc2c9868653213a82cfb7ebf80fbe2c21 および候補の有効記録に相反なし。MathJax実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0052",
+    "question_sha256": "b416772d65f2e63b011bc7767ba90680212e26ca76401150785ffb60d1c8956f",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "閉クラス間遷移なしのため時点にかかわらず初期のクラス質量を保持。0050の定常分布構成、f3d7-0075の周期性とは別。 独立数理担当 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643658214、独立教材担当 qa-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645572429。別コンテキストの両担当・生成者の分離を照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、正規化SHA-256実計算一致。公式2027-01-01準1級範囲表p1/p2、静的LaTeX、関連学習目的比較。main 991cb6fcc2c9868653213a82cfb7ebf80fbe2c21 および候補の有効記録に相反なし。MathJax実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0053",
+    "question_sha256": "e043251b4885aaad83b6aa5dce8de81a87864ea5d45c048465de04b1cf214bfa",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立ポアソン過程の合成は率の和2+5=7。単一過程の件数・独立増分・待ち時間とは異なる計算目的。 独立数理担当 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643658214、独立教材担当 qa-20261212-1434-91c8fe27-4b1a-4d70-b9bc-3a5edfe584ab-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645572429。別コンテキストの両担当・生成者の分離を照合。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、正規化SHA-256実計算一致。公式2027-01-01準1級範囲表p1/p2、静的LaTeX、関連学習目的比較。main 991cb6fcc2c9868653213a82cfb7ebf80fbe2c21 および候補の有効記録に相反なし。MathJax実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  }
+]

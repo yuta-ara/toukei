@@ -1,0 +1,74 @@
+[
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0067",
+    "question_sha256": "48af062d0dad37f17f0560d13c5f8e13b8fe04dadb955620df92081d7cd264c9",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "フルランク・E(ε|X)=0ならE(β̂|X)=β、共線性自体は偏りの原因でなく分散膨張の原因。原答一致。完全共線性で一意推定不能な場合は区別。 共線性自体は不偏性を破らず分散が大きくなるという誤解防止。STAT-COVP1-20261212-0038は内生性による偏りで目的が異なる。近似共線性で完全共線性とは区別できる文脈。条件付き平均0の対象を誤差と明示すると改善。 独立数理担当 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643674259、独立教材担当 qa-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645601701。生成者・審査コンテキストの分離、候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、双方の正規化SHA-256実計算一致を照合。公式2027-01-01準1級範囲表p2、静的LaTeX、関連学習目的比較。main 5b896e388fd695a6bc45a2c49a768845e7fc48fb と候補 a875ed76d8bc37d052b28a4f43adbd5cc70d6045 の有効記録に相反なし。実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0068",
+    "question_sha256": "c27029b3100a3185d1d2ef48bb035ffa409959a0419c1b0921adf987d022b010",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "x*でx1*−x2*が大きければ係数差cの影響が拡大し外挿分散が増え得る。原解説と一致、必ず悪化するとは限らない。 訓練範囲から異なる説明変数の組合せへ外挿すると係数の不確実性が顕在化する点が目的。一般的な外挿の定義や0065の訓練範囲内の予測とは別。問いは可能性として読む。 独立数理担当 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643674259、独立教材担当 qa-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645601701。生成者・審査コンテキストの分離、候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、双方の正規化SHA-256実計算一致を照合。公式2027-01-01準1級範囲表p2、静的LaTeX、関連学習目的比較。main 5b896e388fd695a6bc45a2c49a768845e7fc48fb と候補 a875ed76d8bc37d052b28a4f43adbd5cc70d6045 の有効記録に相反なし。実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0076",
+    "question_sha256": "0499ce2ec5ffcae5c9f3b058a14cff0244031b512dc74ac9a14a47f58177c879",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "リンクlog μは条件付き平均に適用、P(Y=0|μ)=e^(−μ)>0。ゼロ観測を除く必要なし。原答一致。 観測値の対数と平均の対数を明確に区別。ゼロ過剰の診断（STAT-R20261212-P1-053等）や標準リンクの定義とは異なる誤解防止。ポアソンGLMという文脈で独立問題として明快。 独立数理担当 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643674259、独立教材担当 qa-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645601701。生成者・審査コンテキストの分離、候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、双方の正規化SHA-256実計算一致を照合。公式2027-01-01準1級範囲表p2、静的LaTeX、関連学習目的比較。main 5b896e388fd695a6bc45a2c49a768845e7fc48fb と候補 a875ed76d8bc37d052b28a4f43adbd5cc70d6045 の有効記録に相反なし。実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0079",
+    "question_sha256": "44e57a29382f52414144c3b0f7e7ce295e895ff95262af0cadf971246ea2085a",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "μ>0でlog μを使えば積を和に変換。例log 40−log 20=log 20−log 10=log 2。原答一致。 正の条件付き平均の乗法モデルを加法化するリンクの選択。STAT-0218のポアソン標準リンクの暗記やオフセット式とは学習目的が違う。2×2の正値場面と根拠があり、対数化した差の例を補うと改善。 独立数理担当 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643674259、独立教材担当 qa-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645601701。生成者・審査コンテキストの分離、候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、双方の正規化SHA-256実計算一致を照合。公式2027-01-01準1級範囲表p2、静的LaTeX、関連学習目的比較。main 5b896e388fd695a6bc45a2c49a768845e7fc48fb と候補 a875ed76d8bc37d052b28a4f43adbd5cc70d6045 の有効記録に相反なし。実表示は統合時の残検証。",
+    "revision_plan": "不要"
+  }
+]
