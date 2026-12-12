@@ -1,0 +1,4 @@
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),a=require("./synth.js"),c=require("./catalog.json");
+assert.equal(c.tracks.length,10);assert.equal(c.effects.length,10);assert.equal(new Set([...c.tracks,...c.effects].map(e=>e.id)).size,20);
+for(const e of [...c.tracks,...c.effects]){const x=a.render(e);assert.equal(x.length,Math.ceil(e.durationSeconds*a.sampleRate));let peak=0,energy=0;for(const n of x){assert(Number.isFinite(n));peak=Math.max(peak,Math.abs(n));energy+=n*n;}assert(peak<1&&peak>.005&&energy>0);assert.equal(x[0],0);assert.equal(x.at(-1),0);const w=a.wav(e);assert.equal(w.length,44+x.length*2);if(process.argv[2]){fs.mkdirSync(process.argv[2],{recursive:true});fs.writeFileSync(path.join(process.argv[2],e.id+".wav"),w);}console.log(e.id,x.length,peak.toFixed(3));}
+console.log("20 assets validated");
