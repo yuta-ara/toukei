@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0001",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "標本抽出",
+    "type": "concept",
+    "question": "集合住宅だけを調査対象にして市全体の持ち家率を推定する場合、何を疑うか。",
+    "answer": "抽出枠の偏り（カバレッジ誤差）。",
+    "explanation": "集合住宅に住まない世帯が抽出枠から漏れる。枠内で無作為抽出しても市全体を代表するとは限らず、対象母集団と抽出枠の一致が重要。",
+    "tags": [
+      "データ収集",
+      "標本抽出"
+    ],
+    "family_id": "データ収集/標本抽出",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0002",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "標本抽出",
+    "type": "concept",
+    "question": "固定人数の単純無作為非復元抽出で、各人の抽出確率が等しいことは各人の抽出事象が独立であることも意味するか。",
+    "answer": "意味しない。",
+    "explanation": "標本数が固定されているので、一人が選ばれると残りの抽出枠に対する選出確率が変化する。等確率と独立性は別の性質である。",
+    "tags": [
+      "データ収集",
+      "標本抽出"
+    ],
+    "family_id": "データ収集/標本抽出",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0003",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "層化抽出",
+    "type": "concept",
+    "question": "昼勤と夜勤で事故率が異なる工場で、両勤務帯から無作為に調査対象を選ぶ方法は何か。",
+    "answer": "勤務帯による層化抽出。",
+    "explanation": "母集団を重ならない層に分け、各層で抽出する。勤務帯の構成を適切に反映させれば、勤務帯の違いを考慮した推定が可能になる。",
+    "tags": [
+      "データ収集",
+      "層化抽出"
+    ],
+    "family_id": "データ収集/層化抽出",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0004",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "層化抽出",
+    "type": "concept",
+    "question": "層化抽出で小規模な層を多めに抽出したとき、母集団平均の推定で層平均をどう扱うか。",
+    "answer": "母集団における各層の構成比で重み付けする。",
+    "explanation": "標本中の構成比は抽出設計によって変化する。母集団の人数比で層平均を統合すれば、過大に抽出した層が全体平均を不必要に支配することを防げる。",
+    "tags": [
+      "データ収集",
+      "層化抽出"
+    ],
+    "family_id": "データ収集/層化抽出",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0005",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "集落抽出",
+    "type": "concept",
+    "question": "同じ世帯内の回答が互いに似る場合、多数の世帯から少人数ずつ選ぶ利点は何か。",
+    "answer": "同一世帯に集中して抽出するより情報の重複を減らせること。",
+    "explanation": "世帯内の回答が正に相関していると、同じ世帯から追加で得る情報は限られやすい。費用等が同じなら、より多くの世帯に分散することで推定精度の改善が期待できる。",
+    "tags": [
+      "データ収集",
+      "集落抽出"
+    ],
+    "family_id": "データ収集/集落抽出",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0006",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "系統抽出",
+    "type": "concept",
+    "question": "交互にA班とB班が並ぶ名簿から無作為に開始し、位置番号を2ずつ進めて抽出する場合、何に注意するか。",
+    "answer": "抽出間隔と名簿の周期の一致。",
+    "explanation": "奇数番または偶数番だけが選ばれ、一方の班しか含まれない。無作為開始でも、抽出間隔が名簿の周期と一致すると個々の標本の代表性が損なわれやすい。",
+    "tags": [
+      "データ収集",
+      "系統抽出"
+    ],
+    "family_id": "データ収集/系統抽出",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0007",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "非標本誤差",
+    "type": "concept",
+    "question": "無作為抽出したアンケートで忙しい人ほど回答しないと、回答数が多くても何が問題か。",
+    "answer": "非回答による偏り。",
+    "explanation": "回答の有無が調査対象の特徴と関連すると、回答者だけの集計は母集団の特徴を正しく反映しない場合がある。標本数を増やすだけでは解消しない。",
+    "tags": [
+      "データ収集",
+      "非標本誤差"
+    ],
+    "family_id": "データ収集/非標本誤差",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0008",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "測定誤差",
+    "type": "concept",
+    "question": "同じ試料を独立に繰り返し測定して平均を取ると、測定器の一定の校正ずれも消えるか。",
+    "answer": "消えない。",
+    "explanation": "平均によって平均ゼロの偶然誤差は小さくなりやすいが、全測定に同じ方向のずれがあれば平均にも残る。系統誤差には校正などが必要。",
+    "tags": [
+      "データ収集",
+      "測定誤差"
+    ],
+    "family_id": "データ収集/測定誤差",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0009",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "観察研究",
+    "type": "concept",
+    "question": "受講者が自由に講座を選び、講座別に試験成績を比較した。事前能力の違いが結果に影響する問題は何か。",
+    "answer": "交絡。",
+    "explanation": "講座の選択と試験成績の両方に事前能力が関係するなら、講座間の成績差には事前能力の違いも混ざる。観察された差だけでは講座の因果効果を分離できない。",
+    "tags": [
+      "データ収集",
+      "観察研究"
+    ],
+    "family_id": "データ収集/観察研究",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0010",
+    "grade": "2級",
+    "category": "データ収集",
+    "subcategory": "調査設計",
+    "type": "concept",
+    "question": "同一の質問でも回答選択肢の並べ方で回答割合が変わる疑いがある。順序の影響を調べる方法は何か。",
+    "answer": "選択肢の順序を無作為に割り付けて比較する。",
+    "explanation": "順序以外を同じにして回答者を無作為に異なる質問票へ割り付ければ、順序による回答の変化を比較しやすい。",
+    "tags": [
+      "データ収集",
+      "調査設計"
+    ],
+    "family_id": "データ収集/調査設計",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0011",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "無作為化",
+    "type": "concept",
+    "question": "被験者の無作為抽出と、参加者への処理の無作為割付では、因果比較を支えるのは主にどちらか。",
+    "answer": "処理の無作為割付。",
+    "explanation": "割付は処理群間の背景要因を平均的に均衡させ、因果効果の比較を支える。無作為抽出は母集団への一般化を支えるが、処理選択の交絡を直接除くものではない。",
+    "tags": [
+      "実験計画",
+      "無作為化"
+    ],
+    "family_id": "実験計画/無作為化",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0012",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "局所管理",
+    "type": "concept",
+    "question": "材料ロットによる強度差が大きいとき、各ロット内で複数の処理を無作為に割り付ける工夫は何か。",
+    "answer": "ブロック化（局所管理）。",
+    "explanation": "ロットをブロックとして扱い、同じロット内で処理を比較する。ロット差が処理間の比較に混ざるのを抑え、誤差を減らすことが期待できる。",
+    "tags": [
+      "実験計画",
+      "局所管理"
+    ],
+    "family_id": "実験計画/局所管理",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0013",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "反復",
+    "type": "concept",
+    "question": "一つの試験片を10回測ることは、独立に処理した10個の試験片を測ることと同じ反復か。",
+    "answer": "同じではない。",
+    "explanation": "同じ試験片の繰り返し測定は測定誤差を調べるのに役立つが、試験片間のばらつきを反映しない。処理効果の独立な反復には独立した実験単位が必要。",
+    "tags": [
+      "実験計画",
+      "反復"
+    ],
+    "family_id": "実験計画/反復",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0014",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "実験単位",
+    "type": "concept",
+    "question": "各水槽に異なる餌を割り付け、水槽内の魚を個別測定する実験の割付単位は何か。",
+    "answer": "水槽。",
+    "explanation": "餌の処理が水槽単位で割り付けられるので、水槽が実験単位である。魚を独立な処理反復として扱うと、誤差を過小評価するおそれがある。",
+    "tags": [
+      "実験計画",
+      "実験単位"
+    ],
+    "family_id": "実験計画/実験単位",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0015",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "無作為化",
+    "type": "concept",
+    "question": "無作為割付をした二群の開始時平均が偶然異なった。これだけで割付が失敗したと断定できるか。",
+    "answer": "断定できない。",
+    "explanation": "無作為化は背景要因の分布を期待値の意味で均衡させるが、有限標本の実現値の完全一致は保証しない。割付手続きの妥当性を別に確認する必要がある。",
+    "tags": [
+      "実験計画",
+      "無作為化"
+    ],
+    "family_id": "実験計画/無作為化",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0016",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "3群の平均を比較する通常の一元配置分散分析で有意となった。全ての群の母平均が互いに異なるといえるか。",
+    "answer": "いえない。",
+    "explanation": "棄却する帰無仮説は全群の母平均が等しいことなので、少なくとも一組が異なることを示す証拠である。どの組が異なるかは多重比較などで別途検討する。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0017",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "各群の平均が同じでも、各群内の観測値にばらつきがあれば群内平方和はどうなるか。",
+    "answer": "正になり得る。",
+    "explanation": "群内平方和は各観測値と所属群の標本平均との差の二乗を足した量である。群平均同士が一致していても、群内の観測値が平均からずれれば正になる。",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ],
+    "family_id": "実験計画/分散分析表",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0018",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "一元配置分散分析において処理群を増やせば、同じ検出力が必ず維持されるか。",
+    "answer": "保証されない。",
+    "explanation": "検出力は総標本数、各群の標本数、平均の差、誤差分散、有意水準などに依存する。総標本数が固定なら群を増やすことで各群の情報量が減ることもある。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0019",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "対照群",
+    "type": "concept",
+    "question": "新しい洗浄剤の評価で、従来品を使う群も同じ環境で測るのは何のためか。",
+    "answer": "洗浄剤以外の条件を揃えて処理効果を比較するため。",
+    "explanation": "処理以外の環境が異なると、洗浄力の差をどの条件に帰属すべきか分からない。従来品を対照として同一条件で測定すれば比較の解釈が容易になる。",
+    "tags": [
+      "実験計画",
+      "対照群"
+    ],
+    "family_id": "実験計画/対照群",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0020",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "通常の一元配置分散分析で群間平方和と群内平方和を足すと、どのばらつきを表す平方和になるか。",
+    "answer": "全体平均まわりの総平方和。",
+    "explanation": "群平均と全体平均との差に由来する群間変動と、各群内の変動に分解できる。観測値全体の全体平均からの偏差平方和を二つの成分で説明する考え方である。",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ],
+    "family_id": "実験計画/分散分析表",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  }
+]
