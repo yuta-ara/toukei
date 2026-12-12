@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0023",
+    "question_sha256": "f3d222e9918e2c2aab5fb58bb8cc778754ba696e066bbd243e05a8b7159f7d16",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643629560 0023 | f3d222e9918e2c2aab5fb58bb8cc778754ba696e066bbd243e05a8b7159f7d16 | math_pass 30/30 | q(.9)-q(.1)=√.9-√.1、中央80%を含む分位間幅。確率.8自体ではない。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767435 中央80%の区間の長さを問う。f3d7…0009の単一分位点の解釈とは区別。0.9−0.1の分位間幅で確率そのものではない。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0024",
+    "question_sha256": "b87759e55d1fd4a71977e342d7abace774b2b2174fb1b98ce104e93261db89af",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643629560 0024 | b87759e55d1fd4a71977e342d7abace774b2b2174fb1b98ce104e93261db89af | math_pass 30/30 | Y=2X、fY(y)=fX(y/2)/2。対応点で高さ半分、同じ横座標で一律半分とも限らない。原説明の逆尺度調整は正しい。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767435 横幅と密度の逆尺度調整を説明、AP-A7F3-GP1-012のヤコビアン絶対値の理由とは別。全点2倍という誤解を否定。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0026",
+    "question_sha256": "94425cad5d7cd3d279f2bdc91322e26074f7ab2c67560b4cdccc2e51ec4dfb3e",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643629560 0026 | 94425cad5d7cd3d279f2bdc91322e26074f7ab2c67560b4cdccc2e51ec4dfb3e | math_pass 30/30 | M''(0)=6+4=10、分散10-2²=6。正規MGF照合とも一致。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767435 正規MGFとの係数対応で分散6と説明。0025は平均、こちらは分散の別計算目的。R20261212-P1-018は二階微分の意味で別。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0032",
+    "question_sha256": "a8a4c3ae6a0f426b92999f1603f3f65b6a1adacd3d675e3fb7d83fef8b95f82f",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643629560 0032 | a8a4c3ae6a0f426b92999f1603f3f65b6a1adacd3d675e3fb7d83fef8b95f82f | math_pass 30/30 | 残差Y-E[Y|X]=ε、分散4>0なので恒等的0でない。二乗損失最適と個別完全予測を区別。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767435 二乗損失最適と全観測で誤差ゼロを区別する誤解問題。COVP1-20261212-0004の完全に決まるときの全分散成分とは逆の条件。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0035",
+    "question_sha256": "e87b8701a2effdd155fc4048f78d36c5b0346b90c1c5d77ab564712c142d8348",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643629560 0035 | e87b8701a2effdd155fc4048f78d36c5b0346b90c1c5d77ab564712c142d8348 | math_pass 30/30 | 全分散公式1=E[Var(Y|X)]+Var(E[Y|X])=.36+.64、説明変動.64を除く。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767435 全分散のうち条件付き平均で説明される分散.64を除くと説明。BULK-0105/0106の全分散一般定義やf3d7…0018の条件付き分散の観測値非依存性とは別。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0037",
+    "question_sha256": "2755c478474682dcef31d971b9cecc54b58124e51bb4d9824f81edcf44526c48",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643629560 0037 | 2755c478474682dcef31d971b9cecc54b58124e51bb4d9824f81edcf44526c48 | math_pass 30/30 | ℓ(μ)=定数-Σ(x_i-μ)²/(2σ²)、σ²>0固定ならSSE最小化。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767435 既知分散の正規対数尤度の最大化と偏差平方和最小化を結びつける。a5d12…0111の負対数尤度一般とは異なる。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0154",
+    "question_sha256": "79fc3fd64c7ef26cffa4ed21780cc27ddabdcebca06b564267db73e9a99051ea",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643659780 0154 | 79fc3fd64c7ef26cffa4ed21780cc27ddabdcebca06b564267db73e9a99051ea | math_pass 30/30 | クラスタ間の4距離10,11,9,10の最大11。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767848 1次元で通常の絶対差を使う完全連結の最大距離11を計算。STAT-c84d7a21…0170/#8 0081は定義のみで別目的。明示距離尺度の補足推奨だが標準的な距離と原解説で一意。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0157",
+    "question_sha256": "85d72cf011de87dbd08051dbaa4959af826486affd9994f52a474cdb2f691ea6",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643659780 0157 | 85d72cf011de87dbd08051dbaa4959af826486affd9994f52a474cdb2f691ea6 | math_pass 30/30 | 行計40、30/40=.75、10/40=.25。和1。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767848 行合計40で30,10を割る短計算。#8 0085の行プロファイル一致と総慣性の概念、#9 904-0109の総慣性計算と別。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0159",
+    "question_sha256": "fb4f78bb612091bc75699cbe68af2f956028bde191ccccedeb7cc8ebf53f2f60",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643659780 0159 | fb4f78bb612091bc75699cbe68af2f956028bde191ccccedeb7cc8ebf53f2f60 | math_pass 30/30 | 行2は(15/60,45/60)=(.25,.75)。条件付き列分布の構成差、行のサイズ差そのものではない。; 独立教材 qa-20261212-1447-e4b99a7e-17a6-4be1-b2fa-c66af9dca975 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645767848 両行の列カテゴリ相対構成差を問う解釈。157の計算、#8 0085の総慣性とは区別。低次元表示の目的を説明。。候補blob f10f504eae6795cf4e82e612ca360dcaddd34695、実計算SHA一致、公式2027年1月1日版、mainと候補の関連設問比較。双方別コンテキスト。main有効レビュー21ファイルと候補固有3ファイル581記録及び追加候補レビュー10件に相反判定なし。",
+    "revision_plan": "不要"
+  }
+]
