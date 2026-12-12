@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0001",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "標本データ \\(x_1,\\ldots,x_n\\)（\\(n\\ge1\\)）の算術平均を和で表せ。",
+    "answer": "\\(\\bar x=\\frac1n\\sum_{i=1}^n x_i\\)",
+    "explanation": "観測値の総和を個数で割る。各観測値を同じ重みで扱う。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0002",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "値 \\(x_i\\) の度数が \\(f_i\\)、総度数が正のとき、度数による加重平均を表せ。",
+    "answer": "\\(\\bar x=\\frac{\\sum_i f_i x_i}{\\sum_i f_i}\\)",
+    "explanation": "各値を度数だけ繰り返した平均と等しい。分母は異なる値の個数ではない。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0003",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "formula",
+    "question": "標本 \\(x_1,\\ldots,x_n\\)（\\(n\\ge2\\)）の不偏分散 \\(s^2\\) を標本平均で表せ。",
+    "answer": "\\(s^2=\\frac{\\sum_i(x_i-\\bar x)^2}{n-1}\\)",
+    "explanation": "独立同分布の有限分散標本では母分散の不偏推定量。平均を標本から推定するため自由度は一つ減る。",
+    "tags": [
+      "分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0004",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準偏差",
+    "type": "formula",
+    "question": "標本の不偏分散 \\(s^2\\) から対応する標準偏差 \\(s\\) を求める式は？",
+    "answer": "\\(s=\\sqrt{s^2}\\)",
+    "explanation": "非負の平方根を取るので元データと同じ単位になる。標準偏差自体の不偏性は保証されない。",
+    "tags": [
+      "標準偏差",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準偏差",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0005",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "四分位数",
+    "type": "formula",
+    "question": "第1四分位数 \\(Q_1\\) と第3四分位数 \\(Q_3\\) による四分位範囲を表せ。",
+    "answer": "\\(IQR=Q_3-Q_1\\)",
+    "explanation": "中央約50%の散らばりを測る。最大値と最小値の差とは異なる。",
+    "tags": [
+      "四分位数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/四分位数",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0006",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "箱ひげ図",
+    "type": "formula",
+    "question": "第3四分位数 \\(Q_3\\) と四分位範囲 \\(IQR\\) を用いたTukey方式の上側外れ値判定境界は？",
+    "answer": "\\(Q_3+1.5IQR\\)",
+    "explanation": "この境界を超える値を外れ値候補とする。上側ひげの実際の端点とは限らない。",
+    "tags": [
+      "箱ひげ図",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/箱ひげ図",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0007",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "箱ひげ図",
+    "type": "formula",
+    "question": "Tukey方式の下側外れ値判定境界を第1四分位数 \\(Q_1\\) と \\(IQR\\) で表せ。",
+    "answer": "\\(Q_1-1.5IQR\\)",
+    "explanation": "この境界未満の値が外れ値候補となる。異常値と断定する基準ではない。",
+    "tags": [
+      "箱ひげ図",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/箱ひげ図",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0008",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準化",
+    "type": "formula",
+    "question": "平均 \\(\\bar x\\)、正の標準偏差 \\(s\\) のデータで観測値 \\(x_i\\) の標準得点を表せ。",
+    "answer": "\\(z_i=\\frac{x_i-\\bar x}{s}\\)",
+    "explanation": "平均との差を標準偏差単位で測る。元の測定単位がなくなる。",
+    "tags": [
+      "標準化",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準化",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0009",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準化",
+    "type": "formula",
+    "question": "標準得点 \\(z_i\\)、平均 \\(\\bar x\\)、標準偏差 \\(s>0\\) から元の観測値を復元する式は？",
+    "answer": "\\(x_i=\\bar x+sz_i\\)",
+    "explanation": "標準化の逆変換。標準偏差を掛けて平均を加える。",
+    "tags": [
+      "標準化",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準化",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0010",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "変動係数",
+    "type": "formula",
+    "question": "正の平均 \\(\\bar x\\) をもつ比率尺度データの変動係数を標準偏差 \\(s\\) で表せ（百分率化しない）。",
+    "answer": "\\(CV=\\frac{s}{\\bar x}\\)",
+    "explanation": "平均に対する相対的な散らばりで無次元。平均がゼロ近傍では不安定となる。",
+    "tags": [
+      "変動係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/変動係数",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0011",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "共分散",
+    "type": "formula",
+    "question": "対応する標本対 \\((x_i,y_i)\\)（\\(n\\ge2\\)）の不偏共分散を表せ。",
+    "answer": "\\(s_{xy}=\\frac{\\sum_i(x_i-\\bar x)(y_i-\\bar y)}{n-1}\\)",
+    "explanation": "各変数の平均との差の積を集計する。独立同分布の標本対では母共分散の不偏推定量となる。",
+    "tags": [
+      "共分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/共分散",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0012",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "標本共分散 \\(s_{xy}\\) と正の標本標準偏差 \\(s_x,s_y\\) によるPearson相関係数を表せ。",
+    "answer": "\\(r=\\frac{s_{xy}}{s_xs_y}\\)",
+    "explanation": "共分散を両変数の尺度で割る。分散と共分散の分母は統一する。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0013",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "3変数のPearson相関 \\(r_{xy},r_{xz},r_{yz}\\) で、\\(z\\) を制御した一次偏相関を表せ（分母は正）。",
+    "answer": "\\(r_{xy\\cdot z}=\\frac{r_{xy}-r_{xz}r_{yz}}{\\sqrt{(1-r_{xz}^2)(1-r_{yz}^2)}}\\)",
+    "explanation": "各変数を \\(z\\) に線形回帰した残差同士の相関。因果効果を直接表すわけではない。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0014",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "範囲",
+    "type": "formula",
+    "question": "観測データの最小値 \\(x_{\\min}\\) と最大値 \\(x_{\\max}\\) から範囲を表せ。",
+    "answer": "\\(R=x_{\\max}-x_{\\min}\\)",
+    "explanation": "最大と最小の差で、極端な観測値に敏感な散らばり指標。",
+    "tags": [
+      "範囲",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/範囲",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0015",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "formula",
+    "question": "事象 \\(A,B\\) の和事象の確率を、各確率と共通部分の確率で表せ。",
+    "answer": "\\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\)",
+    "explanation": "共通部分の二重計上を差し引く。排反なら共通部分はゼロ。",
+    "tags": [
+      "事象",
+      "公式暗記"
+    ],
+    "family_id": "確率/事象",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0016",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "formula",
+    "question": "事象 \\(A\\) の余事象 \\(A^c\\) の確率を \\(P(A)\\) で表せ。",
+    "answer": "\\(P(A^c)=1-P(A)\\)",
+    "explanation": "事象と余事象は排反で全事象を構成する。",
+    "tags": [
+      "事象",
+      "公式暗記"
+    ],
+    "family_id": "確率/事象",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0017",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "formula",
+    "question": "\\(P(B)>0\\) のとき、事象 \\(B\\) が起きた条件での \\(A\\) の確率を表せ。",
+    "answer": "\\(P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}\\)",
+    "explanation": "標本空間を \\(B\\) に限定して割合を求める。分母は条件側の確率。",
+    "tags": [
+      "条件付き確率",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0018",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "formula",
+    "question": "\\(P(A)>0\\) のとき、乗法定理で共通事象 \\(A\\cap B\\) の確率を表せ。",
+    "answer": "\\(P(A\\cap B)=P(A)P(B\\mid A)\\)",
+    "explanation": "先に \\(A\\) が起きる確率に、その条件下の \\(B\\) の確率を掛ける。独立は不要。",
+    "tags": [
+      "条件付き確率",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0019",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "独立と排反",
+    "type": "formula",
+    "question": "独立な二事象 \\(A,B\\) の共通部分の確率を表せ。",
+    "answer": "\\(P(A\\cap B)=P(A)P(B)\\)",
+    "explanation": "一方の発生が他方の条件付き確率を変えない。排反と独立は別概念。",
+    "tags": [
+      "独立と排反",
+      "公式暗記"
+    ],
+    "family_id": "確率/独立と排反",
+    "variant": "direct",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0020",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "formula",
+    "question": "事象 \\(A_1,\\ldots,A_m\\) が正確率の分割をなし \\(P(B)>0\\) のとき、事後確率 \\(P(A_j\\mid B)\\) を表せ。",
+    "answer": "\\(P(A_j\\mid B)=\\frac{P(B\\mid A_j)P(A_j)}{\\sum_{i=1}^mP(B\\mid A_i)P(A_i)}\\)",
+    "explanation": "分子は対象仮説と証拠の同時確率、分母は全仮説を通した証拠の確率。",
+    "tags": [
+      "ベイズの定理",
+      "公式暗記"
+    ],
+    "family_id": "確率/ベイズの定理",
+    "variant": "direct",
+    "difficulty": "basic"
+  }
+]
