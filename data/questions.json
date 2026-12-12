@@ -3166,5 +3166,107 @@
     "family_id": "ベイズ統計/MCMC",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0061",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "回帰係数の検定",
+    "type": "concept",
+    "question": "単回帰の傾きの検定で帰無仮説を傾き0とするのは、何を調べるためか。",
+    "answer": "母回帰直線の傾きが0と矛盾する証拠があるか",
+    "explanation": "直線的な平均応答の変化について調べる。非線形な関係がないことまで検定するわけではない。",
+    "tags": [
+      "回帰分析",
+      "回帰係数の検定"
+    ],
+    "family_id": "回帰分析/回帰係数の検定",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0065",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "回帰係数の標準誤差",
+    "type": "concept",
+    "question": "説明変数の値を固定した実験で、誤差の標準偏差だけが2倍になった。傾きの理論上の標準誤差はどう変わるか。",
+    "answer": "2倍",
+    "explanation": "通常の等分散単回帰では傾きの標準偏差は誤差標準偏差に比例する。",
+    "tags": [
+      "回帰分析",
+      "回帰係数の標準誤差"
+    ],
+    "family_id": "回帰分析/回帰係数の標準誤差",
+    "variant": "interpretation",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0074",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "予測",
+    "type": "concept",
+    "question": "測定した温度は20～30度だが、直線の決定係数が高いので100度での予測も確実と考えてよいか。",
+    "answer": "よくない",
+    "explanation": "観測範囲外では関係が変化し得る。決定係数は外挿先の正確さを保証しない。",
+    "tags": [
+      "回帰分析",
+      "予測"
+    ],
+    "family_id": "回帰分析/予測",
+    "variant": "error_identification",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0075",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "回帰係数の検定",
+    "type": "calculation",
+    "question": "単回帰の傾き推定値1.8、標準誤差0.6で母傾き0を検定する。t統計量はいくらか。",
+    "answer": "3",
+    "explanation": "帰無仮説の値を引いて標準誤差で割るので \\((1.8-0)/0.6=3\\)。",
+    "tags": [
+      "回帰分析",
+      "回帰係数の検定"
+    ],
+    "family_id": "回帰分析/回帰係数の検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0076",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "回帰係数の検定",
+    "type": "calculation",
+    "question": "傾き推定値-0.7、標準誤差0.2、95%信頼区間用のt臨界値を2とする。信頼区間を求めよ。",
+    "answer": "[-1.1, -0.3]",
+    "explanation": "推定値に \\(2\\times0.2=0.4\\) を加減する。",
+    "tags": [
+      "回帰分析",
+      "回帰係数の検定"
+    ],
+    "family_id": "回帰分析/回帰係数の検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0078",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "回帰分析の分散分析表",
+    "type": "calculation",
+    "question": "切片付き単回帰で説明平方和36、残差平均平方4のとき、回帰のF統計量はいくらか。",
+    "answer": "9",
+    "explanation": "回帰自由度は1。説明平均平方は36であり \\(36/4=9\\)。",
+    "tags": [
+      "回帰分析",
+      "回帰分析の分散分析表"
+    ],
+    "family_id": "回帰分析/回帰分析の分散分析表",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
