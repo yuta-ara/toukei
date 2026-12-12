@@ -10119,5 +10119,345 @@
     "family_id": "統計的因果推論/構造方程式モデル",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0053",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "母相関係数の検定",
+    "type": "concept",
+    "question": "独立な二変量正規標本で母相関0を検定する。 標本相関の符号を反転したとき両側検定のp値は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "t統計量の符号のみ変わり、両側p値は絶対値に基づく。",
+    "tags": [
+      "仮説検定",
+      "母相関係数の検定"
+    ],
+    "family_id": "仮説検定/母相関係数の検定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0054",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "母相関係数の検定",
+    "type": "concept",
+    "question": "独立な二変量正規標本で母相関0を検定する。 相関0を棄却しなかったので2変数の独立性が証明されたか。",
+    "answer": "証明されていない。",
+    "explanation": "二変量正規で母相関0は独立と同値だが、非棄却は母相関0の証明ではない。",
+    "tags": [
+      "仮説検定",
+      "母相関係数の検定"
+    ],
+    "family_id": "仮説検定/母相関係数の検定",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0055",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "母相関係数の検定",
+    "type": "concept",
+    "question": "独立な二変量正規標本で母相関0を検定する。 相関係数を同じ0.4に保ったまま標本数を増やすと通常t統計量の絶対値はどうなるか。",
+    "answer": "大きくなる。",
+    "explanation": "\\(r\\sqrt{(n-2)/(1-r^2)}\\) は固定非ゼロrでnとともに増加する。",
+    "tags": [
+      "仮説検定",
+      "母相関係数の検定"
+    ],
+    "family_id": "仮説検定/母相関係数の検定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0057",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "ネイマン・ピアソン",
+    "type": "concept",
+    "question": "1観測Xについて帰無 \\(N(0,1)\\)、対立 \\(N(2,1)\\) を比較する。 尤度比 \\(f_1(x)/f_0(x)\\) はxに対しどう変化するか。",
+    "answer": "単調増加。",
+    "explanation": "比は \\(\\exp(2x-2)\\) である。",
+    "tags": [
+      "仮説検定",
+      "ネイマン・ピアソン"
+    ],
+    "family_id": "仮説検定/ネイマン・ピアソン",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0058",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "ネイマン・ピアソン",
+    "type": "concept",
+    "question": "1観測Xについて帰無 \\(N(0,1)\\)、対立 \\(N(2,1)\\) を比較する。 所定の有意水準で最強力な棄却域をXのどちら側に取るか。",
+    "answer": "上側。",
+    "explanation": "対立の尤度比が大きい結果を優先して棄却する。",
+    "tags": [
+      "仮説検定",
+      "ネイマン・ピアソン"
+    ],
+    "family_id": "仮説検定/ネイマン・ピアソン",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0060",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "ネイマン・ピアソン",
+    "type": "calculation",
+    "question": "1観測Xについて帰無 \\(N(0,1)\\)、対立 \\(N(2,1)\\) を比較する。 棄却境界をX>1としたとき帰無での第一種過誤を標準正規CDFΦで表せ。",
+    "answer": "\\(1-\\Phi(1)\\)。",
+    "explanation": "帰無分布は標準正規なので上側確率が誤棄却確率になる。",
+    "tags": [
+      "仮説検定",
+      "ネイマン・ピアソン"
+    ],
+    "family_id": "仮説検定/ネイマン・ピアソン",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0114",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "有向分離",
+    "type": "concept",
+    "question": "DAGが \\(A\\to B\\leftarrow C,\\ B\\to D\\) の4変数のみで構成される。 Bを直接観測しないがDで条件付けた場合、A-C経路はどうなるか。",
+    "answer": "開く。",
+    "explanation": "合流点の子孫を条件付けても経路が開く。",
+    "tags": [
+      "統計的因果推論",
+      "有向分離"
+    ],
+    "family_id": "統計的因果推論/有向分離",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0118",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア基準",
+    "type": "concept",
+    "question": "DAGが \\(Z\\to X,\\ Z\\to Y,\\ X\\to M,\\ M\\to Y,\\ X\\to Y\\) からなる。 総効果を推定したいときMも調整した方が必ずよいか。",
+    "answer": "よくない。",
+    "explanation": "Mは媒介変数なので調整するとX→M→Yの効果を遮断する。",
+    "tags": [
+      "統計的因果推論",
+      "バックドア基準"
+    ],
+    "family_id": "統計的因果推論/バックドア基準",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0120",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア基準",
+    "type": "concept",
+    "question": "DAGが \\(Z\\to X,\\ Z\\to Y,\\ X\\to M,\\ M\\to Y,\\ X\\to Y\\) からなる。 Zが未観測ならこのグラフで観測済みMだけにより通常のバックドア調整は可能か。",
+    "answer": "不可能。",
+    "explanation": "MはXの子孫であり、X←Z→Yを遮断しない。",
+    "tags": [
+      "統計的因果推論",
+      "バックドア基準"
+    ],
+    "family_id": "統計的因果推論/バックドア基準",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0131",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果ダイアグラム",
+    "type": "concept",
+    "question": "DAGが \\(X\\to Y,\\ Y\\to Z,\\ X\\to Z\\) からなる。 Z→Xを追加してもDAGのままか。",
+    "answer": "DAGではなくなる。",
+    "explanation": "X→Z→Xという有向閉路が生じる。",
+    "tags": [
+      "統計的因果推論",
+      "因果ダイアグラム"
+    ],
+    "family_id": "統計的因果推論/因果ダイアグラム",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0133",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "concept",
+    "question": "2成分正規混合モデルで各観測の所属成分が不明である。 Eステップで所属を0か1に決めず確率を求める理由は？",
+    "answer": "所属の不確実性を反映するため。",
+    "explanation": "現在母数のもとで潜在ラベルの条件付き分布を評価する。",
+    "tags": [
+      "不完全データ",
+      "EMアルゴリズム"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0134",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "concept",
+    "question": "2成分正規混合モデルで各観測の所属成分が不明である。 Mステップで成分平均を更新するとき各観測の重みは何か。",
+    "answer": "その成分への所属事後確率。",
+    "explanation": "完全データの対数尤度の条件付き期待値を最大化すると重み付き平均になる。",
+    "tags": [
+      "不完全データ",
+      "EMアルゴリズム"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0135",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "concept",
+    "question": "2成分正規混合モデルで各観測の所属成分が不明である。 成分AとBのラベルを交換したら尤度は必ず変化するか。",
+    "answer": "変化しない。",
+    "explanation": "混合分布は成分の並び順に依存しない。ラベル交換による識別の問題がある。",
+    "tags": [
+      "不完全データ",
+      "EMアルゴリズム"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0138",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "所得Yを調べる調査で年齢Aは全員観測され、欠測指標R=1は所得回答ありを表す。 年齢と所得が関連し回答率も年齢で異なる場合、回答者の単純平均は母平均と異なり得るか。",
+    "answer": "異なり得る。",
+    "explanation": "MARでも回答者の年齢構成が母集団と異なるため周辺平均に偏りが生じ得る。",
+    "tags": [
+      "不完全データ",
+      "欠測機構"
+    ],
+    "family_id": "不完全データ/欠測機構",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0139",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "所得Yを調べる調査で年齢Aは全員観測され、欠測指標R=1は所得回答ありを表す。 年齢層ごとの回答率が分かるとき、MAR下で所得平均を補正する一方法は？",
+    "answer": "回答率の逆数による重み付け。",
+    "explanation": "回答率の低い層を大きく重み付けする。正値性とモデル妥当性が必要。",
+    "tags": [
+      "不完全データ",
+      "欠測機構"
+    ],
+    "family_id": "不完全データ/欠測機構",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0121",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "乱塊法",
+    "type": "calculation",
+    "question": "4処置を3ブロックで1回ずつ実施する完全乱塊法の加法モデルである。 ブロック効果の自由度は？",
+    "answer": "2。",
+    "explanation": "ブロック水準数3から1を引く。",
+    "tags": [
+      "実験計画",
+      "乱塊法"
+    ],
+    "family_id": "実験計画/乱塊法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0123",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "乱塊法",
+    "type": "concept",
+    "question": "4処置を3ブロックで1回ずつ実施する完全乱塊法の加法モデルである。 1セル1観測で処置とブロックの交互作用を誤差と別に自由に推定できるか。",
+    "answer": "できない。",
+    "explanation": "交互作用を全て入れると残差自由度がなくなる。通常は加法性等を仮定する。",
+    "tags": [
+      "実験計画",
+      "乱塊法"
+    ],
+    "family_id": "実験計画/乱塊法",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0124",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "乱塊法",
+    "type": "concept",
+    "question": "4処置を3ブロックで1回ずつ実施する完全乱塊法の加法モデルである。 ブロック化に使う基準は処置後の応答と処置前の特性のどちらが望ましいか。",
+    "answer": "処置前の特性。",
+    "explanation": "事前に既知の変動源を使う設計であり、処置後の結果による選別を避ける。",
+    "tags": [
+      "実験計画",
+      "乱塊法"
+    ],
+    "family_id": "実験計画/乱塊法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0128",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一部実施要因計画",
+    "type": "concept",
+    "question": "2水準4因子の半実施計画で \\(I=ABCD\\) とする。 全ての2因子交互作用を独立に推定できるか。",
+    "answer": "できない。",
+    "explanation": "ABとCD等のエイリアスがある。",
+    "tags": [
+      "実験計画",
+      "一部実施要因計画"
+    ],
+    "family_id": "実験計画/一部実施要因計画",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0147",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分負荷量",
+    "type": "concept",
+    "question": "相関行列PCAである固有値が2、対応する単位固有ベクトルの第j成分が0.5である。 負荷量の符号が負なら悪い変数という意味か。",
+    "answer": "意味しない。",
+    "explanation": "主成分方向の符号に依存し、変数の良し悪しを表さない。",
+    "tags": [
+      "多変量解析",
+      "主成分負荷量"
+    ],
+    "family_id": "多変量解析/主成分負荷量",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
