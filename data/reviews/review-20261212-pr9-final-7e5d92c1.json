@@ -1,0 +1,128 @@
+[
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0083",
+    "question_sha256": "4f1c34bcbb8a7df2c0e3f3ff795702ed8e9a45580c7373ed114234a88916984d",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1507-7e5d92c1-1a7b-4e92-b8cd-6a01a3d4f8c2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817-b: 処置・日付指標の完全共線性は人数を増やしても同じ。分散が小さくなっても交絡による偏り・識別不能は解消しない。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643683673 。独立教材 qa-20261212-1446-4de859f0-90fa-4b63-a3ee-b7bf0ca1e803: 交絡を標本数で解決できるとの誤解を直接問う。a903-0097/0099のブロック設計・交絡の存在とは異なり、精度向上と系統誤差の区別を学ぶ。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645741574 。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA再計算一致、公式範囲と関連語意味照合は先行独立教材記録を確認。main28＋候補固有7レビューに相反なし、最新本番335件の関連問題と照合済。静的LaTeX確認、実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0085",
+    "question_sha256": "c35c6ba65d98fcaacf82e094cbd1352d3b3aaf1e525131e7e794a8876ec16abd",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1507-7e5d92c1-1a7b-4e92-b8cd-6a01a3d4f8c2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-95f7c2a4-0d19-4a83-b6e1-72cd054fc817-b: 独立群を仮定するとCov(ȳ_i−ȳ_0,ȳ_j−ȳ_0)=Var(ȳ_0)>0 (i≠j)。対照平均が共通なので一般に非独立。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643683673 。独立教材 qa-20261212-1446-4de859f0-90fa-4b63-a3ee-b7bf0ca1e803: 対照平均の共通項により複数の差が連動することを問う。Dunnett法の名称や同時区間の定義とは別目的。独立群を想定した一般的な関係として妥当。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645741574 。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA再計算一致、公式範囲と関連語意味照合は先行独立教材記録を確認。main28＋候補固有7レビューに相反なし、最新本番335件の関連問題と照合済。静的LaTeX確認、実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0093",
+    "question_sha256": "c066a9eb186c836c6f9f0352a5b4e5b6fd32d6ff4615a096ab661e694548dd94",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1507-7e5d92c1-1a7b-4e92-b8cd-6a01a3d4f8c2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 13,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1247-9d1a7c4e-5bc8-46d2-a19f-3f8c2a704b61: math=30 | 標本比50/25=2、既知面積総計1000を乗じ2000。単純比推定という指定の下で原答一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643772115 。独立教材 qa-20261212-1446-4de859f0-90fa-4b63-a3ee-b7bf0ca1e803: 標本比2と既知母集団面積総計1000を掛ける手順を完結。比例関係の適用条件を問う別候補STAT-JP-APPLIED-P1-20261212-095とは学習目的が異なる。標本調査の応用。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645741995 。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA再計算一致、公式範囲と関連語意味照合は先行独立教材記録を確認。main28＋候補固有7レビューに相反なし、最新本番335件の関連問題と照合済。静的LaTeX確認、実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0095",
+    "question_sha256": "bc97b12d6bcd3a852c25fbfe754e7f602f71f2427cf95ad1ff952eb5fe40fe06",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1507-7e5d92c1-1a7b-4e92-b8cd-6a01a3d4f8c2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1247-9d1a7c4e-5bc8-46d2-a19f-3f8c2a704b61: math=30 | 不偏性は非線形比へ保存されない。例：分子常に1、分母1と3各1/2ならE比=2/3、平均の比=1/2。原答一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643772115 。独立教材 qa-20261212-1446-4de859f0-90fa-4b63-a3ee-b7bf0ca1e803: 比は非線形でE(A/B)とE(A)/E(B)が一致しない点を問う。比推定の適用条件・数値計算と別。分母が0にならない通常の定義域を前提に読む。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645741995 。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA再計算一致、公式範囲と関連語意味照合は先行独立教材記録を確認。main28＋候補固有7レビューに相反なし、最新本番335件の関連問題と照合済。静的LaTeX確認、実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0096",
+    "question_sha256": "76c300c555c207b1c8eb9a732969a2aba3564fe66977831993479c712958791d",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1507-7e5d92c1-1a7b-4e92-b8cd-6a01a3d4f8c2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 13,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1247-9d1a7c4e-5bc8-46d2-a19f-3f8c2a704b61: math=30 | 回帰推定は推定切片・傾きを用い標本の補助変数総計と既知総計の差を補正。切片を強制0としないため候補として適切。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643772115 。独立教材 qa-20261212-1446-4de859f0-90fa-4b63-a3ee-b7bf0ca1e803: 切片を許す回帰推定という手法選択を問う。比推定の偏りそのものとは別で、既知補助総計による調整を説明。標本調査応用。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645741995 。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA再計算一致、公式範囲と関連語意味照合は先行独立教材記録を確認。main28＋候補固有7レビューに相反なし、最新本番335件の関連問題と照合済。静的LaTeX確認、実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0098",
+    "question_sha256": "ba5db52423ca60bc1f21caca07b4ebdf04bcf1fcc866c0d87b59b8fe18df96b0",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1507-7e5d92c1-1a7b-4e92-b8cd-6a01a3d4f8c2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1247-9d1a7c4e-5bc8-46d2-a19f-3f8c2a704b61: math=30 | R(1,1)^T=1.6(1,1)^T、R(1,−1)^T=0.4(1,−1)^T。第一は同符号、全体符号は任意。原答一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643772115 。独立教材 qa-20261212-1446-4de859f0-90fa-4b63-a3ee-b7bf0ca1e803: 正相関の相関行列で第1主成分が同符号の方向を選ぶ意味を問う。固有値計算・符号の任意性とは別。正の相関が和方向の分散を増やすと説明。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645741995 。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA再計算一致、公式範囲と関連語意味照合は先行独立教材記録を確認。main28＋候補固有7レビューに相反なし、最新本番335件の関連問題と照合済。静的LaTeX確認、実表示は未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0100",
+    "question_sha256": "dbba62296a3a74d57c907f1f3dacdbf98951d4a1d8e495baa46dbca896f74056",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1507-7e5d92c1-1a7b-4e92-b8cd-6a01a3d4f8c2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1247-9d1a7c4e-5bc8-46d2-a19f-3f8c2a704b61: math=30 | r=−0.6でも固有値1±0.6、最大1.6。最大固有ベクトルは(1,−1)方向。原答一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643772115 。独立教材 qa-20261212-1446-4de859f0-90fa-4b63-a3ee-b7bf0ca1e803: 相関の符号が変わっても最大固有値は絶対値で決まるが方向は変わるとの誤解防止。0098の正相関における方向選択とは別学習目的。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645741995 。候補blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA再計算一致、公式範囲と関連語意味照合は先行独立教材記録を確認。main28＋候補固有7レビューに相反なし、最新本番335件の関連問題と照合済。静的LaTeX確認、実表示は未実施。",
+    "revision_plan": "不要"
+  }
+]
