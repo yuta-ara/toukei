@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0001",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "積率母関数が原点の近傍で有限な確率変数 X の積率母関数 M_X(t) の定義式を答えよ。",
+    "answer": "\\(M_X(t)=E[e^{tX}]\\)",
+    "explanation": "指数関数の期待値である。原点近傍で有限なら微分から積率が得られる。特性関数の虚数単位は使わない。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/積率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0002",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "原点近傍で有限な積率母関数 M_X(t) を用いて X の第 r 次原点積率を表せ（r は正整数）。",
+    "answer": "\\(E[X^r]=M_X^{(r)}(0)\\)",
+    "explanation": "指数関数を r 回微分して t=0 とする。原点積率であり中心積率ではない。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/積率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0003",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "独立な X,Y の積率母関数が原点近傍で有限である。和 X+Y の積率母関数を両者で表せ。",
+    "answer": "\\(M_{X+Y}(t)=M_X(t)M_Y(t)\\)",
+    "explanation": "独立性により指数関数の積の期待値が分解する。単なる無相関では一般に成り立たない。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/積率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0004",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "確率母関数",
+    "type": "formula",
+    "question": "非負整数値確率変数 X の確率母関数 G_X(s) を確率質量関数 p_k=P(X=k) の級数で表せ。",
+    "answer": "\\(G_X(s)=\\sum_{k=0}^{\\infty}p_k s^k\\)",
+    "explanation": "少なくとも実数の 0≦s≦1 で定義できる。係数が各確率で、積率母関数とは変数の入り方が異なる。",
+    "tags": [
+      "確率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/確率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0005",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "確率母関数",
+    "type": "formula",
+    "question": "非負整数値 X の確率母関数 G_X(s) から P(X=k) を k 階微分で復元する式を答えよ（k は非負整数）。",
+    "answer": "\\(P(X=k)=\\frac{G_X^{(k)}(0)}{k!}\\)",
+    "explanation": "べき級数の k 次係数を原点での微分から復元する。k=0 では G_X(0) そのものを用いる。",
+    "tags": [
+      "確率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/確率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0006",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "E[X^2] が有限な確率変数 X,Y について、全分散の公式を Y で条件付けた形で答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=E[\\operatorname{Var}(X\\mid Y)]+\\operatorname{Var}(E[X\\mid Y])\\)",
+    "explanation": "X の二乗可積分性があれば成立する。条件内のばらつきの平均と条件間の平均のばらつきを足す。Y の二乗積率は不要。",
+    "tags": [
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/条件付き期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0007",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "可積分な確率変数 X について、条件付き期待値 E[X｜ Y] と全体平均の関係（反復期待値の法則）を式で答えよ。",
+    "answer": "\\(E[E[X\\mid Y]]=E[X]\\)",
+    "explanation": "条件ごとの平均を Y の分布で平均する。独立性は不要である。",
+    "tags": [
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/条件付き期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0008",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "周辺分布",
+    "type": "formula",
+    "question": "連続型の同時密度 f_{X,Y}(x,y) から X の周辺密度を得る積分式を答えよ。密度は台の外でゼロとする。",
+    "answer": "\\(f_X(x)=\\int_{-\\infty}^{\\infty} f_{X,Y}(x,y)\\,dy\\)",
+    "explanation": "不要な変数 Y を積分消去する。離散型では積分ではなく和を取る。",
+    "tags": [
+      "周辺分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/周辺分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0009",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "条件付き密度",
+    "type": "formula",
+    "question": "同時密度 f_{X,Y} と周辺密度 f_Y が与えられる。f_Y(y)>0 のとき X の Y=y における条件付き密度を答えよ。",
+    "answer": "\\(f_{X\\mid Y}(x\\mid y)=\\frac{f_{X,Y}(x,y)}{f_Y(y)}\\)",
+    "explanation": "固定した y で x について積分すると1になるよう規格化する。分母がゼロの点にはこの式を直接適用できない。",
+    "tags": [
+      "条件付き密度",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/条件付き密度",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0010",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "生存関数",
+    "type": "formula",
+    "question": "連続確率変数 T の累積分布関数 F_T(t) で生存関数 S(t)=P(T>t) を表せ。",
+    "answer": "\\(S(t)=1-F_T(t)\\)",
+    "explanation": "累積分布関数は T≦t の確率であり、その補事象を取る。密度を1から引くわけではない。",
+    "tags": [
+      "生存関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/生存関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0011",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "変数変換",
+    "type": "formula",
+    "question": "連続型 X の密度を f_X とする。微分可能な単調な一対一変換 Y=g(X) で逆関数 h が微分可能なとき、変換後の台内の密度を答えよ。",
+    "answer": "\\(f_Y(y)=f_X(h(y))\\left|h'(y)\\right|\\)",
+    "explanation": "逆変換で密度を評価し、区間の伸縮率の絶対値を掛ける。減少変換でも密度は非負。",
+    "tags": [
+      "変数変換",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/変数変換",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0012",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "Box-Cox変換",
+    "type": "formula",
+    "question": "正値 x に対する Box-Cox 変換を、パラメータ λ≠0 の場合について式で答えよ。",
+    "answer": "\\(g_\\lambda(x)=\\frac{x^\\lambda-1}{\\lambda}\\)",
+    "explanation": "正値が前提である。λ がゼロに近づくと自然対数変換に連続的につながる。",
+    "tags": [
+      "Box-Cox変換",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/Box-Cox変換",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0013",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "デルタ法",
+    "type": "formula",
+    "question": "√n(T_n−θ) が平均0・分散 v の正規分布に分布収束し、g が θ で微分可能かつ g'(θ)≠0 のとき、√n(g(T_n)−g(θ)) の極限分散を答えよ。",
+    "answer": "\\([g'(\\theta)]^2v\\)",
+    "explanation": "一次のテイラー展開による傾きの二乗で分散が変換される。g' がゼロならこの非退化な近似をそのまま使えない。",
+    "tags": [
+      "デルタ法",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/デルタ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0014",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α>0、率 β>0 のガンマ分布の密度を x>0 で答えよ。",
+    "answer": "\\(f(x)=\\frac{\\beta^\\alpha}{\\Gamma(\\alpha)}x^{\\alpha-1}e^{-\\beta x}\\)",
+    "explanation": "β は尺度でなく率である。Γ はガンマ関数で、密度の積分が1になる。負の領域では密度0。",
+    "tags": [
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ガンマ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0015",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α>0、尺度 θ>0 のガンマ分布の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\alpha\\theta^2\\)",
+    "explanation": "尺度の二乗が分散に効く。率 β=1/θ で書けば α/β² となる。",
+    "tags": [
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ガンマ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0016",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状パラメータ α,β がともに正であるベータ分布の期待値を答えよ。",
+    "answer": "\\(E[X]=\\frac{\\alpha}{\\alpha+\\beta}\\)",
+    "explanation": "台は0から1である。α が相対的に大きくなるほど平均は1に近づく。",
+    "tags": [
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ベータ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0017",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状パラメータ α,β>0 のベータ分布の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\frac{\\alpha\\beta}{(\\alpha+\\beta)^2(\\alpha+\\beta+1)}\\)",
+    "explanation": "平均は α/(α+β)。形状の比を保ち総和を大きくすると分散は小さくなる。",
+    "tags": [
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ベータ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0018",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "ln X が平均 μ、分散 σ² の正規分布に従うとき、X の期待値を答えよ。",
+    "answer": "\\(E[X]=e^{\\mu+\\sigma^2/2}\\)",
+    "explanation": "正規分布の積率母関数を t=1 で評価する。中央値 e^μ とは異なる。",
+    "tags": [
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/対数正規分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0019",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "ln X が平均 μ、分散 σ² の正規分布に従うとき、X の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=(e^{\\sigma^2}-1)e^{2\\mu+\\sigma^2}\\)",
+    "explanation": "E[X²]−E[X]² から導く。σ² は対数尺度の分散であり X 自身の分散ではない。",
+    "tags": [
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/対数正規分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0020",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "コーシー分布",
+    "type": "formula",
+    "question": "位置 x_0、尺度 γ>0 のコーシー分布の密度を答えよ。",
+    "answer": "\\(f(x)=\\frac{1}{\\pi\\gamma[1+((x-x_0)/\\gamma)^2]}\\)",
+    "explanation": "台は実数全体。裾が重いため平均や分散は存在しない。位置を期待値とみなさない。",
+    "tags": [
+      "コーシー分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/コーシー分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
