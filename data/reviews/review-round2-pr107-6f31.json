@@ -1,0 +1,466 @@
+[
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0001",
+    "question_sha256": "5589f65683fe72573ead136353bc6158414b7391e3ca22f600743c4798327c90",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 集合住宅以外の世帯は包含確率0。持ち家率が住宅種別で異なるなら枠内平均は全市平均の推定に偏りうる。抽出枠のカバレッジ誤差。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 抽出枠が市全体を覆わない点を用語で直接回答。枠内無作為抽出と代表性の違いを説明。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0003",
+    "question_sha256": "e095e30309d34ace83b5a38b8abad3b3ff5ef7a7f2e01eb13204440f0cb38f45",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 昼勤・夜勤を排他的な層として各層内で無作為抽出する設計が層化抽出。勤務帯別の母集団構成を考慮する。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 勤務帯を層とする手法を直接回答。各層抽出と構成比の説明が具体的。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0005",
+    "question_sha256": "08c3e16851fc9bc073d44bdda20016bb1a6dde6200ecbd4eb9f345665a482dc9",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 等しい総観測数n、等サイズm、級内相関ρ>0の典型設計で設計効果1+(m−1)ρ。mを小さくすることは有効標本サイズを改善し得る。期待と限定する答えは妥当。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 世帯内正相関に対して情報の重複を減らす利点を直接回答。精度は期待と限定されている。集落抽出の理解として適合。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0006",
+    "question_sha256": "3e347fd644bdad8964f77b33e43b6b8fecb42df47968a0ef5901462d887a95ea",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 開始位置1なら奇数、2なら偶数だけになる。班間差があると単一標本の精度が悪化し得る。無作為開始で不偏である可能性とは区別できている。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 周期と抽出間隔の一致を直接回答。無作為開始でも一つの班だけになるという根拠を明示。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0007",
+    "question_sha256": "c066606584d2f2b5d3f84e134946246bdc81af9770b686689b1089f61f63558e",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 回答確率が関心変数や関連特徴と結び付けば回答者平均と母集団平均はずれ得る。無作為な当初抽出やn増大は非回答バイアスを一般には除去しない。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 非回答偏りを直接回答。回答者の特徴と調査対象の違い、標本数だけでは解消しない点を説明。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0008",
+    "question_sha256": "71845fd3e54d0b42db37ba3cd388c914b4b4f4c9df3f9bfbe5018762ecbb11bc",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 測定値 X_i=θ+b+ε_i、E ε_i=0なら E 平均=θ+b。独立同分散なら偶然誤差分散はσ²/nに低下してもbは残る。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 一定の系統誤差は平均で消えないと直答。偶然誤差との差を説明して偏りの理解に有用。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0010",
+    "question_sha256": "d6f081a0af46973965758bf637c85b3909a77f14829d69c2cde2f7bec38da0b3",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 順序以外同じ質問票を無作為割付すれば各順序の結果平均の差で順序効果を推定できる。通常の干渉なし等の条件下で妥当。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 順序を無作為割付する方法を直接回答。他条件固定と比較の意味を説明し調査設計に適合。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0011",
+    "question_sha256": "a9c23f82f03926fd4b11345e52e7feba1790d7f37366f79061d710afce230a3e",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 処理の無作為割付は潜在結果との独立を支え、群間の平均差が因果比較の根拠になる。標本の無作為抽出は外的妥当性に主に関係。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 抽出と割付の目的を区別し、因果比較を支える操作を直接回答。一般化との違いを説明。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0012",
+    "question_sha256": "27db759e81438cad19ef2529d2b7c3277feae9a1a59352af75c0fb110cbe3e32",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 ロットごとに処理を比較する無作為化ブロック設計。加法的ロット差を比較から除き、誤差分散低減が期待できる。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 ブロック化を直接回答。ロット内比較でロット差を抑える根拠が明快。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0013",
+    "question_sha256": "5ab303df505488e024735dedd73d0e2e1137f535e6467bcfa391735ac3434f40",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 同一試験片内の反復は測定誤差、独立試験片間の反復は実験単位間変動を推定する。前者を独立な処理反復として数えられない。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 同一対象の測定反復と独立実験単位の反復を区別。何の誤差が評価できるか明示。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0014",
+    "question_sha256": "1fc2af209de5989f91aac1cb5250bb3dc2767e85e7207a439662abd739ae5809",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 処理が水槽単位で割付されるため処理の独立反復単位は水槽。魚レベル観測を独立な割付単位とみなすのは擬似反復。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 割付単位を水槽と直答。魚を独立処理反復として数える危険を説明。反復・実験設計の範囲に関連。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0015",
+    "question_sha256": "137c37b121d616084bb4a21943b0ba8ee796ca629785874c44cdd22f3cb2ddb4",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 無作為割付では背景変数の群間差は期待値0だが実現値0は保証されない。平均差だけで手続きの失敗は証明されない。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 割付失敗と断定できないと直答。期待値での均衡と有限標本の実現差を区別。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0016",
+    "question_sha256": "ffc6f8f57e591d07f29bb9e045eb514290ed9a014f573cf1af3a80aedf00ee8b",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 ANOVAのH0はμ1=μ2=μ3。棄却は全組の差を意味しない。個別対比較には多重性を制御した手続きが必要。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 全群平均の等しさの棄却を全ペア差と取り違えない。証拠と断定を区別し多重比較に言及。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0018",
+    "question_sha256": "7e0f19f8bfdc0458c3ff9e366bbbc74b2c3febad85c7add6846759266e035197",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 ANOVAの検出力は非心度Σ n_g(μ_g−μ)^2/σ²と自由度・αに依存し、群数だけでは一定にならない。固定総数で群数を増やすと各群nが減ることもある。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 群数だけで検出力が決まらないことを直答。総標本数固定時の各群情報量低下を根拠とする。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0019",
+    "question_sha256": "1e2ab9efedc0ee7a413ed67f553f503a8cd0722d4b5bbe1f99f2bf6a66f0cfab",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 同一環境の従来品対照は環境による系統差を抑える。因果効果にはさらに割付等が必要だが、目的を比較の解釈容易化に限定しており妥当。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 対照群の条件統一の目的を直接回答。洗浄剤以外の差を抑え比較解釈を容易にする説明。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  },
+  {
+    "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0020",
+    "question_sha256": "7061adda875bb3ae240e520e9b9a2bc5d9db3b53ea7d73b6f6037c3fe7c8beb7",
+    "source": "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "generator": "generate-3f8a96d2-71cb-4e15-a032-9df0b7c6e421",
+    "reviewer": "manager-round2-integrate107-resume-6f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1942-role5to8-4ad9 https://github.com/yuta-ara/toukei/pull/107#issuecomment-7650174934 x_gi−平均全体=(x_gi−平均_g)+(平均_g−平均全体)。各群内偏差の和0のため交差項が消え、SST=SSB+SSW。；独立教材 manager-round2-20261212-qa107-b2e9 https://github.com/yuta-ara/toukei/pull/115 総平方和という対象を直接回答。全体変動の群間・群内分解を言葉で説明、式の暗記を要求しない。；v3.7直答・例配置・分類通過、定義問ではない。候補固定blob a2889e11d5469013305e4eb91eedf04d09b6f722；同一ハッシュ・個別採点・現行本番ID/設問・枠・静的LaTeX検査済み。正式記録全件の同一ID/ハッシュ相反判定と実SHA256は最新HEAD CIのload_reviews/approved/check_bankで検証し成功後のみマージ。",
+    "revision_plan": "不要",
+    "math_reviewer": "math-20261212-1942-role5to8-4ad9",
+    "qa_reviewer": "manager-round2-20261212-qa107-b2e9",
+    "qa_evidence": "data/review-progress/round2-candidate-qa-manager-b2e9.json",
+    "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+    "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+    "definition_gate": {
+      "direct_answer": "pass",
+      "definition_first": "not_applicable_situation_or_relationship_question",
+      "example_placement": "pass",
+      "classification": "concept"
+    }
+  }
+]
