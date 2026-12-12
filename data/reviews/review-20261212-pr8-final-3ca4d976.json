@@ -1,0 +1,110 @@
+[
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0084",
+    "question_sha256": "7285fee31922a0c456ea3921405d1301fc708bbb2b5efaee402f7ca1c566e4b3",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-3ca4d976-4ca9-4cef-b5ed-6528ed6127c3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643284992 （math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9）と独立教材 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643382109 （qa-20261212-1222-4f73bcea-511e-49c2-a932-77d4a10a58ec-b）の採点・同一SHA-256を照合、正規化JSONのSHA-256独立実計算一致。2027-01-01版範囲照合および26問題JSON3661件の意味近傍比較は独立QA証跡を利用し、最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の181問と追加照合。結合中心4、各偏差平方4+4=8、結合前0。STAT-0221は一般式の再生、こちらは具体的計算。 旧holdは未完了検証のみで原文を data/archive/review-history/pr8-hold-3ca4d976.json に保存。静的LaTeX確認、実表示未実施（0094は統合時に検証残記録）。",
+    "revision_plan": "不要（MathJax実表示は統合時に検証残として記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0089",
+    "question_sha256": "8091dac0f0f034f472a2e7867e3a34e48ff2e3a667c995d9b72e26ced92bb9e5",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-3ca4d976-4ca9-4cef-b5ed-6528ed6127c3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643284992 （math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9）と独立教材 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643382109 （qa-20261212-1222-4f73bcea-511e-49c2-a932-77d4a10a58ec-b）の採点・同一SHA-256を照合、正規化JSONのSHA-256独立実計算一致。2027-01-01版範囲照合および26問題JSON3661件の意味近傍比較は独立QA証跡を利用し、最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の181問と追加照合。特異度90/(90+10)=0.9。実陽性25件を分母から除く。STAT-0063は特異度を所与とするベイズ計算、候補の適合率・再現率とは指標が異なる。 旧holdは未完了検証のみで原文を data/archive/review-history/pr8-hold-3ca4d976.json に保存。静的LaTeX確認、実表示未実施（0094は統合時に検証残記録）。",
+    "revision_plan": "不要（MathJax実表示は統合時に検証残として記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0094",
+    "question_sha256": "75f5f68b9efa32fc9290208798f6dee5aaa8ff6bf915e7e06f134a6bc99f0364",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-3ca4d976-4ca9-4cef-b5ed-6528ed6127c3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643284992 （math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9）と独立教材 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643382109 （qa-20261212-1222-4f73bcea-511e-49c2-a932-77d4a10a58ec-b）の採点・同一SHA-256を照合、正規化JSONのSHA-256独立実計算一致。2027-01-01版範囲照合および26問題JSON3661件の意味近傍比較は独立QA証跡を利用し、最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の181問と追加照合。定常平均μ=2+0.5μ+0より4。STAT-COVP1-20261212-0074は定数項との概念的区別、STAT-0065は分散と自己相関、追加済0164は分散と自己相関の関係で別目的。 旧holdは未完了検証のみで原文を data/archive/review-history/pr8-hold-3ca4d976.json に保存。静的LaTeX確認、実表示未実施（0094は統合時に検証残記録）。",
+    "revision_plan": "不要（MathJax実表示は統合時に検証残として記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0096",
+    "question_sha256": "222dbc93194666a86fbfb5be7abfd54b16cd824ed1af8c84f708a2d67050e3d7",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-3ca4d976-4ca9-4cef-b5ed-6528ed6127c3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643284992 （math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9）と独立教材 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643382109 （qa-20261212-1222-4f73bcea-511e-49c2-a932-77d4a10a58ec-b）の採点・同一SHA-256を照合、正規化JSONのSHA-256独立実計算一致。2027-01-01版範囲照合および26問題JSON3661件の意味近傍比較は独立QA証跡を利用し、最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の181問と追加照合。MA(2)の雑音添字が3期以上で非重複、白色雑音の異時点無相関から自己相関0。STAT-0222はMA(1)の共分散の式、STAT-0355はモデル定義、追加済0165は係数0での退化。問いは打切り理由で別目的。 旧holdは未完了検証のみで原文を data/archive/review-history/pr8-hold-3ca4d976.json に保存。静的LaTeX確認、実表示未実施（0094は統合時に検証残記録）。",
+    "revision_plan": "不要（MathJax実表示は統合時に検証残として記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0099",
+    "question_sha256": "3f5dc3741740cf6109403b57890d41376dcfcef4bd6f8da51cdd837ad6d202ed",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-3ca4d976-4ca9-4cef-b5ed-6528ed6127c3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643284992 （math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9）と独立教材 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643382109 （qa-20261212-1222-4f73bcea-511e-49c2-a932-77d4a10a58ec-b）の採点・同一SHA-256を照合、正規化JSONのSHA-256独立実計算一致。2027-01-01版範囲照合および26問題JSON3661件の意味近傍比較は独立QA証跡を利用し、最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の181問と追加照合。フィルタは時点tまで、平滑化は後の観測も使う。PR9の欠測時フィルタ更新とは情報集合の比較という別目的。 旧holdは未完了検証のみで原文を data/archive/review-history/pr8-hold-3ca4d976.json に保存。静的LaTeX確認、実表示未実施（0094は統合時に検証残記録）。",
+    "revision_plan": "不要（MathJax実表示は統合時に検証残として記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0100",
+    "question_sha256": "3831feac6b7b298126c7e4dfa186afd190ac6be3ac8f064a0b65de5de1328764",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-3ca4d976-4ca9-4cef-b5ed-6528ed6127c3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643284992 （math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9）と独立教材 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643382109 （qa-20261212-1222-4f73bcea-511e-49c2-a932-77d4a10a58ec-b）の採点・同一SHA-256を照合、正規化JSONのSHA-256独立実計算一致。2027-01-01版範囲照合および26問題JSON3661件の意味近傍比較は独立QA証跡を利用し、最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の181問と追加照合。予測起点以前だけで学習するローリング・拡張窓検証、未来漏洩防止。患者単位分割や残差診断と別目的。特徴量も起点時点で利用可能なものに限る。 旧holdは未完了検証のみで原文を data/archive/review-history/pr8-hold-3ca4d976.json に保存。静的LaTeX確認、実表示未実施（0094は統合時に検証残記録）。",
+    "revision_plan": "不要（MathJax実表示は統合時に検証残として記録）"
+  }
+]
