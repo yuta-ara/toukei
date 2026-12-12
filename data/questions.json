@@ -4254,5 +4254,328 @@
     "family_id": "実験計画/対比",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0001",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "formula",
+    "question": "独立な \\(n\\) 回のベルヌーイ試行で各成功確率が \\(p\\) のとき、成功回数 \\(X\\) の確率質量関数 \\(P(X=k)\\) を表せ。",
+    "answer": "\\(P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}\\)",
+    "explanation": "\\(0<p<1\\)、\\(k=0,\\ldots,n\\)。成功する位置の選び方が \\(\\binom{n}{k}\\) 通りで、各並びの確率は独立性から \\(p^k(1-p)^{n-k}\\)。範囲外の整数では確率0。",
+    "tags": [
+      "二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "formula_recall_pmf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0002",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "formula",
+    "question": "独立な \\(n\\) 回の成功確率 \\(p\\) の試行における成功回数 \\(X\\) の分散を \\(n,p\\) で表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=np(1-p)\\)",
+    "explanation": "成功指標の分散は \\(p(1-p)\\)。独立な指標の和の分散は各分散の和になる。平均 \\(np\\) と混同しない。",
+    "tags": [
+      "二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0003",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン分布",
+    "type": "formula",
+    "question": "平均 \\(\\lambda>0\\) のポアソン分布に従う \\(X\\) の確率質量関数 \\(P(X=k)\\) を表せ。",
+    "answer": "\\(P(X=k)=e^{-\\lambda}\\lambda^k/k!\\)",
+    "explanation": "\\(k=0,1,\\ldots\\)。\\(\\lambda\\) は対象区間内の平均発生回数。階乗は整数の回数に対応し、確率の総和は指数関数の級数により1になる。",
+    "tags": [
+      "ポアソン分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ポアソン分布",
+    "variant": "formula_recall_pmf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0006",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "負の二項分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立試行を第 \\(r\\) 回の成功まで続ける。成功回を含めた総試行回数 \\(X\\) の \\(P(X=k)\\) を表せ。",
+    "answer": "\\(P(X=k)=\\binom{k-1}{r-1}p^r(1-p)^{k-r}\\)",
+    "explanation": "\\(r\\) は正整数、\\(k=r,r+1,\\ldots\\)。最後は必ず成功なので、それ以前の \\(k-1\\) 回に \\(r-1\\) 回の成功を配置する。失敗回数を変数とする定義とは区別する。",
+    "tags": [
+      "負の二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/負の二項分布",
+    "variant": "formula_recall_pmf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0007",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "負の二項分布",
+    "type": "formula",
+    "question": "各回成功確率 \\(0<p<1\\) の独立試行で、第 \\(r\\) 回の成功までの総試行回数 \\(X\\) の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=r(1-p)/p^2\\)",
+    "explanation": "\\(r\\) は正整数。初成功までの待ち回数を独立に \\(r\\) 個足した分布とみなせるため、幾何分布の分散 \\((1-p)/p^2\\) を \\(r\\) 倍する。",
+    "tags": [
+      "負の二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/負の二項分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0008",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "超幾何分布",
+    "type": "formula",
+    "question": "\\(N\\) 個のうち \\(K\\) 個が当たりである母集団から \\(n\\) 個を単純無作為に非復元抽出する。当たり数 \\(X\\) の \\(P(X=k)\\) を表せ。",
+    "answer": "\\(P(X=k)=\\frac{\\binom{K}{k}\\binom{N-K}{n-k}}{\\binom{N}{n}}\\)",
+    "explanation": "整数 \\(0\\le K,n\\le N\\)。当たり \\(k\\) 個とはずれ \\(n-k\\) 個を選ぶ組合せ数を全抽出組合せ数で割る。可能な \\(k\\) は \\(\\max(0,n-N+K)\\le k\\le\\min(n,K)\\)。",
+    "tags": [
+      "超幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/超幾何分布",
+    "variant": "formula_recall_pmf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0009",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "超幾何分布",
+    "type": "formula",
+    "question": "\\(N>1\\) 個中 \\(K\\) 個が当たりの母集団から \\(n\\) 個を単純無作為に非復元抽出する。\\(p=K/N\\) とおくと当たり数 \\(X\\) の分散は？",
+    "answer": "\\(\\operatorname{Var}(X)=np(1-p)\\frac{N-n}{N-1}\\)",
+    "explanation": "非復元抽出では当たり指標間の依存が生じるので、二項分布の分散に有限母集団補正 \\((N-n)/(N-1)\\) がかかる。全数抽出 \\(n=N\\) なら分散は0。",
+    "tags": [
+      "超幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/超幾何分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0010",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "一様分布",
+    "type": "formula",
+    "question": "\\(a<b\\) とし、連続一様分布 \\(U(a,b)\\) の区間内の確率密度 \\(f(x)\\) を表せ。",
+    "answer": "\\(f(x)=1/(b-a)\\quad(a<x<b)\\)",
+    "explanation": "密度の高さが一定で、幅 \\(b-a\\) を掛けた面積が1になる。区間外は密度0。端点の値の取り方は確率に影響しない。",
+    "tags": [
+      "一様分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/一様分布",
+    "variant": "formula_recall_pdf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0011",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "一様分布",
+    "type": "formula",
+    "question": "\\(a<b\\) の連続一様分布 \\(X\\sim U(a,b)\\) の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=(b-a)^2/12\\)",
+    "explanation": "一様分布の平均は区間中央 \\((a+b)/2\\)。平均まわりの二乗偏差を区間全体で積分するとこの式を得る。平行移動では分散は変わらず、幅の二乗に比例する。",
+    "tags": [
+      "一様分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/一様分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0012",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率母数 \\(\\lambda>0\\) の指数分布に従う待ち時間 \\(X\\) の累積分布関数 \\(F(x)=P(X\\le x)\\) を \\(x\\ge0\\) で表せ。",
+    "answer": "\\(F(x)=1-e^{-\\lambda x}\\)",
+    "explanation": "密度 \\(\\lambda e^{-\\lambda t}\\) を0から \\(x\\) まで積分する。\\(x<0\\) では \\(F(x)=0\\)。生存確率 \\(P(X>x)=e^{-\\lambda x}\\) とは補集合の関係にある。",
+    "tags": [
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "formula_recall_cdf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0013",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率母数 \\(\\lambda>0\\) の指数分布 \\(X\\) の分散を \\(\\lambda\\) で表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=1/\\lambda^2\\)",
+    "explanation": "指数分布では平均 \\(1/\\lambda\\) と標準偏差 \\(1/\\lambda\\) が等しい。分散は標準偏差の二乗なので \\(1/\\lambda^2\\)。尺度母数を使う流儀とは区別する。",
+    "tags": [
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0014",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\)、分散 \\(\\sigma^2>0\\) の正規分布の確率密度関数 \\(f(x)\\) を表せ。",
+    "answer": "\\(f(x)=\\frac{1}{\\sqrt{2\\pi}\\sigma}\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)\\)",
+    "explanation": "\\(\\sigma>0\\) は標準偏差。指数部分が平均からの距離を評価し、前の係数は全実数上の積分を1にする。密度の値は一点の確率ではない。",
+    "tags": [
+      "正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "formula_recall_pdf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0015",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ベルヌーイ分布",
+    "type": "formula",
+    "question": "\\(P(X=1)=p\\)、\\(P(X=0)=1-p\\) のベルヌーイ変数 \\(X\\) の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=p(1-p)\\)",
+    "explanation": "\\(X^2=X\\) なので \\(E[X^2]=E[X]=p\\)。分散は \\(E[X^2]-E[X]^2=p-p^2\\)。成功の有無を0と1で表す場合の式。",
+    "tags": [
+      "ベルヌーイ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ベルヌーイ分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0016",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "二項分布の正規近似",
+    "type": "formula",
+    "question": "\\(X\\sim B(n,p)\\)、\\(0<p<1\\) で正規近似が十分妥当とする。整数 \\(k\\) に対する \\(P(X\\le k)\\) の連続修正付き近似を、標準正規分布の累積分布関数 \\(\\Phi\\) で表せ。",
+    "answer": "\\(P(X\\le k)\\approx\\Phi\\left(\\frac{k+0.5-np}{\\sqrt{np(1-p)}}\\right)\\)",
+    "explanation": "成功回数の整数 \\(k\\) までを連続分布の \\(k+0.5\\) までに対応させる。二項分布の平均 \\(np\\)、標準偏差 \\(\\sqrt{np(1-p)}\\) で標準化する。\\(np,n(1-p)\\) が十分大きい場合の近似であり厳密な等式ではない。",
+    "tags": [
+      "二項分布の正規近似",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/二項分布の正規近似",
+    "variant": "formula_recall_continuity_correction",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0144",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "concept",
+    "question": "未知の平均μを持つ正規観測の分散σ²は既知、事前μは平均m0、分散v0の正規分布とする。 事前分散を小さくした場合、どの標本でも真の母平均へ近づくと保証されるか。",
+    "answer": "保証されない。",
+    "explanation": "強い事前が誤っていれば偏った事後推定になり得る。",
+    "tags": [
+      "ベイズ統計",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0151",
+    "grade": "準1級",
+    "category": "シミュレーション",
+    "subcategory": "モンテカルロ法",
+    "type": "concept",
+    "question": "独立一様乱数Uを用い0から1までの関数gの積分を推定する。 g(U)の分散が大きいと同じ反復数で精度はどうなるか。",
+    "answer": "低下する。",
+    "explanation": "標本平均の分散はg(U)の分散を反復数で割った値。",
+    "tags": [
+      "シミュレーション",
+      "モンテカルロ法"
+    ],
+    "family_id": "シミュレーション/モンテカルロ法",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0152",
+    "grade": "準1級",
+    "category": "シミュレーション",
+    "subcategory": "モンテカルロ法",
+    "type": "concept",
+    "question": "独立一様乱数Uを用い0から1までの関数gの積分を推定する。 独立反復数が増えれば任意の発散積分を有限値として正確に求められるか。",
+    "answer": "求められない。",
+    "explanation": "期待値の存在など大数の法則の条件が必要である。",
+    "tags": [
+      "シミュレーション",
+      "モンテカルロ法"
+    ],
+    "family_id": "シミュレーション/モンテカルロ法",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0154",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "グラフィカルモデル",
+    "type": "concept",
+    "question": "3変数X,Y,ZについてチェーンX→Y→Zと分岐X←Y→Zの2つのDAGを比較する。 観測データの条件付き独立だけから両グラフを一般に区別できるか。",
+    "answer": "区別できない。",
+    "explanation": "同じ骨格と非遮蔽合流点を持つマルコフ同値なグラフである。",
+    "tags": [
+      "統計的因果推論",
+      "グラフィカルモデル"
+    ],
+    "family_id": "統計的因果推論/グラフィカルモデル",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0160",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア基準",
+    "type": "concept",
+    "question": "処置Xと結果Yに共通原因Zがある。Zを観測しているが、Zの一部の値で処置群が全く存在しない。 オーバーラップの良い対象だけに限定する場合、報告上何を明確にするか。",
+    "answer": "推定対象集団が変わること。",
+    "explanation": "限定集団の平均効果と元の全母集団の平均効果は異なり得る。",
+    "tags": [
+      "統計的因果推論",
+      "バックドア基準"
+    ],
+    "family_id": "統計的因果推論/バックドア基準",
+    "variant": "interpretation",
+    "difficulty": "standard"
   }
 ]
