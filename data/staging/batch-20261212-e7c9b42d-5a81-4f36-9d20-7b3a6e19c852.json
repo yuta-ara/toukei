@@ -1018,5 +1018,345 @@
     "family_id": "回帰とモデル/交差検証",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0061",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "中心化済み確率ベクトル \\(X\\) の共分散行列を \\(\\Sigma\\) とする。単位ベクトル \\(v\\) 方向の主成分候補 \\(v^\\top X\\) の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(v^\\top X)=v^\\top\\Sigma v\\)",
+    "explanation": "線形結合の分散公式。単位長制約のもとで最大化するのが第一主成分の考え方。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0062",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "共分散行列の固有値を \\(\\lambda_1\\ge\\cdots\\ge\\lambda_d\\ge0\\)、総分散を正とする。第j主成分の寄与率を表せ。",
+    "answer": "\\(\\frac{\\lambda_j}{\\sum_{k=1}^d\\lambda_k}\\)",
+    "explanation": "主成分分散が総分散に占める割合を示す。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0063",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "共分散行列の固有値 \\(\\lambda_1\\ge\\cdots\\ge\\lambda_d\\ge0\\) の和が正とする。上位 \\(m\\) 個の主成分の累積寄与率を表せ。",
+    "answer": "\\(\\frac{\\sum_{j=1}^m\\lambda_j}{\\sum_{j=1}^d\\lambda_j}\\)",
+    "explanation": "残した主成分が説明する分散の割合。予測情報の保持率とは限らない。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0064",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "共通因子モデル \\(X=\\Lambda F+\\varepsilon\\) で因子の共分散が \\(I\\)、独自因子の共分散が \\(\\Psi\\)、両者が無相関のとき、観測共分散を表せ。",
+    "answer": "\\(\\Sigma=\\Lambda\\Lambda^\\top+\\Psi\\)",
+    "explanation": "共通因子による共分散と独自因子による共分散を加える。直交因子の規約。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0065",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "直交標準因子が \\(q\\) 個あり、変数 \\(i\\) の因子負荷量を \\(\\lambda_{ij}\\) とする。この変数の共通性を表せ。",
+    "answer": "\\(h_i^2=\\sum_{j=1}^q\\lambda_{ij}^2\\)",
+    "explanation": "標準直交因子の線形結合の分散は負荷量の二乗和。斜交因子では一般に因子共分散を含める。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0066",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "二つのベクトル \\(x,y\\) の共通尺度となる正定値共分散行列を \\(\\Sigma\\) とする。マハラノビス距離を表せ。",
+    "answer": "\\(d(x,y)=\\sqrt{(x-y)^\\top\\Sigma^{-1}(x-y)}\\)",
+    "explanation": "相関と尺度を考慮する距離。二乗距離と区別して平方根を取る。",
+    "tags": [
+      "多変量解析",
+      "判別分析"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0067",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "各群が共通の正定値共分散 \\(\\Sigma\\) をもつ多変量正規分布で、群kの平均 \\(\\mu_k\\)、正の事前確率 \\(\\pi_k\\) とする。線形判別スコアを群共通項を除いて表せ。",
+    "answer": "\\(\\delta_k(x)=x^\\top\\Sigma^{-1}\\mu_k-\\frac12\\mu_k^\\top\\Sigma^{-1}\\mu_k+\\log\\pi_k\\)",
+    "explanation": "正規密度と事前確率の積の対数から全群共通項を除く。最大スコアの群へ分類する。",
+    "tags": [
+      "多変量解析",
+      "判別分析"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0068",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "観測ベクトル \\(x_i\\) をK個の非空クラスター \\(C_k\\) に割り当て、中心を \\(\\mu_k\\) とする。k-meansが最小化する群内平方和を表せ。",
+    "answer": "\\(\\sum_{k=1}^K\\sum_{i\\in C_k}\\|x_i-\\mu_k\\|_2^2\\)",
+    "explanation": "各観測と所属中心のユークリッド距離の二乗を加える。尺度の選択が結果に影響する。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0069",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "ユークリッド距離の二乗を使うk-meansで、非空クラスター \\(C_k\\) の割当を固定したときの最適中心を表せ。",
+    "answer": "\\(\\mu_k=\\frac1{|C_k|}\\sum_{i\\in C_k}x_i\\)",
+    "explanation": "群内平方和を中心で微分すると群内平均が最小点となる。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0070",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "formula",
+    "question": "二群の確率ベクトル \\(X,Y\\) の共分散ブロックを \\(\\Sigma_{XX},\\Sigma_{YY},\\Sigma_{XY}\\) とする。分散が正の線形結合 \\(a^\\top X,b^\\top Y\\) の相関を表せ。",
+    "answer": "\\(\\frac{a^\\top\\Sigma_{XY}b}{\\sqrt{(a^\\top\\Sigma_{XX}a)(b^\\top\\Sigma_{YY}b)}}\\)",
+    "explanation": "線形結合間の共分散を両標準偏差の積で割る。正準相関分析はこの値を最大化する。",
+    "tags": [
+      "多変量解析",
+      "正準相関分析"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0071",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "k群の観測 \\(y_{ij}\\)、群サイズ \\(n_i\\)、群平均 \\(\\bar y_i\\)、全観測の平均 \\(\\bar y\\) を用い、群間平方和を表せ。",
+    "answer": "\\(SS_B=\\sum_{i=1}^k n_i(\\bar y_i-\\bar y)^2\\)",
+    "explanation": "群平均の全平均からの偏差を群サイズで重み付けして二乗和を取る。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0072",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "k群の観測 \\(y_{ij}\\)、群サイズ \\(n_i\\)、群平均 \\(\\bar y_i\\) で群内平方和を表せ。",
+    "answer": "\\(SS_W=\\sum_{i=1}^k\\sum_{j=1}^{n_i}(y_{ij}-\\bar y_i)^2\\)",
+    "explanation": "各観測と所属群の平均の差を二乗して加える。群間の差は含めない。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0073",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "一元配置で群数 \\(k\\ge2\\)、全観測数 \\(N>k\\)、群間平方和 \\(SS_B\\)、正の群内平方和 \\(SS_W\\) とする。等分散正規独立誤差モデルでのF統計量を表せ。",
+    "answer": "\\(F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}\\)",
+    "explanation": "群間平均平方を群内平均平方で割る。帰無仮説下の自由度はk−1とN−k。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0074",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "要因Aがa水準、要因Bがb水準、各セルr回反復の釣合い型二元配置で交互作用を含む。残差自由度を表せ。",
+    "answer": "\\(ab(r-1)\\)",
+    "explanation": "各セルで平均を1個推定するため、セル当たりr−1の自由度が残る。",
+    "tags": [
+      "実験計画",
+      "二元配置分散分析"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0075",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "交互作用",
+    "type": "formula",
+    "question": "要因Aがa水準、要因Bがb水準の完全な二元配置で、全セル観測がある場合のAとBの交互作用自由度を表せ。",
+    "answer": "\\((a-1)(b-1)\\)",
+    "explanation": "それぞれの主効果で独立な対比の数を掛け合わせる。",
+    "tags": [
+      "実験計画",
+      "交互作用"
+    ],
+    "family_id": "実験計画/交互作用",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0076",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "各セルr回の釣合い型二元配置でAがa水準、Bがb水準、セル平均 \\(\\bar y_{ij}\\)、各要因の周辺平均 \\(\\bar y_{i\\cdot},\\bar y_{\\cdot j}\\)、全平均 \\(\\bar y_{\\cdot\\cdot}\\) とする。交互作用平方和を表せ。",
+    "answer": "\\(SS_{AB}=r\\sum_{i=1}^a\\sum_{j=1}^b(\\bar y_{ij}-\\bar y_{i\\cdot}-\\bar y_{\\cdot j}+\\bar y_{\\cdot\\cdot})^2\\)",
+    "explanation": "セル平均から加法的な主効果による予測値を除いた差を評価する。",
+    "tags": [
+      "実験計画",
+      "二元配置分散分析"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0077",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "反復あり釣合い型二元配置でAがa水準、Bがb水準、各セルr回。セル平均を \\(\\bar y_{ij}\\)、観測を \\(y_{ijk}\\) とするとき残差平方和を表せ。",
+    "answer": "\\(SS_E=\\sum_{i=1}^a\\sum_{j=1}^b\\sum_{k=1}^r(y_{ijk}-\\bar y_{ij})^2\\)",
+    "explanation": "交互作用を含めたセル平均からの偏差で誤差を測る。",
+    "tags": [
+      "実験計画",
+      "二元配置分散分析"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0078",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "多重比較",
+    "type": "formula",
+    "question": "m個の仮説を同時検定し、家族内第1種過誤率を \\(\\alpha\\) 以下に抑えるボンフェローニ法の各検定の有意水準を表せ。",
+    "answer": "\\(\\alpha_{\\mathrm{each}}=\\frac{\\alpha}{m}\\)",
+    "explanation": "和事象の確率の上界を利用するため検定間の独立性は不要。",
+    "tags": [
+      "実験計画",
+      "多重比較"
+    ],
+    "family_id": "実験計画/多重比較",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0079",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "多重比較",
+    "type": "formula",
+    "question": "m個の検定の未調整p値の一つを \\(p\\) とする。ボンフェローニ調整後のp値を表せ。",
+    "answer": "\\(p_{\\mathrm{adj}}=\\min(1,mp)\\)",
+    "explanation": "検定数倍して1を上限とする。家族全体の有意水準と比較できる。",
+    "tags": [
+      "実験計画",
+      "多重比較"
+    ],
+    "family_id": "実験計画/多重比較",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0080",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "交互作用",
+    "type": "formula",
+    "question": "二水準ずつの完全二元配置でセル母平均を \\(\\mu_{ij}\\) とする。Aの水準2と1の差がBの水準2と1でどれだけ変わるかを示す交互作用対比を表せ。",
+    "answer": "\\((\\mu_{22}-\\mu_{12})-(\\mu_{21}-\\mu_{11})\\)",
+    "explanation": "Bの各水準でAの効果を求め、その差を取る。加法モデルならこの対比は0。",
+    "tags": [
+      "実験計画",
+      "交互作用"
+    ],
+    "family_id": "実験計画/交互作用",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
