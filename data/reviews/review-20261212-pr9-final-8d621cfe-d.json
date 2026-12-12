@@ -1,0 +1,74 @@
+[
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0121",
+    "question_sha256": "254ad36057f0aaa73fb7a388a33660f63822b1dfa65ce57b44a50f2a2c4cccb3",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "共通のZによる完全依存でも弱定常となる適用例。STAT-0091の定義とは異なる。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643311566 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645825227 の採点・内容SHA-256実計算一致。最新本番の関連論点比較済み。公式2027年版p2。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0123",
+    "question_sha256": "85918eae18dd969616e86d947fce33de65ccd0a79c269cabfd503f523f4e9bdc",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "弱定常でも時間平均が一致しない具体的反例。エルゴード性の補助論点として範囲内。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643311566 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645825227 の採点・内容SHA-256実計算一致。最新本番の関連論点比較済み。公式2027年版p2。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0132",
+    "question_sha256": "ae8439dd7d507f21e0f3d3f38cd05c6b0af1d77643cfe31fcf0613566205ce0a",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "分母0で未定義と0を明確に区別。ファイ係数の通常計算とは別目的。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643311566 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645825227 の採点・内容SHA-256実計算一致。最新本番の関連論点比較済み。公式2027年版p2。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0133",
+    "question_sha256": "5bf5ff110cc8ae7c4dbd8da59ce7e3e8ca4c752f6bbe9870490da289b1d2b151",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "ペアごとに観測集合が異なることを問う。完全ケースで変数追加する本番0199とは別目的。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643311566 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645825227 の採点・内容SHA-256実計算一致。最新本番の関連論点比較済み。公式2027年版p2。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  }
+]
