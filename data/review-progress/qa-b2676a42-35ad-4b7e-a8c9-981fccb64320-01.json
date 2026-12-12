@@ -1,0 +1,360 @@
+{
+  "role": "qa",
+  "status": "partial",
+  "source_path": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+  "source_blob": "f58c66e61fd338d38c3e04b498c6494d3b368253",
+  "source_main": "5af1ce9a1c8bbbb3b5144ff5c61b255f16ca5666",
+  "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+  "reviewer": "b2676a42-35ad-4b7e-a8c9-981fccb64320",
+  "scope_reference": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）",
+  "hash_method": "sorted-key UTF8 compact JSON SHA256 JS; abc/empty known tests passed",
+  "duplicate_check": "main 19問題JSON（隔離含む）全件とのNFKC・空白除去・小文字比較で一致なし、対象20問内一致なし。同時生成ブランチの全件比較未実施。統合時厳密に再確認。",
+  "unperformed": [
+    "Python lint",
+    "実レンダリング",
+    "独立数理",
+    "全並行候補の完全一致"
+  ],
+  "records": [
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0001",
+      "question_sha256": "ecbb43716f34962d045806ce28c4c4c52799b73eeee57c3a9b5b887e792c73a7",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "等重み平均の総和式、nの意味と単位を示す。基本の中心傾向。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0002",
+      "question_sha256": "45224dc6e97984b46583ec560e11aba906c19a7ad0ae48b6d21536eb981d7973",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "度数を重みとする平均、階級値では近似という注意が有用。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0003",
+      "question_sha256": "b6632185a50fcc0b0fd97ed5014520e12c66465f159fec4535eb28de8ca0443a",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "n>1、独立同分布と有限分散、自由度n−1の条件を明記。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0004",
+      "question_sha256": "50c96355b62bc9e1b59a857bc24231203754fe2f76056d408b5a220469cb3442",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "平方和展開を想起させる別形式、分母nとの区別あり。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0005",
+      "question_sha256": "70198f4918a9b3127314f29fce5b60777c50e087a28d39773aed571878ea69f6",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "非負平方根・単位・不偏性の誤解防止が明確。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0006",
+      "question_sha256": "4104e15c1f967c30e98aae58a76dd3cde358414f3d209b48b9104bd56a6add26",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "Q3−Q1の定義とレンジの区別。中央50%は近似的説明として適切。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0007",
+      "question_sha256": "4927cec28b158608489bde00566255e45e930a27576d0521b096fd9675a31a6f",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "下側フェンスを想起。IQRの略号は解説で展開、異常の保証ではない。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0008",
+      "question_sha256": "db332dc8a16ea9a23639dc1e20b5ae28f16df46b9601f600c6dd9eddd0c0d3a2",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "上側フェンスとひげ端の区別が適切。IQRは標準的略号。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0009",
+      "question_sha256": "f53071e91a01db3a80ff82de0ea82aa8780a96e41b2046f34de67c275ef86d40",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "正の標準偏差を明示し、負の標準得点の意味まで説明。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0010",
+      "question_sha256": "bce1765fa56492cce84e52d349664e813169bcc453e7f86a221bc4937667888a",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "標準得点からの逆変換という別方向想起。尺度と中心の復元。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0011",
+      "question_sha256": "3032fa10dd30bbabdfe24c59b8390f25245f98c5581492c0a3e9da5e9a77b54c",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "正の平均、比率尺度、百分率表記との区別が明確。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0012",
+      "question_sha256": "5cc9cdba635f0d8c7a40bb202aff8949d7b5a2aa97b50ee10166ff100ae867e9",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "対応する組、分母n−1を指定。符号の直感を解説。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0013",
+      "question_sha256": "155a0e242be78b6fdd9432d59618d8eb1b88e44a6a6ed9aefaa714b9d25ed7d0",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "両標準偏差正、共分散と標準偏差の分母整合を明記。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0014",
+      "question_sha256": "2bfd353f5592b6ff19a7117057bafd46611dea351093c836da58c7bd18e511f5",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "分母正の条件、残差相関と因果の区別。zは第三変数として読み取れる。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0015",
+      "question_sha256": "28b60abce2a5ed377d6023913fb97b4c65d388c6ce64a21176a159276611e0a9",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "正値条件、積のn乗根、複利の利用例。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0016",
+      "question_sha256": "a061740a3f1b525c731349ba75b2a2f645bdbf6610d70b7e3a684b0d01ac74c3",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "前年の正値・小数表示を指定。百分率への変換も明記。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0017",
+      "question_sha256": "27499d629d2dac46e0f3598dfa8f257ccb8b9482d0bdedf33db180a5b2532e01",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "初期・最終値正、期間数正、累乗式から導出し算術平均との違いを示す。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0018",
+      "question_sha256": "b27c98e76e22735717d8f2036f6e06d620651df09756a5aa27f217f6e7f93ac6",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "基準値正と基準100が明示。120の解釈例が有用。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0019",
+      "question_sha256": "8daecf7ba0d205812528cd8e10c87599b5235d9b99c4e2b4e07f0a1b604347b6",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "後方移動平均の範囲が明確、中心化移動平均との差を示す。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0020",
+      "question_sha256": "3ce9805852ccf410ce782adbcc043c544e5eb34437efa74f0c5804c28178a98e",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "最大最小差と極端値への感度。単独の式再生問題。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "同時生成ブランチ横断完全一致",
+        "MathJax実表示"
+      ]
+    }
+  ]
+}
