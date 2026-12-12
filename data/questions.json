@@ -6719,5 +6719,158 @@
     "family_id": "時系列/MAモデル",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0066",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "標本サイズ設計",
+    "type": "concept",
+    "question": "既知分散σ²の独立正規平均について両側検定を設計する。 2群の比較で費用と分散が同じ場合、固定総標本数をどのように配分すると平均差の分散が小さいか。",
+    "answer": "均等配分。",
+    "explanation": "独立平均差の分散はσ²(1/n1+1/n2)で、和固定なら均等で最小。",
+    "tags": [
+      "仮説検定",
+      "標本サイズ設計"
+    ],
+    "family_id": "仮説検定/標本サイズ設計",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0067",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "標本サイズ設計",
+    "type": "concept",
+    "question": "既知分散σ²の独立正規平均について両側検定を設計する。 標本数を決めるとき過去の研究で有意だったという情報だけで十分か。",
+    "answer": "不十分。",
+    "explanation": "効果の大きさ、ばらつき、目標検出力、有意水準等を定める。",
+    "tags": [
+      "仮説検定",
+      "標本サイズ設計"
+    ],
+    "family_id": "仮説検定/標本サイズ設計",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0070",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "適合度検定",
+    "type": "concept",
+    "question": "6カテゴリの適合度検定で期待確率をパラメータ1個から推定する。 観測度数が0のセルでも期待度数が正ならPearson寄与は0か。",
+    "answer": "0ではない。",
+    "explanation": "寄与は \\((0-E)^2/E=E\\)。",
+    "tags": [
+      "仮説検定",
+      "適合度検定"
+    ],
+    "family_id": "仮説検定/適合度検定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0072",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "適合度検定",
+    "type": "concept",
+    "question": "6カテゴリの適合度検定で期待確率をパラメータ1個から推定する。 適合度の非棄却は候補分布が唯一の正しいモデルであることを示すか。",
+    "answer": "示さない。",
+    "explanation": "他の分布もデータと整合し得る。検出力にも限界がある。",
+    "tags": [
+      "仮説検定",
+      "適合度検定"
+    ],
+    "family_id": "仮説検定/適合度検定",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0073",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位和検定",
+    "type": "calculation",
+    "question": "独立な2群の標本値はA={1,3}、B={2,4}で同順位なし。 全体を昇順に順位付けしたAの順位和は？",
+    "answer": "4。",
+    "explanation": "Aの順位は1と3。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位和検定"
+    ],
+    "family_id": "ノンパラメトリック/順位和検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0074",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位和検定",
+    "type": "calculation",
+    "question": "独立な2群の標本値はA={1,3}、B={2,4}で同順位なし。 AがBより大きいペア数で定義したUは？",
+    "answer": "1。",
+    "explanation": "Aの3がBの2を上回る組のみ該当する。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位和検定"
+    ],
+    "family_id": "ノンパラメトリック/順位和検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0078",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "符号付順位検定",
+    "type": "calculation",
+    "question": "独立な対応差は-2,+2,+5である。 正の順位和は？",
+    "answer": "4.5。",
+    "explanation": "+2の1.5と+5の3を足す。",
+    "tags": [
+      "ノンパラメトリック",
+      "符号付順位検定"
+    ],
+    "family_id": "ノンパラメトリック/符号付順位検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0079",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "符号付順位検定",
+    "type": "concept",
+    "question": "独立な対応差は-2,+2,+5である。 同順位がある場合、連続で同順位なしの正確帰無分布をそのまま使うことに問題はあるか。",
+    "answer": "ある。",
+    "explanation": "同順位によって統計量の取り得る値と分布が変わる。補正等が必要。",
+    "tags": [
+      "ノンパラメトリック",
+      "符号付順位検定"
+    ],
+    "family_id": "ノンパラメトリック/符号付順位検定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0080",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "符号付順位検定",
+    "type": "concept",
+    "question": "独立な対応差は-2,+2,+5である。 差の絶対値が大きいほど実数の大きさそのものが順位和に比例して加算されるか。",
+    "answer": "されない。",
+    "explanation": "使用するのは順位であり、絶対値の比はそのまま反映しない。",
+    "tags": [
+      "ノンパラメトリック",
+      "符号付順位検定"
+    ],
+    "family_id": "ノンパラメトリック/符号付順位検定",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
