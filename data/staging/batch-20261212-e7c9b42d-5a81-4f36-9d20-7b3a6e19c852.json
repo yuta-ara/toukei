@@ -678,5 +678,345 @@
     "family_id": "統計的推測/最尤推定",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0041",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "応答ベクトル \\(y\\)、列フルランクの計画行列 \\(X\\) に対して、通常最小二乗推定量を行列で表せ。",
+    "answer": "\\(\\hat\\beta=(X^\\top X)^{-1}X^\\top y\\)",
+    "explanation": "残差平方和の微分を0とする正規方程式を解く。列フルランクなら逆行列が存在する。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0042",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "線形回帰 \\(y=X\\beta+\\varepsilon\\) で計画行列 \\(X\\) は固定・列フルランク、誤差共分散は \\(\\sigma^2 I\\) とする。OLS係数の共分散行列を表せ。",
+    "answer": "\\(\\operatorname{Cov}(\\hat\\beta)=\\sigma^2(X^\\top X)^{-1}\\)",
+    "explanation": "推定量は誤差の線形変換であるため、共分散行列を変換すると得られる。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0043",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "列フルランクの計画行列 \\(X\\) において最小二乗の当てはめ値を \\(Hy\\) と書くとき、ハット行列 \\(H\\) を表せ。",
+    "answer": "\\(H=X(X^\\top X)^{-1}X^\\top\\)",
+    "explanation": "応答を計画行列の列空間へ直交射影する行列。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0044",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "ハット行列 \\(H\\) と応答 \\(y\\) からOLS残差ベクトル \\(e\\) を表せ。",
+    "answer": "\\(e=(I-H)y\\)",
+    "explanation": "観測値から射影による当てはめ値を引く。Iは観測数次元の単位行列。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0045",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "観測数 \\(n\\)、切片を含む係数数 \\(p\\) の列フルランク線形回帰で \\(n>p\\) とする。等分散・平均0の誤差分散の不偏推定量を残差 \\(e_i\\) で表せ。",
+    "answer": "\\(s^2=\\frac{\\sum_{i=1}^n e_i^2}{n-p}\\)",
+    "explanation": "推定した係数数だけ残差の自由度を消費する。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0046",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片付き回帰で観測数 \\(n\\)、切片込み係数数 \\(p<n\\)、残差平方和 \\(SSE\\)、全平方和 \\(SST>0\\) とする。自由度調整済み決定係数を表せ。",
+    "answer": "\\(\\bar R^2=1-\\frac{SSE/(n-p)}{SST/(n-1)}\\)",
+    "explanation": "説明変数数の増加に対する補正を行う。通常の決定係数と異なり負になる場合もある。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0047",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "同じ \\(n\\) 観測で正規等分散誤差の入れ子線形回帰を比較する。制約モデルの残差平方和 \\(SSE_R\\)、完全モデルの \\(SSE_F>0\\)、係数数 \\(p_R<p_F<n\\) のとき部分F統計量を表せ。",
+    "answer": "\\(F=\\frac{(SSE_R-SSE_F)/(p_F-p_R)}{SSE_F/(n-p_F)}\\)",
+    "explanation": "追加係数による平方和減少を完全モデルの残差平均平方と比較する。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0048",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "多重共線性",
+    "type": "formula",
+    "question": "説明変数 \\(x_j\\) を他の説明変数と切片で回帰した決定係数を \\(R_j^2<1\\) とする。分散拡大係数を表せ。",
+    "answer": "\\(VIF_j=\\frac1{1-R_j^2}\\)",
+    "explanation": "他変数で説明できる割合が高いと係数推定の分散が大きくなる。",
+    "tags": [
+      "回帰とモデル",
+      "多重共線性"
+    ],
+    "family_id": "回帰とモデル/多重共線性",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0049",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "一般化線形モデル",
+    "type": "formula",
+    "question": "条件付き平均 \\(\\mu_i=E[Y_i\\mid x_i]\\)、リンク関数 \\(g\\) を用いたGLMの線形予測子を表せ。",
+    "answer": "\\(g(\\mu_i)=x_i^\\top\\beta\\)",
+    "explanation": "応答の平均をリンク関数で変換して説明変数の線形結合と結び付ける。",
+    "tags": [
+      "回帰とモデル",
+      "一般化線形モデル"
+    ],
+    "family_id": "回帰とモデル/一般化線形モデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0050",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) のロジットリンクを表せ。",
+    "answer": "\\(g(p)=\\log\\frac{p}{1-p}\\)",
+    "explanation": "成功オッズの自然対数。確率の区間を実数全体に変換する。",
+    "tags": [
+      "回帰とモデル",
+      "ロジスティック回帰"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0051",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "ロジスティック回帰の線形予測子を \\(\\eta\\) とするとき、逆リンクによる成功確率を表せ。",
+    "answer": "\\(p=\\frac1{1+e^{-\\eta}}\\)",
+    "explanation": "ロジット方程式をpについて解く。出力は0と1の間になる。",
+    "tags": [
+      "回帰とモデル",
+      "ロジスティック回帰"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0052",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "交互作用のないロジスティック回帰で他の説明変数を固定し、\\(x_j\\) が1増えるときのオッズ比を係数 \\(\\beta_j\\) で表せ。",
+    "answer": "\\(OR=e^{\\beta_j}\\)",
+    "explanation": "対数オッズが係数分だけ増えるのでオッズは指数倍される。確率比ではない。",
+    "tags": [
+      "回帰とモデル",
+      "ロジスティック回帰"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0053",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "独立ベルヌーイ応答 \\(y_i\\in\\{0,1\\}\\)、予測成功確率 \\(0<p_i<1\\) による対数尤度を表せ。",
+    "answer": "\\(\\ell=\\sum_{i=1}^n[y_i\\log p_i+(1-y_i)\\log(1-p_i)]\\)",
+    "explanation": "成功観測にはlog p、失敗観測にはlog(1−p)が寄与する。",
+    "tags": [
+      "回帰とモデル",
+      "ロジスティック回帰"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0054",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "ポアソン回帰で対数リンクを採用し、線形予測子を \\(x_i^\\top\\beta\\) とするとき平均応答を表せ。",
+    "answer": "\\(\\mu_i=e^{x_i^\\top\\beta}\\)",
+    "explanation": "逆リンクが指数関数なので期待回数が正に保たれる。",
+    "tags": [
+      "回帰とモデル",
+      "ポアソン回帰"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0055",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "曝露量 \\(t_i>0\\) をオフセットとするポアソン回帰で、単位曝露量当たりの率が \\(\\exp(x_i^\\top\\beta)\\) のとき期待回数を表せ。",
+    "answer": "\\(\\mu_i=t_i e^{x_i^\\top\\beta}\\)",
+    "explanation": "曝露時間などが長いほど期待回数が比例して増える。対数曝露量を係数1で加える。",
+    "tags": [
+      "回帰とモデル",
+      "ポアソン回帰"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0056",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "AIC",
+    "type": "formula",
+    "question": "最大対数尤度を \\(\\hat\\ell\\)、推定母数数を \\(k\\) とするとき、赤池情報量規準を表せ。",
+    "answer": "\\(AIC=-2\\hat\\ell+2k\\)",
+    "explanation": "適合度と母数数への罰則を合わせる。同一データに対する候補モデル間で小さい方を選ぶ。",
+    "tags": [
+      "回帰とモデル",
+      "AIC"
+    ],
+    "family_id": "回帰とモデル/AIC",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0057",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "BIC",
+    "type": "formula",
+    "question": "独立同分布の \\(n\\) 観測に対する最大対数尤度 \\(\\hat\\ell\\) と推定母数数 \\(k\\) からBICを表せ。",
+    "answer": "\\(BIC=-2\\hat\\ell+k\\log n\\)",
+    "explanation": "母数数に標本数の対数を掛ける罰則を用いる。比較対象は同じ観測データのモデル。",
+    "tags": [
+      "回帰とモデル",
+      "BIC"
+    ],
+    "family_id": "回帰とモデル/BIC",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0058",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化した応答 \\(y\\) と説明変数行列 \\(X\\) を用いる切片なしリッジ回帰で、罰則係数 \\(\\lambda>0\\) の目的関数を表せ（残差平方和に罰則を加える規約）。",
+    "answer": "\\(\\|y-X\\beta\\|_2^2+\\lambda\\|\\beta\\|_2^2\\)",
+    "explanation": "係数の二乗和に罰則を課し、推定の不安定さを抑える。",
+    "tags": [
+      "回帰とモデル",
+      "正則化"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0059",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化したデータ \\(X,y\\) を使う切片なしLASSO回帰で、残差平方和に係数のL1罰則を加えた目的関数を表せ。罰則係数を \\(\\lambda>0\\) とする。",
+    "answer": "\\(\\|y-X\\beta\\|_2^2+\\lambda\\sum_j|\\beta_j|\\)",
+    "explanation": "絶対値和の罰則により一部の推定係数がちょうど0になる場合がある。",
+    "tags": [
+      "回帰とモデル",
+      "正則化"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0060",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "交差検証",
+    "type": "formula",
+    "question": "\\(K\\) 分割交差検証で各検証集合を \\(V_k\\)、その外側で学習した予測器を \\(\\hat f_{-k}\\)、全標本数を \\(n\\) とする。観測当たり平均検証損失を損失関数 \\(L\\) で表せ。",
+    "answer": "\\(CV=\\frac1n\\sum_{k=1}^K\\sum_{i\\in V_k}L(y_i,\\hat f_{-k}(x_i))\\)",
+    "explanation": "各観測を学習に使わない予測器で評価する。集合サイズが異なる場合も観測ごとに等しく重み付けする。",
+    "tags": [
+      "回帰とモデル",
+      "交差検証"
+    ],
+    "family_id": "回帰とモデル/交差検証",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
