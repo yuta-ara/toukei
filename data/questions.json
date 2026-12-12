@@ -6125,5 +6125,226 @@
     "family_id": "ノンパラメトリック/順位検定",
     "variant": "definition",
     "difficulty": "basic"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0069",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "多重比較",
+    "type": "concept",
+    "question": "同時信頼区間と個別信頼区間を区別する必要があるのはなぜか。",
+    "answer": "複数の真の効果をすべて同時に覆う確率と、個々を覆う確率は異なるため。",
+    "explanation": "各区間を個別に95%にしても全体の被覆率は95%とは限らない。同時推測では比較の集合に対する被覆率を制御する。",
+    "tags": [
+      "実験計画",
+      "多重比較"
+    ],
+    "family_id": "実験計画/多重比較",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0070",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "多重比較",
+    "type": "concept",
+    "question": "三水準の因子で、中央水準と両端水準の平均を比較するために用いる線形結合は何と呼ばれるか。",
+    "answer": "対比（コントラスト）。",
+    "explanation": "例えば係数 \\((1,-2,1)\\) のように和が0となる線形結合で水準間の特定の差を表す。検定したい仮説を事前に明確化できる。",
+    "tags": [
+      "実験計画",
+      "多重比較"
+    ],
+    "family_id": "実験計画/多重比較",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0071",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "弱定常性",
+    "type": "concept",
+    "question": "弱定常な時系列でも各時点の分布全体が同じであると断定できるか。",
+    "answer": "断定できない。",
+    "explanation": "弱定常性が要求するのは有限で一定の平均と、時点差にのみ依存する共分散である。高次の分布の性質までは規定しない。",
+    "tags": [
+      "時系列",
+      "弱定常性"
+    ],
+    "family_id": "時系列/弱定常性",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0074",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "concept",
+    "question": "定数項cを含む定常AR(1)モデルの平均は定数項cそのものか。",
+    "answer": "一般には違う。",
+    "explanation": "\\(X_t=c+\\phi X_{t-1}+\\varepsilon_t\\) で平均0の雑音なら \\(\\mu=c+\\phi\\mu\\) より \\(\\mu=c/(1-\\phi)\\) となる。",
+    "tags": [
+      "時系列",
+      "ARモデル"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0081",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前分布",
+    "type": "concept",
+    "question": "事前分布を密度として積分すると無限大になる場合でも、ベイズ推定に利用されることがあるか。",
+    "answer": "あるが、事後分布が正規化可能かの確認が必要。",
+    "explanation": "非正則事前分布では事前自体は確率分布ではない。尤度との積が有限で正の積分を持つとき、正規化された事後分布を構成できる。",
+    "tags": [
+      "ベイズ統計",
+      "事前分布"
+    ],
+    "family_id": "ベイズ統計/事前分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0083",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後分布",
+    "type": "concept",
+    "question": "データ量を増やしても事前分布の影響が消えると無条件にはいえない理由は何か。",
+    "answer": "モデルの識別性や事前分布の台などの条件が必要だから。",
+    "explanation": "データが母数を区別できない場合や、事前分布が真値近傍を除外する場合は、事後分布が真値へ集中するとは限らない。",
+    "tags": [
+      "ベイズ統計",
+      "事後分布"
+    ],
+    "family_id": "ベイズ統計/事後分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0084",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "損失関数",
+    "type": "concept",
+    "question": "疾病スクリーニングの意思決定で見逃しの損失を誤警報より大きく設定すると、陽性判定の事後確率閾値は通常どう変化するか。",
+    "answer": "低くなる。",
+    "explanation": "単純な二択で誤判定時のみ損失があるなら、見逃し損失が大きいほど低い罹患確率でも陽性と判断する方が期待損失を抑えられる。",
+    "tags": [
+      "ベイズ統計",
+      "損失関数"
+    ],
+    "family_id": "ベイズ統計/損失関数",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0087",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "メトロポリス・ヘイスティングス法で提案された状態を常に採用しない理由は何か。",
+    "answer": "目標分布を定常分布として保つため。",
+    "explanation": "提案分布と目標密度の比に基づく受容確率を使い、棄却時は現在状態にとどまる。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0089",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "モンテカルロ法",
+    "type": "concept",
+    "question": "モンテカルロ積分で期待値が近似できる基本的な根拠となる定理は何か。",
+    "answer": "大数の法則。",
+    "explanation": "適切な分布から独立に乱数を生成し、関数値の標本平均を取ると、可積分性などの条件下で期待値に近づく。",
+    "tags": [
+      "ベイズ統計",
+      "モンテカルロ法"
+    ],
+    "family_id": "ベイズ統計/モンテカルロ法",
+    "variant": "definition",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0090",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ブートストラップ",
+    "type": "concept",
+    "question": "通常のブートストラップで標本の最大値の推定分布に注意が必要なのはなぜか。",
+    "answer": "再標本の最大値は元標本の最大値を超えられないため。",
+    "explanation": "分布端点の推定など非正則な統計量では通常の復元抽出が真の標本分布を十分近似しない場合がある。",
+    "tags": [
+      "ベイズ統計",
+      "ブートストラップ"
+    ],
+    "family_id": "ベイズ統計/ブートストラップ",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0092",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "concept",
+    "question": "追跡開始前にイベントを経験した人が研究の対象に入らない仕組みは、右打ち切りと同じか。",
+    "answer": "異なり、条件によって左切断に当たる。",
+    "explanation": "右打ち切りでは対象自体は観測されるがイベント時刻が不明である。左切断では登録時点までイベントなしという条件を満たす人だけが観測される。",
+    "tags": [
+      "その他",
+      "生存時間解析"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0099",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "ノンパラメトリック",
+    "type": "concept",
+    "question": "符号検定とWilcoxon符号付順位検定で、観測値の差に関して利用する情報はどう異なるか。",
+    "answer": "符号検定は差の符号、符号付順位検定は符号と絶対値の順位を利用する。",
+    "explanation": "順位を利用する方法は差の大きさの情報も使う一方、位置の検定として解釈する場合は対称性などの前提を確認する。",
+    "tags": [
+      "その他",
+      "ノンパラメトリック"
+    ],
+    "family_id": "その他/ノンパラメトリック",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0100",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "統計的因果推論",
+    "type": "concept",
+    "question": "傾向スコアが0または1に極めて近い対象が多いと逆確率重み付けで何が起こりやすいか。",
+    "answer": "重みが極端になり推定が不安定になる。",
+    "explanation": "逆確率の分母が小さくなると少数の観測の影響が大きくなる。重なりの確認や推定対象の見直しが必要になる。",
+    "tags": [
+      "その他",
+      "統計的因果推論"
+    ],
+    "family_id": "その他/統計的因果推論",
+    "variant": "interpretation",
+    "difficulty": "standard"
   }
 ]
