@@ -107,9 +107,9 @@
     "category": "記述統計",
     "subcategory": "共分散",
     "type": "concept",
-    "question": "共分散行列の対角成分に入る量は？",
-    "answer": "各変数の分散。",
-    "explanation": "\\(\\operatorname{Cov}(X,X)=V(X)\\) であり同じ変数同士の共分散は分散となる。",
+    "question": "同じ単位の測定値XとYで共分散が負なら、Xが平均より上の観測でYは必ず平均より下か。",
+    "answer": "必ずではない。",
+    "explanation": "共分散は偏差の積の平均であり、全観測に同じ符号関係を要求するものではない。",
     "tags": [
       "記述統計",
       "共分散"
@@ -277,9 +277,9 @@
     "category": "記述統計",
     "subcategory": "標準化",
     "type": "concept",
-    "question": "標準偏差0のデータを通常のz得点にできるか。",
-    "answer": "できない。",
-    "explanation": "全値が平均に等しいが分母も0なので通常の式は定義できない。",
+    "question": "平均との差を標準偏差ではなく四分位範囲で割った値を通常のz得点と呼べるか。",
+    "answer": "呼べない。",
+    "explanation": "通常のz得点は標準偏差を単位とする。四分位範囲による尺度化とは区別する。",
     "tags": [
       "記述統計",
       "標準化"
@@ -532,9 +532,9 @@
     "category": "確率分布",
     "subcategory": "二項分布",
     "type": "concept",
-    "question": "独立な二項変数の成功確率が共通なら、その和の試行回数は？",
-    "answer": "二つの試行回数の和。",
-    "explanation": "全試行をまとめても独立で成功確率一定のベルヌーイ試行になる。",
+    "question": "独立な二項変数の成功確率が異なる場合、合計を一つの二項分布とみなせるか。",
+    "answer": "一般にはみなせない。",
+    "explanation": "全試行の成功確率が共通であるという二項分布の条件を満たさない。",
     "tags": [
       "確率分布",
       "二項分布"
@@ -565,7 +565,7 @@
     "grade": "2級",
     "category": "確率分布",
     "subcategory": "ポアソン分布",
-    "type": "concept",
+    "type": "calculation",
     "question": "平均2のポアソン分布で1件発生の確率は0件の確率の何倍か。",
     "answer": "2倍。",
     "explanation": "\\(P(X=1)/P(X=0)=2e^{-2}/e^{-2}=2\\)。",
@@ -574,7 +574,7 @@
       "ポアソン分布"
     ],
     "family_id": "確率分布/ポアソン分布",
-    "variant": "interpretation",
+    "variant": "direct",
     "difficulty": "standard"
   },
   {
@@ -973,16 +973,16 @@
     "grade": "2級",
     "category": "推定",
     "subcategory": "母分散の信頼区間",
-    "type": "concept",
-    "question": "母分散の信頼区間を母標準偏差の信頼区間にする操作は？",
-    "answer": "両端の平方根を取る。",
-    "explanation": "非負領域で単調増加な変換なので被覆事象が対応する。",
+    "type": "calculation",
+    "question": "母分散の区間推定をg単位の測定からkg単位へ換算する場合、区間の両端は何倍になるか。",
+    "answer": "100万分の1。",
+    "explanation": "測定値は1000分の1となるので分散はその二乗の倍率になる。",
     "tags": [
       "推定",
       "母分散の信頼区間"
     ],
     "family_id": "推定/母分散の信頼区間",
-    "variant": "interpretation",
+    "variant": "direct",
     "difficulty": "standard"
   },
   {
@@ -1756,9 +1756,9 @@
     "category": "確率分布",
     "subcategory": "積率母関数",
     "type": "concept",
-    "question": "原点近傍で存在する積率母関数の原点での二階微分は？",
-    "answer": "\\(E[X^2]\\)。",
-    "explanation": "二次の原点まわりのモーメント。分散を得るには平均の二乗を引く。",
+    "question": "積率母関数を確率変数の値の代わりに原点で評価する場合、その値が分布によらず1になる理由は？",
+    "answer": "\\(e^{0X}=1\\) だから。",
+    "explanation": "期待値を取っても定数1であり、原点での値だけでは分布を識別できない。",
     "tags": [
       "確率分布",
       "積率母関数"
@@ -1875,9 +1875,9 @@
     "category": "確率分布",
     "subcategory": "多項分布",
     "type": "concept",
-    "question": "多項分布で異なる二カテゴリの個数の共分散が負となる理由は？",
-    "answer": "一試行で選べるカテゴリが一つだから。",
-    "explanation": "両カテゴリの確率が正なら共分散は \\(-np_ip_j\\) となる。",
+    "question": "多項分布のカテゴリ個数を全て並べたベクトルの共分散行列が特異になる理由は？",
+    "answer": "成分の合計が固定されているため。",
+    "explanation": "全成分の和の分散は0であり、定数和の方向に変動がない。",
     "tags": [
       "確率分布",
       "多項分布"
@@ -2674,9 +2674,9 @@
     "category": "回帰分析",
     "subcategory": "正則化",
     "type": "concept",
-    "question": "L1罰則とL2罰則を組み合わせる代表的な回帰法は？",
-    "answer": "Elastic Net。",
-    "explanation": "Lassoとリッジの特徴を組み合わせる。",
+    "question": "係数の絶対値を一定以下に制約する表現と罰則付き最小二乗の表現を比較すると、Lassoでは何の総量を制約するか。",
+    "answer": "係数の絶対値の和。",
+    "explanation": "L1制約は係数ベクトルのL1ノルムを制限し、対応する罰則付き問題と関係する。",
     "tags": [
       "回帰分析",
       "正則化"
@@ -2691,9 +2691,9 @@
     "category": "回帰分析",
     "subcategory": "予測評価",
     "type": "concept",
-    "question": "RMSEとMAEが同じ有限誤差集合について等しくなる条件は？",
-    "answer": "全絶対誤差が等しいこと。",
-    "explanation": "二乗平均平方根と算術平均の等号成立条件。",
+    "question": "目的変数の単位を円から千円へ変更すると、同じ予測誤差に対するRMSEの数値はどう変化するか。",
+    "answer": "1000分の1になる。",
+    "explanation": "二乗誤差は100万分の1になり、その平均の平方根を取ると元の尺度の倍率に戻る。",
     "tags": [
       "回帰分析",
       "予測評価"
@@ -3320,9 +3320,9 @@
     "category": "ベイズ統計",
     "subcategory": "MCMC",
     "type": "concept",
-    "question": "対象密度の正規化定数が未知でもMetropolis–Hastings法を使える理由は？",
-    "answer": "密度比で定数が相殺される。",
-    "explanation": "対象密度の比例式で受容確率を評価できる。",
+    "question": "Metropolis–Hastings法で現在状態の対象密度が正、提案状態の対象密度が0の場合、通常の受容確率は？",
+    "answer": "0。",
+    "explanation": "対象密度比の分子が0で、適切に定義された提案比を掛けても受容されない。",
     "tags": [
       "ベイズ統計",
       "MCMC"
