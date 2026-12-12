@@ -1,0 +1,128 @@
+[
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0106",
+    "question_sha256": "12ebc40dda6a021df4f905d4013b94266c0108e7b27610ee5660f71a487ef19e",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643327242 と独立教材担当 qa-20261212-1237-e7a904bc-831d-4b20-9f56-dc6a25a8e104（追加照合 -b） https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643630504 および https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643659294 の個別採点・同一ハッシュを照合。共通加法個人効果の相殺。差の分散や差の個数の問いとは別。 旧holdは未完了のみ。独立QAの公式2018/12/14範囲表、候補横断比較、静的LaTeX検査を採用。最終担当はSHA-256を実計算し一致、main本番とのID・正規化文・近傍と枠、対象相反記録を確認。実表示は別途。",
+    "revision_plan": "不要",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0107",
+    "question_sha256": "80825a113e5db11a0a81c5d7b557cb302b587829ac7cb6d7aa4e15755fefc9aa",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643327242 と独立教材担当 qa-20261212-1237-e7a904bc-831d-4b20-9f56-dc6a25a8e104（追加照合 -b） https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643630504 および https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643659294 の個別採点・同一ハッシュを照合。片側欠測で実測ペア差を作れないことの確認。欠測機構の注意。 旧holdは未完了のみ。独立QAの公式2018/12/14範囲表、候補横断比較、静的LaTeX検査を採用。最終担当はSHA-256を実計算し一致、main本番とのID・正規化文・近傍と枠、対象相反記録を確認。実表示は別途。",
+    "revision_plan": "不要",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 13,
+      "learning": 16
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0111",
+    "question_sha256": "4c7ae78d35e32dd3a0ac91d9d751598ae14ae69d1a82a5405a921c41276f7381",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643327242 と独立教材担当 qa-20261212-1237-e7a904bc-831d-4b20-9f56-dc6a25a8e104（追加照合 -b） https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643630504 および https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643659294 の個別採点・同一ハッシュを照合。対応二値の独立二群比率検定の前提違反。 旧holdは未完了のみ。独立QAの公式2018/12/14範囲表、候補横断比較、静的LaTeX検査を採用。最終担当はSHA-256を実計算し一致、main本番とのID・正規化文・近傍と枠、対象相反記録を確認。実表示は別途。",
+    "revision_plan": "不要",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 13,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0112",
+    "question_sha256": "0a73f4ea5c5921b19b8415e9fe7ca0bf73f15425e31fbb478777a27dbe002214",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643327242 と独立教材担当 qa-20261212-1237-e7a904bc-831d-4b20-9f56-dc6a25a8e104（追加照合 -b） https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643630504 および https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643659294 の個別採点・同一ハッシュを照合。個別検定の有意・非有意は群間差の検定でない。 旧holdは未完了のみ。独立QAの公式2018/12/14範囲表、候補横断比較、静的LaTeX検査を採用。最終担当はSHA-256を実計算し一致、main本番とのID・正規化文・近傍と枠、対象相反記録を確認。実表示は別途。",
+    "revision_plan": "不要",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0115",
+    "question_sha256": "a7402f707abd525a3f3964b84d1c53a0c14b18ffe369a000ff51c4087572c774",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643327242 と独立教材担当 qa-20261212-1237-e7a904bc-831d-4b20-9f56-dc6a25a8e104（追加照合 -b） https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643630504 および https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643659294 の個別採点・同一ハッシュを照合。等分散独立二群tの自由度7+11−2=16。 旧holdは未完了のみ。独立QAの公式2018/12/14範囲表、候補横断比較、静的LaTeX検査を採用。最終担当はSHA-256を実計算し一致、main本番とのID・正規化文・近傍と枠、対象相反記録を確認。実表示は別途。",
+    "revision_plan": "不要",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0116",
+    "question_sha256": "311217e0243805882c52843b25cd4d563a47a393e448bbdd88780399b98c2c6a",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643327242 と独立教材担当 qa-20261212-1237-e7a904bc-831d-4b20-9f56-dc6a25a8e104（追加照合 -b） https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643630504 および https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643659294 の個別採点・同一ハッシュを照合。不偏分散の自由度加重(5×4+10×10)/15=8。 旧holdは未完了のみ。独立QAの公式2018/12/14範囲表、候補横断比較、静的LaTeX検査を採用。最終担当はSHA-256を実計算し一致、main本番とのID・正規化文・近傍と枠、対象相反記録を確認。実表示は別途。",
+    "revision_plan": "不要",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0118",
+    "question_sha256": "8dbb99c68f36ba7964e510df33a7f75f7818781b2367ac3a52fdab12bca5cab4",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643327242 と独立教材担当 qa-20261212-1237-e7a904bc-831d-4b20-9f56-dc6a25a8e104（追加照合 -b） https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643630504 および https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643659294 の個別採点・同一ハッシュを照合。対応差SE=6/√9=2、t=4/2=2。 旧holdは未完了のみ。独立QAの公式2018/12/14範囲表、候補横断比較、静的LaTeX検査を採用。最終担当はSHA-256を実計算し一致、main本番とのID・正規化文・近傍と枠、対象相反記録を確認。実表示は別途。",
+    "revision_plan": "不要",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 18
+    }
+  }
+]
