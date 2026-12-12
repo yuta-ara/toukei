@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0021",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片を含む重回帰で説明変数が \\(x_1,\\ldots,x_p\\)、係数が \\(\\beta_0,\\ldots,\\beta_p\\) のとき、誤差の条件付き平均が0なら応答の条件付き平均を表せ。",
+    "answer": "\\(E[Y\\mid x_1,\\ldots,x_p]=\\beta_0+\\sum_{j=1}^p\\beta_j x_j\\)",
+    "explanation": "各説明変数の寄与を加算する。誤差の条件付き平均が0という前提により右辺は条件付き平均となる。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0022",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "交互作用のない加法的重回帰で他の説明変数を固定し、 \\(x_j\\) だけを \\(\\Delta\\) 増やすとき、条件付き平均応答の変化を係数 \\(\\beta_j\\) で表せ。",
+    "answer": "\\(\\Delta E[Y\\mid x]=\\beta_j\\Delta\\)",
+    "explanation": "加法モデルの差を取ると他の項が消える。係数だけで因果効果が保証されるわけではない。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0023",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片付き重回帰で、標本数 \\(n\\)、説明変数数 \\(p\\)、通常の決定係数 \\(R^2\\) とする。 \\(n>p+1\\) のとき自由度調整済み決定係数を表せ。",
+    "answer": "\\(\\bar R^2=1-(1-R^2)\\frac{n-1}{n-p-1}\\)",
+    "explanation": "残差と全変動をそれぞれの自由度で割って比較する。説明変数を増やしても必ず増えるわけではない。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0024",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片付きで説明変数 \\(p\\) 個の列が切片とともに線形独立な重回帰において、標本数 \\(n>p+1\\) のとき残差自由度を表せ。",
+    "answer": "\\(n-p-1\\)",
+    "explanation": "推定する係数は切片とp個の傾きでp+1個。残差の独立な方向の数はその分だけ減る。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0025",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "固定説明変数、平均0の独立等分散誤差、フルランクの切片付き重回帰で、標本数 \\(n>p+1\\)、説明変数数 \\(p\\) のとき誤差分散の不偏推定量を残差平方和 \\(\\mathrm{SSE}\\) で表せ。",
+    "answer": "\\(s_e^2=\\frac{\\mathrm{SSE}}{n-p-1}\\)",
+    "explanation": "係数p+1個を推定した後の残差自由度で割る。母誤差分散の推定値である。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0026",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "固定説明変数、独立正規等分散誤差、フルランクの切片付き重回帰で全傾き0を検定する。回帰平方和 \\(\\mathrm{SSR}\\)、残差平方和 \\(\\mathrm{SSE}>0\\)、説明変数数 \\(p\\ge1\\)、標本数 \\(n>p+1\\) のときF統計量を表せ。",
+    "answer": "\\(F=\\frac{\\mathrm{SSR}/p}{\\mathrm{SSE}/(n-p-1)}\\)",
+    "explanation": "回帰と残差の平均平方の比である。帰無仮説下では自由度p、n−p−1のF分布となる。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0027",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "固定説明変数・独立正規等分散誤差を仮定するフルランク重回帰で、係数 \\(\\beta_j=0\\) の検定に用いる統計量を推定係数 \\(\\hat\\beta_j\\) と正の標準誤差 \\(s_j\\) で表せ。",
+    "answer": "\\(t=\\frac{\\hat\\beta_j}{s_j}\\)",
+    "explanation": "0からの推定値の距離を推定標準誤差で標準化する。切片とp個の傾きがある場合の自由度はn−p−1である。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0028",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "ダミー変数",
+    "type": "formula",
+    "question": "切片付き回帰 \\(E[Y\\mid x,D]=\\beta_0+\\beta_1 x+\\beta_2 D\\) で、 \\(D=0,1\\) は2群を示す。xを固定したときD=1群とD=0群の平均応答の差を表せ。",
+    "answer": "\\(\\beta_2\\)",
+    "explanation": "Dを1と0にして引くと切片とxの項が消える。交互作用のないモデルなので差はxによらない。",
+    "tags": [
+      "ダミー変数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/ダミー変数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0029",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "独立正規等分散誤差の固定説明変数単回帰で、傾き推定値 \\(b\\)、正の標準誤差 \\(s_b\\)、標本数 \\(n>2\\) とする。自由度n−2のt分布の上側 \\(\\alpha/2\\) 点を \\(c\\) とするとき、母傾きの両側信頼区間を表せ。",
+    "answer": "\\([b-cs_b,\\ b+cs_b]\\)",
+    "explanation": "推定値からt分布の臨界値と標準誤差の積を引き足す。個々の観測値の予測区間とは異なる。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0030",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "説明変数固定、独立等分散誤差の切片付き単回帰で、標本数 \\(n>2\\)、残差標準偏差 \\(s_e\\)、 \\(S_{xx}=\\sum_i(x_i-\\bar x)^2>0\\) とする。 \\(x_*\\) における平均応答の推定標準誤差を表せ。",
+    "answer": "\\(s_e\\sqrt{\\frac1n+\\frac{(x_*-\\bar x)^2}{S_{xx}}}\\)",
+    "explanation": "切片と傾きの推定の不確かさを合わせた式。説明変数の平均点で最も小さく、新規個別観測の誤差は含まない。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0031",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "独立等分散誤差を持つ固定説明変数単回帰で、新規観測の誤差も既存標本と独立とする。標本数 \\(n>2\\)、残差標準偏差 \\(s_e\\)、 \\(S_{xx}>0\\) のとき、 \\(x_*\\) の個別予測誤差の推定標準偏差を表せ。",
+    "answer": "\\(s_e\\sqrt{1+\\frac1n+\\frac{(x_*-\\bar x)^2}{S_{xx}}}\\)",
+    "explanation": "平均応答の推定分散に新規観測の誤差分散が加わるため根号内に1が付く。平均の信頼区間より個別予測区間が広くなる理由である。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0032",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰で全平方和 \\(\\mathrm{SST}>0\\)、回帰平方和 \\(\\mathrm{SSR}\\) を用いて、残差平方和ではなく説明された変動から決定係数を表せ。",
+    "answer": "\\(R^2=\\frac{\\mathrm{SSR}}{\\mathrm{SST}}\\)",
+    "explanation": "全平方和のうち回帰で説明される割合。切片付き最小二乗法ではSST=SSR+SSEなので1−SSE/SSTと等価である。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0033",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "群jの観測数 \\(n_j\\) と平均 \\(\\bar y_j\\) が与えられたとき、一元配置の全体平均を群平均から表せ。",
+    "answer": "\\(\\bar y=\\frac{\\sum_j n_j\\bar y_j}{\\sum_j n_j}\\)",
+    "explanation": "各群平均を観測数で重み付けする。群の大きさが違う場合、群平均の単純平均は一般に全平均と異なる。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0034",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "全観測数 \\(N\\) の一元配置分散分析で、全平均まわりの全平方和の自由度を表せ。",
+    "answer": "\\(N-1\\)",
+    "explanation": "全観測から平均を引いた偏差の和が0なので独立な偏差の方向が1つ減る。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0035",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "各群が同じ観測数 \\(m\\) のk群一元配置で、群平均 \\(\\bar y_j\\)、全平均 \\(\\bar y\\) を使って群間平方和を表せ。",
+    "answer": "\\(\\mathrm{SSB}=m\\sum_{j=1}^k(\\bar y_j-\\bar y)^2\\)",
+    "explanation": "各群サイズが共通なので重みmを和の外へ出せる。不等サイズでは各群のn_jを使う。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0036",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "独立同分散のk群一元配置で、群jの標本分散 \\(s_j^2\\) は分母 \\(n_j-1\\) で計算し、全観測数 \\(N=\\sum_j n_j>k\\) とする。群内平均平方を各群分散から表せ。",
+    "answer": "\\(\\mathrm{MSW}=\\frac{\\sum_j(n_j-1)s_j^2}{N-k}\\)",
+    "explanation": "群ごとの残差平方和は自由度と標本分散の積になる。自由度で加重した分散であり単純平均とは限らない。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0037",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "3変数の標本相関を \\(r_{xy},r_{xz},r_{yz}\\) とし \\(|r_{xz}|<1,|r_{yz}|<1\\) とする。zへの線形回帰残差同士の相関である偏相関を表せ。",
+    "answer": "\\(r_{xy\\cdot z}=\\frac{r_{xy}-r_{xz}r_{yz}}{\\sqrt{(1-r_{xz}^2)(1-r_{yz}^2)}}\\)",
+    "explanation": "zと線形に関係する成分を除いた後の相関である。因果関係の保証ではなく、残差の分散が正の場合に定義される。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0038",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "独立な2変量正規標本n組（\\(n>2\\)）で標本相関 \\(|r|<1\\) とする。母相関0を検定するt統計量を表せ。",
+    "answer": "\\(t=r\\sqrt{\\frac{n-2}{1-r^2}}\\)",
+    "explanation": "帰無仮説下で自由度n−2のt分布となり、切片付き単回帰の傾き0の検定と同値である。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0039",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "2変量正規の独立標本n組で \\(n>3,|r|<1\\) とする。相関係数rのFisherのz変換を表せ。",
+    "answer": "\\(z=\\frac12\\log\\frac{1+r}{1-r}\\)",
+    "explanation": "相関の−1から1の範囲を実数全体に変換する。大標本では変換後の分布を正規近似して母相関の区間推定に利用する。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0040",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "2変量正規の独立標本n組（\\(n>3\\)）でFisher変換 \\(z=\\operatorname{arctanh}(r)\\) の大標本近似標準誤差を表せ。",
+    "answer": "\\(\\operatorname{SE}(z)\\approx\\frac1{\\sqrt{n-3}}\\)",
+    "explanation": "相関そのものではなく変換後の近似標準誤差。母相関の区間を作る際は変換後の端点を逆変換する。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
