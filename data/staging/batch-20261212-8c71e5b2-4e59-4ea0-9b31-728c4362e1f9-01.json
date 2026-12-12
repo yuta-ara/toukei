@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0001",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "同時密度 f(x,y) を持つ連続変数で、周辺密度 f_Y(y)>0 の点における X の条件付き期待値を積分で表せ。",
+    "answer": "\\(\\int_{\\mathbb R}x\\frac{f(x,y)}{f_Y(y)}\\,dx\\)",
+    "explanation": "条件付き密度で重み付けする。絶対可積分性が必要であり、周辺密度は条件付ける側 Y のものを用いる。",
+    "tags": [
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き期待値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0002",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き分散",
+    "type": "formula",
+    "question": "二乗可積分な X,Y について、全分散の公式で X の分散を条件付き平均と条件付き分散から表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=E[\\operatorname{Var}(X\\mid Y)]+\\operatorname{Var}(E[X\\mid Y])\\)",
+    "explanation": "群内の変動の平均と群間の平均の変動を足す。条件付き平均の分散を取り忘れない。",
+    "tags": [
+      "条件付き分散",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き分散",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0003",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "可積分な X に対し、反復期待値の法則を Y による条件付けで表せ。",
+    "answer": "\\(E[E[X\\mid Y]]=E[X]\\)",
+    "explanation": "条件付き平均を Y の分布で再び平均すれば全体平均になる。独立性は不要。",
+    "tags": [
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き期待値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0004",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "変数変換",
+    "type": "formula",
+    "question": "密度 f_X を持つ X を微分可能な単調全単射 g で Y=g(X) に変換する。逆関数が微分可能な点で Y の密度を表せ。",
+    "answer": "\\(f_Y(y)=f_X(g^{-1}(y))\\left|\\frac{d}{dy}g^{-1}(y)\\right|\\)",
+    "explanation": "確率質量を保存するため逆変換のヤコビアンの絶対値を掛ける。像の外では密度0。",
+    "tags": [
+      "変数変換",
+      "公式暗記"
+    ],
+    "family_id": "確率/変数変換",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0005",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "積率母関数 M_X(t)=E[e^{tX}] が原点近傍で有限のとき、r 次原点積率を M_X の微分で表せ。",
+    "answer": "\\(E[X^r]=M_X^{(r)}(0)\\)",
+    "explanation": "整数 r≥1 回微分し原点で評価する。中心積率ではなく原点積率になる。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率/積率母関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0006",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "独立な X,Y の積率母関数が原点近傍で存在するとき、和の積率母関数を表せ。",
+    "answer": "\\(M_{X+Y}(t)=M_X(t)M_Y(t)\\)",
+    "explanation": "指数の和が積に変わり独立性で期待値が分解される。無相関だけでは一般に成立しない。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率/積率母関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0007",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "確率母関数",
+    "type": "formula",
+    "question": "非負整数値確率変数 X の確率母関数 G(s) が与えられる。非負整数 k の確率質量を原点での導関数から表せ。",
+    "answer": "\\(P(X=k)=\\frac{G^{(k)}(0)}{k!}\\)",
+    "explanation": "べき級数の k 次係数を取り出す。k=0 では G(0) そのもの。",
+    "tags": [
+      "確率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率/確率母関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0008",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "分布の特性値",
+    "type": "formula",
+    "question": "平均 μ、標準偏差 σ>0、有限な三次絶対積率を持つ分布の歪度を中心積率で表せ。",
+    "answer": "\\(\\gamma_1=\\frac{E[(X-\\mu)^3]}{\\sigma^3}\\)",
+    "explanation": "標準化した三次中心積率。正の歪度は一般に右側の尾の非対称性を示す指標。",
+    "tags": [
+      "分布の特性値",
+      "公式暗記"
+    ],
+    "family_id": "確率/分布の特性値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0009",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "分布の特性値",
+    "type": "formula",
+    "question": "平均 μ、標準偏差 σ>0、有限な四次積率を持つ分布の超過尖度を表せ。",
+    "answer": "\\(\\gamma_2=\\frac{E[(X-\\mu)^4]}{\\sigma^4}-3\\)",
+    "explanation": "通常の尖度から正規分布の尖度3を引く。正規分布の超過尖度は0。",
+    "tags": [
+      "分布の特性値",
+      "公式暗記"
+    ],
+    "family_id": "確率/分布の特性値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0010",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "3変数の相関係数 r_xy,r_xz,r_yz から Z の線形影響を除いた X,Y の偏相関係数を表せ（分母非零）。",
+    "answer": "\\(r_{xy\\cdot z}=\\frac{r_{xy}-r_{xz}r_{yz}}{\\sqrt{(1-r_{xz}^2)(1-r_{yz}^2)}}\\)",
+    "explanation": "Z への単回帰残差同士の相関。各残差の分散で標準化する。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "確率/相関係数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0011",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α>0、率 β>0 のガンマ分布の密度を x>0 に対して表せ。",
+    "answer": "\\(f(x)=\\frac{\\beta^\\alpha}{\\Gamma(\\alpha)}x^{\\alpha-1}e^{-\\beta x}\\)",
+    "explanation": "βは尺度でなく率。尺度なら逆数になる。支持外の密度は0。",
+    "tags": [
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ガンマ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0012",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α、尺度 θ のガンマ分布（いずれも正）の母分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\alpha\\theta^2\\)",
+    "explanation": "尺度の二乗が分散に掛かる。率 β=1/θ を採用するなら α/β²。",
+    "tags": [
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ガンマ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0013",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状母数 α,β>0 のベータ分布の平均を表せ。",
+    "answer": "\\(E[X]=\\frac{\\alpha}{\\alpha+\\beta}\\)",
+    "explanation": "支持は0から1。両母数の比率が平均を決め、母数の合計は集中度にも関係する。",
+    "tags": [
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ベータ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0014",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状母数 α,β>0 のベータ分布の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\frac{\\alpha\\beta}{(\\alpha+\\beta)^2(\\alpha+\\beta+1)}\\)",
+    "explanation": "平均を p とすれば p(1-p)/(α+β+1) と等しい。二項分布の分散と区別する。",
+    "tags": [
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ベータ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0015",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "自然対数 log X が平均 μ、分散 σ² の正規分布に従うとき、X の母平均を表せ。",
+    "answer": "\\(E[X]=e^{\\mu+\\sigma^2/2}\\)",
+    "explanation": "正規分布の積率母関数を t=1 で評価した結果。e^μ は中央値であり平均とは一般に異なる。",
+    "tags": [
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/対数正規分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0016",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "自然対数 log X が N(μ,σ²) に従う対数正規変数の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=e^{2\\mu+\\sigma^2}(e^{\\sigma^2}-1)\\)",
+    "explanation": "正規の指数積率を t=2 と t=1 で求め、二次原点積率から平均の二乗を引く。",
+    "tags": [
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/対数正規分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0017",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "多項分布",
+    "type": "formula",
+    "question": "n 回の独立試行でカテゴリ i,j の確率を p_i,p_j とする。多項分布の異なるカテゴリの計数 X_i,X_j の共分散を表せ。",
+    "answer": "\\(\\operatorname{Cov}(X_i,X_j)=-np_ip_j\\quad(i\\ne j)\\)",
+    "explanation": "同一試行で異なるカテゴリは同時に発生しないため負の共分散になる。",
+    "tags": [
+      "多項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/多項分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0018",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "超幾何分布",
+    "type": "formula",
+    "question": "N>1 個中 K 個が成功、n 個を単純無作為非復元抽出する。成功数 X の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=n\\frac KN(1-\\frac KN)\\frac{N-n}{N-1}\\)",
+    "explanation": "二項分布型の分散に有限母集団修正を掛ける。全数抽出なら分散0。",
+    "tags": [
+      "超幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/超幾何分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0019",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "多変量正規分布",
+    "type": "formula",
+    "question": "X が平均ベクトル μ、共分散行列 Σ の多変量正規分布に従う。定数ベクトル a による線形結合 a^TX の分布を表せ。",
+    "answer": "\\(a^\\top X\\sim N(a^\\top\\mu,a^\\top\\Sigma a)\\)",
+    "explanation": "線形結合は正規分布を保つ。分散0なら定数に退化する。",
+    "tags": [
+      "多変量正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/多変量正規分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0020",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "デルタ法",
+    "type": "formula",
+    "question": "√n(T_n−θ) が N(0,v) に分布収束し、g が θ で微分可能かつ g'(θ)≠0 とする。√n(g(T_n)−g(θ)) の極限分布を表せ。",
+    "answer": "\\(N(0,[g'(\\theta)]^2v)\\)",
+    "explanation": "一次テイラー近似により変動が導関数倍されるので分散はその二乗倍になる。",
+    "tags": [
+      "デルタ法",
+      "公式暗記"
+    ],
+    "family_id": "確率/デルタ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  }
+]

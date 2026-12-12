@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0021",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "独立同分布の観測 x_1,…,x_n、密度または確率質量 f(x;θ) に対する対数尤度を表せ。",
+    "answer": "\\(\\ell(\\theta)=\\sum_{i=1}^n\\log f(x_i;\\theta)\\)",
+    "explanation": "独立性により尤度は積、対数にすると和になる。尤度が正の範囲で用い、対数化しても最大化点は変わらない。",
+    "tags": [
+      "最尤推定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0022",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "微分と積分の交換等の正則条件が成立する単一観測のモデル f(X;θ) で、スコアの二乗の期待値として情報量を表せ。",
+    "answer": "\\(I_1(\\theta)=E_\\theta[(\\partial_\\theta\\log f(X;\\theta))^2]\\)",
+    "explanation": "期待値は真の母数 θ の分布で取る。正則条件ではスコア平均は0。",
+    "tags": [
+      "フィッシャー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0023",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "独立同分布 n 観測の正則なスカラー母数モデルで、1観測の情報量 I_1(θ) から全標本情報量を表せ。",
+    "answer": "\\(I_n(\\theta)=nI_1(\\theta)\\)",
+    "explanation": "独立スコアは正則条件で平均0、交差項の期待値が0になる。情報量は標本サイズに比例する。",
+    "tags": [
+      "フィッシャー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0024",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "クラメール・ラオの下限",
+    "type": "formula",
+    "question": "正則条件の下で θ の不偏推定量 T があり、標本情報量 I_n(θ)>0 とする。分散のクラメール・ラオ下限を表せ。",
+    "answer": "\\(\\operatorname{Var}_\\theta(T)\\ge 1/I_n(\\theta)\\)",
+    "explanation": "情報量が多いほど分散下限が小さい。不偏性と正則性が必要。",
+    "tags": [
+      "クラメール・ラオの下限",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/クラメール・ラオの下限",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0025",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "真値が内点で通常の正則条件を満たすスカラー母数モデルの一致な最尤推定量について、√n(θ̂−θ) の漸近分布を1観測情報量 I_1(θ)>0 で表せ。",
+    "answer": "\\(N(0,I_1(\\theta)^{-1})\\)",
+    "explanation": "最尤推定量の漸近分散は情報量の逆数。√n を掛けているのでさらに n で割らない。",
+    "tags": [
+      "最尤推定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0026",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "平均二乗誤差",
+    "type": "formula",
+    "question": "有限な二次積率を持つ推定量 T に対し、θ の平均二乗誤差をバイアスと分散で表せ。",
+    "answer": "\\(\\operatorname{MSE}(T)=\\operatorname{Var}(T)+(E[T]-\\theta)^2\\)",
+    "explanation": "推定量の誤差を平均からの変動と平均のずれに分解する。バイアスは二乗。",
+    "tags": [
+      "平均二乗誤差",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/平均二乗誤差",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0027",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "十分統計量",
+    "type": "formula",
+    "question": "支配測度に関する同時密度 f(x;θ) があり、T(x) が十分統計量となるフィッシャー・ネイマン分解の形を表せ。",
+    "answer": "\\(f(x;\\theta)=g(T(x),\\theta)h(x)\\)",
+    "explanation": "母数に依存する部分がデータの T を通じてのみ現れる。h は母数に依存しない非負関数。",
+    "tags": [
+      "十分統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/十分統計量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0028",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "順序統計量",
+    "type": "formula",
+    "question": "連続分布 F からの独立同分布 n 標本で最大値 M の累積分布関数を表せ。",
+    "answer": "\\(P(M\\le x)=F(x)^n\\)",
+    "explanation": "最大値が x 以下であることは全観測が x 以下であることと同じ。独立性により確率の積になる。",
+    "tags": [
+      "順序統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/順序統計量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0029",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "順序統計量",
+    "type": "formula",
+    "question": "連続分布 F の独立同分布 n 標本の最小値 m の生存関数を表せ。",
+    "answer": "\\(P(m>x)=[1-F(x)]^n\\)",
+    "explanation": "最小値が x より大きいには全観測が x より大きい必要がある。CDFはこの式を1から引く。",
+    "tags": [
+      "順序統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/順序統計量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0030",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "カルバック・ライブラー情報量",
+    "type": "formula",
+    "question": "共通測度に関する密度 p,q があり p が q に関して絶対連続とする。p から q へのKLダイバージェンスを自然対数で表せ。",
+    "answer": "\\(D_{KL}(p\\|q)=\\int p(x)\\log\\frac{p(x)}{q(x)}\\,dx\\)",
+    "explanation": "p の下で対数密度比を平均する。一般に対称でなく、有限とは限らない。",
+    "tags": [
+      "カルバック・ライブラー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/カルバック・ライブラー情報量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0031",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "n≥2 標本の統計量 T と、一個ずつ除いた統計量 T_{(-i)} の平均 T̄_{(-·)} がある。ジャックナイフによるバイアス推定値を表せ。",
+    "answer": "\\(\\widehat{\\operatorname{Bias}}=(n-1)(\\bar T_{(-\\cdot)}-T)\\)",
+    "explanation": "標本サイズを一つ減らしたときの平均的変化からバイアスを推定する。補正推定量は元の T からこの値を引く。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/ジャックナイフ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0032",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "n≥2 個の一個除去統計量 T_{(-i)} の平均を T̄_{(-·)} とする。通常のジャックナイフ分散推定式を表せ。",
+    "answer": "\\(\\widehat V_J=\\frac{n-1}{n}\\sum_{i=1}^n(T_{(-i)}-\\bar T_{(-\\cdot)})^2\\)",
+    "explanation": "除去統計量は独立ではないので単純な標本分散と係数が異なる。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/ジャックナイフ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0033",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "尤度比検定",
+    "type": "formula",
+    "question": "帰無母数空間 Θ_0 が全母数空間 Θ に含まれる。両空間の最大対数尤度を ℓ_0,ℓ_1 としたとき、尤度比検定統計量の −2logΛ を表せ。",
+    "answer": "\\(-2\\log\\Lambda=2(\\ell_1-\\ell_0)\\)",
+    "explanation": "制約を外したモデルの尤度は小さくならないため統計量は非負。カイ二乗近似には正則条件が必要。",
+    "tags": [
+      "尤度比検定",
+      "公式暗記"
+    ],
+    "family_id": "仮説検定/尤度比検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0034",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "ワルド検定",
+    "type": "formula",
+    "question": "スカラー母数 θ の漸近正規な推定量 θ̂ と一致な標準誤差推定 se>0 がある。H_0:θ=θ_0 のワルド型Z統計量を表せ。",
+    "answer": "\\(Z=\\frac{\\hat\\theta-\\theta_0}{se}\\)",
+    "explanation": "帰無値との差を推定標準誤差で標準化する。正則条件と大標本で標準正規近似を用いる。",
+    "tags": [
+      "ワルド検定",
+      "公式暗記"
+    ],
+    "family_id": "仮説検定/ワルド検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0035",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "スコア検定",
+    "type": "formula",
+    "question": "正則スカラー母数モデルで H_0:θ=θ_0、対数尤度 ℓ と標本情報量 I_n(θ_0)>0 がある。スコア検定の二乗統計量を表せ。",
+    "answer": "\\(S=\\frac{[\\ell'(\\theta_0)]^2}{I_n(\\theta_0)}\\)",
+    "explanation": "帰無値での傾きの大きさを情報量で標準化する。通常の大標本正則条件で自由度1のカイ二乗近似。",
+    "tags": [
+      "スコア検定",
+      "公式暗記"
+    ],
+    "family_id": "仮説検定/スコア検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0036",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "多重比較",
+    "type": "formula",
+    "question": "m 個の仮説を同時に検定し、家族単位の第一種過誤率を α 以下にしたい。ボンフェローニ法の各検定の有意水準を表せ。",
+    "answer": "\\(\\alpha_{\\mathrm{each}}=\\alpha/m\\)",
+    "explanation": "和事象の確率は各誤棄却確率の和以下なので独立性なしに制御できる。",
+    "tags": [
+      "多重比較",
+      "公式暗記"
+    ],
+    "family_id": "仮説検定/多重比較",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0037",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "検出力",
+    "type": "formula",
+    "question": "棄却域 R と対立母数 θ を用いて検出力を表せ。",
+    "answer": "\\(\\pi(\\theta)=P_\\theta(T\\in R)\\)",
+    "explanation": "対立仮説が真の条件で正しく棄却する確率。第二種過誤確率の補数であり、母数の値に依存する。",
+    "tags": [
+      "検出力",
+      "公式暗記"
+    ],
+    "family_id": "仮説検定/検出力",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0038",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "相関係数の検定",
+    "type": "formula",
+    "question": "二変量正規母集団から独立に n>2 組を観測し標本相関 r が得られた。H_0:ρ=0 の t 統計量を表せ（絶対値 r<1）。",
+    "answer": "\\(t=r\\sqrt{\\frac{n-2}{1-r^2}}\\)",
+    "explanation": "帰無仮説の下で自由度 n−2 の t 分布。相関の符号は統計量に残る。",
+    "tags": [
+      "相関係数の検定",
+      "公式暗記"
+    ],
+    "family_id": "仮説検定/相関係数の検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0039",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "区間推定",
+    "type": "formula",
+    "question": "正規母集団から n≥2 の独立標本、不偏分散 s²、カイ二乗分布の下側 p 分位点 q_p を用いる。母分散の両側1−α信頼区間を表せ。",
+    "answer": "\\(\\left[\\frac{(n-1)s^2}{q_{1-\\alpha/2}},\\frac{(n-1)s^2}{q_{\\alpha/2}}\\right]\\)",
+    "explanation": "自由度 n−1 のカイ二乗ピボットを母分散について解く。大きい分位点が下限の分母になる。",
+    "tags": [
+      "区間推定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/区間推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0040",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "適合度検定",
+    "type": "formula",
+    "question": "k カテゴリの観測度数 O_i、帰無仮説による正の期待度数 E_i に対するピアソン適合度統計量を表せ。",
+    "answer": "\\(\\chi^2=\\sum_{i=1}^k\\frac{(O_i-E_i)^2}{E_i}\\)",
+    "explanation": "期待度数を分母に使う。カイ二乗近似には期待度数が十分大きいこと等が必要で、母数を推定した場合は自由度調整する。",
+    "tags": [
+      "適合度検定",
+      "公式暗記"
+    ],
+    "family_id": "仮説検定/適合度検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  }
+]

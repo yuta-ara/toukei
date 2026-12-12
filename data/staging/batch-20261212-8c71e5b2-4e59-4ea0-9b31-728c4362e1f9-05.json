@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0081",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後分布",
+    "type": "formula",
+    "question": "連続母数 θ の事前密度 π(θ)、観測 x の尤度 L(θ;x) があり、周辺尤度が正かつ有限とする。正規化された事後密度を表せ。",
+    "answer": "\\(\\pi(\\theta\\mid x)=\\frac{L(\\theta;x)\\pi(\\theta)}{\\int L(u;x)\\pi(u)\\,du}\\)",
+    "explanation": "尤度と事前密度の積を母数空間で積分して正規化する。分母は母数に依存しない。",
+    "tags": [
+      "事後分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ統計/事後分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0082",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "ベルヌーイ成功確率 p の事前分布が Beta(a,b)、独立 n 試行で成功 s 回を観測した。p の事後分布を表せ。",
+    "answer": "\\(\\operatorname{Beta}(a+s,b+n-s)\\)",
+    "explanation": "成功数が第1形状母数、失敗数が第2形状母数に加わる。a,b>0。",
+    "tags": [
+      "共役事前分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0083",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "独立なポアソン(λ)観測 x_1,…,x_n と率母数で表したGamma(a,b)事前分布（a,b>0）がある。λ の事後分布を表せ。",
+    "answer": "\\(\\operatorname{Gamma}(a+\\sum_{i=1}^n x_i,b+n)\\)",
+    "explanation": "形状に観測合計、率に観測数を加える。尺度母数の場合は率の逆数に変換する。",
+    "tags": [
+      "共役事前分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0084",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "既知の分散 σ²>0 を持つ正規母集団の平均 μ に N(m_0,v_0)（v_0>0）の事前分布を置く。独立 n 標本観測後の事後分散を表せ。",
+    "answer": "\\(v_n=(v_0^{-1}+n/\\sigma^2)^{-1}\\)",
+    "explanation": "事前精度と標本の精度を足し、その逆数を分散とする。平均の値には依存しない。",
+    "tags": [
+      "共役事前分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0085",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "独立 n 個の N(μ,σ²) 観測で σ²>0 は既知、標本平均 x̄、μ の事前 N(m_0,v_0)（v_0>0）とする。事後平均を表せ。",
+    "answer": "\\(m_n=\\frac{m_0/v_0+n\\bar x/\\sigma^2}{1/v_0+n/\\sigma^2}\\)",
+    "explanation": "事前平均と標本平均の精度加重平均。事前分散が大きいほど標本の重みが増える。",
+    "tags": [
+      "共役事前分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0086",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "formula",
+    "question": "現在値 x、提案 y、目標密度 π、提案密度 q(y",
+    "answer": "\\(x) を用いるMH法の受理確率を表せ（π(x)q(y|x)>0）。|\\alpha(x,y)=\\min\\left\\{1,\\frac{\\pi(y)q(x\\mid y)}{\\pi(x)q(y\\mid x)}\\right\\}\\)",
+    "explanation": "提案の非対称性を逆向き提案確率で補正する。目標密度の正規化定数は相殺される。",
+    "tags": [
+      "MCMC",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0087",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後予測分布",
+    "type": "formula",
+    "question": "母数 θ の事後密度 π(θ",
+    "answer": "\\(x) と、θ を条件として過去データ x から独立な新観測 y の密度 f(y|θ) がある。事後予測密度を表せ。|p(y\\mid x)=\\int f(y\\mid\\theta)\\pi(\\theta\\mid x)\\,d\\theta\\)",
+    "explanation": "新観測の条件付き密度を事後分布で平均する。母数を一点推定して代入する方法と異なり母数の不確実性を反映する。",
+    "tags": [
+      "事後予測分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ統計/事後予測分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0088",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "一元配置で群数 k、群 j の標本数 n_j、群平均 x̄_j、全体平均 x̄ とする。群間平方和を表せ。",
+    "answer": "\\(SS_B=\\sum_{j=1}^k n_j(\\bar x_j-\\bar x)^2\\)",
+    "explanation": "群平均の全体平均からの偏差を群サイズで重み付けする。各群内のばらつきは含まない。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0089",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "独立正規・共通分散の一元配置で群数 k≥2、全観測数 N>k、群間平方和 SS_B、正の群内平方和 SS_W とする。群平均の等しさの検定統計量を表せ。",
+    "answer": "\\(F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}\\)",
+    "explanation": "それぞれの平均平方の比。帰無仮説下で自由度 k−1,N−k のF分布に従う。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0090",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "因子Aが a 水準、Bが b 水準、各セル r≥2 観測の均衡二元配置で、交互作用を含むモデルとする。誤差自由度を表せ。",
+    "answer": "\\(df_E=ab(r-1)\\)",
+    "explanation": "各セル平均を推定するためセル内自由度は r−1。ab 個のセル分を足す。",
+    "tags": [
+      "二元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0091",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "因子Aが a 水準、Bが b 水準の完全な二元配置における A×B 交互作用の自由度を表せ。",
+    "answer": "\\(df_{AB}=(a-1)(b-1)\\)",
+    "explanation": "各因子の独立な対比の組合せ数。主効果の自由度の積になる。",
+    "tags": [
+      "二元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0092",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "有限母集団修正",
+    "type": "formula",
+    "question": "大きさ N>1 の有限母集団で母分散を分母 N−1 の S² と定義する。サイズ n の単純無作為非復元標本の平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar X)=\\left(1-\\frac nN\\right)\\frac{S^2}{n}\\)",
+    "explanation": "非復元抽出では観測間に負の共分散がある。全数調査なら分散0。母分散の分母の定義に注意。",
+    "tags": [
+      "有限母集団修正",
+      "公式暗記"
+    ],
+    "family_id": "標本調査/有限母集団修正",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0093",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "H 層の母集団サイズ N_h、総数 N、各層の標本平均 x̄_h がある。層化抽出の母平均推定量を表せ。",
+    "answer": "\\(\\hat\\mu_{st}=\\sum_{h=1}^H\\frac{N_h}{N}\\bar x_h\\)",
+    "explanation": "各層の母集団構成比で重み付けする。各層の抽出率が異なる場合に単純な全標本平均を使うとは限らない。",
+    "tags": [
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査/層化抽出",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0094",
+    "grade": "準1級",
+    "category": "シミュレーション",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立同分布の乱数 X_1,…,X_M を用い、可積分な g の期待値をモンテカルロ積分で推定する式を示せ。",
+    "answer": "\\(\\hat I_M=\\frac1M\\sum_{m=1}^M g(X_m)\\)",
+    "explanation": "期待値を乱数による標本平均で近似する。有限分散があれば標準誤差は通常 M の平方根に反比例する。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション/モンテカルロ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0095",
+    "grade": "準1級",
+    "category": "シミュレーション",
+    "subcategory": "ブートストラップ法",
+    "type": "formula",
+    "question": "B≥2 回のブートストラップ反復統計量 T_b^* とその平均 T̄^* を用いて標準誤差推定値を表せ。",
+    "answer": "\\(\\widehat{se}_{boot}=\\sqrt{\\frac{1}{B-1}\\sum_{b=1}^B(T_b^*-\\bar T^*)^2}\\)",
+    "explanation": "再標本化で得た統計量の標本標準偏差を取る。Bでさらに割るのではなく、統計量の変動自体を推定する。",
+    "tags": [
+      "ブートストラップ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション/ブートストラップ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0096",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "formula",
+    "question": "観測データ x、潜在データ z、完全データ密度 f(x,z;θ)、現在推定 θ^(t) を用いてEMのQ関数を表せ。",
+    "answer": "\\(Q(\\theta\\mid\\theta^{(t)})=E_{\\theta^{(t)}}[\\log f(x,Z;\\theta)\\mid X=x]\\)",
+    "explanation": "現在母数での潜在データ条件付き分布について完全データ対数尤度を平均する。次のMステップで候補母数 θ を最大化する。",
+    "tags": [
+      "EMアルゴリズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0097",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア基準",
+    "type": "formula",
+    "question": "離散共変量 Z が X から Y へのバックドア基準を満たし、調整に必要な条件付き確率が定義可能とする。介入分布 P(Y=y",
+    "answer": "\\(do(X=x)) を表せ。|P(Y=y\\mid do(X=x))=\\sum_z P(Y=y\\mid X=x,Z=z)P(Z=z)\\)",
+    "explanation": "調整集合の各水準での条件付き結果を介入前の共変量分布で平均する。媒介変数を無条件に調整してよいわけではない。",
+    "tags": [
+      "バックドア基準",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/バックドア基準",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0098",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "直接効果と間接効果",
+    "type": "formula",
+    "question": "交互作用のない線形構造モデル M=aX+ε_M、Y=c'X+bM+ε_Y で、係数が構造的因果効果を表すとする。Mを経由する間接効果を表せ。",
+    "answer": "\\(ab\\)",
+    "explanation": "Xを1変化させるとMがa変化し、その変化がYへb倍伝わる。経路に沿った係数の積になる。",
+    "tags": [
+      "直接効果と間接効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/直接効果と間接効果",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0099",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位相関",
+    "type": "formula",
+    "question": "同順位のない n≥2 組のデータで各組の二変数の順位差 d_i がある。スピアマン順位相関係数の簡便式を示せ。",
+    "answer": "\\(r_s=1-\\frac{6\\sum_{i=1}^n d_i^2}{n(n^2-1)}\\)",
+    "explanation": "順位のピアソン相関を、両順位が1からnまで一度ずつ現れる場合に簡約した式。同順位がある場合は平均順位の相関を計算する。",
+    "tags": [
+      "順位相関",
+      "公式暗記"
+    ],
+    "family_id": "ノンパラメトリック/順位相関",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-8c71e5b2-4e59-4ea0-9b31-728c4362e1f9-0100",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "クラスカル・ウォリス検定",
+    "type": "formula",
+    "question": "同順位なしの k 群で全標本数 N、群 j のサイズ n_j、プールした順位の群内合計 R_j とする。クラスカル・ウォリス統計量を表せ。",
+    "answer": "\\(H=\\frac{12}{N(N+1)}\\sum_{j=1}^k\\frac{R_j^2}{n_j}-3(N+1)\\)",
+    "explanation": "群ごとの平均順位の違いを比較する。独立標本・同分布の帰無仮説の下で大標本では自由度 k−1 のカイ二乗近似を用いる。",
+    "tags": [
+      "クラスカル・ウォリス検定",
+      "公式暗記"
+    ],
+    "family_id": "ノンパラメトリック/クラスカル・ウォリス検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  }
+]
