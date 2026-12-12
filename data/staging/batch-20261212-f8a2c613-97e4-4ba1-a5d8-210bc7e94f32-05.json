@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0081",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "混同行列",
+    "type": "formula",
+    "question": "二値分類で真陽性TP、偽陰性FNとし、実陽性が存在する。感度（真陽性率）の式を表せ。",
+    "answer": "\\(TP/(TP+FN)\\)",
+    "explanation": "実際に陽性の対象を正しく陽性と予測した割合。適合率とは分母が異なる。",
+    "tags": [
+      "混同行列",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/混同行列",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0082",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "混同行列",
+    "type": "formula",
+    "question": "二値分類の真陰性TN、偽陽性FPで実陰性が存在する。特異度の式を表せ。",
+    "answer": "\\(TN/(TN+FP)\\)",
+    "explanation": "実陰性を正しく陰性と判定した割合。1から偽陽性率を引いた値。",
+    "tags": [
+      "混同行列",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/混同行列",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0083",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "ROC",
+    "type": "formula",
+    "question": "二値分類で偽陽性FP、真陰性TNがある。ROCの横軸である偽陽性率を表せ（実陰性数は正）。",
+    "answer": "\\(FP/(FP+TN)\\)",
+    "explanation": "閾値によって変化する。実陰性に占める誤陽性の割合。",
+    "tags": [
+      "ROC",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/ROC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0084",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "混同行列",
+    "type": "formula",
+    "question": "二値分類で真陽性TP、偽陽性FPがある。予測陽性数が正のとき適合率を表せ。",
+    "answer": "\\(TP/(TP+FP)\\)",
+    "explanation": "予測陽性のうち実陽性が占める割合。陽性の母比率に依存する。",
+    "tags": [
+      "混同行列",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/混同行列",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0085",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "混同行列",
+    "type": "formula",
+    "question": "二値分類でTP、TN、FP、FNがある。全件数が正とする。正解率を式で表せ。",
+    "answer": "\\((TP+TN)/(TP+TN+FP+FN)\\)",
+    "explanation": "正しい分類の比率。クラスが不均衡なら高い正解率だけでは十分でない。",
+    "tags": [
+      "混同行列",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/混同行列",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0086",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "ROC",
+    "type": "formula",
+    "question": "独立に抽出した陽性と陰性の分類スコアを \\(S_+,S_-\\) とし、高いスコアほど陽性と判定する。同値を半分と数えるROC-AUCの確率表現は？",
+    "answer": "\\(P(S_+>S_-)+\\tfrac12P(S_+=S_-)\\)",
+    "explanation": "陽性と陰性を正しく順位付けできる確率に同順位の半分を加える。",
+    "tags": [
+      "ROC",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/ROC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0087",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "2群の正規分布で共通の正定値共分散行列を \\(\\Sigma\\)、群平均を \\(\\mu_1,\\mu_0\\) とする。Fisher線形判別の方向ベクトルを定数倍の自由を許して表せ。",
+    "answer": "\\(w\\propto\\Sigma^{-1}(\\mu_1-\\mu_0)\\)",
+    "explanation": "群間平均差を群内分散で規格化する方向。平均差が非零のとき意味がある。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0088",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "群kの多変量正規密度の平均 \\(\\mu_k\\)、正定値共分散 \\(\\Sigma_k\\)、事前確率 \\(\\pi_k>0\\) とする。群共通定数を除いたQDAの対数判別スコアを表せ。",
+    "answer": "\\(\\delta_k(x)=-\\tfrac12\\log|\\Sigma_k|-\\tfrac12(x-\\mu_k)^T\\Sigma_k^{-1}(x-\\mu_k)+\\log\\pi_k\\)",
+    "explanation": "対数事後確率の群によって変わる部分。最大スコアの群へ割り当てる。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0089",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "距離行列",
+    "type": "formula",
+    "question": "ベクトル \\(x,y\\) と正定値共分散行列 \\(\\Sigma\\) がある。Mahalanobis距離の二乗を式で表せ。",
+    "answer": "\\((x-y)^T\\Sigma^{-1}(x-y)\\)",
+    "explanation": "共分散の逆行列で尺度と相関を調整する。距離そのものは平方根。",
+    "tags": [
+      "距離行列",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/距離行列",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0090",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "K-meansでクラスタ \\(C_j\\) の各点 \\(x_i\\) が与えられ、クラスタは空でない。二乗Euclid距離を最小にする中心を表せ。",
+    "answer": "\\(\\mu_j=\\frac1{|C_j|}\\sum_{i\\in C_j}x_i\\)",
+    "explanation": "クラスタ内二乗距離和を中心で微分すると算術平均が最小点となる。",
+    "tags": [
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0091",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "多次元尺度法",
+    "type": "formula",
+    "question": "n点の距離行列Dの各要素を二乗した行列を \\(D^{(2)}\\)、全1ベクトルを \\(\\mathbf1\\) とする。古典的MDSの二重中心化に使う中心化行列Jを表せ。",
+    "answer": "\\(J=I_n-\\mathbf1\\mathbf1^T/n\\)",
+    "explanation": "各列の平均を除く射影行列。左右から掛けると二重中心化となる。",
+    "tags": [
+      "多次元尺度法",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/多次元尺度法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0092",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "多次元尺度法",
+    "type": "formula",
+    "question": "距離の要素別二乗行列 \\(D^{(2)}\\) と中心化行列Jがある。古典的MDSで距離を内積へ変換する行列Bの式を表せ。",
+    "answer": "\\(B=-\\tfrac12 JD^{(2)}J\\)",
+    "explanation": "二乗距離が内積の線形結合であることを利用する。Euclid距離ならBは半正定値。",
+    "tags": [
+      "多次元尺度法",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/多次元尺度法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0093",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "多次元尺度法",
+    "type": "formula",
+    "question": "古典的MDSで内積行列Bの正の上位d固有値を対角行列 \\(\\Lambda_d\\)、対応する正規直交固有ベクトル行列を \\(V_d\\) とする。d次元座標行列を表せ。",
+    "answer": "\\(X_d=V_d\\Lambda_d^{1/2}\\)",
+    "explanation": "内積行列の正固有部分を座標に分解する。座標は直交変換の自由を持つ。",
+    "tags": [
+      "多次元尺度法",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/多次元尺度法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0094",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "対応分析",
+    "type": "formula",
+    "question": "分割表の相対度数行列P、正の行・列周辺比率ベクトルr,c、それらの対角行列 \\(D_r,D_c\\) がある。対応分析で特異値分解する標準化偏差行列を表せ。",
+    "answer": "\\(D_r^{-1/2}(P-rc^T)D_c^{-1/2}\\)",
+    "explanation": "独立モデルからの偏差を周辺比率で尺度化する。特異値分解から対応分析の軸を得る。",
+    "tags": [
+      "対応分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/対応分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0095",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "対応分析",
+    "type": "formula",
+    "question": "総度数nの分割表で全周辺度数が正、独立性のPearson統計量が \\(X^2\\) とする。対応分析の総イナーシャを表せ。",
+    "answer": "\\(X^2/n\\)",
+    "explanation": "標準化偏差行列の要素二乗和、すなわち特異値二乗和に等しい。",
+    "tags": [
+      "対応分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/対応分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0096",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "対数線形モデル",
+    "type": "formula",
+    "question": "2×2表の期待度数 \\(\\mu_{ij}>0\\)（\\(i,j\\in\\{0,1\\}\\)）が、参照セル符号化で \\(\\log\\mu_{ij}=\\lambda+\\alpha i+\\beta j+\\gamma ij\\) と表される。交互作用係数 \\(\\gamma\\) を期待度数の比で表せ。",
+    "answer": "\\(\\gamma=\\log\\frac{\\mu_{11}\\mu_{00}}{\\mu_{10}\\mu_{01}}\\)",
+    "explanation": "4セルの対数差の差で主効果と切片が消える。独立なら交互作用は0。",
+    "tags": [
+      "対数線形モデル",
+      "公式暗記"
+    ],
+    "family_id": "分割表/対数線形モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0097",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "分割表のモデル",
+    "type": "formula",
+    "question": "離散変数A,B,Cがあり、条件付き独立 \\(A\\perp B\\mid C\\) が成立する。\\(P(C=c)>0\\) のとき、同時確率 \\(P(a,b,c)\\) の因子分解を表せ。",
+    "answer": "\\(P(c)P(a\\mid c)P(b\\mid c)\\)",
+    "explanation": "Cを固定するとAとBの条件付き同時確率が積に分解される。周辺独立は保証しない。",
+    "tags": [
+      "分割表のモデル",
+      "公式暗記"
+    ],
+    "family_id": "分割表/分割表のモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0098",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "独立性検定",
+    "type": "formula",
+    "question": "観測度数 \\(O_{ij}\\)、独立モデルの正の期待度数 \\(E_{ij}\\) がある。分割表の尤度比カイ二乗統計量を表せ。",
+    "answer": "\\(G^2=2\\sum_{i,j:O_{ij}>0}O_{ij}\\log(O_{ij}/E_{ij})\\)",
+    "explanation": "飽和モデルとの対数尤度差の2倍。観測度数0の項は極限により0とする。",
+    "tags": [
+      "独立性検定",
+      "公式暗記"
+    ],
+    "family_id": "分割表/独立性検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0099",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "連関係数",
+    "type": "formula",
+    "question": "総度数 \\(n>0\\) の分割表でPearsonカイ二乗値を \\(X^2\\) とする。Pearsonの分割係数を表せ。",
+    "answer": "\\(C=\\sqrt{X^2/(X^2+n)}\\)",
+    "explanation": "カイ二乗統計量を総数とともに規格化する。上限は表の次元に依存する。",
+    "tags": [
+      "連関係数",
+      "公式暗記"
+    ],
+    "family_id": "分割表/連関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0100",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "独立性検定",
+    "type": "formula",
+    "question": "2×2表の観測度数O、期待度数E（各セル正）に対し、偏差を0未満に縮めないYatesの連続性補正付きPearson統計量を表せ。",
+    "answer": "\\(\\sum_{i,j}\\frac{[\\max(0,|O_{ij}-E_{ij}|-0.5)]^2}{E_{ij}}\\)",
+    "explanation": "離散度数を連続分布で近似する際、各絶対偏差を最大0.5縮める規約。偏差が小さいときは0にとどめる。",
+    "tags": [
+      "独立性検定",
+      "公式暗記"
+    ],
+    "family_id": "分割表/独立性検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
