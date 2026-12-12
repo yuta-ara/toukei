@@ -6481,5 +6481,90 @@
     "family_id": "統計的因果推論/因果ダイアグラム",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0145",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MHアルゴリズム",
+    "type": "calculation",
+    "question": "対称な提案分布のMH法で目標密度πを使う。 現在点の目標密度0.4、提案点0.1の場合の受理確率は？",
+    "answer": "0.25。",
+    "explanation": "対称提案では \\(\\min(1,0.1/0.4)=0.25\\)。",
+    "tags": [
+      "ベイズ統計",
+      "MHアルゴリズム"
+    ],
+    "family_id": "ベイズ統計/MHアルゴリズム",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0146",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MHアルゴリズム",
+    "type": "concept",
+    "question": "対称な提案分布のMH法で目標密度πを使う。 密度の低い提案点も確率的に受け入れる理由は？",
+    "answer": "目標分布全体を正しい頻度で探索するため。",
+    "explanation": "常に高密度側のみ移動すると最適化になり、分布の裾を再現できない。",
+    "tags": [
+      "ベイズ統計",
+      "MHアルゴリズム"
+    ],
+    "family_id": "ベイズ統計/MHアルゴリズム",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0147",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MHアルゴリズム",
+    "type": "concept",
+    "question": "対称な提案分布のMH法で目標密度πを使う。 提案が棄却されたとき次の鎖の状態は？",
+    "answer": "現在点のまま。",
+    "explanation": "棄却時の重複状態も鎖の標本として扱う。捨てると滞在時間が変わる。",
+    "tags": [
+      "ベイズ統計",
+      "MHアルゴリズム"
+    ],
+    "family_id": "ベイズ統計/MHアルゴリズム",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0149",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "階層ベイズ",
+    "type": "concept",
+    "question": "工場jの不良率 \\(p_j\\) を共通のBeta(α,β)から生成する階層モデルを考える。 αとβは通常どのレベルの母数か。",
+    "answer": "工場間の不良率分布を規定する上位母数。",
+    "explanation": "各工場のpとは異なり、工場間の異質性と平均水準を表す。",
+    "tags": [
+      "ベイズ統計",
+      "階層ベイズ"
+    ],
+    "family_id": "ベイズ統計/階層ベイズ",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0162",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "連続写像定理",
+    "type": "concept",
+    "question": "\\(X_n\\to0\\) が確率収束として成立する。 符号関数も0で連続写像定理をそのまま使えるか。",
+    "answer": "使えない。",
+    "explanation": "0で不連続なので条件が満たされない。",
+    "tags": [
+      "確率",
+      "連続写像定理"
+    ],
+    "family_id": "確率/連続写像定理",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]

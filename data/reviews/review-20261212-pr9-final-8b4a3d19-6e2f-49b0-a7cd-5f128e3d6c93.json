@@ -1,0 +1,92 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0145",
+    "question_sha256": "b24ea6439b7c7a44aae9ceef0f88cdd511dcec5a84a6913e054a3f0ebf05e4ba",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c93",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646291924 と独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646371050 の個別根拠・実SHA一致。準1級2027年版。対称提案でmin(1,0.1/0.4)=0.25。既存904-0157は非対称提案の別目的。 main・候補の有効レビュー36ファイル及び#12の20記録に同ID相反なし。最新本番381問の関連論点・枠照合。",
+    "revision_plan": "不要（MathJax実表示は統合時の検証残として記録）"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0146",
+    "question_sha256": "31ed4d8dd4958d51627a9de21786a04a0d176b5db41af2f46c76f81098d9ddb4",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c93",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646291924 と独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646371050 の個別根拠・実SHA一致。準1級2027年版。低密度移動を許すことで詳細釣合いを保つ。COVP1-0087の常時採択しない理由とは逆の操作目的。 main・候補の有効レビュー36ファイル及び#12の20記録に同ID相反なし。最新本番381問の関連論点・枠照合。",
+    "revision_plan": "不要（MathJax実表示は統合時の検証残として記録）"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0147",
+    "question_sha256": "bf5f4fd86f9e7ae564cb39b7b3c9edce668a72e740bb8fae6aee6a227047b9ef",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c93",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646291924 と独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646371050 の個別根拠・実SHA一致。準1級2027年版。棄却時X_{t+1}=X_t。重複を除くと滞在時間が変化し定常分布が変わり得る。独立QAで受理確率との目的差確認。 main・候補の有効レビュー36ファイル及び#12の20記録に同ID相反なし。最新本番381問の関連論点・枠照合。",
+    "revision_plan": "不要（MathJax実表示は統合時の検証残として記録）"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0149",
+    "question_sha256": "9de26c090f933d78b093e9714e07ec1a2a53abf331cfbf6f63384f7271d6c1a8",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c93",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646291924 と独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646371050 の個別根拠・実SHA一致。準1級2027年版。Betaのα,βは上位母数。平均α/(α+β)、異質性も規定。縮小・情報共有とは別知識。 main・候補の有効レビュー36ファイル及び#12の20記録に同ID相反なし。最新本番381問の関連論点・枠照合。",
+    "revision_plan": "不要（MathJax実表示は統合時の検証残として記録）"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0162",
+    "question_sha256": "a0466d26a27c59ad0473c1fa9d1d72e847a8846263ecce597041856f52208c13",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c93",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643626527 と独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646321026 の個別根拠・実SHA一致。準1級2027年版。符号関数は0で不連続。X_n=1/nを反例に一般保証なし。設問は定理の適用可否のみ。独立QAの関連語比較で重複なし。 main・候補の有効レビュー36ファイル及び#12の20記録に同ID相反なし。最新本番381問の関連論点・枠照合。",
+    "revision_plan": "不要（MathJax実表示は統合時の検証残として記録）"
+  }
+]
