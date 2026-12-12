@@ -1,0 +1,442 @@
+[
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0003",
+    "question_sha256": "6a103deae85585ccb2fe7757c542110a33d8a8f50c5f811d0a0841636278594b",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "4つの等確率結果HH,HT,TH,TTを列挙。A,B,Cは各2結果、各ペアは1結果、三重共通は0。相互独立と対独立を具体的な反例で区別する点が既存本番と異なる。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0008",
+    "question_sha256": "9637664c4e94914137497e3c8758d4861d2489bc8baf551949fe855c6e60e3b1",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "気温と売上をそれぞれ日照時間に線形回帰した残差の相関という偏相関の定義を確認。残差分散が正の通常の場合を想定する。因果推論と区別する応用で、既存の単純相関問題とは異なる。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0009",
+    "question_sha256": "691f910f61546bee44386fe7b819636804a3b8412c5078e280ce57569a845b95",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "Qが連続狭義単調CDFの逆関数ならF(50)=0.9、P(X>50)=0.1。逆関数と上側確率の翻訳を問う別論点。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0022",
+    "question_sha256": "9769fa1e659fe4a6acd82c998bdf0bbc85bbd2e0f09cc239b64d7c5ee246f869",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 10,
+      "learning": 14
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "概収束から確率収束が従うのは正しいが、準1級での優先度と他候補の収束論点との関係の精査が未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0023",
+    "question_sha256": "5470db44bdb65fcf7e4e348728f1bcdbfa6b6473950308dff14219839e1cd36b",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 25,
+      "clarity": 15,
+      "explanation": 13,
+      "scope": 12,
+      "learning": 15
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "分布収束だけで期待値収束しないのは正しい。X_n=nを確率1/nで、0をそれ以外で取る反例。解説の『一様可積分性等が必要』は一般の符号付き期待値に対する必要条件と誤読され得る。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0024",
+    "question_sha256": "78571bc63b37c3e7ebbab1635b5ceb82ceb15f6e0ff517c857f8bc26371a12b4",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 11,
+      "learning": 14
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "連続写像定理の適用は正しい。出題優先度と全候補の意味的重複の精査が未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0025",
+    "question_sha256": "d5d86cfd1a4fc5ff062f400a4fa85ee0e9d735b698e0e3c4daac392e9da5686d",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 13,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "Slutskyにより積は2Zに分布収束、正規分散は2²×1=4。独立不要を明記。一般的定理を聞く別候補より具体的な分布への適用が学習目的。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0026",
+    "question_sha256": "ab0bd13720d4c26aa4d4f1650fb5d5588a97b17458ad140f7ea0ab3bc873808a",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 13,
+      "learning": 13
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "x>0でexp(λ log x)の一次展開により極限はlog x。変換族の論点の候補間重複と分類を精査するまで保留。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0027",
+    "question_sha256": "b62189f051ee1ed53bc2a6007d1a426adddbe97b3740596afcb178075dcca0f2",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "既存本番STAT-0148と同じB(100,0.5)・境界55.5・標準化を求める同一学習目的。答え1.1は正しいが実質重複。",
+    "revision_plan": "本番追加せず重複元を使用"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0029",
+    "question_sha256": "38aae764a7692bab499c0f430b27d18c3051603b1c7deeb9f990335d70d9c6b0",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "二項分布の極限でnp→λを維持することを確認。既存本番のポアソン平均・分散や確率質量計算とは異なり、他候補の分布名・近似条件の問いとも回答対象が異なる。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0031",
+    "question_sha256": "f3815c8351c3d9ffdf90301b3d5d953254294905a33a2c4369bb8427a43f353c",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 10
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "分散比5/2=2.5は正しいが、相対効率の全候補との意味的重複確認が未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0042",
+    "question_sha256": "fa5b51fa2dc2eee8f6fd2349ade91be915d809cb878dd15ffa79d4cffe89fe35",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "下側信頼限界Lが基準cを上回れば片側で強度の下限を評価できる。事前方向設定も適切。既存本番の両側区間問題とは別の手法選択。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0043",
+    "question_sha256": "4187c251a2fce8fb487ae55f6d30151797a7dec345b12788d66e28ce2b159572",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "通常の等裾区間は(n−1)s²をχ²の上・下側分位点でそれぞれ割った区間で、一般にs²中心の対称ではない。他候補の同一論点は今後重複除外する。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0044",
+    "question_sha256": "5e118032d02597175807e3565ff56c2f42f8b8ca5511fbacc6168ad9d9175699",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 10
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "正しいピボットは(S1²/σ1²)/(S2²/σ2²)~F。既存STAT-0168の等分散下の比と学習目的が近く、差別化の再確認が必要。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0051",
+    "question_sha256": "22981f1d709e28c395324f823e447663932e3d45240e7658f23be9e1f005eeca",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "単一母数のWald統計量は制約なし推定値から帰無値を引き推定SEで割る。正則性下で漸近正規、小標本・境界注意。既存Wald区間計算とは検定名の同定という別目的。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0053",
+    "question_sha256": "967bf2d217b40859c9fef1efb8c9f97d11c6b525027ebec9471034977e18488c",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "検出力関数π(θ)=Pθ(棄却)はθ∈Θ0で点ごとの第一種過誤率。サイズはその上限。既存STAT-0122の対立仮説下の定義を補う別論点。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0055",
+    "question_sha256": "d906f9957155088bb5b4c7409ce79216a3b8db5744b97a6c878ff0846439dcd8",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 10
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "通常の正規線形モデルのF統計量は対立仮説下で非心F。全候補との意味的重複確認未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0056",
+    "question_sha256": "98b8b5a66e8ec2e0feab8e1389f7bd4af6d22ab6fa7da1228d9735f14e4f2328",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 10
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "0.6√(8/0.64)=3/√2、df=8。計算は正しいが本番・候補の母相関検定との意味的重複精査が未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0058",
+    "question_sha256": "04c5097d2a509ac1f1c53977ac77eab77dd51e786822856e24a5e620abfbe72d",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 12,
+      "learning": 14
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "max(|O−E|−0.5,0)の補正で各項は増えない。公式範囲での優先度と他候補確認が未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0066",
+    "question_sha256": "876e5e577388908e0fcaf7faee3e0203654bda1a514f49686b35afa550c770df",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "Kruskal–Wallisの全体検定の棄却だけでは異なる群ペアは不明。事後比較と多重性調整が必要。検定の選択を問う他候補とは別目的。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0073",
+    "question_sha256": "13e59da6a7d4dee0fd5286ab527e8d5a5a57611ad2cbb4a79888b19ec8a0a88b",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 10,
+      "learning": 14
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "Cが吸収状態なので他状態へ到達不能。既約性は成立しない。範囲・重複の確認未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0074",
+    "question_sha256": "2bc569934bc88174c9845ad01adab6183f3e64b9013909596c97f22b3a729fe5",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 10,
+      "learning": 14
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "再帰性の定義は正しいが範囲・重複の確認未完了。",
+    "revision_plan": "未確認事項を再審査"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0075",
+    "question_sha256": "279f7533ff676593c84eb253bc66e5f4ad1c46dc7751dd765654714e4b8de6ac",
+    "source": "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json",
+    "generator": "generate/pre1-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61",
+    "reviewer": "independent-review-session-20261212-1008-b7e1",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 10,
+      "learning": 14
+    },
+    "blockers": [
+      "追加確認が必要"
+    ],
+    "reason": "遷移行列[[0,1],[1,0]]は周期2、点質量の初期分布では振動する。範囲・重複の確認未完了。",
+    "revision_plan": "未確認事項を再審査"
+  }
+]
