@@ -3693,5 +3693,277 @@
     "family_id": "統計的因果推論/因果効果",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0061",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "帰無仮説",
+    "type": "concept",
+    "question": "二方式の母平均が等しいという帰無仮説は全個体値が等しいという意味か。",
+    "answer": "違う。",
+    "explanation": "分布の平均の等しさのみを仮定し、ばらつきの一致すら要求しない。",
+    "tags": [
+      "仮説検定",
+      "帰無仮説"
+    ],
+    "family_id": "仮説検定/帰無仮説",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0062",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "第一種過誤",
+    "type": "concept",
+    "question": "帰無仮説を棄却したことだけで第一種過誤が生じたと断定できるか。",
+    "answer": "できない。",
+    "explanation": "実際に帰無仮説が真かどうかで決まる。",
+    "tags": [
+      "仮説検定",
+      "第一種過誤"
+    ],
+    "family_id": "仮説検定/第一種過誤",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0067",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "母平均の検定",
+    "type": "concept",
+    "question": "通常の一標本t検定で標本標準偏差が正なら、帰無平均を大きくするにつれてt統計量はどう動くか。",
+    "answer": "小さくなる。",
+    "explanation": "標本平均を固定すると分子の標本平均−帰無平均が小さくなる。",
+    "tags": [
+      "仮説検定",
+      "母平均の検定"
+    ],
+    "family_id": "仮説検定/母平均の検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0068",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対応のあるt検定",
+    "type": "concept",
+    "question": "全員の前後差が同一の非ゼロ値なら通常の対応t統計量の問題は？",
+    "answer": "分母が0になる。",
+    "explanation": "差の標本標準偏差が0で通常の比は定義できない。",
+    "tags": [
+      "仮説検定",
+      "対応のあるt検定"
+    ],
+    "family_id": "仮説検定/対応のあるt検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0070",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "適合度検定",
+    "type": "concept",
+    "question": "観測後に階級境界を有意になりやすいよう変更すると何が問題か。",
+    "answer": "通常のp値の妥当性が崩れ得る。",
+    "explanation": "固定階級を前提とする帰無分布は選択過程を考慮しない。",
+    "tags": [
+      "仮説検定",
+      "適合度検定"
+    ],
+    "family_id": "仮説検定/適合度検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0073",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "切片",
+    "type": "concept",
+    "question": "説明変数の原点を変え、切片が変化しても元の観測の予測値を維持できるか。",
+    "answer": "できる。",
+    "explanation": "座標変換に対応する係数を使えば同じ直線を表せる。",
+    "tags": [
+      "回帰分析",
+      "切片"
+    ],
+    "family_id": "回帰分析/切片",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0076",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "決定係数",
+    "type": "concept",
+    "question": "同じ目的変数と同じデータを使う二回帰で決定係数が等しくても残差分布は異なり得るか。",
+    "answer": "異なり得る。",
+    "explanation": "平方和が同じでも各観測への残差の割り当ては異なる。",
+    "tags": [
+      "回帰分析",
+      "決定係数"
+    ],
+    "family_id": "回帰分析/決定係数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0077",
+    "grade": "2級",
+    "category": "回帰分析",
+    "subcategory": "予測区間",
+    "type": "concept",
+    "question": "予測区間上端を超える将来観測が絶対に起きないといえるか。",
+    "answer": "いえない。",
+    "explanation": "所定の予測被覆率を持つ手続きであり、全観測を含む保証はない。",
+    "tags": [
+      "回帰分析",
+      "予測区間"
+    ],
+    "family_id": "回帰分析/予測区間",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0181",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "ブートストラップ",
+    "type": "concept",
+    "question": "元の標本に強い時間依存がある場合、観測値を個別に復元抽出する通常のブートストラップの問題は？",
+    "answer": "時系列の依存構造を壊す。",
+    "explanation": "ブロック単位で連続した観測を再抽出する方法などで依存性を近似する必要がある。",
+    "tags": [
+      "ノンパラメトリック",
+      "ブートストラップ"
+    ],
+    "family_id": "ノンパラメトリック/ブートストラップ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0186",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "符号検定",
+    "type": "concept",
+    "question": "前後差の正負のみを使う検定で、差を正の定数倍しても統計量は？",
+    "answer": "変わらない。",
+    "explanation": "正負と0の分類が維持されるため。",
+    "tags": [
+      "ノンパラメトリック",
+      "符号検定"
+    ],
+    "family_id": "ノンパラメトリック/符号検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0187",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位検定",
+    "type": "concept",
+    "question": "対応のあるデータで同じ狭義単調増加変換を前後の測定値に適用した場合、差の絶対値の順位は必ず維持されるか。",
+    "answer": "維持されるとは限らない。",
+    "explanation": "非線形変換では元の位置によって差の伸び方が違うため、符号は保たれても絶対差の順位は変わり得る。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位検定"
+    ],
+    "family_id": "ノンパラメトリック/順位検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0190",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位相関",
+    "type": "concept",
+    "question": "二つの順位の一方だけ順序を逆転すると同順位がないスピアマン相関はどうなるか。",
+    "answer": "符号が反転する。",
+    "explanation": "逆順位は元の順位の負の線形変換なので相関の符号が逆になる。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位相関"
+    ],
+    "family_id": "ノンパラメトリック/順位相関",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0193",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "累積ハザード",
+    "type": "calculation",
+    "question": "同じ連続生存モデルで累積ハザードが2の時点と1の時点の生存確率の比は？",
+    "answer": "\\(e^{-1}\\)。",
+    "explanation": "\\(S(t)=e^{-H(t)}\\) なので累積ハザードの差1が生存確率の倍率を決める。",
+    "tags": [
+      "生存時間解析",
+      "累積ハザード"
+    ],
+    "family_id": "生存時間解析/累積ハザード",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0196",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "回答の欠測が観測済みの部署に依存する場合、単純にMCARと仮定してよいか。",
+    "answer": "一般にできない。",
+    "explanation": "欠測確率が観測データと関連するので完全ランダム欠測とは異なる。",
+    "tags": [
+      "欠測データ",
+      "欠測機構"
+    ],
+    "family_id": "欠測データ/欠測機構",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0197",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測補完",
+    "type": "concept",
+    "question": "時系列の欠測を前後の値で補間する際、急激な変動点で注意する理由は？",
+    "answer": "実際の急変を平滑化し得るため。",
+    "explanation": "補間は変化が滑らかという仮定に依存する。",
+    "tags": [
+      "欠測データ",
+      "欠測補完"
+    ],
+    "family_id": "欠測データ/欠測補完",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0199",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "完全ケース分析",
+    "type": "concept",
+    "question": "調査変数を追加して完全ケースだけを使うと利用可能な標本数は増えるか。",
+    "answer": "増えない。",
+    "explanation": "全項目が観測されたという条件が厳しくなり、対象集合が縮小するか同じになる。",
+    "tags": [
+      "欠測データ",
+      "完全ケース分析"
+    ],
+    "family_id": "欠測データ/完全ケース分析",
+    "variant": "application",
+    "difficulty": "standard"
   }
 ]
