@@ -3268,5 +3268,430 @@
     "family_id": "回帰分析/回帰分析の分散分析表",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0042",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "尤度比検定",
+    "type": "calculation",
+    "question": "帰無モデルの最大対数尤度-30、入れ子の対立モデル-27。尤度比検定統計量は？",
+    "answer": "6。",
+    "explanation": "\\(2(-27+30)=6\\)。帰無分布はモデル条件等から別途決める。",
+    "tags": [
+      "仮説検定",
+      "尤度比検定"
+    ],
+    "family_id": "仮説検定/尤度比検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0055",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "残差分析",
+    "type": "concept",
+    "question": "OLS残差と設計行列の各列の内積が0になる根拠は？",
+    "answer": "最小二乗の正規方程式。",
+    "explanation": "\\(X^\\top(y-X\\hat\\beta)=0\\)。母集団の独立性を示すものではない。",
+    "tags": [
+      "回帰分析",
+      "残差分析"
+    ],
+    "family_id": "回帰分析/残差分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0058",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "多項式回帰",
+    "type": "concept",
+    "question": "xの二乗を説明変数に含む二次回帰は母数についても非線形か。",
+    "answer": "母数については線形。",
+    "explanation": "x二乗を別の説明変数列とすれば未知係数は一次で現れる。",
+    "tags": [
+      "回帰分析",
+      "多項式回帰"
+    ],
+    "family_id": "回帰分析/多項式回帰",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0060",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "重み付き最小二乗法",
+    "type": "calculation",
+    "question": "独立な誤差の分散がAで1、Bで4。逆分散重みの比A:Bは？",
+    "answer": "4:1。",
+    "explanation": "重み1と1/4の比を取る。",
+    "tags": [
+      "回帰分析",
+      "重み付き最小二乗法"
+    ],
+    "family_id": "回帰分析/重み付き最小二乗法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0084",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "ウォード法",
+    "type": "calculation",
+    "question": "1次元の2と6が各1点クラスタを作る。結合で増える群内平方和は？",
+    "answer": "8。",
+    "explanation": "中心4に対する平方和は4+4=8、結合前は0。",
+    "tags": [
+      "多変量解析",
+      "ウォード法"
+    ],
+    "family_id": "多変量解析/ウォード法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0089",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "分類評価",
+    "type": "calculation",
+    "question": "偽陽性10、真陰性90、真陽性20、偽陰性5。特異度は？",
+    "answer": "0.9。",
+    "explanation": "実際陰性のうち正しく陰性とした割合90/(90+10)。",
+    "tags": [
+      "多変量解析",
+      "分類評価"
+    ],
+    "family_id": "多変量解析/分類評価",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0094",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "calculation",
+    "question": "定常な \\(X_t=2+0.5X_{t-1}+\\varepsilon_t\\) で誤差平均0。無条件平均は？",
+    "answer": "4。",
+    "explanation": "平均μはμ=2+0.5μを満たす。",
+    "tags": [
+      "時系列",
+      "ARモデル"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0096",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "concept",
+    "question": "MA(2)のラグ3以降で理論自己相関が0になる理由は？",
+    "answer": "3期以上離れた観測に共通の白色雑音がないため。",
+    "explanation": "各観測は現在と過去2期の雑音の線形結合である。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0099",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "状態空間モデル",
+    "type": "concept",
+    "question": "フィルタリングと平滑化の利用できる観測時点の違いは？",
+    "answer": "平滑化では対象時点以降の観測も使う。",
+    "explanation": "フィルタリングは対象時点までの情報を使う。",
+    "tags": [
+      "時系列",
+      "状態空間モデル"
+    ],
+    "family_id": "時系列/状態空間モデル",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0100",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "時系列予測",
+    "type": "concept",
+    "question": "過去のみで翌月予測するモデルの評価で未来情報の漏洩を防ぐ分割法は？",
+    "answer": "時点順のローリングまたは拡張窓検証。",
+    "explanation": "各予測起点より前のデータだけで学習する。",
+    "tags": [
+      "時系列",
+      "時系列予測"
+    ],
+    "family_id": "時系列/時系列予測",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0146",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ブートストラップ",
+    "type": "concept",
+    "question": "時系列の短期依存を保ちながら再標本化したい。候補となる方法は？",
+    "answer": "ブロック・ブートストラップ。",
+    "explanation": "連続観測をブロック単位で抽出し依存構造をある程度保存する。",
+    "tags": [
+      "統計的推測",
+      "ブートストラップ"
+    ],
+    "family_id": "統計的推測/ブートストラップ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0149",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "モンテカルロ法",
+    "type": "concept",
+    "question": "同分布の負に相関する2評価の平均は独立な2評価の平均より分散がどうなるか。",
+    "answer": "小さくなる。",
+    "explanation": "平均の分散には共分散の項が含まれる。負の共分散が分散を減らす。",
+    "tags": [
+      "統計的推測",
+      "モンテカルロ法"
+    ],
+    "family_id": "統計的推測/モンテカルロ法",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0153",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "打ち切り",
+    "type": "concept",
+    "question": "左打ち切りと右打ち切りで真のイベント時刻について分かることはどう違うか。",
+    "answer": "左は境界以前、右は境界以後。",
+    "explanation": "既発生で正確な時刻不明の場合と観測終了まで未発生の場合の違い。",
+    "tags": [
+      "生存時間解析",
+      "打ち切り"
+    ],
+    "family_id": "生存時間解析/打ち切り",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0154",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "区間打ち切り",
+    "type": "concept",
+    "question": "前年は正常で今年の検査で故障が確認されたが故障日は不明。この観測形態は？",
+    "answer": "区間打ち切り。",
+    "explanation": "イベント時刻が2つの検査時点の間にあることだけが分かる。",
+    "tags": [
+      "生存時間解析",
+      "区間打ち切り"
+    ],
+    "family_id": "生存時間解析/区間打ち切り",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0156",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "競合リスク",
+    "type": "concept",
+    "question": "競合イベントを右打ち切りとみなすKM法で原因別累積発生確率は常に正しく推定できるか。",
+    "answer": "できない。",
+    "explanation": "競合で失われるリスクを無視すると過大評価し得る。累積発生関数を用いる。",
+    "tags": [
+      "生存時間解析",
+      "競合リスク"
+    ],
+    "family_id": "生存時間解析/競合リスク",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0158",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "比例ハザード",
+    "type": "concept",
+    "question": "Cox回帰で交互作用なしの連続共変量係数が負なら、他共変量一定で値の増加に伴うハザードは？",
+    "answer": "低下する。",
+    "explanation": "単位増加時のハザード比は \\(\\exp(\\beta)<1\\) となる。",
+    "tags": [
+      "生存時間解析",
+      "比例ハザード"
+    ],
+    "family_id": "生存時間解析/比例ハザード",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0181",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "相対リスク",
+    "type": "calculation",
+    "question": "処置群の発症率0.1、対照群0.2。処置対対照の相対リスクは？",
+    "answer": "0.5。",
+    "explanation": "発症確率の比0.1/0.2でありオッズ比ではない。",
+    "tags": [
+      "分割表",
+      "相対リスク"
+    ],
+    "family_id": "分割表/相対リスク",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0190",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "分割表",
+    "type": "concept",
+    "question": "構造的に発生不可能なセルがある場合も通常の独立性検定の自由度を使ってよいか。",
+    "answer": "一般には使えない。",
+    "explanation": "構造的ゼロはモデルへの追加制約。偶然の観測ゼロと区別する。",
+    "tags": [
+      "分割表",
+      "分割表"
+    ],
+    "family_id": "分割表/分割表",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0191",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "潜在結果",
+    "type": "concept",
+    "question": "同一個人の処置あり・なしの潜在結果を通常同時に観測できない問題を何というか。",
+    "answer": "因果推論の根本問題。",
+    "explanation": "反事実の結果は観測できず設計や仮定に基づき推定する。",
+    "tags": [
+      "統計的因果推論",
+      "潜在結果"
+    ],
+    "family_id": "統計的因果推論/潜在結果",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0192",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "平均処置効果",
+    "type": "concept",
+    "question": "ATEとATTで平均する対象集団はどう違うか。",
+    "answer": "ATEは対象母集団全体、ATTは実際の処置群。",
+    "explanation": "処置効果が異質なら集団の違いにより値も異なる。",
+    "tags": [
+      "統計的因果推論",
+      "平均処置効果"
+    ],
+    "family_id": "統計的因果推論/平均処置効果",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0194",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "傾向スコア",
+    "type": "concept",
+    "question": "マッチング後に観測共変量のバランスが良ければ未観測交絡も必ず消えたといえるか。",
+    "answer": "いえない。",
+    "explanation": "観測情報による調整であり未観測交絡なしは別の識別仮定である。",
+    "tags": [
+      "統計的因果推論",
+      "傾向スコア"
+    ],
+    "family_id": "統計的因果推論/傾向スコア",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0195",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "逆確率重み付け",
+    "type": "calculation",
+    "question": "処置群の個体の傾向スコア0.2。ATE用非安定化逆確率重みは？",
+    "answer": "5。",
+    "explanation": "処置群の重みは1/eなので1/0.2=5。",
+    "tags": [
+      "統計的因果推論",
+      "逆確率重み付け"
+    ],
+    "family_id": "統計的因果推論/逆確率重み付け",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0198",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "操作変数",
+    "type": "concept",
+    "question": "操作変数と処置の関連が弱いと推定に何が起こり得るか。",
+    "answer": "不安定となり通常の近似推論が悪化する。",
+    "explanation": "処置変動を十分説明できず推定分散や有限標本偏りが問題となる。",
+    "tags": [
+      "統計的因果推論",
+      "操作変数"
+    ],
+    "family_id": "統計的因果推論/操作変数",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0199",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "コライダー",
+    "type": "concept",
+    "question": "学力と面接力で採用が決まり採用者だけを調べると両能力に人工的関連が生じ得る。何による偏りか。",
+    "answer": "合流点への条件付け。",
+    "explanation": "採用は両能力の共通結果であり固定すると元集団で独立な能力も関連し得る。",
+    "tags": [
+      "統計的因果推論",
+      "コライダー"
+    ],
+    "family_id": "統計的因果推論/コライダー",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0200",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "concept",
+    "question": "無作為試験で割付後の脱落が処置と結果に関係する場合も完了者のみの解析は必ず不偏か。",
+    "answer": "不偏とは限らない。",
+    "explanation": "脱落により無作為化による群の比較可能性が失われ得る。",
+    "tags": [
+      "統計的因果推論",
+      "因果効果"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]

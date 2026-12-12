@@ -1,0 +1,110 @@
+[
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0146",
+    "question_sha256": "6634172bfdfe8a09cf3675bbc92b28fd964c4a4b910ea1392ba2d20e69fdc26a",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1240-4b8e2f71-9c36-4d75-a1b2-53f78c906ed4",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "連続ブロック内依存を保存。手法選択。PR6 0181の個別抽出、PR9 76b0a904-0165の顧客単位とは目的が異なる。 独立数学担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643300748 と独立教材担当 qa-20261212-1237-2bbd9a6c-94ea-4aa6-a09f-74bd285db951 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643618025 の同一内容ハッシュと採点を照合。公式2027-01-01版p1/p2、QAの26問題ファイル関連比較を利用。旧holdは未完工程のみ、原文履歴保存。main181問近傍と有効レビュー集合を再照合。",
+    "revision_plan": "不要（本番統合時のMathJax表示検証は別途記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0149",
+    "question_sha256": "e0f25c1e680189449d1fb7a7dac5d6db40219173744e1a22c935ec2c8952ba20",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1240-4b8e2f71-9c36-4d75-a1b2-53f78c906ed4",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "有限共通分散σ²、ρ<0の平均分散はσ²(1+ρ)/2。独立時より小さい。main候補c84d7a21-0197は正相関で差の分散を減らす問題。 独立数学担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643300748 と独立教材担当 qa-20261212-1237-2bbd9a6c-94ea-4aa6-a09f-74bd285db951 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643618025 の同一内容ハッシュと採点を照合。公式2027-01-01版p1/p2、QAの26問題ファイル関連比較を利用。旧holdは未完工程のみ、原文履歴保存。main181問近傍と有効レビュー集合を再照合。",
+    "revision_plan": "不要（本番統合時のMathJax表示検証は別途記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0153",
+    "question_sha256": "7dde7df797b592b1502121ca0d93a769eb4ad3b8071bc8c7aa9944659d2d5612",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1240-4b8e2f71-9c36-4d75-a1b2-53f78c906ed4",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 16
+    },
+    "blockers": [],
+    "reason": "左はT≤c、右はT>c（端点は観測規約）。本番STAT-COVP1-20261212-0092は左切断と右打ち切りの区別、候補STAT-UNDER1-A-0093は左のみ。 独立数学担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643300748 と独立教材担当 qa-20261212-1237-2bbd9a6c-94ea-4aa6-a09f-74bd285db951 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643618025 の同一内容ハッシュと採点を照合。公式2027-01-01版p1/p2、QAの26問題ファイル関連比較を利用。旧holdは未完工程のみ、原文履歴保存。main181問近傍と有効レビュー集合を再照合。",
+    "revision_plan": "不要（本番統合時のMathJax表示検証は別途記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0154",
+    "question_sha256": "fe6b5033b397936925bf72ca9532eefadbd021a64611506938e3216d1d4d561c",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1240-4b8e2f71-9c36-4d75-a1b2-53f78c906ed4",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "初回故障という通常の場面では(L,R]の区間打ち切り。本番STAT-0357は一般定義、0153は片側比較。 独立数学担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643300748 と独立教材担当 qa-20261212-1237-2bbd9a6c-94ea-4aa6-a09f-74bd285db951 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643618025 の同一内容ハッシュと採点を照合。公式2027-01-01版p1/p2、QAの26問題ファイル関連比較を利用。旧holdは未完工程のみ、原文履歴保存。main181問近傍と有効レビュー集合を再照合。",
+    "revision_plan": "不要（本番統合時のMathJax表示検証は別途記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0156",
+    "question_sha256": "93ce44c507c1d93e61de49ac664ca853cddff0658885de80c164dc702152984e",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1240-4b8e2f71-9c36-4d75-a1b2-53f78c906ed4",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 12,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "CIFは全原因生存率を用いる∫S_all dΛ_A。競合を打ち切りとした1−KMはネットリスクで過大評価し得る。公式新版p2打ち切りの関連応用、STAT-JP-APPLIED-P1-20261212-079は競合の定義。 独立数学担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643300748 と独立教材担当 qa-20261212-1237-2bbd9a6c-94ea-4aa6-a09f-74bd285db951 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643618025 の同一内容ハッシュと採点を照合。公式2027-01-01版p1/p2、QAの26問題ファイル関連比較を利用。旧holdは未完工程のみ、原文履歴保存。main181問近傍と有効レビュー集合を再照合。",
+    "revision_plan": "不要（本番統合時のMathJax表示検証は別途記録）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0158",
+    "question_sha256": "a9181e6f004f82df0e07ba74e771edfbd9ff3ddfdcb51867a608476f6945e942",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1240-4b8e2f71-9c36-4d75-a1b2-53f78c906ed4",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "Coxの単位増加HR=exp(β)<1（基準ハザード正の時点）。PR6 0195はゼロ係数、main候補f3d7c298-0167は数値倍率計算。静的LaTeX確認、実表示残。 独立数学担当 math-20261212-1218-729e87be-167c-42d6-9c38-a96e20c7415d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643300748 と独立教材担当 qa-20261212-1237-2bbd9a6c-94ea-4aa6-a09f-74bd285db951 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643618025 の同一内容ハッシュと採点を照合。公式2027-01-01版p1/p2、QAの26問題ファイル関連比較を利用。旧holdは未完工程のみ、原文履歴保存。main181問近傍と有効レビュー集合を再照合。",
+    "revision_plan": "不要（本番統合時のMathJax表示検証は別途記録）"
+  }
+]
