@@ -68,23 +68,6 @@
     "difficulty": "standard"
   },
   {
-    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0005",
-    "grade": "準1級",
-    "category": "確率分布",
-    "subcategory": "コーシー分布",
-    "type": "concept",
-    "question": "標準コーシー分布は密度 \\(1/[\\pi(1+x^2)]\\) を持つ。 平均を求める積分で正負の寄与を対称に打ち消して0と結論してよいか。",
-    "answer": "よくない。",
-    "explanation": "正部分と負部分の積分が両方発散する。対称主値と期待値は異なる。",
-    "tags": [
-      "確率分布",
-      "コーシー分布"
-    ],
-    "family_id": "確率分布/コーシー分布",
-    "variant": "interpretation",
-    "difficulty": "standard"
-  },
-  {
     "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0006",
     "grade": "準1級",
     "category": "確率分布",
@@ -235,23 +218,6 @@
     ],
     "family_id": "確率/歪度",
     "variant": "application",
-    "difficulty": "standard"
-  },
-  {
-    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0015",
-    "grade": "準1級",
-    "category": "確率",
-    "subcategory": "歪度",
-    "type": "concept",
-    "question": "不良発生までの時間の分布には少数の非常に長い値がある。 歪度0なら分布が必ず左右対称だといえるか。",
-    "answer": "いえない。",
-    "explanation": "3次モーメントが0でも左右の形の違いが相殺される非対称分布が存在する。",
-    "tags": [
-      "確率",
-      "歪度"
-    ],
-    "family_id": "確率/歪度",
-    "variant": "error_identification",
     "difficulty": "standard"
   },
   {
