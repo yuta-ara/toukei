@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0021",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "中心化した観測列ベクトル \\(x-\\mu\\) と単位固有ベクトル \\(v_j\\) から第j主成分スコアを表せ。",
+    "answer": "\\(v_j^\\top(x-\\mu)\\)",
+    "explanation": "共分散行列の固有方向への射影であり、元変数を中心化してから計算する。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall_21",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0022",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "共分散行列の固有値を降順に \\(\\lambda_1,\\ldots,\\lambda_p\\) とし、総分散が正であるとき第j主成分の寄与率を表せ。",
+    "answer": "\\(\\lambda_j/\\sum_{k=1}^p\\lambda_k\\)",
+    "explanation": "各固有値は対応する主成分の分散で、全固有値の和は全変数の分散の和に等しい。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall_22",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0023",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "全固有値の和が正であるPCAで、降順固有値 \\(\\lambda_1,\\ldots,\\lambda_p\\) のうち上位m成分の累積寄与率を表せ。",
+    "answer": "\\(\\frac{\\sum_{j=1}^m\\lambda_j}{\\sum_{j=1}^p\\lambda_j}\\)",
+    "explanation": "採用した成分が全分散のどれだけを説明するかを示す。固有値を大きい順に足す。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall_23",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0024",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "標準化した変数 \\(X_i\\) と分散 \\(\\lambda_j>0\\) の第j主成分スコアとの相関を、相関行列の単位固有ベクトル成分 \\(v_{ij}\\) で表せ。",
+    "answer": "\\(\\sqrt{\\lambda_j}v_{ij}\\)",
+    "explanation": "標準化変数とスコアの共分散は \\(\\lambda_jv_{ij}\\)。スコアの標準偏差で割る。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall_24",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0025",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "2群の平均ベクトル \\(\\mu_1,\\mu_2\\) と正定値の群内共分散 \\(\\Sigma\\) から、Fisher線形判別の方向ベクトルを比例関係で表せ。",
+    "answer": "\\(w\\propto\\Sigma^{-1}(\\mu_1-\\mu_2)\\)",
+    "explanation": "群間平均差の二乗を群内分散で割った比を最大化する方向。非ゼロの定数倍でも同じ軸になる。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall_25",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0026",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "各群が共通の正定値共分散 \\(\\Sigma\\) を持つ正規分布で、群kの平均 \\(\\mu_k\\) と事前確率 \\(\\pi_k>0\\) が既知のとき、LDAの判別スコアを群共通項を除いて表せ。",
+    "answer": "\\(\\delta_k(x)=x^\\top\\Sigma^{-1}\\mu_k-\\frac12\\mu_k^\\top\\Sigma^{-1}\\mu_k+\\log\\pi_k\\)",
+    "explanation": "正規密度の対数と事前確率の対数を足し、群に共通する項を除く。最大スコアの群を選択する。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall_26",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0027",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "群kの多変量正規分布の平均 \\(\\mu_k\\)、正定値共分散 \\(\\Sigma_k\\)、事前確率 \\(\\pi_k>0\\) を用いてQDAの群別スコアを共通定数を除き表せ。",
+    "answer": "\\(-\\frac12\\log|\\Sigma_k|-\\frac12(x-\\mu_k)^\\top\\Sigma_k^{-1}(x-\\mu_k)+\\log\\pi_k\\)",
+    "explanation": "群ごとの共分散を許すため二次項が群間で相殺されない。最も大きいスコアを選ぶ。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall_27",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0028",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "真陽性数 \\(TP\\) と偽陰性数 \\(FN\\) から感度を表せ。ただし真の陽性が存在する。",
+    "answer": "\\(TP/(TP+FN)\\)",
+    "explanation": "真の陽性のうち陽性と判定された割合で、ROCの縦軸である。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall_28",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0029",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "真陰性数 \\(TN\\) と偽陽性数 \\(FP\\) からROCの横軸となる偽陽性率を表せ。ただし真の陰性が存在する。",
+    "answer": "\\(FP/(FP+TN)\\)",
+    "explanation": "真の陰性のうち誤って陽性と判定した割合。1から特異度を引いた値。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall_29",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0030",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "大きいスコアほど陽性と判定する分類器について、独立に選んだ陽性・陰性スコアを \\(S_+,S_-\\) とする。引き分けを半分と数えるAUCを確率で表せ。",
+    "answer": "\\(P(S_+>S_-)+\\frac12 P(S_+=S_-)\\)",
+    "explanation": "陽性が陰性より高く順位付けされる確率を評価し、同点の場合は半分だけ加える。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall_30",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0031",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "観測ベクトル \\(x_i\\)、クラスタ \\(C_k\\)、中心 \\(\\mu_k\\) に対してK-means法の最小化目的関数を表せ。",
+    "answer": "\\(\\sum_{k=1}^K\\sum_{i\\in C_k}\\|x_i-\\mu_k\\|_2^2\\)",
+    "explanation": "固定したクラスタ数で群内平方距離を小さくする。初期値によって局所解が変わり得る。",
+    "tags": [
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "formula_recall_31",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0032",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "非空クラスタ \\(C_k\\) の平方ユークリッド距離の総和を最小にする中心ベクトルを表せ。",
+    "answer": "\\(\\mu_k=\\frac1{|C_k|}\\sum_{i\\in C_k}x_i\\)",
+    "explanation": "中心について平方距離和を微分してゼロと置くと群平均になる。",
+    "tags": [
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "formula_recall_32",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0033",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "2点 \\(x,y\\) と正定値共分散行列 \\(\\Sigma\\) を用いてマハラノビス距離を表せ。",
+    "answer": "\\(\\sqrt{(x-y)^\\top\\Sigma^{-1}(x-y)}\\)",
+    "explanation": "分散が大きい方向の差を相対的に小さく評価し、相関も考慮する。正定値性で距離の性質が成立する。",
+    "tags": [
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "formula_recall_33",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0034",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "因子共分散が単位行列の直交因子モデルで、変数iの因子負荷量を \\(\\lambda_{ij}\\) とする。共通性を表せ。",
+    "answer": "\\(h_i^2=\\sum_{j=1}^m\\lambda_{ij}^2\\)",
+    "explanation": "共通因子による分散部分であり、因子が無相関・単位分散であるため負荷量の平方和になる。",
+    "tags": [
+      "因子分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "formula_recall_34",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0035",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "標準化された変数iの共通性が \\(h_i^2\\)、独自因子が共通因子と無相関のとき独自性を表せ。",
+    "answer": "\\(\\psi_i=1-h_i^2\\)",
+    "explanation": "全分散1から共通因子で説明される分散を引く。標準化しない場合は全分散が1とは限らない。",
+    "tags": [
+      "因子分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "formula_recall_35",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0036",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "formula",
+    "question": "2つの確率ベクトル \\(X,Y\\) の線形結合 \\(a^\\top X,b^\\top Y\\) の相関を共分散ブロック \\(\\Sigma_{XX},\\Sigma_{XY},\\Sigma_{YY}\\) で表せ（両分散は正）。",
+    "answer": "\\(\\frac{a^\\top\\Sigma_{XY}b}{\\sqrt{(a^\\top\\Sigma_{XX}a)(b^\\top\\Sigma_{YY}b)}}\\)",
+    "explanation": "線形結合の共分散を各標準偏差の積で割る。この相関を最大化するのが第一正準相関。",
+    "tags": [
+      "正準相関分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "formula_recall_36",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0037",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "オッズ比",
+    "type": "formula",
+    "question": "2行2列の分割表のセル度数が上段 \\(a,b\\)、下段 \\(c,d\\) で全セルが正のとき、上段対下段の第1列オッズ比を表せ。",
+    "answer": "\\(ad/(bc)\\)",
+    "explanation": "各段の第1列対第2列のオッズを割る。行や列を反転すると逆数になる。",
+    "tags": [
+      "オッズ比",
+      "公式暗記"
+    ],
+    "family_id": "分割表/オッズ比",
+    "variant": "formula_recall_37",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0038",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "ファイ係数",
+    "type": "formula",
+    "question": "2行2列分割表のセル度数が上段 \\(a,b\\)、下段 \\(c,d\\) で全周辺和が正のとき、符号付きファイ係数を表せ。",
+    "answer": "\\(\\frac{ad-bc}{\\sqrt{(a+b)(c+d)(a+c)(b+d)}}\\)",
+    "explanation": "両変数を第1区分1、第2区分0と符号化した相関係数に等しい。区分の反転で符号が変わる。",
+    "tags": [
+      "ファイ係数",
+      "公式暗記"
+    ],
+    "family_id": "分割表/ファイ係数",
+    "variant": "formula_recall_38",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0039",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "分割表の解析",
+    "type": "formula",
+    "question": "総数 \\(n>0\\)、行数 \\(r\\)、列数 \\(c\\) の分割表で \\(r,c>1\\)、Pearson統計量 \\(\\chi^2\\) を用いてCramérの連関係数を表せ。",
+    "answer": "\\(V=\\sqrt{\\frac{\\chi^2}{n\\min(r-1,c-1)}}\\)",
+    "explanation": "全行列の周辺度数が正の表で、カイ二乗値を表の規模に応じて標準化する。",
+    "tags": [
+      "分割表の解析",
+      "公式暗記"
+    ],
+    "family_id": "分割表/分割表の解析",
+    "variant": "formula_recall_39",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0040",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "分割表の解析",
+    "type": "formula",
+    "question": "独立モデルの期待度数 \\(E_{ij}>0\\) と観測度数 \\(O_{ij}\\) からセルのPearson残差を表せ。",
+    "answer": "\\(\\frac{O_{ij}-E_{ij}}{\\sqrt{E_{ij}}}\\)",
+    "explanation": "期待度数に対するずれを尺度調整する。平方和がPearsonカイ二乗統計量になる。",
+    "tags": [
+      "分割表の解析",
+      "公式暗記"
+    ],
+    "family_id": "分割表/分割表の解析",
+    "variant": "formula_recall_40",
+    "difficulty": "standard"
+  }
+]

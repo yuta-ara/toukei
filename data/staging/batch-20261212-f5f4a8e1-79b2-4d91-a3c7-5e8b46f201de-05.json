@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0081",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "点推定の性質",
+    "type": "formula",
+    "question": "母数 \\(\\theta\\) と有限な期待値を持つ推定量 \\(T\\) を用いて、推定量のバイアスを表せ。",
+    "answer": "\\(\\operatorname{Bias}_\\theta(T)=E_\\theta[T]-\\theta\\)",
+    "explanation": "反復標本における推定量の平均と真値の差を指す。一回の推定誤差とは異なる。",
+    "tags": [
+      "点推定の性質",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/点推定の性質",
+    "variant": "formula_recall_81",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0082",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "点推定の性質",
+    "type": "formula",
+    "question": "有限第2モーメントを持つ推定量Tの平均二乗誤差を、分散とバイアスで表せ。",
+    "answer": "\\(\\operatorname{MSE}_\\theta(T)=\\operatorname{Var}_\\theta(T)+\\operatorname{Bias}_\\theta(T)^2\\)",
+    "explanation": "二乗誤差の期待値を平均周りの変動と真値からの平均的ずれに分解する。",
+    "tags": [
+      "点推定の性質",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/点推定の性質",
+    "variant": "formula_recall_82",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0083",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "点推定の性質",
+    "type": "formula",
+    "question": "同一母数の不偏推定量T,Uが正の有限分散を持つとき、Uを基準としたTの相対効率を分散比で表せ（Tの方が高効率なら1より大きくする）。",
+    "answer": "\\(\\operatorname{Var}(U)/\\operatorname{Var}(T)\\)",
+    "explanation": "不偏推定量では分散が小さい方が平均二乗誤差も小さい。比較の向きに注意する。",
+    "tags": [
+      "点推定の性質",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/点推定の性質",
+    "variant": "formula_recall_83",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0084",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "正則条件が成立する1観測の対数密度 \\(\\ell(\\theta;X)\\) に対してスカラー母数のFisher情報量をスコアの二乗期待値で表せ。",
+    "answer": "\\(I_1(\\theta)=E_\\theta[(\\partial_\\theta\\ell(\\theta;X))^2]\\)",
+    "explanation": "正則条件でスコアの平均は0なので分散にも等しい。母数での微分を使う。",
+    "tags": [
+      "フィッシャー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "formula_recall_84",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0085",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "1観測の情報量が \\(I_1(\\theta)\\) である正則な独立同分布n標本について、標本全体の情報量を表せ。",
+    "answer": "\\(I_n(\\theta)=nI_1(\\theta)\\)",
+    "explanation": "対数尤度とスコアは各観測の和になり、独立で平均ゼロのスコアの分散は加算される。",
+    "tags": [
+      "フィッシャー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "formula_recall_85",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0086",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "クラメール・ラオの下限",
+    "type": "formula",
+    "question": "正則な独立同分布n標本の1観測当たり情報量が \\(I_1(\\theta)>0\\) のとき、スカラー母数の不偏推定量Tの分散下限を表せ。",
+    "answer": "\\(\\operatorname{Var}_\\theta(T)\\ge\\frac1{nI_1(\\theta)}\\)",
+    "explanation": "標本全体のFisher情報量の逆数が下限となる。正則条件と不偏性が必要。",
+    "tags": [
+      "クラメール・ラオの下限",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/クラメール・ラオの下限",
+    "variant": "formula_recall_86",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0087",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "正則条件下のスカラー母数の最尤推定量 \\(\\hat\\theta_n\\) について、1観測当たり情報量 \\(I_1(\\theta)>0\\) を使い漸近正規性を表せ。",
+    "answer": "\\(\\sqrt n(\\hat\\theta_n-\\theta)\\xrightarrow{d}N(0,I_1(\\theta)^{-1})\\)",
+    "explanation": "標本数が増えると推定誤差の標準化分布が正規分布に近づく。有限標本で厳密な正規性を意味しない。",
+    "tags": [
+      "最尤推定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "formula_recall_87",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0088",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "デルタ法",
+    "type": "formula",
+    "question": "\\(\\sqrt n(T_n-\\theta)\\xrightarrow{d}N(0,v)\\) でgがθで微分可能なとき、一次デルタ法による変換後の漸近分布を表せ。",
+    "answer": "\\(\\sqrt n(g(T_n)-g(\\theta))\\xrightarrow{d}N(0,[g'(\\theta)]^2v)\\)",
+    "explanation": "局所的な一次Taylor展開を使う。微分が0なら極限は0への退化分布となる。",
+    "tags": [
+      "デルタ法",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/デルタ法",
+    "variant": "formula_recall_88",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0089",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "カルバック・ライブラー情報量",
+    "type": "formula",
+    "question": "離散確率質量関数p,qについてpが正の点ではqも正とし、KL情報量をpからqの向きで表せ。",
+    "answer": "\\(D_{\\mathrm{KL}}(p\\|q)=\\sum_{x:p(x)>0}p(x)\\log\\frac{p(x)}{q(x)}\\)",
+    "explanation": "pの下で対数密度比の平均を取る。一般にpとqを交換すると値が変わる。",
+    "tags": [
+      "カルバック・ライブラー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/カルバック・ライブラー情報量",
+    "variant": "formula_recall_89",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0090",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度比検定",
+    "type": "formula",
+    "question": "帰無制約の母数空間 \\(\\Theta_0\\subseteq\\Theta\\) に対して、最大尤度が正であるとき尤度比検定の対数統計量を表せ。",
+    "answer": "\\(-2\\log\\frac{\\sup_{\\theta\\in\\Theta_0}L(\\theta)}{\\sup_{\\theta\\in\\Theta}L(\\theta)}\\)",
+    "explanation": "制約下の最大尤度と全空間の最大尤度を比較する。通常は大きい値ほど帰無仮説に不利。",
+    "tags": [
+      "尤度比検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/尤度比検定",
+    "variant": "formula_recall_90",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0091",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ワルド検定",
+    "type": "formula",
+    "question": "スカラー母数 \\(\\theta=\\theta_0\\) を検定する際、漸近正規な推定量 \\(\\hat\\theta\\) と正の推定標準誤差 \\(s\\) を使い、二乗型Wald統計量を表せ。",
+    "answer": "\\(W=\\frac{(\\hat\\theta-\\theta_0)^2}{s^2}\\)",
+    "explanation": "帰無値とのずれを推定標準誤差で標準化して平方する。正則条件下では漸近的に自由度1のカイ二乗分布。",
+    "tags": [
+      "ワルド検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/ワルド検定",
+    "variant": "formula_recall_91",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0092",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "スコア検定",
+    "type": "formula",
+    "question": "正則モデルでスカラー母数の帰無値 \\(\\theta_0\\) における標本スコア \\(U_n\\) と標本情報量 \\(I_n>0\\) から二乗型スコア統計量を表せ。",
+    "answer": "\\(U_n(\\theta_0)^2/I_n(\\theta_0)\\)",
+    "explanation": "帰無値での対数尤度の傾きを情報量で標準化する。制約のない最尤推定を必要としない形である。",
+    "tags": [
+      "スコア検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/スコア検定",
+    "variant": "formula_recall_92",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0093",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "多重比較",
+    "type": "formula",
+    "question": "m個の仮説の族全体で第一種過誤率を \\(\\alpha\\) 以下に抑えるBonferroni法の各検定の共通有意水準を表せ。",
+    "answer": "\\(\\alpha/m\\)",
+    "explanation": "各棄却事象の和事象の確率は個別確率の和以下となる。検定同士の独立性は不要。",
+    "tags": [
+      "多重比較",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/多重比較",
+    "variant": "formula_recall_93",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0094",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "順位相関係数",
+    "type": "formula",
+    "question": "同順位がないn個の対データで各対の順位差を \\(d_i\\) とするとき、Spearmanの順位相関係数を表せ。ただしn>1。",
+    "answer": "\\(r_s=1-\\frac{6\\sum_{i=1}^n d_i^2}{n(n^2-1)}\\)",
+    "explanation": "順位のPearson相関を同順位のない場合に整理した式。同順位がある場合は平均順位の相関を使う。",
+    "tags": [
+      "順位相関係数",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/順位相関係数",
+    "variant": "formula_recall_94",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0095",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "順位相関係数",
+    "type": "formula",
+    "question": "同順位がないn対の観測について、順序が一致する対の数Cと不一致対の数DからKendallの順位相関係数を表せ（n>1）。",
+    "answer": "\\(\\tau=\\frac{C-D}{n(n-1)/2}\\)",
+    "explanation": "全観測対のうち一致と不一致の差を割合で示す。同順位がある場合は別の補正式が必要。",
+    "tags": [
+      "順位相関係数",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/順位相関係数",
+    "variant": "formula_recall_95",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0096",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "クラスカル・ウォリス検定",
+    "type": "formula",
+    "question": "同順位がない総数Nのk群で、群jのサイズ \\(n_j\\) と順位和 \\(R_j\\) からKruskal–Wallis統計量を表せ。",
+    "answer": "\\(H=\\frac{12}{N(N+1)}\\sum_{j=1}^k\\frac{R_j^2}{n_j}-3(N+1)\\)",
+    "explanation": "全標本を一緒に順位付けし群間の平均順位差を測る。同順位がある場合は補正が必要。",
+    "tags": [
+      "クラスカル・ウォリス検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/クラスカル・ウォリス検定",
+    "variant": "formula_recall_96",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0097",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ウィルコクソン検定",
+    "type": "formula",
+    "question": "2独立標本で第1群のサイズ \\(n_1\\)、併合標本での第1群順位和 \\(R_1\\) から、第1群が上位に来る比較を数えるMann–Whitney U統計量を表せ。",
+    "answer": "\\(U_1=R_1-\\frac{n_1(n_1+1)}2\\)",
+    "explanation": "第1群内部の順位の最小合計を差し引く。平均順位を使う場合の同点比較は半分と数える。",
+    "tags": [
+      "ウィルコクソン検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/ウィルコクソン検定",
+    "variant": "formula_recall_97",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0098",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "符号付き順位検定",
+    "type": "formula",
+    "question": "対差のゼロを除いて絶対値順位を \\(r_i\\)、元の対差を \\(d_i\\) とするとき、正差側のWilcoxon符号付き順位和を表せ。",
+    "answer": "\\(W_+=\\sum_{i:d_i>0}r_i\\)",
+    "explanation": "差の符号と絶対値順位を組み合わせる。ゼロ差は除外し、同順位には平均順位を用いる。",
+    "tags": [
+      "符号付き順位検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/符号付き順位検定",
+    "variant": "formula_recall_98",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0099",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "順序統計量",
+    "type": "formula",
+    "question": "独立同分布n個の連続確率変数の累積分布関数がFのとき、最大値 \\(X_{(n)}\\) の累積分布関数を表せ。",
+    "answer": "\\(P(X_{(n)}\\le x)=F(x)^n\\)",
+    "explanation": "最大値がx以下となるのはすべての観測がx以下になる事象。独立性で確率を掛ける。",
+    "tags": [
+      "順序統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/順序統計量",
+    "variant": "formula_recall_99",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0100",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "順序統計量",
+    "type": "formula",
+    "question": "独立同分布n個の連続確率変数の累積分布関数がFのとき、最小値 \\(X_{(1)}\\) の累積分布関数を表せ。",
+    "answer": "\\(P(X_{(1)}\\le x)=1-[1-F(x)]^n\\)",
+    "explanation": "最小値がxより大きいのは全観測がxより大きい事象であり、余事象を取る。",
+    "tags": [
+      "順序統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測/順序統計量",
+    "variant": "formula_recall_100",
+    "difficulty": "standard"
+  }
+]

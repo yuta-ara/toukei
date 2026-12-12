@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0001",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "完全列ランクの設計行列 \\(X\\) と応答 \\(y\\) によるOLSの係数ベクトルを行列で再生せよ。",
+    "answer": "\\((X^\\top X)^{-1}X^\\top y\\)",
+    "explanation": "残差平方和を微分して正規方程式を解く。完全列ランクなら逆行列が存在する。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "formula_recall_1",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0002",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "固定された完全列ランクの \\(X\\) に対し、平均ゼロで共分散 \\(\\sigma^2I\\) の誤差を持つ線形回帰のOLS係数推定量の共分散行列は？",
+    "answer": "\\(\\sigma^2(X^\\top X)^{-1}\\)",
+    "explanation": "推定誤差は \\((X^\\top X)^{-1}X^\\top\\varepsilon\\)。その共分散を計算した結果である。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "formula_recall_2",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0003",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片込みの係数数 \\(p<n\\)、標本数 \\(n\\)、残差平方和 \\(RSS\\) の完全列ランク回帰で誤差分散の不偏推定量は？",
+    "answer": "\\(RSS/(n-p)\\)",
+    "explanation": "平均ゼロ・等分散・無相関の誤差を仮定する。推定にp個の自由度を使う。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "formula_recall_3",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0004",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片あり重回帰の説明変数数 \\(k\\)、標本数 \\(n>k+1\\)、全変動が正で決定係数 \\(R^2\\) のとき、調整済み決定係数は？",
+    "answer": "\\(1-(1-R^2)\\frac{n-1}{n-k-1}\\)",
+    "explanation": "残差変動と全変動を各自由度で割る。説明変数を追加しても必ず増えるわけではない。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "formula_recall_4",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0005",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "一般化最小二乗法",
+    "type": "formula",
+    "question": "完全列ランクの \\(X\\)、応答 \\(y\\)、正定値誤差共分散 \\(\\Sigma\\) を使うGLSの係数推定式は？",
+    "answer": "\\((X^\\top\\Sigma^{-1}X)^{-1}X^\\top\\Sigma^{-1}y\\)",
+    "explanation": "共分散の逆行列で重み付けした残差平方和を最小化する。",
+    "tags": [
+      "一般化最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/一般化最小二乗法",
+    "variant": "formula_recall_5",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0006",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化した \\(X,y\\) について残差平方和に \\(\\lambda\\|\\beta\\|_2^2\\) を加えたリッジ回帰の推定式は？ただし \\(\\lambda>0\\)。",
+    "answer": "\\((X^\\top X+\\lambda I)^{-1}X^\\top y\\)",
+    "explanation": "L2罰則の微分が正規方程式に加わる。切片は罰則に含めず、Iは係数次元の単位行列。",
+    "tags": [
+      "正則化",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "formula_recall_6",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0007",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化データ \\(X,y\\) のLASSO回帰で、残差平方和を用いる流儀の目的関数を係数 \\(\\beta\\)、罰則強度 \\(\\lambda>0\\) で表せ。",
+    "answer": "\\(\\|y-X\\beta\\|_2^2+\\lambda\\sum_j|\\beta_j|\\)",
+    "explanation": "L1罰則は係数の絶対値の和であり、係数をゼロにできる。切片は別扱いとする。",
+    "tags": [
+      "正則化",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "formula_recall_7",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0008",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "完全列ランクの \\(X\\) について、OLS予測値を \\(Hy\\) と書くときのハット行列は？",
+    "answer": "\\(H=X(X^\\top X)^{-1}X^\\top\\)",
+    "explanation": "応答をXの列空間へ直交射影する行列で、対角要素はレバレッジ。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_8",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0009",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "完全列ランクの \\(X\\) のi行を転置した列ベクトル \\(x_i\\) を使い、i番目のレバレッジを表せ。",
+    "answer": "\\(h_{ii}=x_i^\\top(X^\\top X)^{-1}x_i\\)",
+    "explanation": "ハット行列の対角要素。応答の値には依存しない。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_9",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0010",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "OLSの係数数 \\(p\\)、残差 \\(e_i\\)、レバレッジ \\(h_{ii}<1\\)、正の残差平均平方 \\(s^2\\) からCookの距離を表せ。",
+    "answer": "\\(D_i=\\frac{e_i^2}{ps^2}\\frac{h_{ii}}{(1-h_{ii})^2}\\)",
+    "explanation": "観測除去による全予測値への影響を測る。大きな残差と高レバレッジの両方が影響する。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_10",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0011",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "等分散無相関の誤差を持つOLSで、残差 \\(e_i\\)、残差標準偏差 \\(s>0\\)、レバレッジ \\(h_{ii}<1\\) から内部スチューデント化残差を表せ。",
+    "answer": "\\(r_i=\\frac{e_i}{s\\sqrt{1-h_{ii}}}\\)",
+    "explanation": "残差の分散が母誤差分散の \\(1-h_{ii}\\) 倍になることを利用する。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_11",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0012",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "ロジットが線形予測子 \\(\\eta\\) である二値回帰において成功確率を求める逆リンクは？",
+    "answer": "\\(p=\\frac{1}{1+\\exp(-\\eta)}\\)",
+    "explanation": "任意の実数の予測子を0と1の間の確率へ写す。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "formula_recall_12",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0013",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "二値応答の確率 \\(0<p<1\\) に対するロジットリンクを再生せよ。",
+    "answer": "\\(\\log\\frac{p}{1-p}\\)",
+    "explanation": "オッズの自然対数を取る。確率そのものを線形モデルにするのではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "formula_recall_13",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0014",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "交互作用のないロジスティック回帰で他の変数を固定し、変数 \\(x_j\\) を1増やしたときのオッズ比を係数 \\(\\beta_j\\) で表せ。",
+    "answer": "\\(\\exp(\\beta_j)\\)",
+    "explanation": "対数オッズの差が係数に等しいので指数化する。確率比ではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "formula_recall_14",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0015",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "プロビット回帰",
+    "type": "formula",
+    "question": "標準正規分布の累積分布関数 \\(\\Phi\\) と線形予測子 \\(\\eta\\) を用いてプロビット回帰の成功確率を表せ。",
+    "answer": "\\(p=\\Phi(\\eta)\\)",
+    "explanation": "標準正規分布の累積確率を逆リンクに使う。",
+    "tags": [
+      "プロビット回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/プロビット回帰",
+    "variant": "formula_recall_15",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0016",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "対数リンクのポアソン回帰において線形予測子 \\(\\eta\\) に対応する条件付き平均は？",
+    "answer": "\\(\\mu=\\exp(\\eta)\\)",
+    "explanation": "対数リンクの逆変換で平均を正に保つ。ポアソン分布の条件付き分散もこの平均に等しい。",
+    "tags": [
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "formula_recall_16",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0017",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "曝露量 \\(t_i>0\\)、単位曝露当たりの率 \\(\\exp(x_i^\\top\\beta)\\) のポアソン回帰でカウント平均の対数を表せ。",
+    "answer": "\\(\\log\\mu_i=\\log t_i+x_i^\\top\\beta\\)",
+    "explanation": "曝露量の対数を係数固定1のオフセットとする。",
+    "tags": [
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "formula_recall_17",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0018",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "比例ハザードモデル",
+    "type": "formula",
+    "question": "Coxモデルの基準ハザード \\(h_0(t)\\)、時間不変の共変量 \\(x\\)、係数 \\(\\beta\\) から条件付きハザードを表せ。",
+    "answer": "\\(h(t\\mid x)=h_0(t)\\exp(x^\\top\\beta)\\)",
+    "explanation": "共変量は基準ハザードを倍率で変える。固定共変量間のハザード比は時間に依存しない。",
+    "tags": [
+      "比例ハザードモデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/比例ハザードモデル",
+    "variant": "formula_recall_18",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0019",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "カプラン・マイヤー法",
+    "type": "formula",
+    "question": "独立な右打ち切りを仮定し、イベント時点 \\(t_j\\) の直前のリスク集合サイズを \\(n_j\\)、イベント数を \\(d_j\\) とすると、時点 \\(t\\) のKM生存率推定量は？",
+    "answer": "\\(\\widehat S(t)=\\prod_{t_j\\le t}(1-d_j/n_j)\\)",
+    "explanation": "イベント時点ごとの条件付き生存確率を掛け合わせる。打ち切りは後続時点のリスク集合に反映する。",
+    "tags": [
+      "カプラン・マイヤー法",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/カプラン・マイヤー法",
+    "variant": "formula_recall_19",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0020",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "絶対連続な生存時間分布の密度 \\(f(t)\\) と生存関数 \\(S(t)>0\\) からハザードを表せ。",
+    "answer": "\\(h(t)=f(t)/S(t)\\)",
+    "explanation": "時点tまで生存した条件下での瞬間的なイベント率であり、確率ではない。",
+    "tags": [
+      "生存時間解析",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/生存時間解析",
+    "variant": "formula_recall_20",
+    "difficulty": "standard"
+  }
+]
