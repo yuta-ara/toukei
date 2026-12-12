@@ -4747,5 +4747,56 @@
     "family_id": "実験計画/交互作用",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0162",
+    "grade": "準1級",
+    "category": "シミュレーション",
+    "subcategory": "乱数生成",
+    "type": "concept",
+    "question": "独立一様U1,U2を使って2種類の確率変数を生成する。 互いに独立な乱数を生成する必要がある場合の基本操作は？",
+    "answer": "独立な一様乱数をそれぞれ別に変換する。",
+    "explanation": "独立な変数の別々の関数は独立性を保つ。",
+    "tags": [
+      "シミュレーション",
+      "乱数生成"
+    ],
+    "family_id": "シミュレーション/乱数生成",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0165",
+    "grade": "準1級",
+    "category": "シミュレーション",
+    "subcategory": "ブートストラップ",
+    "type": "concept",
+    "question": "独立した顧客100人について各人3回の購入額を観測した。 新しい顧客母集団への平均購入額推定で顧客内依存を保つ再標本化単位は？",
+    "answer": "顧客。",
+    "explanation": "3観測をまとめて再標本化することで顧客内相関を維持する。",
+    "tags": [
+      "シミュレーション",
+      "ブートストラップ"
+    ],
+    "family_id": "シミュレーション/ブートストラップ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0170",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "concept",
+    "question": "介入XがYに作用し、ZはXとYに共通の処置前原因である。バックドア条件と正値性が成立するとする。 なぜ \\(P(Z=z\\mid X=x)\\) でなく周辺P(Z=z)を重みに使うか。",
+    "answer": "全員に同じ介入を設定した母集団を再現するため。",
+    "explanation": "自然に処置を受けた集団の構成比では交絡が残る。",
+    "tags": [
+      "統計的因果推論",
+      "因果効果"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "interpretation",
+    "difficulty": "standard"
   }
 ]
