@@ -4577,5 +4577,175 @@
     "family_id": "統計的因果推論/バックドア基準",
     "variant": "interpretation",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0042",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "正確検定",
+    "type": "concept",
+    "question": "症例対照研究の2×2表で固定した周辺度数を使うFisher正確検定を考える。 正確検定なら実際の誤棄却率が常に名目水準と完全一致するか。",
+    "answer": "必ずしも一致しない。",
+    "explanation": "離散統計量では非無作為化検定の誤棄却率が名目水準より低い場合がある。",
+    "tags": [
+      "仮説検定",
+      "正確検定"
+    ],
+    "family_id": "仮説検定/正確検定",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0046",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "置換検定",
+    "type": "concept",
+    "question": "無作為に6人を3人ずつ処置・対照に割り付けた。 無作為化の鋭い帰無仮説の下で全割付を列挙する意味は？",
+    "answer": "観測された結果を固定し、割付のみによる統計量分布を構成できる。",
+    "explanation": "処置がどの個人の結果にも影響しない帰無では各割付で潜在結果が同じ。",
+    "tags": [
+      "ノンパラメトリック",
+      "置換検定"
+    ],
+    "family_id": "ノンパラメトリック/置換検定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0048",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "置換検定",
+    "type": "concept",
+    "question": "無作為に6人を3人ずつ処置・対照に割り付けた。 無作為割付のない観察研究にも任意のラベル置換を無条件に適用できるか。",
+    "answer": "できない。",
+    "explanation": "交換可能性が交絡等により破れる可能性がある。",
+    "tags": [
+      "ノンパラメトリック",
+      "置換検定"
+    ],
+    "family_id": "ノンパラメトリック/置換検定",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0050",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "定常分布",
+    "type": "concept",
+    "question": "4状態が2つの閉じた既約クラスに分かれ、クラス間の遷移はない。 各閉クラスの定常分布を重み付き混合した分布は全体の定常分布になり得るか。",
+    "answer": "なる。",
+    "explanation": "定常ベクトルの線形結合も、重みが非負で合計1なら定常分布である。",
+    "tags": [
+      "確率過程",
+      "定常分布"
+    ],
+    "family_id": "確率過程/定常分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0052",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "定常分布",
+    "type": "concept",
+    "question": "4状態が2つの閉じた既約クラスに分かれ、クラス間の遷移はない。 長期のクラス所属確率は何に依存するか。",
+    "answer": "初期分布の各クラスへの質量。",
+    "explanation": "クラス間移動がないので初期質量が保存される。",
+    "tags": [
+      "確率過程",
+      "定常分布"
+    ],
+    "family_id": "確率過程/定常分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0053",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "ポアソン過程",
+    "type": "calculation",
+    "question": "2種類の独立な一定率ポアソン過程が率2と率5で発生する。 両過程を合わせた到着率は？",
+    "answer": "7。",
+    "explanation": "独立ポアソン件数の和の率は率の和。",
+    "tags": [
+      "確率過程",
+      "ポアソン過程"
+    ],
+    "family_id": "確率過程/ポアソン過程",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0067",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "多重共線性",
+    "type": "concept",
+    "question": "2説明変数がほぼ同じ動きをし、個別係数は大きく不安定だが訓練範囲内の予測は安定している。 多重共線性が強いことだけでOLS係数は必ず偏るか。",
+    "answer": "偏るとは限らない。",
+    "explanation": "条件付き平均0が成立すれば不偏だが分散は大きくなり得る。",
+    "tags": [
+      "回帰分析",
+      "多重共線性"
+    ],
+    "family_id": "回帰分析/多重共線性",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0068",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "多重共線性",
+    "type": "concept",
+    "question": "2説明変数がほぼ同じ動きをし、個別係数は大きく不安定だが訓練範囲内の予測は安定している。 訓練範囲外で2変数の組合せが異なる場合、予測はどうなる可能性があるか。",
+    "answer": "不安定になる。",
+    "explanation": "データが乏しい方向の係数の不確実性が外挿時に顕在化する。",
+    "tags": [
+      "回帰分析",
+      "多重共線性"
+    ],
+    "family_id": "回帰分析/多重共線性",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0076",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化線形モデル",
+    "type": "concept",
+    "question": "ポアソンGLMのある観測値がy=0、予測平均がμ=2とする。 件数が0の観測は対数リンクを使うGLMに含められないか。",
+    "answer": "含められる。",
+    "explanation": "対数リンクは条件付き平均の対数であり、観測値の対数を取るわけではない。",
+    "tags": [
+      "回帰分析",
+      "一般化線形モデル"
+    ],
+    "family_id": "回帰分析/一般化線形モデル",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0079",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "交互作用",
+    "type": "concept",
+    "question": "2×2実験の4セル平均がA0B0=10,A1B0=20,A0B1=20,A1B1=40である。 乗法的モデルを加法的に表したい場合、正値の応答平均に対して候補となるリンクは？",
+    "answer": "対数リンク。",
+    "explanation": "乗法的な平均構造が対数尺度で加法的になる。",
+    "tags": [
+      "実験計画",
+      "交互作用"
+    ],
+    "family_id": "実験計画/交互作用",
+    "variant": "application",
+    "difficulty": "standard"
   }
 ]
