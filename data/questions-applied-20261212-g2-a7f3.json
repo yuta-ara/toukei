@@ -1499,18 +1499,18 @@
     "id": "STAT-AP-A7F3-G2-089",
     "grade": "2級",
     "category": "仮説検定",
-    "subcategory": "仮説検定",
-    "type": "concept",
-    "question": "観測された差が仮説で想定した方向と逆だった場合、事前に設定した片側検定を後から反対側に変えてよいか。",
-    "answer": "変えるべきではない。",
-    "explanation": "検定方向を結果に合わせて変更すると当初の誤棄却確率の管理が崩れる。",
+    "subcategory": "両側検定",
+    "type": "calculation",
+    "question": "左右対称な連続帰無分布の検定統計量で、観測値が正である。右側確率が0.03なら、絶対値を使う両側p値はいくつか。",
+    "answer": "0.06。",
+    "explanation": "左右対称なので、同じ絶対値以上の両側の確率は右側確率の2倍である。",
     "tags": [
       "仮説検定",
-      "仮説検定"
+      "両側検定"
     ],
-    "family_id": "仮説検定/仮説検定",
-    "variant": "interpretation",
-    "difficulty": "standard"
+    "family_id": "仮説検定/両側検定",
+    "variant": "direct",
+    "difficulty": "basic"
   },
   {
     "id": "STAT-AP-A7F3-G2-090",
