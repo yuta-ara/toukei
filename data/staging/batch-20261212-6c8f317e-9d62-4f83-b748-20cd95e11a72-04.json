@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0061",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な正規標本n個から母平均を推定する。母標準偏差 \\(\\sigma>0\\) は既知、標準正規分布の上側 \\(\\alpha/2\\) 点を \\(z\\) とするとき、母平均の両側信頼区間を表せ。",
+    "answer": "\\(\\left[\\bar X-z\\frac{\\sigma}{\\sqrt n},\\bar X+z\\frac{\\sigma}{\\sqrt n}\\right]\\)",
+    "explanation": "標本平均の正規分布から中央1−αの範囲を反転する。母分散既知の区間である。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0062",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な正規標本n個（\\(n>1\\)）で母分散未知とする。標本平均 \\(\\bar X\\)、不偏標本分散の平方根 \\(s\\)、自由度n−1のt分布の上側 \\(\\alpha/2\\) 点 \\(t_*\\) を用いて母平均の両側区間を表せ。",
+    "answer": "\\(\\left[\\bar X-t_*\\frac{s}{\\sqrt n},\\bar X+t_*\\frac{s}{\\sqrt n}\\right]\\)",
+    "explanation": "母標準偏差を標本から推定するためt分布を用いる。標本平均の標準誤差はsを標本数の平方根で割った値である。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0063",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "正規母集団の独立標本n個で母標準偏差 \\(\\sigma>0\\) が既知。標準正規分布の上側 \\(\\alpha/2\\) 点 \\(z\\) を使った母平均の両側信頼区間の全幅を表せ。",
+    "answer": "\\(2z\\sigma/\\sqrt n\\)",
+    "explanation": "半幅は臨界値と標準誤差の積なので全幅は2倍になる。標本数を4倍にすると全幅は半分になる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0064",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "正規母集団の母平均を既知の母標準偏差 \\(\\sigma\\) で区間推定する。標準正規分布の上側 \\(\\alpha/2\\) 点 \\(z\\)、許容半幅 \\(d>0\\) のとき、半幅がd以下になる最小標本数を表せ。",
+    "answer": "\\(n_{\\min}=\\left\\lceil(z\\sigma/d)^2\\right\\rceil\\)",
+    "explanation": "半幅zσ/√nがd以下という不等式をnについて解き、整数に切り上げる。全幅ではなく半幅を指定している。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0065",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立なベルヌーイ標本n個で標本比率 \\(\\hat p\\) が0と1の間にある。標準正規分布の上側 \\(\\alpha/2\\) 点 \\(z\\) を使う通常のWald近似母比率区間を表せ。",
+    "answer": "\\(\\left[\\hat p-z\\sqrt{\\frac{\\hat p(1-\\hat p)}n},\\hat p+z\\sqrt{\\frac{\\hat p(1-\\hat p)}n}\\right]\\)",
+    "explanation": "母比率の標準誤差を標本比率で推定する大標本近似。比率が境界に近い場合などには被覆率が悪くなりうる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0066",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立2ベルヌーイ標本の標本比率 \\(\\hat p_1,\\hat p_2\\)、標本数 \\(n_1,n_2\\) とする。標準正規上側点 \\(z\\) を使う母比率差の通常の両側Wald近似区間を表せ。",
+    "answer": "\\((\\hat p_1-\\hat p_2)\\pm z\\sqrt{\\frac{\\hat p_1(1-\\hat p_1)}{n_1}+\\frac{\\hat p_2(1-\\hat p_2)}{n_2}}\\)",
+    "explanation": "2群の標本比率は独立なので分散を足す。母比率が等しいとの制約は置かず各群の推定値を使う。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0067",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "正規母集団から独立標本n個（\\(n>1\\)）を取り、不偏標本分散を \\(s^2\\) とする。自由度n−1のカイ二乗分布の下側累積確率p点を \\(q_p\\) と定義する。母分散の両側1−α信頼区間を表せ。",
+    "answer": "\\(\\left[\\frac{(n-1)s^2}{q_{1-\\alpha/2}},\\frac{(n-1)s^2}{q_{\\alpha/2}}\\right]\\)",
+    "explanation": "カイ二乗ピボットの不等式を母分散について解くと分母の大小が逆になる。分布が非対称なので平均を中心とした対称区間ではない。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0068",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2正規標本の標本数 \\(n_1,n_2>1\\)、不偏標本分散 \\(s_1^2,s_2^2>0\\) とする。F分布の下側p点 \\(q_p\\) の自由度を順にn_1−1、n_2−1とした場合、母分散比 \\(\\sigma_1^2/\\sigma_2^2\\) の両側1−α信頼区間を表せ。",
+    "answer": "\\(\\left[\\frac{s_1^2/s_2^2}{q_{1-\\alpha/2}},\\frac{s_1^2/s_2^2}{q_{\\alpha/2}}\\right]\\)",
+    "explanation": "標本分散比を母分散比で割った量がF分布に従う。分母に用いる分位点の大小と区間端点の大小が逆になる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0069",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2正規母集団から標本数 \\(n_1,n_2\\)、平均 \\(\\bar X_1,\\bar X_2\\) を得た。既知母分散 \\(\\sigma_1^2,\\sigma_2^2\\) と標準正規上側 \\(\\alpha/2\\) 点 \\(z\\) で母平均差の両側区間を表せ。",
+    "answer": "\\((\\bar X_1-\\bar X_2)\\pm z\\sqrt{\\sigma_1^2/n_1+\\sigma_2^2/n_2}\\)",
+    "explanation": "独立な標本平均の差の分散は2つの分散の和となる。母分散を知っているため標準正規分布を使う。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0070",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立2正規標本で未知の母分散が共通と仮定する。平均 \\(\\bar X_1,\\bar X_2\\)、標本数 \\(n_1,n_2>1\\)、プール標準偏差 \\(s_p\\)、自由度n_1+n_2−2のt分布の上側 \\(\\alpha/2\\) 点 \\(t_*\\) で母平均差の両側区間を表せ。",
+    "answer": "\\((\\bar X_1-\\bar X_2)\\pm t_*s_p\\sqrt{1/n_1+1/n_2}\\)",
+    "explanation": "共通分散を自由度で加重して推定する。等分散が仮定できない場合はWelchの方法を用いる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0071",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2正規標本の母分散が等しいとは限らない。標本平均 \\(\\bar X_1,\\bar X_2\\)、標本数 \\(n_1,n_2>1\\)、不偏分散 \\(s_1^2,s_2^2\\)、Welch近似自由度の上側 \\(\\alpha/2\\) 点 \\(t_*\\) を使った平均差の近似区間を表せ。",
+    "answer": "\\((\\bar X_1-\\bar X_2)\\pm t_*\\sqrt{s_1^2/n_1+s_2^2/n_2}\\)",
+    "explanation": "分散をプールせずそれぞれから標準誤差を求め、Welch近似自由度を使う。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0072",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "対応のあるn組の差が独立同分布の正規変数で、差の標本平均 \\(\\bar D\\)、不偏分散の平方根 \\(s_D\\) とする。自由度n−1のt分布上側 \\(\\alpha/2\\) 点 \\(t_*\\) で母平均差の区間を表せ。",
+    "answer": "\\(\\bar D\\pm t_*\\frac{s_D}{\\sqrt n}\\)",
+    "explanation": "差に対する1標本t区間を作る。元の2群の標本分散を独立として足し合わせる必要はない。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0073",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "2変量正規の独立標本n組で \\(n>3\\)、Fisher変換した標本相関を \\(z_r\\)、標準正規上側 \\(\\alpha/2\\) 点を \\(c\\) とする。母相関のFisher変換値の近似信頼区間を表せ。",
+    "answer": "\\(z_r\\pm\\frac{c}{\\sqrt{n-3}}\\)",
+    "explanation": "変換後の近似分散が1/(n−3)となることを利用する。母相関そのものの区間は両端をtanhで逆変換する。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0074",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "母相関のFisher変換値の近似区間が \\([\\ell,u]\\) と得られた。母相関そのものの区間へ戻す式を表せ。",
+    "answer": "\\([\\tanh(\\ell),\\tanh(u)]\\)",
+    "explanation": "Fisher変換の逆関数は双曲線正接で単調増加するため端点をそのまま変換できる。元の区間は−1から1の範囲内になる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0075",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "点推定",
+    "type": "formula",
+    "question": "母数 \\(\\theta\\) の推定量 \\(T\\) が有限期待値を持つとき、その偏りを式で表せ。",
+    "answer": "\\(\\operatorname{Bias}_\\theta(T)=E_\\theta[T]-\\theta\\)",
+    "explanation": "推定量の反復標本における平均と真の母数との差。単一標本の推定誤差とは別である。",
+    "tags": [
+      "点推定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/点推定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0076",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "不偏推定",
+    "type": "formula",
+    "question": "独立同分布の標本 \\(X_1,\\ldots,X_n\\)（\\(n>1\\)）から未知母平均の母分散を不偏推定する式を表せ。",
+    "answer": "\\(s^2=\\frac1{n-1}\\sum_{i=1}^n(X_i-\\bar X)^2\\)",
+    "explanation": "母平均を標本平均で推定したため自由度が1減る。有限母分散があれば正規性を必要とせず不偏である。",
+    "tags": [
+      "不偏推定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/不偏推定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0077",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "点推定",
+    "type": "formula",
+    "question": "独立同分布の標本 \\(X_1,\\ldots,X_n\\) の母平均が既知の \\(\\mu\\) で、母分散が有限である。既知平均を使う母分散の不偏推定量を表せ。",
+    "answer": "\\(\\frac1n\\sum_{i=1}^n(X_i-\\mu)^2\\)",
+    "explanation": "各偏差平方の期待値が母分散そのものなのでnで割る。標本平均で中心化した場合のn−1とは異なる。",
+    "tags": [
+      "点推定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/点推定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0078",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "標準誤差",
+    "type": "formula",
+    "question": "有限母集団N個の値の分散を \\(S^2=\\frac1{N-1}\\sum_{i=1}^N(y_i-\\bar Y)^2\\) と定義する。n個の単純無作為非復元抽出で標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar y)=\\frac{S^2}{n}\\left(1-\\frac nN\\right)\\)",
+    "explanation": "非復元抽出では標本間に負の依存が生じるため有限母集団修正を掛ける。全数抽出なら分散は0になる。",
+    "tags": [
+      "標準誤差",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/標準誤差",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0079",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "標準誤差",
+    "type": "formula",
+    "question": "有限母集団N個からn個を単純無作為非復元抽出する。分母N−1の母集団分散を \\(S^2\\) とする場合、標本平均の標準誤差を表せ。",
+    "answer": "\\(S\\sqrt{\\frac{1-n/N}{n}}\\)",
+    "explanation": "標本平均分散の平方根であり、有限母集団修正を根号内に含む。抽出割合が小さい場合はS/√nに近い。",
+    "tags": [
+      "標準誤差",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/標準誤差",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0080",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立なベルヌーイ標本の母比率をWald近似で区間推定する。母比率の事前情報がなく半幅をd以下に設計したい。標準正規上側 \\(\\alpha/2\\) 点 \\(z\\) を用いた保守的な標本数設計式を表せ。",
+    "answer": "\\(n\\ge\\left\\lceil\\frac{z^2}{4d^2}\\right\\rceil\\)",
+    "explanation": "p(1−p)の最大値はp=1/2で1/4なので最悪の場合の分散を使う。これはWald近似に基づく設計で厳密被覆の保証ではない。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
