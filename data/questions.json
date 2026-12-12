@@ -6566,5 +6566,158 @@
     "family_id": "確率/連続写像定理",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0162",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARIMAモデル",
+    "type": "concept",
+    "question": "ARIMA(1,1,1)を水準系列Yに適用する。 差分の予測値から水準の予測値を得るには？",
+    "answer": "最後の観測水準に予測差分を順次累積する。",
+    "explanation": "差分は水準の変化量なので積み上げて元尺度へ戻す。",
+    "tags": [
+      "時系列",
+      "ARIMAモデル"
+    ],
+    "family_id": "時系列/ARIMAモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0164",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARIMAモデル",
+    "type": "concept",
+    "question": "ARIMA(1,1,1)を水準系列Yに適用する。 ARIMAのpとqはそれぞれどの次数か。",
+    "answer": "自己回帰部分と移動平均部分の次数。",
+    "explanation": "pは過去の差分値、qは過去の攪乱をモデルに含める次数である。",
+    "tags": [
+      "時系列",
+      "ARIMAモデル"
+    ],
+    "family_id": "時系列/ARIMAモデル",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0167",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "自己相関",
+    "type": "concept",
+    "question": "弱定常で自己共分散関数γ(k)を持つ実数系列を考える。 標本自己相関が全ラグで小さいことは非線形な時間依存もない証明か。",
+    "answer": "証明ではない。",
+    "explanation": "自己相関は線形依存の指標であり高次の依存を捉えないことがある。",
+    "tags": [
+      "時系列",
+      "自己相関"
+    ],
+    "family_id": "時系列/自己相関",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0170",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "calculation",
+    "question": "定常AR(1)が \\(X_t=0.6X_{t-1}+\\varepsilon_t\\)、白色雑音分散4とする。 ラグ2理論自己相関は？",
+    "answer": "0.36。",
+    "explanation": "定常AR(1)の自己相関は係数のラグ乗。",
+    "tags": [
+      "時系列",
+      "ARモデル"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0172",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "concept",
+    "question": "定常AR(1)が \\(X_t=0.6X_{t-1}+\\varepsilon_t\\)、白色雑音分散4とする。 係数の絶対値が1を超える場合、通常の因果的な定常AR(1)として扱えるか。",
+    "answer": "扱えない。",
+    "explanation": "過去攪乱の影響が減衰せず定常解の通常条件を満たさない。",
+    "tags": [
+      "時系列",
+      "ARモデル"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0173",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "calculation",
+    "question": "\\(X_t=\\varepsilon_t-0.5\\varepsilon_{t-1}\\)、白色雑音分散4とする。 Xの分散は？",
+    "answer": "5。",
+    "explanation": "独立または無相関な雑音の分散和4+0.25×4。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0174",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "calculation",
+    "question": "\\(X_t=\\varepsilon_t-0.5\\varepsilon_{t-1}\\)、白色雑音分散4とする。 ラグ1自己相関は？",
+    "answer": "-0.4。",
+    "explanation": "共分散-0.5×4=-2を分散5で割る。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0175",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "concept",
+    "question": "\\(X_t=\\varepsilon_t-0.5\\varepsilon_{t-1}\\)、白色雑音分散4とする。 1回の攪乱が水準へ直接影響する時点は？",
+    "answer": "当期と翌期。",
+    "explanation": "MA(1)では攪乱が2項にのみ現れる。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0176",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "concept",
+    "question": "\\(X_t=\\varepsilon_t-0.5\\varepsilon_{t-1}\\)、白色雑音分散4とする。 負のMA係数であることは非定常性を示すか。",
+    "answer": "示さない。",
+    "explanation": "有限MAは白色雑音から構成され弱定常になる。可逆性は別に判定する。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
