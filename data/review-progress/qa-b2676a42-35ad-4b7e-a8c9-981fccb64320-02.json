@@ -1,0 +1,360 @@
+{
+  "role": "qa",
+  "status": "partial",
+  "source_path": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+  "source_blob": "abe3a8322f214315bdf76064475a10dbd488dde9",
+  "source_main": "5af1ce9a1c8bbbb3b5144ff5c61b255f16ca5666",
+  "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+  "reviewer": "b2676a42-35ad-4b7e-a8c9-981fccb64320",
+  "scope_reference": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）",
+  "hash_method": "sorted-key UTF8 compact JSON SHA256 JS; abc known test passed",
+  "duplicate_check": "main 19問題JSON全件とのNFKC・空白除去・小文字比較で80件一致なし（blob=38fe2c6cb3441ff399630edbb42d5bd3de768553の0021〜0040と同一確認）。並行候補横断未実施。",
+  "unperformed": [
+    "Python lint",
+    "実レンダリング",
+    "独立数理",
+    "全並行候補の完全一致"
+  ],
+  "records": [
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0021",
+      "question_sha256": "85075e67faf91ddc1bbcd79c0b8522644c03535a913a5b606ef947022c699948",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "余事象の全事象・排反による導出。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0022",
+      "question_sha256": "82cdbded031fb0f6e2b197f7effcf71b715cfc3c81224b7e00cfa19f970640bd",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "任意の事象、共通部分の二重計数と独立不要を明示。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0023",
+      "question_sha256": "6a8e2a64c1aca0676d2256b4cfd08bf38b7c96d6d718e0ca7a25be6bd474e1c0",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "条件事象の確率正、分母の意味が明瞭。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0024",
+      "question_sha256": "cb8df1a4cc1869fe96826889a1a442b1b81d6d81e0b46a481abe39295fd6a798",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "P(A)>0、条件付き確率の乗法と独立不要の区別。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0025",
+      "question_sha256": "8c5b9cb8536620700f9f583232e09bb0632f9d8a397dd2c2d42633d48b9392d5",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 17,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "独立の積の定義、排反と区別。条件付きの直感は条件事象正のときと補足するとさらによい。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0026",
+      "question_sha256": "1862dc328df20aa558085850e976afddbed7f5d81be5f0bc9855a434a45d0097",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "排反・全事象・正確率を指定し分割和の根拠あり。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0027",
+      "question_sha256": "f3cd5f436e1e7b7b3fd71e8b8ef907c187e070abaa1910e675c0022ec75ba8d7",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "分割と正確率、観測事象正を指定、分母の全確率と事前の意味。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0028",
+      "question_sha256": "87cf09b8f59063cc2514b77e7541c260d2641a32dbb63eb74350ae876c24037c",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "離散期待値の確率重みと実現値との違い。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0029",
+      "question_sha256": "be633eb17bbb8583b49ee71238559bc96f279bd733c9d314d07d765c6de29631",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "積分式は正しいが『期待値が絶対可積分』は被積分関数の条件と混同。『E|X|<∞』または『xf(x)が絶対可積分』に修正。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0030",
+      "question_sha256": "10f25211985943bff12cc24f36a866b5a367666cb4c375fca2b3e16495e8aabb",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "有限二次モーメント、偏差平方の展開、二次モーメント単独との区別。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0031",
+      "question_sha256": "72150dcf814b9e31583f8b805813b6adcdcff9c4af6fc8c469f499030362d698",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "有限期待値と定数、線形性と平行移動。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0032",
+      "question_sha256": "ff37d4822cf69b3b7caeadc0e2c1a2aae48a4254ed83eba7997538ce57a715da",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "有限分散、定数移動と倍率二乗の根拠。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0033",
+      "question_sha256": "da49fd12e0bdcf9aec96a6ee434fb9ea718d592b301ef2937e4dd80ebc1979bb",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "二次モーメント有限、中心化積と独立・無相関の違い。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0034",
+      "question_sha256": "e59a017219cc21703bfb0befb5f3e25027f00498a8b93a33eea510a10725bd85",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "和の交差項+2、無相関でも消える点を明記。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0035",
+      "question_sha256": "8c2b4df4019e858f4155f89b85949655aad02f5c6757da5127c6928dbb3351ac",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "差で共分散項のみ符号反転する誤解防止。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0036",
+      "question_sha256": "ea990c557746ea6ec7fd38bd50a4155c9576b84c480fd80d588f6487ff72a28c",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 17,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "有限期待値と定数、線形性に独立不要と明記。導出は簡潔。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0037",
+      "question_sha256": "3f88b38d99c36c3fa887c671c64147c9cf3890ee65d900eac98e11ac3fd6cf68",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "有限正標準偏差、無次元化と非線形依存の注意。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0038",
+      "question_sha256": "398a2aa3e4f85d6830f36bf99cc7e695b2a31436ff47149fa3f3fd42bf270c09",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "連続型の区間確率と端点0。密度と確率の違い。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0039",
+      "question_sha256": "495957eac7889699c463bfd9d63528fd3240ce64fbf0bc6dac46e2a203bcca67",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "同時質量関数のY全支持上の和、有限離散Xと明記。Yも離散であることは質量関数の表記から明らか。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0040",
+      "question_sha256": "22ed324132ce30d050bb201b2209a1e49120083ccf29a93c5e178e3890d806fc",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "二次モーメント有限・定数・交差項と独立時の簡約。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    }
+  ]
+}
