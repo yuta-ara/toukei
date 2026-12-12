@@ -49,6 +49,11 @@ class TestBank(unittest.TestCase):
         self.assertEqual(lint([q]), [])
         del q["tags"]
         self.assertTrue(lint([q]))
+    def test_formula_type(self):
+        q = dict(question(), type="formula", question="標本平均の分散の公式は？", answer="母分散/n")
+        self.assertEqual(lint([q]), [])
+        self.assertEqual(check_bank([q], [], review(q)), [])
+        self.assertTrue(lint([dict(q, type="other")]))
     def test_conflicting_review(self):
         q = question()
         r = review(q)

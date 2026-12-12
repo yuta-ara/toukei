@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const labels={concept:'概念問題',calculation:'計算問題',unknown:'未分類'};
+const labels={concept:'概念問題',formula:'公式暗記',calculation:'計算問題',unknown:'未分類'};
 const fields=['grade','type','category','subcategory'];
 let bank=[],queue=[],index=0,serial=Promise.resolve(),version=0,random=false;
 function normalize(raw){const list=Array.isArray(raw)?raw:raw?.questions;if(!Array.isArray(list))throw Error('問題データの形式が不正です');const seen=new Set();return list.filter(q=>q&&['id','question','answer','explanation'].every(k=>typeof q[k]==='string'&&q[k].trim())&&!seen.has(q.id)&&seen.add(q.id)).map(q=>({...q,grade:q.grade||'未分類',category:q.category||'未分類',subcategory:q.subcategory||'未分類',type:labels[q.type]?q.type:'unknown'}))}

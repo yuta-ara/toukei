@@ -1,15 +1,17 @@
 # 問題バンク運用ガイド
 
+新規作業の目標・役割・追加品質ゲートは [マネージャー指示書 v2.0](manager-policy.md) を正本とする。
+
 ## 移行時点
 本番359問、別ファイルの候補279問（重複排除前）。本番の既存内容は暫定保護し、新規・変更問題はレビュー必須とする。並行生成を妨げないよう既存候補ファイルは移動しない。data/questions-*.json もレビュー対象。候補を複数フォルダに複製しても件数を二重計上しない。
 
 ## スキーマとレビュー
-問題は既存のJSON配列形式。grade は「2級」「準1級」、type は concept/calculation、difficulty は basic/standard/advanced。
+問題は既存のJSON配列形式。grade は「2級」「準1級」、type は concept/formula/calculation、difficulty は basic/standard/advanced。
 variant は direct/inverse/definition/interpretation/comparison/definition_or_comparison/application/error_identification/translation 等を使用し、追加するなら意味を明記する。
 category/subcategory は現行分類や textbook/topics.json に合わせ、新規分類は理由を記録する。
 
 レビュー担当は全候補と既存問題を横断し、独立解答、定義・条件・反例、計算の再現、出題範囲、意味的重複、解説、LaTeX表示を確認する。
-配点：数学30、明確性15、解説20、範囲・難易度15、学習価値・独自性20。90点以上かつ致命的不備なしで合格。誤答、曖昧な正解、意味的重複、必須項目欠落、未検証は合格不可。
+配点：数学30、明確性15、解説20、範囲・難易度15、学習価値・独自性20。90点以上かつ致命的不備なしで合格。新規審査ではさらに数学満点・他項目80%以上・第二品質確認を必須とする（運用ゲート。現行CIは従来の記録検証を維持）。誤答、曖昧な正解、意味的重複、必須項目欠落、未検証は合格不可。
 
 ハッシュの計算：
 ```sh
