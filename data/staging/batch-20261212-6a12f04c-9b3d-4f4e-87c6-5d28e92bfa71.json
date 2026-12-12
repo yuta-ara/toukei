@@ -718,5 +718,365 @@
     "family_id": "統計的推測/十分統計量",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0041",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "線形モデル y=Xβ+ε で計画行列 X の列が一次独立とする。通常の最小二乗推定量 β̂ を行列式でなく行列積として表せ。",
+    "answer": "\\(\\hat\\beta=(X^\\top X)^{-1}X^\\top y\\)",
+    "explanation": "残差平方和の勾配を0にすると正規方程式が得られる。Xが列フルランクなら逆行列が存在する。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0042",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "固定された列フルランクの計画行列 X に対し、線形モデル y=Xβ+ε で Cov(ε)=σ²I とする。最小二乗推定量 β̂ の共分散行列を表せ。",
+    "answer": "\\(\\operatorname{Cov}(\\hat\\beta)=\\sigma^2(X^\\top X)^{-1}\\)",
+    "explanation": "線形変換 A=(XᵀX)⁻¹Xᵀ に対して Cov(Aε)=A Cov(ε) Aᵀ を使う。誤差が異分散ならこの形は一般に成立しない。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0043",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "n 観測で説明変数 k 個と切片を持つ列フルランクの線形回帰を考える。n>k+1 とし、残差平方和を SSE とすると誤差分散の不偏推定式は何か。誤差は平均0・等分散・無相関とする。",
+    "answer": "\\(\\hat\\sigma^2=\\frac{\\mathrm{SSE}}{n-k-1}\\)",
+    "explanation": "k 個の傾きと切片の計 k+1 自由度を推定で使う。残差平方和の期待値は (n−k−1)σ² である。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0044",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片付き回帰で決定係数 R²、標本数 n、切片を除いた説明変数数 k とする。n>k+1、全変動は正とし、自由度調整済み決定係数を表せ。",
+    "answer": "\\(\\bar R^2=1-(1-R^2)\\frac{n-1}{n-k-1}\\)",
+    "explanation": "残差と全変動の平方和をそれぞれの自由度で割って比を取る。変数を追加しても必ず増加するわけではない。",
+    "tags": [
+      "回帰とモデル",
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0045",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "一般化最小二乗",
+    "type": "formula",
+    "question": "線形モデル y=Xβ+ε で X が列フルランク、誤差平均0、既知の正定値共分散行列 Ω とする。一般化最小二乗推定量を表せ。",
+    "answer": "\\(\\hat\\beta_{\\mathrm{GLS}}=(X^\\top\\Omega^{-1}X)^{-1}X^\\top\\Omega^{-1}y\\)",
+    "explanation": "誤差の共分散で重み付けした二次形式を最小化する。Ω が σ²I なら通常の最小二乗と一致する。",
+    "tags": [
+      "回帰とモデル",
+      "一般化最小二乗",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/一般化最小二乗",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0046",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "多重共線性",
+    "type": "formula",
+    "question": "切片付き重回帰で説明変数 x_j を残りの説明変数に回帰した決定係数を R_j²<1 とする。x_j の分散拡大係数 VIF_j を表せ。",
+    "answer": "\\(\\mathrm{VIF}_j=\\frac1{1-R_j^2}\\)",
+    "explanation": "他の説明変数との線形関係が強いほど係数推定の分散が膨らむ。完全な共線性の場合は通常の係数推定が識別できない。",
+    "tags": [
+      "回帰とモデル",
+      "多重共線性",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/多重共線性",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0047",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化した y と計画行列 X を用い、切片なしで目的関数を残差平方和＋λ倍の係数のL2ノルムの二乗とする。λ>0 のリッジ推定量を表せ。",
+    "answer": "\\(\\hat\\beta_{\\mathrm{ridge}}=(X^\\top X+\\lambda I)^{-1}X^\\top y\\)",
+    "explanation": "係数の二乗和の罰則を微分するとλIが加わる。λの係数は目的関数の規約に依存する。",
+    "tags": [
+      "回帰とモデル",
+      "正則化",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0048",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化した線形回帰で切片なし、罰則係数 λ>0 とする。残差平方和の半分を損失とする LASSO の最小化目的関数を表せ。",
+    "answer": "\\(\\frac12\\|y-X\\beta\\|_2^2+\\lambda\\sum_j|\\beta_j|\\)",
+    "explanation": "L1罰則は係数の絶対値和。リッジの二乗罰則と異なり、係数を厳密に0にできる。",
+    "tags": [
+      "回帰とモデル",
+      "正則化",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0049",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "通常の最小二乗回帰で計画行列 X が列フルランクとする。予測値ベクトル ŷ=Hy を与えるハット行列 H を表せ。",
+    "answer": "\\(H=X(X^\\top X)^{-1}X^\\top\\)",
+    "explanation": "観測ベクトルを計画行列の列空間に直交射影する行列。対角要素はてこ比を表す。",
+    "tags": [
+      "回帰とモデル",
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0050",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "通常の最小二乗回帰で残差 e_i、てこ比 h_ii<1、正の残差標準偏差推定値 s とする。内部スチューデント化残差を表せ。",
+    "answer": "\\(r_i=\\frac{e_i}{s\\sqrt{1-h_{ii}}}\\)",
+    "explanation": "等分散・無相関誤差の下で残差の分散は σ²(1−h_ii)。観測ごとに異なる残差の標準偏差を補正する。",
+    "tags": [
+      "回帰とモデル",
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0051",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "列フルランクの通常最小二乗回帰で推定係数数 p（切片を含む）、残差 e_i、てこ比 h_ii<1、残差分散推定値 s²>0 とする。Cookの距離 D_i を表せ。",
+    "answer": "\\(D_i=\\frac{e_i^2}{p s^2}\\frac{h_{ii}}{(1-h_{ii})^2}\\)",
+    "explanation": "観測 i を除いたときの回帰の変化を測る。残差が大きい点やてこ比の高い点は影響が強くなり得る。",
+    "tags": [
+      "回帰とモデル",
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0052",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "二値応答の条件付き成功確率 p(x) のロジットを η=β_0+β_1x とする。p(x) を η の関数として表せ。",
+    "answer": "\\(p(x)=\\frac1{1+e^{-\\eta}}\\)",
+    "explanation": "ロジット log[p/(1−p)] の逆変換であり、有限のηなら確率は0と1の間になる。",
+    "tags": [
+      "回帰とモデル",
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0053",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "交互作用のないロジスティック回帰 logit p=β_0+β_1x+β_2z で z を固定する。x が1単位増えるときのオッズ比を β_1 で表せ。",
+    "answer": "\\(\\mathrm{OR}=e^{\\beta_1}\\)",
+    "explanation": "対数オッズの差がβ_1なので指数変換するとオッズの倍率になる。成功確率そのものの倍率ではない。",
+    "tags": [
+      "回帰とモデル",
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0054",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "プロビットモデル",
+    "type": "formula",
+    "question": "二値応答のプロビット回帰で線形予測子 η と標準正規分布の累積分布関数 Φ を用いる。成功確率 p の式を表せ。",
+    "answer": "\\(p=\\Phi(\\eta)\\)",
+    "explanation": "正規累積分布関数を逆リンクとして用いる。ロジスティック関数とは異なる。",
+    "tags": [
+      "回帰とモデル",
+      "プロビットモデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/プロビットモデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0055",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "ポアソン回帰で対数リンク、線形予測子 η=xᵀβ とする。条件付き平均 E[Y|x] を表せ。",
+    "answer": "\\(E[Y\\mid x]=e^{x^\\top\\beta}\\)",
+    "explanation": "平均の対数を線形予測子と等しくすることで平均が正になる。通常のポアソン分布では条件付き分散もこの平均に等しい。",
+    "tags": [
+      "回帰とモデル",
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0056",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "観測ごとの曝露時間 t>0 が異なり、発生率の対数を η=xᵀβ とする。ポアソン回帰で度数 Y の条件付き平均を表せ。",
+    "answer": "\\(E[Y\\mid x,t]=t e^{x^\\top\\beta}\\)",
+    "explanation": "対数平均に既知オフセット log t を加える。曝露時間を説明変数の係数として自由推定するのとは異なる。",
+    "tags": [
+      "回帰とモデル",
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0057",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "非負の連続生存時間 T の密度 f(t) と生存関数 S(t)>0 を用いて、ハザード関数 h(t) を表せ。",
+    "answer": "\\(h(t)=\\frac{f(t)}{S(t)}\\)",
+    "explanation": "時点 t まで生存した条件下での瞬間的な発生率。確率そのものではないので1を超えることもある。",
+    "tags": [
+      "その他",
+      "生存時間解析",
+      "公式暗記"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0058",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "時刻 t までのハザード h(u) が積分可能で、初期生存確率1の連続生存時間モデルを考える。生存関数 S(t) をハザードから表せ。",
+    "answer": "\\(S(t)=\\exp\\left(-\\int_0^t h(u)\\,du\\right)\\)",
+    "explanation": "S の対数微分が −h になるため積分して指数変換する。累積ハザードが大きいほど生存率が低くなる。",
+    "tags": [
+      "その他",
+      "生存時間解析",
+      "公式暗記"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0059",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "Cox比例ハザードモデルで基準ハザード h_0(t) と共変量ベクトル x、係数 β がある。個体のハザードを表せ。",
+    "answer": "\\(h(t\\mid x)=h_0(t)e^{x^\\top\\beta}\\)",
+    "explanation": "共変量は基準ハザードに対する一定の倍率として作用する。時間に依存しない共変量の場合、ハザード比は時刻によらない。",
+    "tags": [
+      "その他",
+      "生存時間解析",
+      "公式暗記"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0060",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "独立な右打ち切りがある生存データで、異なるイベント時刻 t_j の直前のリスク集合人数 n_j とイベント数 d_j が与えられる。時刻 t のカプラン・マイヤー推定量を表せ。",
+    "answer": "\\(\\hat S(t)=\\prod_{t_j\\le t}\\left(1-\\frac{d_j}{n_j}\\right)\\)",
+    "explanation": "各イベント時刻の条件付き生存率を掛ける。打ち切りはイベントとして数えず、その後のリスク集合から外す。",
+    "tags": [
+      "その他",
+      "生存時間解析",
+      "公式暗記"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
