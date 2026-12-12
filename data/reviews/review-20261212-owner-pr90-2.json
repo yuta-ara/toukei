@@ -1,0 +1,362 @@
+[
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0021",
+    "question_sha256": "38f21302807ae0fc6543d35cb9dfcf4b8a5a736dc8efd93259752a6e946b3522",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 Bを排反なB∩A_iに分解し、乗法定理で各項をP(B|A_i)P(A_i)とする。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 事象分割と正確率を明示、ベイズ分母との関連が良い。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0022",
+    "question_sha256": "743c2a1fd9243aa528f9f2d53e777438d9f38dd8aa2af07f2d4926e0aab68910",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 離散分布の積分は値ごとのxp(x)の総和。絶対可積分で収束。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 絶対可積分と総和範囲を示し重み付き和を説明。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0023",
+    "question_sha256": "ea39f034cd4e8e103267d986f224950491c6fbd0b7390d9b5fddadbb4b90aa48",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 密度による期待値の定義は全実数上のxf(x)積分。絶対可積分。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 絶対可積分条件と密度・点確率の違いを明示。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0024",
+    "question_sha256": "1f3345ff9b7207cb7b799d03b36a996d70a523ccfce3b8f68aa9b5082adff481",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 E[(X−μ)^2]=E[X²]−2μE[X]+μ²=E[X²]−μ²。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 有限二次モーメント、原点モーメントの違いを説明。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0025",
+    "question_sha256": "b63ee7f20b1bb90efe1a3626c711ee3970ed4e51cd79887fd05c21a6a0bf047e",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 積分・総和の線形性、定数の期待値c。独立不要。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 線形性と独立不要を簡潔に説明、有限期待値と明記するとさらに明確。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0026",
+    "question_sha256": "37d368a02466df2f33f0ce2dd48acdbe905fe9b2b9b94ca12a6e2020ec79691b",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 aX+b−E[aX+b]=a(X−EX)、二乗の期待値はa²Var(X)。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 有限分散、平行移動と尺度変更の違いが明確。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0027",
+    "question_sha256": "913bc711a316ca963b70d8c8f07818c6d873eda1adfc504748adcd52309031f3",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 中心化した和を二乗し交差項2E[(X−EX)(Y−EY)]を足す。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 独立不要を設問で明示し交差項の理由を説明。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0028",
+    "question_sha256": "8f92f1a3ccf6a21dba7531f79f1ca9fb75b0f01993e358371434be78fd2d3def",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 Yの係数−1、分散項は正、交差項−2Cov。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 交差項の符号と分散の誤解防止が良い。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0029",
+    "question_sha256": "0c32a2ec592cd4cf44037bfd20895db72e3c6a90001fccc5697147591ebf3c7f",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 中心化積を展開するとE[XY]−E[X]E[Y]。有限二次モーメントで積可積分。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 有限モーメントと無相関・独立の違いを説明。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0030",
+    "question_sha256": "98adbe9fc621f534eadceca528e27b1eb546d25113e608e4197c8e77b370fa82",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 標準化した二変数の積の期待値がCov/(σXσY)。正の分母、Cauchy–Schwarzで絶対値≤1。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 正有限標準偏差と相関の範囲を説明。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0031",
+    "question_sha256": "33d90ed60ba6f70f5189cfdc544620198eed03bd2dd85aae630fafd71b76aff9",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 成功指示変数の和、各期待値p、よってnp。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 成功回数・試行独立を明記、分散との区別も有用。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0032",
+    "question_sha256": "fefbc0208d15bd33a542f50a721c33b732894112ee58493433e2fd780041465f",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 Poissonの階乗モーメントE[X(X−1)]=λ²、EX=λなのでVar=λ。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 率と区間平均の区別が適切。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0033",
+    "question_sha256": "3bfc66a738646fbc01fddbeacb3b8dae0d190c3768351124f246bada8a2bf35d",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 k−1回連続失敗の後成功、独立より(1−p)^(k−1)p、k≥1は解説明記。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 初成功を含む定義と支持集合、別定義との区別。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0034",
+    "question_sha256": "c1b4ad178f1eb6b54c8e1f7cf3cbaaa4d2590c07bbbbd45d28ec04d7a4a091db",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 尾和公式Σ_{k≥0}P(X>k)=Σ(1−p)^k=1/p。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 試行回数の定義と失敗回数版の差が明瞭。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0035",
+    "question_sha256": "f4039383058c80d573bdcf6ebcfa2d7cf26617e5b8e5bdf4abdd646ca39f0f9b",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 各抽出位置は一様、成功指示の期待値K/N、n個合計。非復元でも線形性有効。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 非復元と位置の依存を説明、母集団条件明記。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0036",
+    "question_sha256": "433e407a9df9e784456cfe2bb34768cda461ec0c31ea70a638800905f8460981",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 一様密度1/(b−a)でxを積分し(b²−a²)/(2(b−a))=(a+b)/2。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 区間と中点の直感が簡潔。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0037",
+    "question_sha256": "d536b482e08b90a90e5d0b7d912ef9aff49aaad31efe4a2e8784282ba3f4067e",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 生存関数exp(−λt)の非負実数積分=1/λ、率母数。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 率と尺度の区別、平均待ち時間の意味を説明。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0038",
+    "question_sha256": "6654db565d7aca1ce19e3dd4e3cfda12f4362a8c7a23cb1ef82b84b2cce7bcf0",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 正規分布の線形変換は正規、平均0・分散1となる。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 正規・正分散を明示、平均0分散1に対応。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0039",
+    "question_sha256": "5b83b3e4e1e2ff22a8c5e348a177715dc974d2a8ad9024752d443ce6aa43dd48",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 E[(1/n)ΣXi]=(1/n)nμ=μ（標本n≥1の通常定義）。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 iidと母平均、不偏性の関係が明瞭。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0040",
+    "question_sha256": "583d8ab3807629e53fa7c53b5678695abb575727d9c254c19b1b83627c9da2c4",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-02.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-c https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649270016 独立性で交差共分散0、Var(ΣXi/n)=nσ²/n²。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649421769 有限分散、独立による共分散消失とSEまで説明。。候補blob 0af002a27f932c4b83f4385e52bd75fddbe475fd、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  }
+]

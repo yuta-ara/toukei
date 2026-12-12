@@ -1,0 +1,308 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0081",
+    "question_sha256": "cc8be73da6a1f2ed3412f5eda2cf4a85b7311d981b63ee963b6fec178d13920a",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 期待値と母数の差Eθ[T]−θ。符号も正しい。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 有限期待値を条件とし、反復平均と単回誤差を区別。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 期待値有限・真値を明記、標本ごとの誤差との違いを説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0082",
+    "question_sha256": "2c2a97fc425c5088feb0111bbcd94bbb3ee42be4df04499ac593d6b8597a5999",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 T−θ=(T−ET)+(ET−θ)と展開、交差項の期待値0。Var+Bias²。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 有限二次モーメント、変動と平均的ずれの分解を説明。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 有限第二モーメント、変動と系統的ずれの分解を説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0083",
+    "question_sha256": "61c374bcc9091219e0260fc18cceb46bbaeaf20cccd1861883bdc68da2e7a0b3",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 Tの方が分散小なら1より大きいVar(U)/Var(T)。正有限分散明示。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 分母正・不偏性・効率の向きを明示しMSEに接続。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 不偏性・正有限分散・比の方向を指定、MSEとの関係を説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0084",
+    "question_sha256": "661d6dbb91178eed10e634a9ae92ffc06cc7d9a45cfce51d48e830bd0b3ddf50",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 正則性でスコア二乗の期待値E[(∂θℓ)²]、平均0。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 正則条件と母数微分を明示、スコア平均零から分散と結び付ける。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 正則性・スカラー・1観測を指定、スコア平均ゼロと母数微分を説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0085",
+    "question_sha256": "c9e0866b09c180bc23442fc2fa3ddee566c37bba9f58b889962831868465a741",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 独立スコアの分散加算、nI₁。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 iidと正則性からスコア分散加法を説明。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 IID標本と情報量の加法性をスコアの分散で説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0086",
+    "question_sha256": "e2847dc05c02386fae59fbf0cc6e0a3ec9e923c3aef6d25f76c9685de57ceae2",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 Cramér–Rao下限1/(nI₁)。不偏性と正則性明示。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 不偏性と正情報量、n観測分の情報量の逆数と明示。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 正情報量・IID・不偏性・正則性を明記、全情報量との関係。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0088",
+    "question_sha256": "4d09373dc2fd9ef40844b940432a4bec558d6c647ffdd485637de32470a334e0",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 Taylor一次展開とSlutskyから分散g′(θ)²v。g′=0の退化も説明。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 微分可能性と出発分布明示、微分零の退化極限も説明。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 収束分布と微分可能性を指定、導関数ゼロ時の退化にも言及。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0089",
+    "question_sha256": "4fed79a7ccda1000ee5e08b3d3e825f1a9054d5d905388286d0ffb523423051a",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 pの支持上のΣp log(p/q)。向き正しい。無限値も許す定義。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 台の条件と比の向きが明確。非対称性の注意あり。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 絶対連続条件に対応する離散支持条件、非対称性を説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0091",
+    "question_sha256": "4ace6b71e58f8a8a47839cae823da2f166b21d9b5f60468244ef87c1144baf34",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 帰無値とのずれを推定SEで割り平方。標準的Wald型。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 標準誤差正、帰無値との差を平方、漸近χ²と条件を説明。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 推定標準誤差正・二乗型を指定、漸近カイ二乗を説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0092",
+    "question_sha256": "97c772b5dbf2d78b6abeb6a5a25c0a2d766d42f09993ac36dd9603a69f6d7221",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 一母数の帰無スコア二乗/標本Fisher情報量。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 帰無値で評価する標本スコアと情報量を明示、非制約MLE不要。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 帰無値でのスコアと情報量の評価を明示、非制約MLE不要の利点。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0093",
+    "question_sha256": "7d67059d85625ded18d576d2f38298cea87ccd7403250f8396c66d859e05b677",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 和事象上界よりα/m。独立不要。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 族全体の過誤率と共通水準を問う。和事象上界と独立不要を説明。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 族全体の誤り率、和事象上界と独立性不要の理由を説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0094",
+    "question_sha256": "8a2916a98ec7e77e969245b9ba3cfcb9132897fdd20dce45b5a49acfac479ad1",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 同順位なしなら1−6Σd²/[n(n²−1)]。順位相関の整理。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 同順位なし・n>1、順位Pearson相関からの特別式と同順位への対応。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 同順位なし、n>1、順位Pearson相関との関係と同順位の注意。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0095",
+    "question_sha256": "52d03d9807800cb3689a73346d78a9749d954e7e3448bde47e64c30bfe1283c3",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 全ペアn(n−1)/2でC−Dを規格化。同順位なし明示。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 一致・不一致の比較規約が明瞭。全組合せ数と同順位補正の注意。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 同順位なし、分母全ペア数、同順位時の補正を区別。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0096",
+    "question_sha256": "0b06bc4a025d0cf23b1034017a71191bc6c249c9638d344847e6275f432fc7df",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 H=12/[N(N+1)]ΣR_j²/n_j−3(N+1)。同順位なし。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 同順位なし、群別順位和の式と平均順位差の意味。非空群明示でさらに明瞭。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 順位和と群サイズを指定、全標本順位・同順位補正の説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0098",
+    "question_sha256": "7e7c2688a5fa68d19a191cef846f0b80b64c259d7131cc94d179fa2b8fee7834",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 ゼロ差除外の正順位和Σ_{d>0}r。平均順位の注意も妥当。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 零差除外、絶対値順位と正差の対応、同順位平均処理が解説にある。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 ゼロ差除去、絶対値順位と正差の指定、平均順位の扱いを説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0099",
+    "question_sha256": "b34e4a87d144d4171721670d087373402748b1369175068ec270ca7909da304d",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 最大≤x⇔全観測≤x、独立でF(x)^n。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 最大値以下と全観測以下の同値性、独立による積を説明。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 IIDとCDF、最大値の全観測同時事象から説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0100",
+    "question_sha256": "5ede801d3ae22a71e27556e96f08e7d05a69a9412462a46d620ac1b48b148bef",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-05.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-b https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648267921 最小>x⇔全観測>x、余事象から1−(1−F(x))^n。；独立教材 qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649271148 最小値の補事象と独立性から導出を言語化。；qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649278674 IIDとCDF、最小値の余事象・全観測の積から説明。候補blob 5d9996e6c5173f3c6be70d3829db4261ddee4c30、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  }
+]

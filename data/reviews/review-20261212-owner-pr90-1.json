@@ -1,0 +1,344 @@
+[
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0001",
+    "question_sha256": "22c5096cf61541538a11e0f27816ec8dad2b73caaf6bb43d7ef7ae8c65d94ea3",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 全観測の重み1/n、総和/n。n≥1。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 標本サイズを明示し等重みの意味が短く伝わる。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0002",
+    "question_sha256": "15e9ed8e70197bee167cd1f3147f2b0229050525d4bda184675daf084209859b",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 値を度数回だけ反復した総和Σf_ix_i、個数Σf_iで割る。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 度数と総度数の区別を明示、加重平均の理解に有用。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0003",
+    "question_sha256": "95986127c42f8044b6973b08d2a81768644dd17553e9afc34dd69c1bd54fb9c8",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 Σ(x−x̄)^2=Σ(x−μ)^2−n(x̄−μ)^2、iid有限分散で期待値(n−1)σ²。n≥2。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 n≥2と有限分散・iidを説明、自由度の理由も適切。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0004",
+    "question_sha256": "098d62ce862942eca91ddf071a8adbab415df736718b6b18f5dd24558b0648f8",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 標準偏差は分散の非負平方根、単位復元。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 平方根と単位、不偏性の混同防止が良い。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0005",
+    "question_sha256": "6186964df6ba21e4f2d4a33e8b00bc4a80994675cbe3a0d17336f4bc08865799",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 定義は75%点−25%点。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 四分位差とレンジの区別を説明。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0006",
+    "question_sha256": "f5ce0abdda75a6a225efc9f2b3f8252bd8ef21794ef534b3d63209e4b4b1aa6a",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 Tukey内側フェンスはQ3に1.5 IQRを加える。ひげ端点と別。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 Tukey境界とひげの端を明確に区別。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0007",
+    "question_sha256": "1a7af34a39283f03e9f78603939fc0c698212532ff5b71244fd7b562e251498d",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 Tukey下側内側フェンスはQ1−1.5 IQR。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 下側境界を示し異常値断定を避ける。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0008",
+    "question_sha256": "9859aaa3bd19fb2e85b1a6890e146e2b3760c2c777a36bdadcacf3094fac5e21",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 平均との差をsで除す、s>0。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 正の分母、標準化の無次元化を説明。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0009",
+    "question_sha256": "6ebfde27b1494d61c4b426f08367531dd993d091d790692493ee38698ce2da5f",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 z=(x−平均)/sをxについて解く。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 逆変換が一式で完結、順序も説明。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0010",
+    "question_sha256": "850734a76a53826ffd0a5c01924ef1a038c80de7caa3a54d30ed305c054888c3",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 相対標準偏差s/平均。比率尺度、平均正、百分率なし。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 正の平均・比率尺度・百分率の条件明示。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0011",
+    "question_sha256": "c8bc3d4f84b59aae02ea281a9ef97d4e7e7230499cba50041aedcdbeb86c0c56",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 偏差積和の期待値はiid標本対で(n−1)Cov(X,Y)（共分散存在には適切なモーメントを仮定）、n−1で割る。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 n≥2、標本対の共分散と母共分散の関係。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0012",
+    "question_sha256": "9d5b974215fb8ab3d6125cc6d7b47a0974370ae1624c29e6de2f3711e256169a",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 rの偏差積和/偏差平方和平方根の共通分母を相殺する。同じ分母規約は解説で明記。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 正の標準偏差と分母統一を明示。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0013",
+    "question_sha256": "a451b6f088392f023f9aef6b5000167e3da776aa5d2b10666cfe1061c98011c6",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 標準化変数のzへの回帰残差共分散rxy−rxz ryz、各残差分散1−rxz²、1−ryz²。分母正。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 分母正、残差の相関と因果の区別が有用。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0014",
+    "question_sha256": "243c72cee453e743091a11665bb42ce5f6a974c0bf409343697b7d95e1fc5fdf",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 範囲は最大値−最小値。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 両端の記号が明確で外れ値への感度も説明。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0015",
+    "question_sha256": "a4f89ec86d0849b232e49ace72c3f3829a141f3911b06dda963dfb0444978834",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 和集合の指示関数はI_A+I_B−I_AB。期待値を取る。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 加法定理と排反の場合を区別。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0017",
+    "question_sha256": "945614e97d74a95c00cdbbc395930823c4784fd97f477bfeabcc731653a7fe2e",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 条件付き確率の定義、分母P(B)>0。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 分母正と条件側を明示。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0018",
+    "question_sha256": "90f50174c1ffa630be88629f0e976d227e0ae8a9e6c57db73c7572761446ed99",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 P(B|A)=P(A∩B)/P(A)を変形、P(A)>0。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 独立不要と条件付き確率の乗法を明示。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0019",
+    "question_sha256": "9228ad4e0eb769a98d0cd4566dcae90ac7eda7e4ede930e61be622a1f2c47f62",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 独立性の定義は共通事象の確率が周辺確率の積。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 独立の積公式と排反を区別。条件確率の直感は正確率の場合という補足余地。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0020",
+    "question_sha256": "af75469cd5489f06e731900eeb050395a202236a0f435949dc251e0b3ff3137d",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-01.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-b https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649259754 Bayes則と分割に対する全確率の公式、各条件事象正かつP(B)>0。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649415097 分割と正確率の条件、分子分母の意味を説明。。候補blob 5443e3d35935fd6de5b0ca234d7bdde836c7d42a、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  }
+]
