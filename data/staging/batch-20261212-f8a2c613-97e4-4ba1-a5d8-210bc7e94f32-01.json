@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0001",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "オッズ比",
+    "type": "formula",
+    "question": "2×2表の行1が度数 \\(a,b\\)、行2が \\(c,d\\)（全セル正）である。行1対行2の第1列オッズ比を式で表せ。",
+    "answer": "\\(ad/(bc)\\)",
+    "explanation": "行別のオッズ \\(a/b\\) と \\(c/d\\) の比。行順を逆にすると逆数になる。",
+    "tags": [
+      "オッズ比",
+      "公式暗記"
+    ],
+    "family_id": "分割表/オッズ比",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0002",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "オッズ比",
+    "type": "formula",
+    "question": "2群の事象確率を \\(p_1,p_0\\in(0,1)\\) とする。群1対群0の対数オッズ比の式は？",
+    "answer": "\\(\\log\\frac{p_1}{1-p_1}-\\log\\frac{p_0}{1-p_0}\\)",
+    "explanation": "オッズ比の対数はロジットの差であり、確率の差ではない。",
+    "tags": [
+      "オッズ比",
+      "公式暗記"
+    ],
+    "family_id": "分割表/オッズ比",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0003",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "オッズ比",
+    "type": "formula",
+    "question": "独立な2群から得た2×2表の全セル度数 \\(a,b,c,d\\) が十分大きい。標本対数オッズ比の漸近標準誤差を表せ。",
+    "answer": "\\(\\sqrt{1/a+1/b+1/c+1/d}\\)",
+    "explanation": "対数オッズ比のデルタ法による標準誤差。ゼロセルではこの式を直接使えない。",
+    "tags": [
+      "オッズ比",
+      "公式暗記"
+    ],
+    "family_id": "分割表/オッズ比",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0004",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "独立性検定",
+    "type": "formula",
+    "question": "行周辺度数 \\(n_{i+}\\)、列周辺度数 \\(n_{+j}\\)、総数 \\(n>0\\) の分割表で、独立性仮説のセル期待度数を表せ。",
+    "answer": "\\(E_{ij}=n_{i+}n_{+j}/n\\)",
+    "explanation": "独立ならセル確率は周辺確率の積。周辺度数から期待度数を推定する。",
+    "tags": [
+      "独立性検定",
+      "公式暗記"
+    ],
+    "family_id": "分割表/独立性検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0005",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "独立性検定",
+    "type": "formula",
+    "question": "\\(r\\times c\\) 分割表で観測度数 \\(O_{ij}\\)、正の期待度数 \\(E_{ij}\\) がある。Pearsonの独立性検定統計量を表せ。",
+    "answer": "\\(\\chi^2=\\sum_{i=1}^r\\sum_{j=1}^c (O_{ij}-E_{ij})^2/E_{ij}\\)",
+    "explanation": "各セルの期待度数に対する二乗偏差を足す。漸近近似には十分な期待度数が必要。",
+    "tags": [
+      "独立性検定",
+      "公式暗記"
+    ],
+    "family_id": "分割表/独立性検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0006",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "独立性検定",
+    "type": "formula",
+    "question": "構造的ゼロのない \\(r\\times c\\) 表で行列の周辺確率を標本から推定する。独立性検定の漸近カイ二乗分布の自由度は？",
+    "answer": "\\((r-1)(c-1)\\)",
+    "explanation": "独立モデルの自由母数を飽和モデルから引く。構造的ゼロがある場合は別途調整する。",
+    "tags": [
+      "独立性検定",
+      "公式暗記"
+    ],
+    "family_id": "分割表/独立性検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0007",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "残差分析",
+    "type": "formula",
+    "question": "分割表のセルの観測度数を \\(O\\)、正の期待度数を \\(E\\) とする。Pearson残差を式で表せ。",
+    "answer": "\\((O-E)/\\sqrt E\\)",
+    "explanation": "期待度数の平方根で偏差を尺度化する。符号で過不足の向きが分かる。",
+    "tags": [
+      "残差分析",
+      "公式暗記"
+    ],
+    "family_id": "分割表/残差分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0008",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "残差分析",
+    "type": "formula",
+    "question": "独立性仮説のセル期待度数 \\(E>0\\)、標本行比率 \\(p_i\\) と列比率 \\(q_j\\)（ともに1未満）を用いて調整済み標準化残差を表せ。",
+    "answer": "\\(\\frac{O-E}{\\sqrt{E(1-p_i)(1-q_j)}}\\)",
+    "explanation": "周辺比率を推定したことによる残差分散の低下を補正する。十分な度数で近似的に標準正規となる。",
+    "tags": [
+      "残差分析",
+      "公式暗記"
+    ],
+    "family_id": "分割表/残差分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0009",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "連関係数",
+    "type": "formula",
+    "question": "総度数 \\(n\\) の \\(r\\times c\\) 表（\\(r,c\\ge2\\)、全周辺度数正）でPearson統計量を \\(X^2\\) とする。CramérのVを表せ。",
+    "answer": "\\(V=\\sqrt{\\frac{X^2}{n\\min(r-1,c-1)}}\\)",
+    "explanation": "表の次元で規格化した非負の連関の強さ。関連の方向や因果を示さない。",
+    "tags": [
+      "連関係数",
+      "公式暗記"
+    ],
+    "family_id": "分割表/連関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0010",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "ファイ係数",
+    "type": "formula",
+    "question": "2×2表の度数を行順に \\(a,b,c,d\\) とし全周辺度数は正とする。第1行・第1列を1と符号化したファイ係数を表せ。",
+    "answer": "\\(\\phi=\\frac{ad-bc}{\\sqrt{(a+b)(c+d)(a+c)(b+d)}}\\)",
+    "explanation": "二つの二値変数のPearson相関に等しい。片方の符号化を逆にすると符号が反転する。",
+    "tags": [
+      "ファイ係数",
+      "公式暗記"
+    ],
+    "family_id": "分割表/ファイ係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0011",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "正確検定",
+    "type": "formula",
+    "question": "2×2表の第1行総数 \\(m\\)、第1列総数 \\(k\\)、総数 \\(n\\) を固定する。独立性仮説で左上度数 \\(A=a\\) の条件付き確率を表せ。",
+    "answer": "\\(P(A=a)=\\frac{\\binom{k}{a}\\binom{n-k}{m-a}}{\\binom{n}{m}}\\)",
+    "explanation": "固定周辺のもとで超幾何分布になる。\\(\\max(0,m+k-n)\\le a\\le\\min(m,k)\\) の整数が支持。",
+    "tags": [
+      "正確検定",
+      "公式暗記"
+    ],
+    "family_id": "分割表/正確検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0012",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "対数線形モデル",
+    "type": "formula",
+    "question": "二元分割表の独立対数線形モデルで期待度数 \\(\\mu_{ij}>0\\) を用い、全体効果 \\(\\lambda\\)、行効果 \\(\\lambda_i^A\\)、列効果 \\(\\lambda_j^B\\) から対数期待度数を表せ。",
+    "answer": "\\(\\log\\mu_{ij}=\\lambda+\\lambda_i^A+\\lambda_j^B\\)",
+    "explanation": "交互作用を含まないので期待度数が行因子と列因子の積になる。係数には識別制約が必要。",
+    "tags": [
+      "対数線形モデル",
+      "公式暗記"
+    ],
+    "family_id": "分割表/対数線形モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0013",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "formula",
+    "question": "観測データ \\(Y\\)、潜在・欠測データ \\(Z\\)、現在の母数 \\(\\theta^{(t)}\\) に対し、EMのEステップで構成するQ関数を表せ。",
+    "answer": "\\(Q(\\theta\\mid\\theta^{(t)})=E_{Z\\mid Y,\\theta^{(t)}}[\\log p(Y,Z\\mid\\theta)]\\)",
+    "explanation": "完全データ対数尤度の条件付き期待値。期待値をとる分布は現在の母数で固定する。",
+    "tags": [
+      "EMアルゴリズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0014",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "formula",
+    "question": "EMのEステップで得た関数 \\(Q(\\theta\\mid\\theta^{(t)})\\) がある。最大値が存在するときMステップの更新式を表せ。",
+    "answer": "\\(\\theta^{(t+1)}\\in\\arg\\max_{\\theta\\in\\Theta}Q(\\theta\\mid\\theta^{(t)})\\)",
+    "explanation": "許容母数集合 \\(\\Theta\\) 内で期待完全データ対数尤度を最大化する。複数最大点ならその一つを選ぶ。",
+    "tags": [
+      "EMアルゴリズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0015",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "欠測メカニズム",
+    "type": "formula",
+    "question": "欠測パターンを \\(R\\)、完全データを \\(Y\\) とする。完全に無作為な欠測（MCAR）の条件を条件付き確率で表せ。",
+    "answer": "\\(P(R=r\\mid Y=y)=P(R=r)\\)",
+    "explanation": "欠測の仕組みは観測・未観測を問わずデータ値に依存しない。MARより強い条件。",
+    "tags": [
+      "欠測メカニズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/欠測メカニズム",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0016",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "欠測メカニズム",
+    "type": "formula",
+    "question": "欠測パターン \\(r\\) に対応する観測成分を \\(y_{obs(r)}\\) とする。MARの欠測パターン確率の条件を表せ。",
+    "answer": "\\(P(R=r\\mid Y=y)=P(R=r\\mid Y_{obs(r)}=y_{obs(r)})\\)",
+    "explanation": "固定したパターンで観測値が同じなら欠測値を変えても確率は変わらない。MCARとは異なり観測値への依存を許す。",
+    "tags": [
+      "欠測メカニズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/欠測メカニズム",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0017",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "AIC",
+    "type": "formula",
+    "question": "最大化対数尤度 \\(\\ell(\\hat\\theta)\\)、自由母数数 \\(k\\) のモデルのAICを表せ。",
+    "answer": "\\(-2\\ell(\\hat\\theta)+2k\\)",
+    "explanation": "適合度と複雑さの罰則を足す。同一データ・尤度の規約で小さい値を選好する。",
+    "tags": [
+      "AIC",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/AIC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0018",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "BIC",
+    "type": "formula",
+    "question": "独立同分布の標本数 \\(n\\)、最大化対数尤度 \\(\\ell(\\hat\\theta)\\)、自由母数数 \\(k\\) のモデルのBICを表せ。",
+    "answer": "\\(-2\\ell(\\hat\\theta)+k\\log n\\)",
+    "explanation": "標本数に応じた複雑さ罰則を加える。AICと罰則が異なり、同じデータで比較する。",
+    "tags": [
+      "BIC",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/BIC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0019",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "クロスバリデーション",
+    "type": "formula",
+    "question": "互いに素な検証集合 \\(I_1,\\ldots,I_K\\) が全 \\(n\\) 観測を分割する。集合 \\(I_k\\) を除いて学習した予測器を \\(\\hat f_{-k}\\)、損失を \\(L\\) として、全観測均等重みのK分割CV誤差を表せ。",
+    "answer": "\\(\\frac1n\\sum_{k=1}^K\\sum_{i\\in I_k}L(y_i,\\hat f_{-k}(x_i))\\)",
+    "explanation": "各観測を学習から外したときの損失を平均する。分割サイズが異なる場合にも観測均等重みになる。",
+    "tags": [
+      "クロスバリデーション",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/クロスバリデーション",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0020",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "クロスバリデーション",
+    "type": "formula",
+    "question": "データ \\((x_i,y_i)\\) の各1件を除いて再学習した回帰予測器 \\(\\hat f_{-i}\\) を用い、LOOCVの二乗誤差平均を表せ。",
+    "answer": "\\(\\frac1n\\sum_{i=1}^n(y_i-\\hat f_{-i}(x_i))^2\\)",
+    "explanation": "各観測を一度ずつ検証用にする。全データで学習した訓練誤差とは区別する。",
+    "tags": [
+      "クロスバリデーション",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/クロスバリデーション",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
