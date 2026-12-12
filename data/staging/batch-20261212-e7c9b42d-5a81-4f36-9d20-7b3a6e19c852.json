@@ -1358,5 +1358,345 @@
     "family_id": "実験計画/交互作用",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0081",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "事後分布",
+    "type": "formula",
+    "question": "連続母数 \\(\\theta\\) の事前密度 \\(\\pi(\\theta)\\)、観測データxの尤度 \\(L(\\theta;x)\\) を用いて事後密度を表せ。周辺尤度は有限かつ正とする。",
+    "answer": "\\(\\pi(\\theta\\mid x)=\\frac{L(\\theta;x)\\pi(\\theta)}{\\int L(t;x)\\pi(t)\\,dt}\\)",
+    "explanation": "尤度と事前密度の積を母数全体で積分して規格化する。",
+    "tags": [
+      "ベイズと計算",
+      "事後分布"
+    ],
+    "family_id": "ベイズと計算/事後分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0082",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "二項観測 \\(X=x\\)（試行数n、成功確率p）に対する事前分布が \\(\\mathrm{Beta}(a,b)\\) のとき、事後分布を表せ。",
+    "answer": "\\(p\\mid X=x\\sim\\mathrm{Beta}(a+x,b+n-x)\\)",
+    "explanation": "成功回数をaに、失敗回数をbに加える。a,bは正。",
+    "tags": [
+      "ベイズと計算",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズと計算/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0083",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "独立ポアソン標本 \\(x_1,\\ldots,x_n\\) の平均母数 \\(\\lambda\\) に形状a、率bのガンマ事前分布を置く。a,bが正のとき事後分布を表せ。",
+    "answer": "\\(\\lambda\\mid x\\sim\\mathrm{Gamma}(a+\\sum_i x_i,b+n)\\)",
+    "explanation": "尤度のλのべきと指数部を事前密度と合わせる。第2引数は率であって尺度ではない。",
+    "tags": [
+      "ベイズと計算",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズと計算/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0084",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "独立正規標本 \\(X_i\\sim N(\\mu,\\sigma^2)\\) で分散 \\(\\sigma^2>0\\) は既知、事前分布 \\(\\mu\\sim N(m_0,v_0)\\)（\\(v_0>0\\)）とする。事後分散を表せ。",
+    "answer": "\\(v_n=(v_0^{-1}+n/\\sigma^2)^{-1}\\)",
+    "explanation": "事前精度と標本情報による精度を加え、逆数を取る。",
+    "tags": [
+      "ベイズと計算",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズと計算/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0085",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "共役事前分布",
+    "type": "formula",
+    "question": "独立正規標本の平均を \\(\\bar x\\)、観測分散を既知の \\(\\sigma^2>0\\)、平均母数の正規事前分布を \\(N(m_0,v_0)\\) とする。事後平均を表せ。",
+    "answer": "\\(m_n=\\frac{m_0/v_0+n\\bar x/\\sigma^2}{1/v_0+n/\\sigma^2}\\)",
+    "explanation": "事前平均と標本平均の精度による重み付き平均。v0は正とする。",
+    "tags": [
+      "ベイズと計算",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズと計算/共役事前分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0086",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "事後分布",
+    "type": "formula",
+    "question": "実数母数 \\(\\theta\\) の事後二次モーメントが有限であるとき、二乗誤差損失を最小にするベイズ推定値を表せ。",
+    "answer": "\\(\\hat\\theta=E[\\theta\\mid x]\\)",
+    "explanation": "事後期待損失を推定値で微分すると事後平均が最適となる。",
+    "tags": [
+      "ベイズと計算",
+      "事後分布"
+    ],
+    "family_id": "ベイズと計算/事後分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0087",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "信用区間",
+    "type": "formula",
+    "question": "連続で厳密単調な事後分布関数を \\(F\\) とする。等裾の \\(100(1-\\alpha)\\%\\) 信用区間（\\(0<\\alpha<1\\)）を分位点で表せ。",
+    "answer": "\\([F^{-1}(\\alpha/2),F^{-1}(1-\\alpha/2)]\\)",
+    "explanation": "事後分布の左右にα/2ずつ確率を残す。頻度論の信頼区間と解釈が異なる。",
+    "tags": [
+      "ベイズと計算",
+      "信用区間"
+    ],
+    "family_id": "ベイズと計算/信用区間",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0088",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "分布pからの独立標本 \\(X_1,\\ldots,X_M\\) を用いて、有限な期待値 \\(E_p[g(X)]\\) を近似するモンテカルロ推定量を表せ。",
+    "answer": "\\(\\hat I=\\frac1M\\sum_{i=1}^M g(X_i)\\)",
+    "explanation": "標本平均で期待値を近似する。独立同分布なら大数の法則が適用できる。",
+    "tags": [
+      "ベイズと計算",
+      "モンテカルロ法"
+    ],
+    "family_id": "ベイズと計算/モンテカルロ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0089",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立なモンテカルロ標本の関数値 \\(g(X_i)\\) の不偏標本分散を \\(s_g^2\\)、標本数をMとする。平均推定量の標準誤差の推定式を表せ。",
+    "answer": "\\(\\widehat{SE}=\\frac{s_g}{\\sqrt M}\\)",
+    "explanation": "独立標本平均の分散は単一観測の分散のM分の1。相関のあるMCMC標本にそのまま使わない。",
+    "tags": [
+      "ベイズと計算",
+      "モンテカルロ法"
+    ],
+    "family_id": "ベイズと計算/モンテカルロ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0090",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "MCMC",
+    "type": "formula",
+    "question": "目標密度 \\(\\pi\\)、提案密度 \\(q(y\\mid x)\\) のMetropolis–Hastings法で、現在xから提案yへの受理確率を表せ。分母は正とする。",
+    "answer": "\\(\\alpha(x,y)=\\min\\left(1,\\frac{\\pi(y)q(x\\mid y)}{\\pi(x)q(y\\mid x)}\\right)\\)",
+    "explanation": "逆向きと順向きの確率流を比べる。目標密度の共通規格化定数は相殺される。",
+    "tags": [
+      "ベイズと計算",
+      "MCMC"
+    ],
+    "family_id": "ベイズと計算/MCMC",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0091",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "MCMC",
+    "type": "formula",
+    "question": "対称提案密度を使うMetropolis法で現在点xの目標密度 \\(\\pi(x)>0\\) とする。提案点yの受理確率を表せ。",
+    "answer": "\\(\\min(1,\\pi(y)/\\pi(x))\\)",
+    "explanation": "提案密度が対称なためMH比から提案項が相殺される。",
+    "tags": [
+      "ベイズと計算",
+      "MCMC"
+    ],
+    "family_id": "ベイズと計算/MCMC",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0092",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "ブートストラップ",
+    "type": "formula",
+    "question": "B回のブートストラップ統計量を \\(T_b^*\\)、その平均を \\(\\bar T^*\\) とする。\\(B>1\\) のとき標準誤差のブートストラップ推定式を表せ。",
+    "answer": "\\(\\widehat{SE}_{boot}=\\sqrt{\\frac1{B-1}\\sum_{b=1}^B(T_b^*-\\bar T^*)^2}\\)",
+    "explanation": "再標本化統計量のばらつきで元の統計量の標本変動を近似する。",
+    "tags": [
+      "ベイズと計算",
+      "ブートストラップ"
+    ],
+    "family_id": "ベイズと計算/ブートストラップ",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0093",
+    "grade": "準1級",
+    "category": "ベイズと計算",
+    "subcategory": "ブートストラップ",
+    "type": "formula",
+    "question": "元の標本統計量を \\(T\\)、ブートストラップ反復統計量の平均を \\(\\bar T^*\\) とする。バイアスのブートストラップ推定式を表せ。",
+    "answer": "\\(\\widehat{\\operatorname{Bias}}=\\bar T^*-T\\)",
+    "explanation": "経験分布を母集団に見立てたときの平均推定値と元推定値の差。",
+    "tags": [
+      "ベイズと計算",
+      "ブートストラップ"
+    ],
+    "family_id": "ベイズと計算/ブートストラップ",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0094",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "連続な非負寿命Tの分布関数を \\(F(t)\\) とする。生存関数を表せ。",
+    "answer": "\\(S(t)=1-F(t)\\)",
+    "explanation": "時点tを超えて生存する確率。分布関数は時点tまでのイベント確率。",
+    "tags": [
+      "その他",
+      "生存時間解析"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0095",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "ハザード",
+    "type": "formula",
+    "question": "連続寿命Tの密度を \\(f(t)\\)、生存関数を \\(S(t)>0\\) とするときハザード関数を表せ。",
+    "answer": "\\(h(t)=\\frac{f(t)}{S(t)}\\)",
+    "explanation": "時点tまで生存した条件での瞬間イベント率。確率そのものではなく時間の逆数の単位を持つ。",
+    "tags": [
+      "その他",
+      "ハザード"
+    ],
+    "family_id": "その他/ハザード",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0096",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "ハザード",
+    "type": "formula",
+    "question": "絶対連続な非負寿命で \\(S(0)=1\\)、累積ハザード \\(H(t)=\\int_0^t h(s)ds\\) が有限とする。生存関数をHで表せ。",
+    "answer": "\\(S(t)=e^{-H(t)}\\)",
+    "explanation": "対数生存関数の微分が負のハザードとなるため、積分でこの関係が得られる。",
+    "tags": [
+      "その他",
+      "ハザード"
+    ],
+    "family_id": "その他/ハザード",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0097",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "右打切りデータのイベント時点を \\(t_j\\)、直前のリスク集合人数を \\(n_j\\)、イベント数を \\(d_j\\) とする。Kaplan–Meier生存関数推定量を表せ。",
+    "answer": "\\(\\hat S(t)=\\prod_{t_j\\le t}(1-d_j/n_j)\\)",
+    "explanation": "各イベント時点の条件付き生存割合を掛け合わせる。通常の推定には独立打切りを仮定する。",
+    "tags": [
+      "その他",
+      "生存時間解析"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0098",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "Cox比例ハザードモデルの基準ハザードを \\(h_0(t)\\)、共変量ベクトルをx、係数を \\(\\beta\\) として条件付きハザードを表せ。",
+    "answer": "\\(h(t\\mid x)=h_0(t)e^{x^\\top\\beta}\\)",
+    "explanation": "共変量が基準ハザードを指数倍する。基準ハザードの形は指定しない。",
+    "tags": [
+      "その他",
+      "生存時間解析"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0099",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "交互作用のないCox比例ハザードモデルで他の共変量を固定し、\\(x_j\\) を1増やしたときのハザード比を表せ。",
+    "answer": "\\(HR=e^{\\beta_j}\\)",
+    "explanation": "二つの条件のハザードの比で基準ハザードが相殺される。生存確率比とは異なる。",
+    "tags": [
+      "その他",
+      "生存時間解析"
+    ],
+    "family_id": "その他/生存時間解析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0100",
+    "grade": "準1級",
+    "category": "その他",
+    "subcategory": "ノンパラメトリック検定",
+    "type": "formula",
+    "question": "独立な2標本の大きさを \\(n_1,n_2\\)、全観測を併合して小さい順に平均順位を付け、第1群の順位和を \\(R_1\\) とする。第1群が第2群より大きい組の数（同順位は半分）を数えるMann–WhitneyのU統計量を表せ。",
+    "answer": "\\(U_1=R_1-\\frac{n_1(n_1+1)}2\\)",
+    "explanation": "第1群内の順位寄与を差し引くと群間の大小関係に対応する。Uの向きは定義に依存する。",
+    "tags": [
+      "その他",
+      "ノンパラメトリック検定"
+    ],
+    "family_id": "その他/ノンパラメトリック検定",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
