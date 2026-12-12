@@ -190,17 +190,17 @@
     "id": "STAT-JP-APPLIED-P1-20261212-012",
     "grade": "準1級",
     "category": "統計的推測",
-    "subcategory": "ラオ・ブラックウェル化",
+    "subcategory": "推定量",
     "type": "concept",
-    "question": "推定量を十分統計量で条件付けた期待値に置き換えると、元の推定量の期待値はどうなるか。",
-    "answer": "変わらない。",
-    "explanation": "全期待値の公式により期待値が保存される。分散は増加しない。",
+    "question": "二つの不偏推定量を足して2で割れば不偏性は保たれるが、分散も必ず両方より小さくなるか。",
+    "answer": "必ずではない。",
+    "explanation": "両推定量の共分散や分散の大小に依存する。例えば同一の推定量なら分散は変わらない。",
     "tags": [
       "統計的推測",
-      "ラオ・ブラックウェル化"
+      "推定量"
     ],
-    "family_id": "統計的推測/ラオ・ブラックウェル化",
-    "variant": "direct",
+    "family_id": "統計的推測/推定量",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -362,15 +362,15 @@
     "category": "回帰分析",
     "subcategory": "ダミー変数",
     "type": "concept",
-    "question": "基準カテゴリを変更した重回帰で予測値は変わるか。",
-    "answer": "同じモデル空間なら変わらない。",
-    "explanation": "係数の表現と比較対象が変わるだけで、各カテゴリに対する適合値は同じである。",
+    "question": "季節ごとに回帰直線の傾きが異なる可能性をモデル化するには何を追加するか。",
+    "answer": "季節ダミーと説明変数の交互作用。",
+    "explanation": "ダミーだけでは切片差しか表せないが、積の項を追加すれば季節による傾き差を表せる。",
     "tags": [
       "回帰分析",
       "ダミー変数"
     ],
     "family_id": "回帰分析/ダミー変数",
-    "variant": "direct",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -394,17 +394,17 @@
     "id": "STAT-JP-APPLIED-P1-20261212-024",
     "grade": "準1級",
     "category": "回帰分析",
-    "subcategory": "一般化最小二乗法",
+    "subcategory": "混合効果モデル",
     "type": "concept",
-    "question": "同一装置の連続測定の誤差に相関があるとき、一般化最小二乗法は何を考慮するか。",
-    "answer": "誤差の共分散行列。",
-    "explanation": "独立等分散を仮定せず、誤差間の相関も含めた二次形式を最小化する。",
+    "question": "複数工場で共通の平均的な傾向を推定しつつ、工場固有の平均水準のばらつきもモデル化するには何が使えるか。",
+    "answer": "ランダム切片を持つ混合効果モデル。",
+    "explanation": "各工場の切片を共通分布からの変動として扱い、工場内の観測が似る構造を表す。",
     "tags": [
       "回帰分析",
-      "一般化最小二乗法"
+      "混合効果モデル"
     ],
-    "family_id": "回帰分析/一般化最小二乗法",
-    "variant": "direct",
+    "family_id": "回帰分析/混合効果モデル",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -515,15 +515,15 @@
     "category": "多変量解析",
     "subcategory": "主成分分析",
     "type": "concept",
-    "question": "固有値が同じ二つの主成分の軸方向は一意に決まるか。",
-    "answer": "一意とは限らない。",
-    "explanation": "重複固有値に対応する固有空間内で直交基底を回転しても分散は変わらない。",
+    "question": "新しい観測に既存の主成分分析を適用する場合、学習時の平均と標準偏差を用いる理由は何か。",
+    "answer": "学習時と同じ座標系で評価するため。",
+    "explanation": "新しい標本ごとに中心や尺度を再計算すると、得点の基準が変わり比較や予測に支障が生じる。",
     "tags": [
       "多変量解析",
       "主成分分析"
     ],
     "family_id": "多変量解析/主成分分析",
-    "variant": "comparison",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -719,15 +719,15 @@
     "category": "時系列",
     "subcategory": "ARモデル",
     "type": "concept",
-    "question": "定常AR(1)で係数が負の場合、自己相関の符号はラグとともにどう変わるか。",
-    "answer": "正負が交互に変化する。",
-    "explanation": "ラグhの自己相関は係数のh乗となり、奇数ラグでは負、偶数ラグでは正になる。",
+    "question": "絶対値が1未満のAR(1)係数が0に近いとき、過去の値の予測への影響はどうなるか。",
+    "answer": "急速に小さくなる。",
+    "explanation": "h期先の予測における現在の偏差の重みは係数のh乗となり、絶対値が小さいほど速く減衰する。",
     "tags": [
       "時系列",
       "ARモデル"
     ],
     "family_id": "時系列/ARモデル",
-    "variant": "direct",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
