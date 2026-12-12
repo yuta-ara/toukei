@@ -678,5 +678,345 @@
     "family_id": "確率/分散の性質",
     "variant": "formula_recall",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0041",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "独立同分布の標本 \\(X_1,\\ldots,X_n\\) の母平均が \\(\\mu\\) のとき、標本平均の期待値は？",
+    "answer": "\\(E[\\bar X]=\\mu\\)",
+    "explanation": "期待値の線形性から各標本の期待値を足してnで割ると母平均になる。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0042",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "独立同分布の標本サイズ \\(n\\)、有限の母分散 \\(\\sigma^2\\) に対し、標本平均の分散を表せ。",
+    "answer": "\\(V(\\bar X)=\\frac{\\sigma^2}{n}\\)",
+    "explanation": "独立なので和の分散は各分散の和。平均を取る係数の二乗で割る。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0043",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標準誤差",
+    "type": "formula",
+    "question": "母標準偏差 \\(\\sigma\\) の独立同分布標本について、標本平均の標準誤差を \\(n,\\sigma\\) で表せ。",
+    "answer": "\\(SE(\\bar X)=\\frac{\\sigma}{\\sqrt n}\\)",
+    "explanation": "平均の分散の平方根。個々の観測の標準偏差とは区別する。",
+    "tags": [
+      "標準誤差",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標準誤差",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0044",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標準誤差",
+    "type": "formula",
+    "question": "独立同分布の標本で母標準偏差が未知の場合、標本標準偏差 \\(s\\) で標本平均の標準誤差を推定する式は？",
+    "answer": "\\(\\widehat{SE}(\\bar X)=\\frac{s}{\\sqrt n}\\)",
+    "explanation": "母標準偏差の代わりに標本標準偏差を使う。正規母集団の母平均推測ではこの置換に伴いt分布を使う。",
+    "tags": [
+      "標準誤差",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標準誤差",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0045",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本比率",
+    "type": "formula",
+    "question": "独立なベルヌーイ試行 \\(n\\) 回、成功確率 \\(p\\) における標本比率 \\(\\hat p\\) の分散は？",
+    "answer": "\\(V(\\hat p)=\\frac{p(1-p)}{n}\\)",
+    "explanation": "成功指示変数の平均が標本比率なので、ベルヌーイ分散をnで割る。",
+    "tags": [
+      "標本比率",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本比率",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0046",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本比率",
+    "type": "formula",
+    "question": "独立なベルヌーイ試行から得た標本比率 \\(\\hat p\\) の標準誤差のプラグイン推定式を表せ。",
+    "answer": "\\(\\widehat{SE}(\\hat p)=\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\\)",
+    "explanation": "未知のpを標本比率で置き換えた式。標本比率が0または1の場合などには通常の正規近似は不適切。",
+    "tags": [
+      "標本比率",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本比率",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0047",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "中心極限定理",
+    "type": "formula",
+    "question": "独立同分布で平均 \\(\\mu\\)、有限の正の分散 \\(\\sigma^2\\) を持つ標本について、中心極限定理の標準化統計量を表せ。",
+    "answer": "\\(Z_n=\\frac{\\bar X-\\mu}{\\sigma/\\sqrt n}\\)",
+    "explanation": "標本サイズを大きくするとこの統計量の分布が標準正規分布へ収束する。母集団が正規でなくても成立する。",
+    "tags": [
+      "中心極限定理",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/中心極限定理",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0048",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "チェビシェフの不等式",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\)、有限分散 \\(\\sigma^2\\) の確率変数で \\(\\varepsilon>0\\) とする。チェビシェフの不等式の上界を表せ。",
+    "answer": "\\(P(\\lvert X-\\mu\\rvert\\ge\\varepsilon)\\le\\frac{\\sigma^2}{\\varepsilon^2}\\)",
+    "explanation": "偏差平方にマルコフの不等式を適用する。特定の分布形状は不要。",
+    "tags": [
+      "チェビシェフの不等式",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/チェビシェフの不等式",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0049",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "カイ二乗分布",
+    "type": "formula",
+    "question": "独立な標準正規変数 \\(Z_1,\\ldots,Z_\\nu\\) から自由度 \\(\\nu\\) のカイ二乗変数を構成する式は？",
+    "answer": "\\(U=\\sum_{i=1}^{\\nu}Z_i^2\\)",
+    "explanation": "独立な標準正規変数の二乗和がカイ二乗分布に従う。各項の自由度は1。",
+    "tags": [
+      "カイ二乗分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/カイ二乗分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0050",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "t分布",
+    "type": "formula",
+    "question": "標準正規変数 \\(Z\\) と独立な \\(U\\sim\\chi^2_\\nu\\) から自由度 \\(\\nu\\) のt変数を作る式は？",
+    "answer": "\\(T=\\frac{Z}{\\sqrt{U/\\nu}}\\)",
+    "explanation": "分母は分散の推定に対応するランダムな尺度。自由度が小さいほど正規分布より裾が重い。",
+    "tags": [
+      "t分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/t分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0051",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "F分布",
+    "type": "formula",
+    "question": "独立な \\(U\\sim\\chi^2_{\\nu_1},V\\sim\\chi^2_{\\nu_2}\\) から自由度 \\((\\nu_1,\\nu_2)\\) のF変数を構成せよ。",
+    "answer": "\\(F=\\frac{U/\\nu_1}{V/\\nu_2}\\)",
+    "explanation": "各カイ二乗変数を対応する自由度で割り、その比を取る。分子と分母の順序が重要。",
+    "tags": [
+      "F分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/F分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0052",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "カイ二乗分布",
+    "type": "formula",
+    "question": "正規母集団からの独立標本で \\(s^2\\) を不偏分散、\\(\\sigma^2>0\\) を母分散とする。自由度 \\(n-1\\) のカイ二乗変数は？",
+    "answer": "\\(U=\\frac{(n-1)s^2}{\\sigma^2}\\)",
+    "explanation": "母平均を標本から推定した残差平方和を母分散で標準化するため自由度はn-1。",
+    "tags": [
+      "カイ二乗分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/カイ二乗分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0053",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "不偏推定",
+    "type": "formula",
+    "question": "母数 \\(\\theta\\) の推定量 \\(\\hat\\theta\\) が不偏であることを表す期待値の式は？",
+    "answer": "\\(E_\\theta[\\hat\\theta]=\\theta\\)",
+    "explanation": "繰り返し標本抽出したときの推定量の平均が真の母数に等しいという条件。個々の推定値が真値に一致する意味ではない。",
+    "tags": [
+      "不偏推定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/不偏推定",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0054",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "正規母集団の独立標本で母標準偏差 \\(\\sigma\\) が既知とする。標準正規の下側累積確率 \\(1-\\alpha/2\\) の分位点 \\(z_{1-\\alpha/2}\\) を用いた母平均の両側信頼区間は？",
+    "answer": "\\(\\bar x\\pm z_{1-\\alpha/2}\\frac{\\sigma}{\\sqrt n}\\)",
+    "explanation": "標本平均の正規分布を標準化し、中央確率 \\(1-\\alpha\\) の不等式を母平均について解く。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0055",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "正規母集団の独立標本 \\(n>1\\) で母分散未知とする。下側分位点 \\(t_{n-1,1-\\alpha/2}\\) を用いた母平均の両側信頼区間は？",
+    "answer": "\\(\\bar x\\pm t_{n-1,1-\\alpha/2}\\frac{s}{\\sqrt n}\\)",
+    "explanation": "sは不偏分散の平方根。母分散を推定するため標準正規ではなく自由度n-1のt分布を使う。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0056",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立なベルヌーイ標本で成功・失敗数が十分大きいとき、標準正規の下側分位点 \\(z_{1-\\alpha/2}\\) を使った母比率のWald型両側信頼区間は？",
+    "answer": "\\(\\hat p\\pm z_{1-\\alpha/2}\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}}\\)",
+    "explanation": "標本比率の正規近似と推定標準誤差を用いる。比率が境界に近い場合や小標本では精度が悪い。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0057",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "正規母集団の独立標本で母分散の両側信頼区間を表せ。\\(s^2\\) は不偏分散、\\(q_p\\) は自由度 \\(n-1\\) のカイ二乗分布の下側p分位点とする。",
+    "answer": "\\(\\left[\\frac{(n-1)s^2}{q_{1-\\alpha/2}},\\frac{(n-1)s^2}{q_{\\alpha/2}}\\right]\\)",
+    "explanation": "カイ二乗統計量の中央確率から母分散を解くと分母の分位点の順序が逆になる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0058",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立2群の正規母集団の母分散 \\(\\sigma_1^2,\\sigma_2^2\\) が既知とする。平均差の推定値 \\(\\bar X_1-\\bar X_2\\) の標準誤差は？",
+    "answer": "\\(SE=\\sqrt{\\frac{\\sigma_1^2}{n_1}+\\frac{\\sigma_2^2}{n_2}}\\)",
+    "explanation": "独立な平均の差の分散は両平均の分散の和。標準誤差はその平方根。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0059",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "独立な2群のベルヌーイ標本で各群の標本比率が \\(\\hat p_1,\\hat p_2\\) のとき、母比率差の区間推定に使う非プール標準誤差の推定式は？",
+    "answer": "\\(\\widehat{SE}=\\sqrt{\\frac{\\hat p_1(1-\\hat p_1)}{n_1}+\\frac{\\hat p_2(1-\\hat p_2)}{n_2}}\\)",
+    "explanation": "各群の分散を別々に推定して足す。母比率が等しいという帰無仮説のプール推定とは異なる。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0060",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "信頼区間",
+    "type": "formula",
+    "question": "母平均の信頼区間が \\(\\bar x\\pm c\\,SE\\) の形で与えられるとき、誤差幅（半幅）を表せ。",
+    "answer": "\\(M=c\\,SE\\)",
+    "explanation": "臨界値cと標準誤差の積が中心から各端点までの距離。区間全体の幅はこの2倍。",
+    "tags": [
+      "信頼区間",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/信頼区間",
+    "variant": "formula_recall",
+    "difficulty": "basic"
   }
 ]
