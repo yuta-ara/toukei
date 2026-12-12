@@ -5563,5 +5563,141 @@
     "family_id": "確率過程/ブラウン運動",
     "variant": "formula_recall_brownian_correlation",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0173",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "操作変数",
+    "type": "concept",
+    "question": "無作為化された勧奨Zが実際の処置Xを促すが、全員が勧奨に従うわけではない。 勧奨割付群による結果の平均差は何を推定するか。",
+    "answer": "勧奨の割付効果（ITT）。",
+    "explanation": "実際の処置受領とは区別して無作為割付を維持する。",
+    "tags": [
+      "統計的因果推論",
+      "操作変数"
+    ],
+    "family_id": "統計的因果推論/操作変数",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0174",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "操作変数",
+    "type": "concept",
+    "question": "無作為化された勧奨Zが実際の処置Xを促すが、全員が勧奨に従うわけではない。 実際の処置効果を推定するため勧奨を操作変数とする場合、勧奨から結果への直接経路について何を仮定するか。",
+    "answer": "除外制約。",
+    "explanation": "勧奨が処置以外の経路で結果に影響しないことを要求する。",
+    "tags": [
+      "統計的因果推論",
+      "操作変数"
+    ],
+    "family_id": "統計的因果推論/操作変数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0175",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "操作変数",
+    "type": "calculation",
+    "question": "無作為化された勧奨Zが実際の処置Xを促すが、全員が勧奨に従うわけではない。 勧奨による結果平均差が2、処置受領率差が0.5ならWald比は？",
+    "answer": "4。",
+    "explanation": "結果の割付効果を受領率差で割る。",
+    "tags": [
+      "統計的因果推論",
+      "操作変数"
+    ],
+    "family_id": "統計的因果推論/操作変数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0177",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "有向分離",
+    "type": "concept",
+    "question": "DAGが \\(X\\leftarrow A\\to M\\leftarrow B\\to Y\\) だけからなる。 無条件でX-Y間の経路は開いているか。",
+    "answer": "閉じている。",
+    "explanation": "Mが合流点なので経路が遮断される。",
+    "tags": [
+      "統計的因果推論",
+      "有向分離"
+    ],
+    "family_id": "統計的因果推論/有向分離",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0179",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "有向分離",
+    "type": "concept",
+    "question": "DAGが \\(X\\leftarrow A\\to M\\leftarrow B\\to Y\\) だけからなる。 Mに加えAも条件付けると経路はどうなるか。",
+    "answer": "閉じる。",
+    "explanation": "Aは同じ経路上の非合流点であり固定すると遮断する。",
+    "tags": [
+      "統計的因果推論",
+      "有向分離"
+    ],
+    "family_id": "統計的因果推論/有向分離",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0182",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "直接効果・間接効果",
+    "type": "calculation",
+    "question": "処置Xが媒介Mを介して結果Yに作用する。線形モデルでX→Mの係数-2、M→Yの係数3、直接効果5とする。 総効果は？",
+    "answer": "-1。",
+    "explanation": "加法的で交互作用がない条件で直接5と間接-6を足す。",
+    "tags": [
+      "統計的因果推論",
+      "直接効果・間接効果"
+    ],
+    "family_id": "統計的因果推論/直接効果・間接効果",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0184",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "直接効果・間接効果",
+    "type": "concept",
+    "question": "処置Xが媒介Mを介して結果Yに作用する。線形モデルでX→Mの係数-2、M→Yの係数3、直接効果5とする。 総効果がほぼ0なら全ての因果経路が弱いと判断できるか。",
+    "answer": "判断できない。",
+    "explanation": "大きい正負の経路効果が相殺される場合がある。",
+    "tags": [
+      "統計的因果推論",
+      "直接効果・間接効果"
+    ],
+    "family_id": "統計的因果推論/直接効果・間接効果",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0185",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "フロントドア基準",
+    "type": "concept",
+    "question": "観測X,M,Yと未観測Uについて、X→M→Y、U→X、U→Y、U→MのDAGを考える。 XとMの間に開いたバックドア経路はあるか。",
+    "answer": "ある。",
+    "explanation": "X←U→Mが開いている。",
+    "tags": [
+      "統計的因果推論",
+      "フロントドア基準"
+    ],
+    "family_id": "統計的因果推論/フロントドア基準",
+    "variant": "interpretation",
+    "difficulty": "standard"
   }
 ]
