@@ -1,0 +1,360 @@
+{
+  "role": "qa",
+  "status": "partial",
+  "source_path": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+  "source_blob": "38fe2c6cb3441ff399630edbb42d5bd3de768553",
+  "source_main": "5af1ce9a1c8bbbb3b5144ff5c61b255f16ca5666",
+  "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+  "reviewer": "b2676a42-35ad-4b7e-a8c9-981fccb64320",
+  "scope_reference": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）",
+  "hash_method": "sorted-key UTF8 compact JSON SHA256 JS; abc known test passed",
+  "duplicate_check": "main 19問題JSON全件とのNFKC・空白除去・小文字比較で80件一致なし（source_blobと同一）。並行候補横断未実施。",
+  "unperformed": [
+    "Python lint",
+    "実レンダリング",
+    "独立数理",
+    "全並行候補の完全一致"
+  ],
+  "records": [
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0061",
+      "question_sha256": "b4b63cf07df9fde55cf1e4b57950f86fddf42c436b239770d3664fa1ea6afa0c",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "正規独立標本、既知正標準偏差、帰無値との差と帰無分布。nは標本数と明記するとより良い。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0062",
+      "question_sha256": "5539137eb41c3735f130d3eec12f68ac78c62a4ff6361d739a3dd7740d6289eb",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "正規独立・未知分散、sの定義と自由度。n>1はtの自由度から読み取れる。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0063",
+      "question_sha256": "73ae809b66203967594f1b0dfecfcd822858e043dc53e7968ed39ae8ccf429d7",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "正規独立の対応差、差を1標本として扱う点とs_Dの定義。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0064",
+      "question_sha256": "97b9539d03f5a4c50befe0fb4cea44c7bb3dde7d88a70ae2a7134da7f19f042c",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 13,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "等分散・独立群、不偏分散を自由度で加重。標本サイズの異なる場合の注意。n_iを明記するとよい。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0065",
+      "question_sha256": "ed663c9d1e7a09e52e19e9ad9268c931bd7c46c1ace69ee22714f4fa98588169",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 17,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "各群のn_iと平均の記号・群内独立性が明示されない。n_i>1の独立無作為標本と記号定義を追加。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0066",
+      "question_sha256": "40b42c129e12db308d2d05bc1d410d615156edd7362aba4fd16d0ab0f6e8b98d",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 17,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "Welchの式自体はよいがn_iとs_i²の記号定義を設問に追加し、群内独立性も明記。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0067",
+      "question_sha256": "c5b4f7765a022207aa6d799bb50d32f09a5fbb07d59b9d10875018895cc90503",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 13,
+        "explanation": 18,
+        "scope": 14,
+        "learning": 19
+      },
+      "reason": "近似自由度と分母正、n_i>1。高度な補助公式として妥当だがn_i,s_i²を定義するとよい。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0068",
+      "question_sha256": "4a9a1fe9689ad39e8719aa91774ea851a52a6ecaddbef207aa7d5b27cadc90c5",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "p0の範囲と近似条件、分母は帰無値であることを明示。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0069",
+      "question_sha256": "9563a163dda97ce10252b5880037e0c34cec9fa546890a70718ab485a85f9c63",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "群別成功数・標本数、共通比率と単純平均の違い。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0070",
+      "question_sha256": "f9dc9c83fbf571e332bde81cee2cd3fda2857ddf71b8842085d8bce5a20696b2",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 17,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "p̂_i,n_iが群別の標本比率・標本数であること、群内独立ベルヌーイ標本を明記する。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0071",
+      "question_sha256": "913bd9b58d486f0e4156e33f6a22015af30700ff12d5b25086ab47a37ba3bdc4",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "正規独立・帰無分散正、不偏分散と自由度。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0072",
+      "question_sha256": "c1e38a653213f7cb367fc24b10a194531a8ffc2ffb9a2c0c95130f02da7a2871",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 17,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "母集団が独立という表現では抽出の独立性・群内独立性を明確にできない。2群の独立無作為標本、n_i>1を明示。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0073",
+      "question_sha256": "9536c6bec45d7a392a9aa34204fa651bf037d167c849ac88cd103335ad1405c3",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "観測・正期待度数、ずれの二乗加重とカイ二乗近似条件。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0074",
+      "question_sha256": "08b1180604a982be58987acacc638a80c68dbe5fc0ff52fce40425a30d9aa1be",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "指定帰無分布のカテゴリ確率、n回の指示変数の和の期待値。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0075",
+      "question_sha256": "03b93022185cbdb0df7fd1e2315226a20d8ef802030e970502163e007f1f8aa1",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "既知正カテゴリ確率、合計固定制約と母数推定時の自由度調整。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0076",
+      "question_sha256": "151a22a6a27525a9587727e206faa6b9f8557e56795dc419d66e9b977b6c34d9",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "行列周辺比率積とNの指定、独立性帰無仮説での推定。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0077",
+      "question_sha256": "88a9142852d5a4c6238a306a68410add992876e7e42df2624f5e38d31fadbf28",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "構造的ゼロなし・正周辺度数、制約と期待度数の近似条件。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0078",
+      "question_sha256": "3214939380f799097cae68337e7177f63c6c407efc68d66dec63ad1f1998626d",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "対立仮説の具体的な値に依存する検出力、βとの補数関係。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0079",
+      "question_sha256": "047aba376692a3dbe6cd80ea3572f39cbb4309e629da1736e93df188efe5314e",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "対称両側、標準正規CDFを定義し絶対値の両尾を解説。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0080",
+      "question_sha256": "3e75b422887cebcd7a100747047e0960aac5cc951783e471458bf3364567539a",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "Φが標準正規分布の累積分布関数であると明示して単独の設問として成立させる。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    }
+  ]
+}
