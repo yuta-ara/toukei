@@ -1,33 +1,33 @@
-# toukei
-
-# 統計学学習サイト — 開発・引継ぎ方針
+# toukei — 統計学学習サイト
 
 ## 目的
 統計検定2級・準1級の合格。統計学を日本語として理解し、数式との双方向翻訳を習得する。
-目標2000問（2級700、準1級1300、概念70%・計算30%を目安）。難問より基礎・標準を優先。
+目標はレビュー合格済みの本番問題2,000問（2級700、準1級1300、概念70%・計算30%を目安）。難問より基礎・標準を優先する。
 
-## データ
-- data/questions.json: 問題集の正本。既存IDは維持し追記する。
-- textbook/topics.json: 教科書の目次。
-- textbook/GUIDELINES.md: 教科書執筆方針。
-- 問題は一問一答。回答は短く、解説は定義・理由・具体例・途中式・誤解を丁寧に説明。
-- 数式は LaTeX のインライン区切りを使用し、JSON.stringify 等で正しくエスケープする。
+## データと開発方針
+- `data/questions.json`：アプリが読む唯一の本番問題集。生成担当による直接編集は禁止。
+- `data/staging/batch-<日時>-<UUID>.json`：スレッドごとの未審査問題。既存の `data/questions-*.json` も未審査候補として扱う。
+- `data/reviews/`：独立レビュー記録（問題内容のSHA-256と評価）。
+- `data/approved/`、`data/rejected/`、`data/archive/`：必要に応じて候補の合格・不合格・統合済み原本を保存。判定の正本はレビュー記録。
+- `textbook/topics.json`、`textbook/GUIDELINES.md`：教科書の目次・執筆方針。
+- `AGENTS.md`：全AI共通の作業規約。詳細は [運用ガイド](docs/question-workflow.md)。
 
-## スキーマ
-id, grade, category, subcategory, type (concept/calculation), question, answer, explanation, tags (文字列配列), family_id (同一論点), variant (direct/inverse/definition/interpretation/comparison 等), difficulty (basic/standard/advanced)。
-既存分類は暫定値を含むため、順次精査する。
+生成 → 独立レビュー → 単一の統合担当による本番反映。レビュー開始・本番反映は明示指示があるまで行わない。生成担当は固有のファイルとブランチで原則200問ずつ作業する。未審査ファイルだけのPRは本番データ変更とは区別する。
 
-## 類題・重複
-完全一致する問題文とIDは重複禁止。同じ公式でも順算、逆算、定義、比較、誤りの指摘、解釈は別問題として許容する。数値違いも許容するが、過剰な水増しは避ける。
-family_id と tags で関連問題を検索する。将来は数値を正規化した問題文や variant で近似重複を検出する。現時点で意味的重複検出は未実装。
+## 問題仕様
+一問一答。回答は短く、解説は定義・理由・具体例・前提・誤解を丁寧に説明する。LaTeXはインライン区切りを使い、JSONで正しくエスケープする。
+必須キー：id, grade, category, subcategory, type (concept/calculation), question, answer, explanation, tags (文字列配列), family_id, variant, difficulty (basic/standard/advanced)。
+同じ論点でも定義・解釈・比較・適用条件など学習目的の異なる問題は許容する。単なる言い換えや数値変更による水増しは禁止する。
 
-## 作業手順（別アカウント・別AIへの引継ぎ）
-1. 最新のmainと問題JSONを取得し、現在の件数・ID・分類・既存類題を確認。
-2. 不足論点、特に概念問題を優先して作成。
-3. JSON構文、ID一意性、問題文完全一致、必須キー、数学的正しさを確認。
-4. 最新blob SHAを用いて既存JSONに統合。競合時は再取得して差分を調整し、他者の変更を消さない。
-5. コミット後に件数と内容を確認。未検証事項は明示する。
-6. 2000問に達しても出題範囲の網羅性と解説品質を改善する。
-
-通常の追加作業はユーザーへの確認不要。既存データを破壊する変更は避ける。
-教科書・概念問題・計算問題を独立したモードとして扱う。
+## 検証・統合
+Python 3.10以上、標準ライブラリのみ。
+```sh
+python -m unittest discover -s scripts -p 'test_*.py'
+python scripts/question_bank.py check
+python scripts/question_bank.py lint data/staging/batch-EXAMPLE.json
+python scripts/question_bank.py integrate data/staging/batch-EXAMPLE.json
+# dry-runの結果確認後、統合指示を受けた担当のみ：
+python scripts/question_bank.py integrate data/staging/batch-EXAMPLE.json --apply
+```
+既存本番359問は移行時点の暫定データ（レビュー済みとはみなさない）。新規追加・内容変更には独立レビュー記録が必須。既存IDを保持し、将来の全件監査で既存問題もレビューする。
+CIは形式・重複・レビュー記録を検査するが、数学的正確性や意味的重複そのものを証明しない。教科書・概念問題・計算問題は独立したモードとして扱う。

@@ -1,0 +1,46 @@
+# 問題バンク運用ガイド
+
+## 移行時点
+本番359問、別ファイルの候補279問（重複排除前）。本番の既存内容は暫定保護し、新規・変更問題はレビュー必須とする。並行生成を妨げないよう既存候補ファイルは移動しない。data/questions-*.json もレビュー対象。候補を複数フォルダに複製しても件数を二重計上しない。
+
+## スキーマとレビュー
+問題は既存のJSON配列形式。grade は「2級」「準1級」、type は concept/calculation、difficulty は basic/standard/advanced。
+variant は direct/inverse/definition/interpretation/comparison/definition_or_comparison/application/error_identification/translation 等を使用し、追加するなら意味を明記する。
+category/subcategory は現行分類や textbook/topics.json に合わせ、新規分類は理由を記録する。
+
+レビュー担当は全候補と既存問題を横断し、独立解答、定義・条件・反例、計算の再現、出題範囲、意味的重複、解説、LaTeX表示を確認する。
+配点：数学30、明確性15、解説20、範囲・難易度15、学習価値・独自性20。90点以上かつ致命的不備なしで合格。誤答、曖昧な正解、意味的重複、必須項目欠落、未検証は合格不可。
+
+ハッシュの計算：
+```sh
+python scripts/question_bank.py hashes data/staging/batch-EXAMPLE.json
+```
+data/reviews/review-<UUID>.json は以下のような配列。合格判定を生成担当が自作してはならない。記録は実際に実行した審査に限る。
+```json
+[
+  {
+    "id": "STAT-EXAMPLE-0001",
+    "question_sha256": "<hashesコマンドの64桁の値>",
+    "source": "data/staging/batch-EXAMPLE.json",
+    "generator": "generation-session-id",
+    "reviewer": "independent-review-session-id",
+    "verdict": "approved",
+    "scores": {"mathematics": 30, "clarity": 15, "explanation": 19, "scope": 15, "learning": 18},
+    "blockers": [],
+    "reason": "独立解答と前提・重複・説明を確認した根拠",
+    "revision_plan": "不要"
+  }
+]
+```
+verdict は approved/rejected/hold。修正した場合は新しいハッシュで別記録を作る。同一ハッシュで相反する判定がある場合は合格扱いしない。根拠が空の合格記録は無効。ハッシュはキー順を正規化したJSON全体から算出する。レビュー記録は審査実施の証跡であり、AIの独立性・数学的妥当性を機械的に証明するものではない。
+
+## 統合
+明示的な統合指示を受けた担当だけが、最新mainを起点に候補ファイルを指定する。
+```sh
+python scripts/question_bank.py lint data/staging/batch-EXAMPLE.json
+python scripts/question_bank.py integrate data/staging/batch-EXAMPLE.json
+python scripts/question_bank.py integrate data/staging/batch-EXAMPLE.json --apply
+python scripts/question_bank.py check
+```
+integrateはデフォルトでdry-run。未承認・不正・重複は追加対象外とし理由を表示する。既存の完全一致IDはスキップし、同じIDの異なる内容は追加しない。既存本番の修正は別の監査PRで新ハッシュの合格記録を要求する。既存ID削除は不可。レビュー開始までは上記の統合処理を実行しない。
+CIは本番検証とユニットテストを実行する。GitHubの必須チェック設定は別途必要であり、CIだけでは直接pushを禁止できない。GitHub Pagesがmain公開なら、候補JSONはURLから取得できる可能性があるため秘密情報は入れない。
