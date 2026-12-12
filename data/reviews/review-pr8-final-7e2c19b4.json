@@ -1,0 +1,92 @@
+[
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0104",
+    "question_sha256": "c186c7cc603d1709a2db6a3e7fbf3f947a3c7b59a9ca76c8cc757c89813577ef",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "率2/分の指数待ち時間の期待値は1/2分。STAT-0083の公式再生、f3d7系列0078の独立性とは異なる。 独立数理 math-20261212-1218-ade62b2e-8dc4-4f60-95c6-77bc96ec14cb: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291270 。独立教材 qa-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7644267038 。同一候補blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5からSHA-256実計算して両審査・旧holdと一致。main 7cc2b103dcd4b12588708e1fda86c8319fbd5c8f の217問、467有効レビュー照合。公式2027年範囲、26ファイル3691レコードの関連論点比較、静的LaTeX確認。旧holdの未完項目を解消し原記録を data/archive/review-history/pr8-hold-7e2c19b4.json に保存。MathJax実表示は本番統合後の検証残。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0106",
+    "question_sha256": "733de3c977cb7aba45bdb878513b8aab926d2d211c536d30fe738820bdda0ab6",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "ブラウン運動の長さ3の増分はN(0,3)。f3d7系列0079の共分散、PR9の0201の水準標準偏差とは異なる。 独立数理 math-20261212-1218-ade62b2e-8dc4-4f60-95c6-77bc96ec14cb: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291270 。独立教材 qa-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7644267038 。同一候補blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5からSHA-256実計算して両審査・旧holdと一致。main 7cc2b103dcd4b12588708e1fda86c8319fbd5c8f の217問、467有効レビュー照合。公式2027年範囲、26ファイル3691レコードの関連論点比較、静的LaTeX確認。旧holdの未完項目を解消し原記録を data/archive/review-history/pr8-hold-7e2c19b4.json に保存。MathJax実表示は本番統合後の検証残。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0107",
+    "question_sha256": "d0ad8e19473c203a21a3efaae59828229efb65256c7681692a2fd27a6a951049",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "対称ランダムウォークの4歩帰還は4C2/16=3/8。STAT-0223の非定常性とは別目的。 独立数理 math-20261212-1218-ade62b2e-8dc4-4f60-95c6-77bc96ec14cb: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291270 。独立教材 qa-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7644267038 。同一候補blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5からSHA-256実計算して両審査・旧holdと一致。main 7cc2b103dcd4b12588708e1fda86c8319fbd5c8f の217問、467有効レビュー照合。公式2027年範囲、26ファイル3691レコードの関連論点比較、静的LaTeX確認。旧holdの未完項目を解消し原記録を data/archive/review-history/pr8-hold-7e2c19b4.json に保存。MathJax実表示は本番統合後の検証残。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0108",
+    "question_sha256": "042ae28ab67e4d207610b5f50a41a96aa7a0013ae12ea225ff234a5bd089128f",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "マルコフ性と時間一様性は別条件。STAT-0231の定常分布方程式とは別目的。 独立数理 math-20261212-1218-ade62b2e-8dc4-4f60-95c6-77bc96ec14cb: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291270 。独立教材 qa-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7644267038 。同一候補blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5からSHA-256実計算して両審査・旧holdと一致。main 7cc2b103dcd4b12588708e1fda86c8319fbd5c8f の217問、467有効レビュー照合。公式2027年範囲、26ファイル3691レコードの関連論点比較、静的LaTeX確認。旧holdの未完項目を解消し原記録を data/archive/review-history/pr8-hold-7e2c19b4.json に保存。MathJax実表示は本番統合後の検証残。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0120",
+    "question_sha256": "086c2d0804caef7d3dee5d7dabd51c7738d51d6842ed5537ca1990fc55715a2c",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "対比係数(1,1,-1,-1)は群平均差の2倍。UNDER1-A-0088の事後選択、c84d系列0175の直交性とは別目的。 独立数理 math-20261212-1218-ade62b2e-8dc4-4f60-95c6-77bc96ec14cb: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291270 。独立教材 qa-20261212-1315-7e2c19b4-5f86-4d37-a928-61b0c3e15f42: https://github.com/yuta-ara/toukei/pull/8#issuecomment-7644267038 。同一候補blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5からSHA-256実計算して両審査・旧holdと一致。main 7cc2b103dcd4b12588708e1fda86c8319fbd5c8f の217問、467有効レビュー照合。公式2027年範囲、26ファイル3691レコードの関連論点比較、静的LaTeX確認。旧holdの未完項目を解消し原記録を data/archive/review-history/pr8-hold-7e2c19b4.json に保存。MathJax実表示は本番統合後の検証残。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  }
+]
