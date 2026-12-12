@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0041",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ベイズ法",
+    "type": "formula",
+    "question": "離散母数 \\(\\theta\\) の事前確率 \\(\\pi(\\theta)\\) と観測データの尤度 \\(L(\\theta;x)\\) による事後確率を正規化定数まで含めて表せ（分母は正）。",
+    "answer": "\\(\\pi(\\theta\\mid x)=\\frac{L(\\theta;x)\\pi(\\theta)}{\\sum_{\\vartheta}L(\\vartheta;x)\\pi(\\vartheta)}\\)",
+    "explanation": "事前確率に尤度を掛け、全母数について和が1になるように正規化する。",
+    "tags": [
+      "ベイズ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ベイズ法",
+    "variant": "formula_recall_41",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0042",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ベイズ法",
+    "type": "formula",
+    "question": "連続母数 \\(\\theta\\) の事前密度 \\(\\pi(\\theta)\\) と尤度 \\(L(\\theta;x)\\) から、有限かつ正の周辺尤度を用いて事後密度を表せ。",
+    "answer": "\\(\\pi(\\theta\\mid x)=\\frac{L(\\theta;x)\\pi(\\theta)}{\\int L(\\vartheta;x)\\pi(\\vartheta)d\\vartheta}\\)",
+    "explanation": "積分は母数の全定義域で行う。尤度は母数について正規化された密度とは限らない。",
+    "tags": [
+      "ベイズ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ベイズ法",
+    "variant": "formula_recall_42",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0043",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ベイズ法",
+    "type": "formula",
+    "question": "成功確率 \\(p\\) にBeta事前分布 \\(\\operatorname{Beta}(a,b)\\) を置き、独立ベルヌーイ試行n回で成功s回を観測した。事後分布は？",
+    "answer": "\\(\\operatorname{Beta}(a+s,b+n-s)\\)",
+    "explanation": "事前密度と尤度のpおよび1-pの指数を足す。a,bは正の形状母数である。",
+    "tags": [
+      "ベイズ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ベイズ法",
+    "variant": "formula_recall_43",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0044",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ベイズ法",
+    "type": "formula",
+    "question": "ポアソン平均 \\(\\lambda\\) の事前分布を形状a・率bのGamma分布とし、独立なポアソン観測 \\(x_1,\\ldots,x_n\\) を得た。事後分布は？",
+    "answer": "\\(\\operatorname{Gamma}\\left(a+\\sum_i x_i,b+n\\right)\\)",
+    "explanation": "尤度のλの指数と指数減衰の率を事前密度に足す。第2母数は尺度ではなく率である。",
+    "tags": [
+      "ベイズ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ベイズ法",
+    "variant": "formula_recall_44",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0045",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ベイズ法",
+    "type": "formula",
+    "question": "事後密度 \\(\\pi(\\theta\\mid x)\\) と新観測の条件付き密度 \\(f(y\\mid\\theta)\\) から、母数を共有し条件付き独立な新観測の事後予測密度を表せ。",
+    "answer": "\\(p(y\\mid x)=\\int f(y\\mid\\theta)\\pi(\\theta\\mid x)d\\theta\\)",
+    "explanation": "母数の不確実性を事後分布で平均化する。単一の点推定値の代入とは異なる。",
+    "tags": [
+      "ベイズ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ベイズ法",
+    "variant": "formula_recall_45",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0046",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ベイズ法",
+    "type": "formula",
+    "question": "二乗誤差損失の下で、有限な第2モーメントを持つ連続母数の事後密度 \\(\\pi(\\theta\\mid x)\\) からベイズ推定値を表せ。",
+    "answer": "\\(\\widehat\\theta=\\int\\theta\\pi(\\theta\\mid x)d\\theta\\)",
+    "explanation": "事後期待二乗損失を推定値について最小化すると事後平均になる。",
+    "tags": [
+      "ベイズ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ベイズ法",
+    "variant": "formula_recall_46",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0047",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "MCMC",
+    "type": "formula",
+    "question": "目標密度 \\(\\pi\\)、現在値 \\(x\\)、提案値 \\(y\\)、提案密度 \\(q(y\\mid x)\\) のMH法の受理確率を表せ（分母は正）。",
+    "answer": "\\(\\min\\left(1,\\frac{\\pi(y)q(x\\mid y)}{\\pi(x)q(y\\mid x)}\\right)\\)",
+    "explanation": "順方向と逆方向の提案密度の違いを補正する。目標密度の共通正規化定数は相殺される。",
+    "tags": [
+      "MCMC",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/MCMC",
+    "variant": "formula_recall_47",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0048",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "MCMC",
+    "type": "formula",
+    "question": "対称な提案密度を使うMetropolis法で、現在値xの目標密度 \\(\\pi(x)>0\\)、提案値yの密度 \\(\\pi(y)\\) による受理確率は？",
+    "answer": "\\(\\min(1,\\pi(y)/\\pi(x))\\)",
+    "explanation": "対称性によりMH比の提案密度が相殺される。確率は1を超えない。",
+    "tags": [
+      "MCMC",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/MCMC",
+    "variant": "formula_recall_48",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0049",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "MCMC",
+    "type": "formula",
+    "question": "2変量目標分布 \\(\\pi(x,y)\\) に対し、現在の第2成分 \\(y^{(t)}\\) を固定してGibbs法で第1成分を更新する際の抽出分布は？",
+    "answer": "\\(x^{(t+1)}\\sim\\pi(x\\mid y^{(t)})\\)",
+    "explanation": "全条件付き分布から直接抽出する。次に更新したxを固定してyを抽出する。",
+    "tags": [
+      "MCMC",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/MCMC",
+    "variant": "formula_recall_49",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0050",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立同分布 \\(X_1,\\ldots,X_M\\) によって有限分散を持つ \\(E[g(X)]\\) をモンテカルロ推定する式は？",
+    "answer": "\\(\\frac1M\\sum_{m=1}^M g(X_m)\\)",
+    "explanation": "期待値を独立標本の平均で近似する。大数の法則で標本数を増やすと真値に近づく。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/モンテカルロ法",
+    "variant": "formula_recall_50",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0051",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立なモンテカルロ試行値 \\(g(X_m)\\) の標本標準偏差をs、試行数をMとする。推定平均の標準誤差推定式は？",
+    "answer": "\\(s/\\sqrt M\\)",
+    "explanation": "独立試行の平均の分散は個々の分散のM分の1。相関があるMCMCでは一般にこの式を直接使えない。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/モンテカルロ法",
+    "variant": "formula_recall_51",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0052",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "採択・棄却法",
+    "type": "formula",
+    "question": "正規化済み目標密度fと提案密度g、全域で \\(f(x)\\le Mg(x)\\) を満たす定数Mを用いる採択・棄却法の、提案値xの受理確率は？",
+    "answer": "\\(f(x)/(Mg(x))\\)",
+    "explanation": "提案密度が正の場所で比を使い、受理後の密度がfに比例するようにする。",
+    "tags": [
+      "採択・棄却法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/採択・棄却法",
+    "variant": "formula_recall_52",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0053",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "乱数生成",
+    "type": "formula",
+    "question": "連続で狭義単調な累積分布関数Fと一様乱数 \\(U\\sim U(0,1)\\) を用いる逆変換法の出力を表せ。",
+    "answer": "\\(X=F^{-1}(U)\\)",
+    "explanation": "累積確率が一様となる性質を逆に使う。得られるXの累積分布関数はFになる。",
+    "tags": [
+      "乱数生成",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/乱数生成",
+    "variant": "formula_recall_53",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0054",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ブートストラップ法",
+    "type": "formula",
+    "question": "B個の独立ブートストラップ統計量 \\(T_1^*,\\ldots,T_B^*\\)、平均 \\(\\bar T^*\\)、\\(B>1\\) からブートストラップ標準誤差を表せ。",
+    "answer": "\\(\\sqrt{\\frac1{B-1}\\sum_{b=1}^B(T_b^*-\\bar T^*)^2}\\)",
+    "explanation": "復元抽出による統計量のばらつきを標準偏差で推定する。平均の標準誤差ではないためさらにBの平方根で割らない。",
+    "tags": [
+      "ブートストラップ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ブートストラップ法",
+    "variant": "formula_recall_54",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0055",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ブートストラップ法",
+    "type": "formula",
+    "question": "元標本の統計量 \\(T\\)、B個のブートストラップ統計量 \\(T_b^*\\) からブートストラップのバイアス推定値を表せ。",
+    "answer": "\\(\\frac1B\\sum_{b=1}^BT_b^*-T\\)",
+    "explanation": "経験分布における再標本化統計量の平均と元の統計量との差で偏りを推定する。",
+    "tags": [
+      "ブートストラップ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ブートストラップ法",
+    "variant": "formula_recall_55",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0056",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "n個の観測について一つ除去した統計量 \\(T_{(-i)}\\) とその平均 \\(\\bar T_{(-\\cdot)}\\) を用いて、通常のdelete-oneジャックナイフ分散推定式を表せ。",
+    "answer": "\\(\\frac{n-1}{n}\\sum_{i=1}^n(T_{(-i)}-\\bar T_{(-\\cdot)})^2\\)",
+    "explanation": "除去標本間の変動を補正係数で拡大する。再標本の独立性は仮定しない。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ジャックナイフ法",
+    "variant": "formula_recall_56",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0057",
+    "grade": "準1級",
+    "category": "ベイズと計算統計",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "全標本の統計量Tとn個の一つ除去統計量の平均 \\(\\bar T_{(-\\cdot)}\\) からジャックナイフのバイアス補正推定値を表せ。",
+    "answer": "\\(nT-(n-1)\\bar T_{(-\\cdot)}\\)",
+    "explanation": "バイアス推定量 \\((n-1)(\\bar T_{(-\\cdot)}-T)\\) をTから引く。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズと計算統計/ジャックナイフ法",
+    "variant": "formula_recall_57",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0058",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "formula",
+    "question": "観測データx、潜在変数z、現在母数 \\(\\theta^{(t)}\\)、完全データ密度 \\(p_\\theta(x,z)\\) からEM法のEステップのQ関数を表せ。",
+    "answer": "\\(Q(\\theta\\mid\\theta^{(t)})=E_{\\theta^{(t)}}[\\log p_\\theta(x,Z)\\mid x]\\)",
+    "explanation": "現在母数による潜在変数の条件付き分布で完全データ対数尤度を平均化する。",
+    "tags": [
+      "EMアルゴリズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "formula_recall_58",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0059",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "formula",
+    "question": "EM法のEステップで \\(Q(\\theta\\mid\\theta^{(t)})\\) を得たとき、厳密なMステップの更新を表せ（最大値は存在するとする）。",
+    "answer": "\\(\\theta^{(t+1)}\\in\\operatorname{argmax}_\\theta Q(\\theta\\mid\\theta^{(t)})\\)",
+    "explanation": "Q関数を最大化する母数を選択する。観測対数尤度を直接最大化するのとは区別する。",
+    "tags": [
+      "EMアルゴリズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "formula_recall_59",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0060",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "モデル選択",
+    "type": "formula",
+    "question": "n個の観測をK個の非空検証集合 \\(V_k\\) に分け、集合k以外で学習したモデルを \\(\\hat f_{-k}\\)、損失を \\(\\ell\\) とする。観測単位で平均するK分割交差検証誤差を表せ。",
+    "answer": "\\(\\frac1n\\sum_{k=1}^K\\sum_{i\\in V_k}\\ell(y_i,\\hat f_{-k}(x_i))\\)",
+    "explanation": "各観測を学習に使わなかったモデルで一度評価し、全観測の損失を平均する。",
+    "tags": [
+      "モデル選択",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/モデル選択",
+    "variant": "formula_recall_60",
+    "difficulty": "standard"
+  }
+]
