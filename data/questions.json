@@ -5971,5 +5971,175 @@
     "family_id": "多変量解析/二次判別",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0047",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "母分散の検定",
+    "type": "concept",
+    "question": "独立正規標本n=11で不偏分散9、帰無仮説の母分散4を検定する。 基準より小さくても大きくても問題なら棄却域をどう設計するか。",
+    "answer": "上下両裾に置く。",
+    "explanation": "母分散が基準からどちら向きに外れても検出する。非対称分布なので同じ距離で切るとは限らない。",
+    "tags": [
+      "仮説検定",
+      "母分散の検定"
+    ],
+    "family_id": "仮説検定/母分散の検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0048",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "母分散の検定",
+    "type": "concept",
+    "question": "独立正規標本n=11で不偏分散9、帰無仮説の母分散4を検定する。 平均のt検定が有意でなければ分散も基準と同じといえるか。",
+    "answer": "いえない。",
+    "explanation": "平均と分散は異なる母数であり別の検定が必要。",
+    "tags": [
+      "仮説検定",
+      "母分散の検定"
+    ],
+    "family_id": "仮説検定/母分散の検定",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0051",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "ポアソン分布",
+    "type": "concept",
+    "question": "独立な期間ごとの件数がポアソン分布に従い、各期間の曝露時間が既知である。 観測件数0のポアソン率の最尤推定値が0でも上側信頼限界が正になる理由は？",
+    "answer": "有限曝露では正の率から0件が起こり得るため。",
+    "explanation": "\\(P(N=0)=e^{-\\lambda t}\\) は正のλでも正となる。",
+    "tags": [
+      "仮説検定",
+      "ポアソン分布"
+    ],
+    "family_id": "仮説検定/ポアソン分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0103",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "スペクトル分析",
+    "type": "concept",
+    "question": "月次系列の離散時間スペクトルを調べる。 周期成分が二つ混ざっていればペリオドグラムにどんな特徴が現れ得るか。",
+    "answer": "異なる周波数付近にピーク。",
+    "explanation": "周期ごとにエネルギーが集中する。ただし有限標本の漏れや雑音も影響する。",
+    "tags": [
+      "時系列",
+      "スペクトル分析"
+    ],
+    "family_id": "時系列/スペクトル分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0104",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "スペクトル分析",
+    "type": "concept",
+    "question": "月次系列の離散時間スペクトルを調べる。 ペリオドグラムの最大ピークがあればその周期に因果的な外部要因が必ず存在するか。",
+    "answer": "いえない。",
+    "explanation": "周期の存在を示唆するだけで原因までは識別しない。",
+    "tags": [
+      "時系列",
+      "スペクトル分析"
+    ],
+    "family_id": "時系列/スペクトル分析",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0106",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ダービンワトソン比",
+    "type": "calculation",
+    "question": "連続時点の回帰残差eからDW比を計算する。 残差列が1,-1,1,-1ならDW比は？",
+    "answer": "3。",
+    "explanation": "隣接差は各絶対値2、二乗和12を残差平方和4で割る。",
+    "tags": [
+      "時系列",
+      "ダービンワトソン比"
+    ],
+    "family_id": "時系列/ダービンワトソン比",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0107",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ダービンワトソン比",
+    "type": "concept",
+    "question": "連続時点の回帰残差eからDW比を計算する。 DW比が2付近であっても高次の自己相関がないと断定できるか。",
+    "answer": "できない。",
+    "explanation": "DW比は主に一次系列相関の診断であり高次の相関には別の診断が必要。",
+    "tags": [
+      "時系列",
+      "ダービンワトソン比"
+    ],
+    "family_id": "時系列/ダービンワトソン比",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0109",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ペリオドグラム",
+    "type": "calculation",
+    "question": "等間隔月次観測が24点ある。 離散フーリエ周波数の基本間隔は？",
+    "answer": "1/24サイクル/月。",
+    "explanation": "観測長24に対する周波数格子はk/24。",
+    "tags": [
+      "時系列",
+      "ペリオドグラム"
+    ],
+    "family_id": "時系列/ペリオドグラム",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0110",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ペリオドグラム",
+    "type": "calculation",
+    "question": "等間隔月次観測が24点ある。 年周期はこの格子の何番目の正周波数に対応するか。",
+    "answer": "2番目。",
+    "explanation": "年周期は1/12=2/24である。",
+    "tags": [
+      "時系列",
+      "ペリオドグラム"
+    ],
+    "family_id": "時系列/ペリオドグラム",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0112",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ペリオドグラム",
+    "type": "concept",
+    "question": "等間隔月次観測が24点ある。 24点の列をゼロで埋めて48点のDFTを取ると、新しい観測を追加した場合と同じ周波数分解能を得られるか。",
+    "answer": "得られない。",
+    "explanation": "ゼロ埋めは周波数表示を細かくするが新しい情報は追加しない。",
+    "tags": [
+      "時系列",
+      "ペリオドグラム"
+    ],
+    "family_id": "時系列/ペリオドグラム",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
