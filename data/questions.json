@@ -6872,5 +6872,158 @@
     "family_id": "ノンパラメトリック/符号付順位検定",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0207",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化最小二乗法",
+    "type": "concept",
+    "question": "誤差共分散が \\(\\Omega=\\begin{pmatrix}1&0.5\\\\0.5&1\\end{pmatrix}\\) の2観測モデルを考える。 白色化では応答yと説明変数Xのどちらを変換するか。",
+    "answer": "両方。",
+    "explanation": "回帰式全体にWを掛け、WyとWXで最小二乗を行う。",
+    "tags": [
+      "回帰分析",
+      "一般化最小二乗法"
+    ],
+    "family_id": "回帰分析/一般化最小二乗法",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0208",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化最小二乗法",
+    "type": "concept",
+    "question": "誤差共分散が \\(\\Omega=\\begin{pmatrix}1&0.5\\\\0.5&1\\end{pmatrix}\\) の2観測モデルを考える。 共分散行列を誤指定してもGLSが常にOLSより小分散になるか。",
+    "answer": "保証されない。",
+    "explanation": "効率性は共分散モデルの正しさに依存する。",
+    "tags": [
+      "回帰分析",
+      "一般化最小二乗法"
+    ],
+    "family_id": "回帰分析/一般化最小二乗法",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0209",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き分散",
+    "type": "calculation",
+    "question": "機械A,Bの製造値は各平均100、分散4と16で、構成比が0.5ずつである。 全体の分散は？",
+    "answer": "10。",
+    "explanation": "条件付き分散の平均は(4+16)/2=10。群平均が等しいので群間分散0。",
+    "tags": [
+      "確率",
+      "条件付き分散"
+    ],
+    "family_id": "確率/条件付き分散",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0210",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き分散",
+    "type": "concept",
+    "question": "機械A,Bの製造値は各平均100、分散4と16で、構成比が0.5ずつである。 群平均が同じでも条件付き分布が違うといえるか。",
+    "answer": "いえる。",
+    "explanation": "この例では条件付き分散が違うため分布は一致しない。",
+    "tags": [
+      "確率",
+      "条件付き分散"
+    ],
+    "family_id": "確率/条件付き分散",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0211",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き分散",
+    "type": "concept",
+    "question": "機械A,Bの製造値は各平均100、分散4と16で、構成比が0.5ずつである。 機械ラベルが利用できる場合、単一分散のモデルよりどのようなモデルを検討するか。",
+    "answer": "機械別の異なる分散を許すモデル。",
+    "explanation": "平均が等しくても予測区間や精度が機械ごとに違う。",
+    "tags": [
+      "確率",
+      "条件付き分散"
+    ],
+    "family_id": "確率/条件付き分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0212",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "条件付き分散",
+    "type": "concept",
+    "question": "機械A,Bの製造値は各平均100、分散4と16で、構成比が0.5ずつである。 全体の分散10を各機械の分散として使えば両方に正しい予測区間を得られるか。",
+    "answer": "保証されない。",
+    "explanation": "機械ごとの変動を平均化してしまい、狭すぎる・広すぎる区間になり得る。",
+    "tags": [
+      "確率",
+      "条件付き分散"
+    ],
+    "family_id": "確率/条件付き分散",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0213",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "concept",
+    "question": "2つの変数群があり各群を任意の正則線形変換で再表現する。 最大正準相関はこの変換で変わるか。",
+    "answer": "変わらない。",
+    "explanation": "両群で形成できる線形結合の集合が変わらないため。",
+    "tags": [
+      "多変量解析",
+      "正準相関分析"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0216",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "concept",
+    "question": "2つの変数群があり各群を任意の正則線形変換で再表現する。 標本数が変数次元に近い場合の大きな標本正準相関に注意する理由は？",
+    "answer": "線形結合の選択による過適合。",
+    "explanation": "高次元では偶然の相関を大きく最大化することがある。独立標本などで評価する。",
+    "tags": [
+      "多変量解析",
+      "正準相関分析"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0218",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "確率分布の線形結合",
+    "type": "calculation",
+    "question": "X,Yが同時正規で平均が2,3、分散が4,9、共分散が-2である。 X+Yの分散は？",
+    "answer": "9。",
+    "explanation": "4+9+2(-2)=9。",
+    "tags": [
+      "確率分布",
+      "確率分布の線形結合"
+    ],
+    "family_id": "確率分布/確率分布の線形結合",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
