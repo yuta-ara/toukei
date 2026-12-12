@@ -6346,5 +6346,175 @@
     "family_id": "その他/統計的因果推論",
     "variant": "interpretation",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0003",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "統計的独立",
+    "type": "concept",
+    "question": "公平なコインを2回投げ、Aを初回表、Bを2回目表、Cを表がちょうど1回とする。ペアごとに独立なこれらは相互独立か。",
+    "answer": "相互独立でない。",
+    "explanation": "各事象の確率は1/2、各ペアの共通部分は1/4だが、3事象の共通部分は空で確率の積1/8と異なる。",
+    "tags": [
+      "確率",
+      "統計的独立"
+    ],
+    "family_id": "確率/統計的独立",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0008",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "偏相関係数",
+    "type": "concept",
+    "question": "気温と売上の相関から、日照時間との線形関係を双方で除いた関連を調べる量は？",
+    "answer": "偏相関係数。",
+    "explanation": "双方を日照時間に線形回帰した残差間の相関を取る。因果関係まで保証しない。",
+    "tags": [
+      "確率",
+      "偏相関係数"
+    ],
+    "family_id": "確率/偏相関係数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0009",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "分位点関数",
+    "type": "concept",
+    "question": "連続で狭義単調なCDFの分位点関数 \\(Q(0.9)=50\\) を解釈せよ。",
+    "answer": "値が50以下となる確率が90%。",
+    "explanation": "分位点関数はCDFの逆関数で、上側10%の境界を表す。平均とは異なる。",
+    "tags": [
+      "確率",
+      "分位点関数"
+    ],
+    "family_id": "確率/分位点関数",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0025",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "スルツキーの補題",
+    "type": "concept",
+    "question": "\\(Z_n\\xrightarrow{d}N(0,1),S_n\\xrightarrow{p}2\\) のとき \\(S_nZ_n\\) の極限分布は？",
+    "answer": "\\(N(0,4)\\)。",
+    "explanation": "確率収束する係数は極限で定数のように扱える。標準正規を2倍すると分散は4倍。独立性は不要。",
+    "tags": [
+      "確率",
+      "スルツキーの補題"
+    ],
+    "family_id": "確率/スルツキーの補題",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0029",
+    "grade": "準1級",
+    "category": "確率",
+    "subcategory": "少数法則",
+    "type": "concept",
+    "question": "二項分布からポアソン分布への極限で、試行回数増加と成功確率減少のもと何を有限正値へ近づけるか。",
+    "answer": "\\(np\\)。",
+    "explanation": "\\(n\\to\\infty,p\\to0,np\\to\\lambda>0\\) のとき二項分布はポアソン分布へ収束する。",
+    "tags": [
+      "確率",
+      "少数法則"
+    ],
+    "family_id": "確率/少数法則",
+    "variant": "translation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0042",
+    "grade": "準1級",
+    "category": "推定",
+    "subcategory": "片側信頼限界",
+    "type": "concept",
+    "question": "新工程の平均強度が基準を超えることだけに関心がある。片側信頼限界のどちらを使うか。",
+    "answer": "下側信頼限界。",
+    "explanation": "下限が基準より高いかを確認する。検定・区間の方向はデータを見る前に定める。",
+    "tags": [
+      "推定",
+      "片側信頼限界"
+    ],
+    "family_id": "推定/片側信頼限界",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0043",
+    "grade": "準1級",
+    "category": "推定",
+    "subcategory": "母分散の区間推定",
+    "type": "concept",
+    "question": "正規母集団の母分散に対する厳密な信頼区間は標本分散を中心として対称か。",
+    "answer": "一般に対称でない。",
+    "explanation": "カイ二乗分布の分位点を分母とする反転区間なので、分布の非対称性等により幅が異なる。",
+    "tags": [
+      "推定",
+      "母分散の区間推定"
+    ],
+    "family_id": "推定/母分散の区間推定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0051",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "ワルド型検定",
+    "type": "concept",
+    "question": "制約なし最尤推定値と標準誤差を用いて帰無値との差を評価する検定は？",
+    "answer": "ワルド型検定。",
+    "explanation": "推定値と帰無値の差を標準誤差で割る。漸近正規性を利用するため境界や小標本では近似に注意する。",
+    "tags": [
+      "仮説検定",
+      "ワルド型検定"
+    ],
+    "family_id": "仮説検定/ワルド型検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0053",
+    "grade": "準1級",
+    "category": "仮説検定",
+    "subcategory": "検出力曲線",
+    "type": "concept",
+    "question": "検出力曲線で真の母数が帰無仮説に含まれる場合、棄却確率は何を意味するか。",
+    "answer": "その値における第一種の過誤確率。",
+    "explanation": "帰無仮説が真の状態で棄却する確率であり、有意水準以下に制御されるべきである。",
+    "tags": [
+      "仮説検定",
+      "検出力曲線"
+    ],
+    "family_id": "仮説検定/検出力曲線",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0066",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "クラスカル・ウォリス検定",
+    "type": "concept",
+    "question": "3群のKruskal–Wallis検定が有意なら、どの2群が異なるかまで自動的に特定できるか。",
+    "answer": "できない。",
+    "explanation": "全体の順位分布を比較する検定であり、個別比較には事後比較と多重性調整が必要。",
+    "tags": [
+      "ノンパラメトリック",
+      "クラスカル・ウォリス検定"
+    ],
+    "family_id": "ノンパラメトリック/クラスカル・ウォリス検定",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
