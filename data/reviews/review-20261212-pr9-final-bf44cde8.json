@@ -1,0 +1,200 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0081",
+    "question_sha256": "00dbb103fccc6af6db0a60b7f3905986d38c336682ec26196e0fb7ebe945076e",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273129 群平均の重み付き偏差は線形従属なのでrank(B)≤g−1=3、p=6との最小は3。最大数と実際の階数を区別。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346052 総95。上限min(p,g−1)の具体値、実際の軸数と上限を区別。0215は正準相関の軸数で別手法。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0082",
+    "question_sha256": "c813e0751bc1b7b2911e10130210f2f3236e70b8f8d72541297511b5d42ba69f",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273129 Fisher比 aᵀBa/aᵀWa を最大化する方向。群内散布が正の方向で定義。群間/群内の説明は正しい。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346052 総93。群内対群間の比という選択基準。0084のPCAとの違いと区別。数値p,gは不要だが答えに影響せず単独成立。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0083",
+    "question_sha256": "28e02e7c1eb507fef4449616f6a5d82b4d4c74279036fe18adff530bc425a6b6",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273129 判別は群ラベルと説明変数、正準相関は二変数集合の線形結合間相関を最大化。標準的な量的変数の設定で正答。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346052 総93。ラベル利用と2変数群を比較する手法選択。STAT-CX-0015は正準相関とPCAの比較で別目的。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0084",
+    "question_sha256": "fe789ca658cbf6f8e400c7d9c628e59c52581832cb90714872371321aadf5f98",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273129 反例：群平均がx方向に離れ、群内分散がy方向で非常に大きい場合、PCA第1軸はyでも判別軸はx。必然ではない。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346052 総94。全分散最大を選ぶという誤解の防止、群内変動が大きい方向の反例が直感的。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0085",
+    "question_sha256": "1315124f88d5cdc4676576f6c73b64443a2ffec5dfdf2d503a65988fa0a1a3e1",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273129 d(A,C)=5>2+2=4。ユークリッド距離は三角不等式を満たすので実現不能。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346052 総95。具体的な非計量距離の診断。数値は判断材料、求めるのは違反公理名で概念分類妥当。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0087",
+    "question_sha256": "b7d832ff16cc82f0e12505129d4fc7f911bcf68fd6cd3d39d3d8ed7969120665",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273129 提示行列は対称非負・対角0だが三角不等式違反。別点間0を排除する公理も必要。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346052 総92。対称・非負・零対角だけでは不十分で、異なる点間正距離性も必要という一般条件。0085の具体的三角不等式診断と区別。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0091",
+    "question_sha256": "2664596fcbd631641934c65cd9775505cb4a4e9c790b52c1b19a5ab18b388e8e",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273806 観測共分散が等しいモデルは存在する。適合度だけで因果方向は識別できない。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346517 総95。適合度と因果方向の識別は異なる。902-0235の式だけで因果解釈不可とは異なり、観測共分散を等しく再現する別モデルが根拠。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0092",
+    "question_sha256": "e07bfab88d96d4acbbe4a7c0a6dfeca3b8d7e0a4cd531060c2125cbe22c618c8",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273806 残差相関は因子で説明されない共通変動（文言効果等）を示唆するが原因確定ではない。自由パラメータ追加で過適合し得る。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346517 総97。残差相関から文言効果等を疑う診断。過適合の注意まで含み単独成立。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0093",
+    "question_sha256": "fad5e54ddcda83b61a8fd4f4b3e388496c74a4a5fe57d0ccb7e3062e73b6af9b",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273806 無向グラフのグローバルMarkov性でZがX,Yを分離するのでX⊥Y|Z。正セル確率下の対応する分解とも整合。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346517 総96。無向グラフから条件付き独立を読む。903-0153のDAGの経路遮断と別手法。記号と分離条件も明記。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0095",
+    "question_sha256": "76093083ce00d259db5bab1dc9f194132fa7b32595bc96c84b220b7d4dc8fc93",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273806 最大クリークは{X,Z},{Y,Z}、従って生成項[XZ][YZ]、下位項を含みXY/XYZを除く。Markov対応のモデルとして妥当。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346517 総94。無向グラフを最大生成項へ翻訳する目的。902-0181は既知の最大生成項から下位項を列挙、f3d7-0098はXY項要否のみ。区別可能。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0099",
+    "question_sha256": "3287810cc81ffb91610e68dd4f06d37867e5ba626e11098d64b8ce7b0eaa7aee",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646273806 周辺合計でEを推定すると行・列内のO−Eの和は0、自由な残差数が減るため各残差は独立でない。。独立教材担当 qa-20261212-1523-bf44cde8-8ae7-4a1b-b03a-0f1819c3bf02: https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646346517 総93。周辺度数制約と推定残差の依存という診断上の独立性。行・列合計と書けばさらに明快だが説明で補足済み。。同一SHA256実計算一致、main aef719fbb569d5340da40d96e25ce104bf91824aの30レビュー＋候補固有4レビューに相反なし、準1級概念10・計算1の枠内。MathJax実表示未実施。",
+    "revision_plan": "不要"
+  }
+]
