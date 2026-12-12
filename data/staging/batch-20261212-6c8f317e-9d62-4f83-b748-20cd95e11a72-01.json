@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0001",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で、観測対 \\((x_i,y_i)\\) の偏差平方和 \\(S_{xx}=\\sum_i(x_i-\\bar x)^2>0\\) と偏差積和 \\(S_{xy}=\\sum_i(x_i-\\bar x)(y_i-\\bar y)\\) を用いて、最小二乗傾きを表せ。",
+    "answer": "\\(\\hat\\beta_1=S_{xy}/S_{xx}\\)",
+    "explanation": "残差平方和を傾きと切片で最小化して得る。説明変数にばらつきがないと傾きは識別できない。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0002",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰の最小二乗傾きが \\(\\hat\\beta_1\\) で、標本平均が \\(\\bar x,\\bar y\\) のとき、切片推定値を表せ。",
+    "answer": "\\(\\hat\\beta_0=\\bar y-\\hat\\beta_1\\bar x\\)",
+    "explanation": "切片の正規方程式から当てはめ直線は平均点を通る。説明変数に変動がある場合の一意な係数推定値である。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0003",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片と傾きの推定値を \\(\\hat\\beta_0,\\hat\\beta_1\\) とする単回帰で、新しい説明変数値 \\(x_*\\) に対する平均応答の点予測式を表せ。",
+    "answer": "\\(\\hat y_*=\\hat\\beta_0+\\hat\\beta_1 x_*\\)",
+    "explanation": "回帰直線の高さを求める式であり、個別観測値にはさらに誤差が加わる。外挿では線形関係の維持に注意する。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0004",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "切片付き単回帰の残差 \\(e_i\\) を観測応答 \\(y_i\\) と当てはめ値 \\(\\hat y_i\\) で表せ。",
+    "answer": "\\(e_i=y_i-\\hat y_i\\)",
+    "explanation": "残差は観測値から推定値を引いた量。観測値が直線より上なら正になる。母集団の真の誤差とは区別する。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0005",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "切片付き単回帰で、残差 \\(e_i\\) を用いた最小二乗法の目的関数を式で表せ。",
+    "answer": "\\(\\mathrm{SSE}=\\sum_{i=1}^n e_i^2\\)",
+    "explanation": "これを係数について最小化する。符号付き残差の和では正負が打ち消し合うため、残差を二乗する。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0006",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰の全平方和 \\(\\mathrm{SST}>0\\) と残差平方和 \\(\\mathrm{SSE}\\) から決定係数を表せ。",
+    "answer": "\\(R^2=1-\\mathrm{SSE}/\\mathrm{SST}\\)",
+    "explanation": "平均のみで予測した場合に対する残差平方和の減少割合である。切片付きの同じデータへの当てはめでは0以上1以下となる。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0007",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰で観測応答の平均を \\(\\bar y\\) とするとき、回帰平方和を当てはめ値 \\(\\hat y_i\\) で表せ。",
+    "answer": "\\(\\mathrm{SSR}=\\sum_{i=1}^n(\\hat y_i-\\bar y)^2\\)",
+    "explanation": "回帰によって説明された変動の大きさ。切片を含む最小二乗回帰では全平方和が回帰平方和と残差平方和に分解される。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0008",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "説明変数と応答の標本分散がともに正で、切片付き単回帰を最小二乗法で当てはめたとき、決定係数をPearson相関係数 \\(r\\) で表せ。",
+    "answer": "\\(R^2=r^2\\)",
+    "explanation": "単回帰の傾きは偏差積和を説明変数偏差平方和で割ったものなので、回帰平方和の割合は相関の二乗になる。重回帰では単一の相関の二乗とは限らない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0009",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "誤差が独立同分散で平均0の切片付き単回帰（標本数 \\(n>2\\)、説明変数の偏差平方和正）で、誤差分散の不偏推定量を残差平方和 \\(\\mathrm{SSE}\\) で表せ。",
+    "answer": "\\(s_e^2=\\frac{\\mathrm{SSE}}{n-2}\\)",
+    "explanation": "切片と傾きの2係数を推定するため残差自由度は標本数から2を引く。標本数で割ると一般に不偏にならない。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0010",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "固定説明変数、独立同分散正規誤差を仮定した切片付き単回帰で、残差標準偏差 \\(s_e\\) と \\(S_{xx}=\\sum_i(x_i-\\bar x)^2>0\\) を用いて傾き推定値の推定標準誤差を表せ。",
+    "answer": "\\(\\operatorname{SE}(\\hat\\beta_1)=\\frac{s_e}{\\sqrt{S_{xx}}}\\)",
+    "explanation": "傾きの母分散は誤差分散を説明変数偏差平方和で割った値である。誤差分散を残差から推定した標準誤差であり、説明変数の広がりが大きいほど小さくなる。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0011",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "独立同分散正規誤差をもつ固定説明変数の切片付き単回帰で、傾きが0という帰無仮説の検定統計量を傾き推定値 \\(\\hat\\beta_1\\) と正の推定標準誤差 \\(s_b\\) で表せ。",
+    "answer": "\\(t=\\hat\\beta_1/s_b\\)",
+    "explanation": "帰無仮説との差を推定標準誤差で標準化する。標本数がnなら帰無仮説の下で自由度n−2のt分布に従う。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0012",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "一元配置で群 \\(j\\) の標本数を \\(n_j\\)、群平均を \\(\\bar y_j\\)、全観測の平均を \\(\\bar y\\) とするとき、群間平方和を表せ。",
+    "answer": "\\(\\mathrm{SSB}=\\sum_j n_j(\\bar y_j-\\bar y)^2\\)",
+    "explanation": "群平均と全体平均の差を各群の大きさで重み付けする。群サイズが不等なら群平均を単純平均するのではない。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0013",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "一元配置の群 \\(j\\) の観測を \\(y_{ij}\\)、群平均を \\(\\bar y_j\\) とするとき、群内平方和を表せ。",
+    "answer": "\\(\\mathrm{SSW}=\\sum_j\\sum_i(y_{ij}-\\bar y_j)^2\\)",
+    "explanation": "各観測から所属群の平均を引いた残差の二乗和。群間の平均差を含めないため群内誤差の大きさを測る。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0014",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "一元配置で群間平方和を \\(\\mathrm{SSB}\\)、群内平方和を \\(\\mathrm{SSW}\\) とするとき、全平均まわりの全平方和を表せ。",
+    "answer": "\\(\\mathrm{SST}=\\mathrm{SSB}+\\mathrm{SSW}\\)",
+    "explanation": "各観測の全平均からの偏差を群平均からの偏差と群平均の偏差に分けると、群内偏差の和は0なので交差項が消える。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0015",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "独立な \\(k\\ge2\\) 群の一元配置分散分析で全観測数が \\(N>k\\) のとき、群内平均平方を群内平方和 \\(\\mathrm{SSW}\\) で表せ。",
+    "answer": "\\(\\mathrm{MSW}=\\frac{\\mathrm{SSW}}{N-k}\\)",
+    "explanation": "各群で平均1個を推定するため自由度の和はN−kになる。等分散誤差ならその分散の不偏推定量となる。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0016",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "\\(k\\ge2\\) 群の一元配置分散分析で、群間平均平方を群間平方和 \\(\\mathrm{SSB}\\) と群数 \\(k\\) で表せ。",
+    "answer": "\\(\\mathrm{MSB}=\\frac{\\mathrm{SSB}}{k-1}\\)",
+    "explanation": "全体平均を基準とする群平均の偏差には重み付き和が0という制約が1つあり、自由度はk−1となる。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0017",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "独立な正規誤差・等分散を仮定した一元配置分散分析で、群平均がすべて等しいかを検定するF統計量を群間平均平方 \\(\\mathrm{MSB}\\) と正の群内平均平方 \\(\\mathrm{MSW}\\) で表せ。",
+    "answer": "\\(F=\\frac{\\mathrm{MSB}}{\\mathrm{MSW}}\\)",
+    "explanation": "帰無仮説の下では両平均平方が同じ誤差分散を推定する。群間変動が相対的に大きい場合、右側で棄却する。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0018",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "一元配置分散分析の群数を \\(k\\)、全観測数を \\(N\\)（\\(N>k\\ge2\\)）とする。群平均が等しいという帰無仮説の下でF統計量が従う分布を、独立正規・等分散の条件で表せ。",
+    "answer": "\\(F_{k-1,N-k}\\)",
+    "explanation": "分子は群間平均平方、分母は群内平均平方なので順にk−1、N−k自由度を使う。順序を逆にしない。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/一元配置分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0019",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "固定説明変数の切片付き単回帰で誤差が独立・平均0・共通分散 \\(\\sigma^2\\) をもち、 \\(S_{xx}=\\sum_i(x_i-\\bar x)^2>0\\) とする。最小二乗傾きの母分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\hat\\beta_1)=\\frac{\\sigma^2}{S_{xx}}\\)",
+    "explanation": "傾きの誤差部分は説明変数偏差で重み付けした独立誤差の和になる。母分散の式であり推定標準誤差の式ではない。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0020",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で説明変数と応答の標本標準偏差を \\(s_x>0,s_y>0\\)（同じ分母規約）、Pearson相関を \\(r\\) とするとき、傾きの最小二乗推定値を表せ。",
+    "answer": "\\(\\hat\\beta_1=r\\frac{s_y}{s_x}\\)",
+    "explanation": "相関は共分散を両標準偏差で割った無次元量なので、標準偏差の比を掛けて傾きの単位に戻す。応答と説明変数を逆にすると一般に逆数にはならない。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
