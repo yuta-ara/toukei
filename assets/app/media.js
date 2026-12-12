@@ -11,6 +11,7 @@ function update(message){const s=audio.getState();toggle.textContent=s.started?'
 toggle.onclick=async()=>{if(busy)return;busy=true;update();try{if(audio.getState().started)await audio.setEnabled(false);else if(!await audio.setEnabled(true)){await audio.setEnabled(false);update('再生できません。もう一度お試しください。');return}}finally{busy=false;update(status.textContent.includes('再生できません')&&!audio.getState().started?status.textContent:undefined)}};
 track.onchange=async()=>{if(busy)return;busy=true;update();try{const ok=await audio.selectTrack(track.value);if(!ok){await audio.setEnabled(false);update('再生できません。もう一度お試しください。')}}finally{busy=false;update()}};
 for(const el of [bgm,fx])el.oninput=()=>audio.setVolumes(Number(bgm.value)/100,Number(fx.value)/100);
+window.addEventListener('toukei-answer',event=>{if(['correct','incorrect'].includes(event.detail))void audio.playFeedback(event.detail)});
 document.addEventListener('visibilitychange',()=>update());window.addEventListener('pagehide',()=>{void audio.setEnabled(false);update()});
 }catch(e){status.textContent='音楽を読み込めませんでした。問題は解けます。'}})();
 })();
