@@ -21,18 +21,18 @@
     "id": "STAT-UNDER2-A-0002",
     "grade": "2級",
     "category": "記述統計",
-    "subcategory": "比率尺度",
+    "subcategory": "尺度水準",
     "type": "concept",
-    "question": "重量をkgからgへ変えても2製品の重量比は変わるか。",
+    "question": "同じ満足度の5段階評価を1〜5で符号化する方法と0〜4で符号化する方法では、最頻カテゴリは変わるか。",
     "answer": "変わらない。",
-    "explanation": "原点が意味を持つ比率尺度では、正の定数倍による単位変換で比が保たれる。",
+    "explanation": "対応関係を保つ一対一の符号変更ならカテゴリごとの度数は変わらない。",
     "tags": [
       "記述統計",
-      "比率尺度",
+      "尺度水準",
       "概念理解"
     ],
-    "family_id": "記述統計/比率尺度",
-    "variant": "application",
+    "family_id": "記述統計/尺度水準",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -77,16 +77,16 @@
     "category": "記述統計",
     "subcategory": "中央値",
     "type": "concept",
-    "question": "観測値が偶数個で中央2値が異なる場合、通常の標本中央値はどう決めるか。",
-    "answer": "中央2値の平均。",
-    "explanation": "昇順に並べた中央2値を用いる。実際の観測値である必要はない。",
+    "question": "100人の身長を並べ、全員の身長に同じ2cmを足すと中央値はどう変わるか。",
+    "answer": "2cm増える。",
+    "explanation": "全値の平行移動では順位が変わらず、中央に位置する値も同額増える。",
     "tags": [
       "記述統計",
       "中央値",
       "概念理解"
     ],
     "family_id": "記述統計/中央値",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -95,16 +95,16 @@
     "category": "記述統計",
     "subcategory": "最頻値",
     "type": "concept",
-    "question": "度数の最大値をとる値が二つある場合、最頻値は一つに決まるか。",
-    "answer": "決まらない。",
-    "explanation": "同じ最大度数を持つ二つの値はいずれも最頻値であり、二峰性の可能性がある。",
+    "question": "値が全て異なる少数の連続測定値で、標本最頻値を代表値として使うことに注意が必要な理由は？",
+    "answer": "特定の値が頻出しているとは判断できないため。",
+    "explanation": "全て度数1なら一意な最頻値がなく、測定の丸め方でも度数が変わる。",
     "tags": [
       "記述統計",
       "最頻値",
       "概念理解"
     ],
     "family_id": "記述統計/最頻値",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -147,18 +147,18 @@
     "id": "STAT-UNDER2-A-0009",
     "grade": "2級",
     "category": "記述統計",
-    "subcategory": "ヒストグラム",
+    "subcategory": "グラフ",
     "type": "concept",
-    "question": "ヒストグラムの階級境界をずらすと形が変わることはあるか。",
-    "answer": "ある。",
-    "explanation": "同じ観測値でも所属する階級が変わるため、見かけの山の数などが変化し得る。",
+    "question": "平均と標準偏差だけのグラフで、二つの山を持つ分布と一つの山を持つ分布を必ず区別できるか。",
+    "answer": "できない。",
+    "explanation": "最初の二つのモーメントだけでは分布形状は決まらない。元データの分布を確認する。",
     "tags": [
       "記述統計",
-      "ヒストグラム",
+      "グラフ",
       "概念理解"
     ],
-    "family_id": "記述統計/ヒストグラム",
-    "variant": "application",
+    "family_id": "記述統計/グラフ",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -239,9 +239,9 @@
     "category": "記述統計",
     "subcategory": "散布図",
     "type": "concept",
-    "question": "二つの集団を一緒に描くと強い相関が現れ、各集団内では相関がない。何を確認すべきか。",
-    "answer": "集団別の関係。",
-    "explanation": "集団間の平均の違いだけで全体相関が生じることがある。層別の散布図を確認する。",
+    "question": "同じ座標に複数の観測が重なる散布図で、点の数が実際の標本数より少なく見えることはあるか。",
+    "answer": "ある。",
+    "explanation": "重なった観測が見えなくなる。透明度や点の大きさなどで重複を示す工夫が必要。",
     "tags": [
       "記述統計",
       "散布図",
@@ -383,9 +383,9 @@
     "category": "確率",
     "subcategory": "事象",
     "type": "concept",
-    "question": "AとBの両方が起こる確率は、Aだけの発生確率を超えられるか。ただしAだけの発生確率とはP(A)を指す。",
-    "answer": "超えられない。",
-    "explanation": "\\(A\\cap B\\subseteq A\\) なので同時発生確率は各事象の確率以下である。",
+    "question": "AとBの両方が起こる確率がP(A)より大きくなることはあるか。",
+    "answer": "ない。",
+    "explanation": "\\(A\\cap B\\subseteq A\\) なので同時発生確率はP(A)以下である。",
     "tags": [
       "確率",
       "事象",
@@ -453,18 +453,18 @@
     "id": "STAT-UNDER2-A-0026",
     "grade": "2級",
     "category": "確率",
-    "subcategory": "確率",
+    "subcategory": "事象",
     "type": "concept",
-    "question": "AとBの発生確率がともに0.8なら排反になれるか。",
-    "answer": "なれない。",
-    "explanation": "排反なら和事象の確率は1.6となり、確率の上限1に反する。",
+    "question": "AとBの確率がそれぞれ0.3と0.5のとき、両方起こる確率の上限はいくつか。",
+    "answer": "0.3。",
+    "explanation": "同時発生はどちらか一方の確率を超えられない。小さい方が上限となる。",
     "tags": [
       "確率",
-      "確率",
+      "事象",
       "概念理解"
     ],
-    "family_id": "確率/確率",
-    "variant": "application",
+    "family_id": "確率/事象",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -491,16 +491,16 @@
     "category": "確率",
     "subcategory": "組合せ",
     "type": "concept",
-    "question": "同じ5人から役割のない代表2人を選ぶ場合、ABとBAは別に数えるか。",
-    "answer": "数えない。",
-    "explanation": "選ぶ人の集合が同じなら一通り。組合せを用いる。",
+    "question": "5種類から重複を許さず3種類を選ぶ方法数は、選ばない2種類を選ぶ方法数と同じか。",
+    "answer": "同じ。",
+    "explanation": "選ぶ集合とその補集合が一対一に対応するため、\\(\\binom53=\\binom52\\)。",
     "tags": [
       "確率",
       "組合せ",
       "概念理解"
     ],
     "family_id": "確率/組合せ",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -527,16 +527,16 @@
     "category": "確率",
     "subcategory": "ベイズの定理",
     "type": "concept",
-    "question": "同じ診断結果でも年齢群によって病気の事後確率が違う理由を一つ述べよ。",
-    "answer": "事前の有病率が異なるため。",
-    "explanation": "検査性能が同じでも事前確率が違えば、ベイズ更新の結果が異なる。",
+    "question": "結果を知った後の原因候補の確率をすべて足したとき、排反で網羅的な原因候補ならいくつか。",
+    "answer": "1。",
+    "explanation": "結果を条件とした確率分布でも、全ての可能性の総確率は1である。",
     "tags": [
       "確率",
       "ベイズの定理",
       "概念理解"
     ],
     "family_id": "確率/ベイズの定理",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -707,16 +707,16 @@
     "category": "確率分布",
     "subcategory": "二項分布",
     "type": "concept",
-    "question": "独立な同一確率の成功回数Xが二項分布に従うとき、失敗回数の分布は？",
-    "answer": "\\(n-X\\sim B(n,1-p)\\)。",
-    "explanation": "失敗を新しい成功と見なすと、試行数は同じで成功確率が補数になる。",
+    "question": "試行回数nの二項分布で成功回数がnになる確率は、全試行に成功する確率と同じか。",
+    "answer": "同じ。",
+    "explanation": "独立な各試行の成功確率がpなら、全て成功する確率は \\(p^n\\) である。",
     "tags": [
       "確率分布",
       "二項分布",
       "概念理解"
     ],
     "family_id": "確率分布/二項分布",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -743,16 +743,16 @@
     "category": "確率分布",
     "subcategory": "二項分布",
     "type": "concept",
-    "question": "試行回数を固定した二項分布で、分散が最大となる成功確率は？",
-    "answer": "\\(p=0.5\\)。",
-    "explanation": "\\(p(1-p)=1/4-(p-1/2)^2\\) なので両結果が同程度に起きるとき最もばらつく。",
+    "question": "独立な二項変数XとYで成功確率が共通なら、X+Yの試行回数パラメータは？",
+    "answer": "元の試行回数の和。",
+    "explanation": "同じ成功確率を持つ独立試行を連結するので、合計も二項分布になる。",
     "tags": [
       "確率分布",
       "二項分布",
       "概念理解"
     ],
     "family_id": "確率分布/二項分布",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -761,16 +761,16 @@
     "category": "確率分布",
     "subcategory": "ポアソン分布",
     "type": "concept",
-    "question": "1時間の故障回数がポアソン分布で平均2なら、故障が一度もない確率は？",
-    "answer": "\\(e^{-2}\\)。",
-    "explanation": "ポアソン確率質量のk=0では \\(2^0/0!=1\\) となる。",
+    "question": "ポアソン分布の平均が正であれば、ちょうど平均値に等しい回数が必ず観測可能か。",
+    "answer": "必ずではない。",
+    "explanation": "回数は整数だが平均は非整数でもよい。例えば平均1.5という分布は存在する。",
     "tags": [
       "確率分布",
       "ポアソン分布",
       "概念理解"
     ],
     "family_id": "確率分布/ポアソン分布",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -779,16 +779,16 @@
     "category": "確率分布",
     "subcategory": "ポアソン分布",
     "type": "concept",
-    "question": "独立な二つのポアソン回数を合計したとき、平均だけでなく分布族も保たれるか。",
-    "answer": "保たれる。",
-    "explanation": "\\(X+Y\\sim\\operatorname{Poisson}(\\lambda_X+\\lambda_Y)\\)。独立性が重要。",
+    "question": "平均到着件数が同じでも、人が集団で到着する窓口に単純なポアソンモデルを適用する際の注意点は？",
+    "answer": "到着の独立性や分散を確認する。",
+    "explanation": "集団到着は事象の依存や過分散を生み、単純な一定率のポアソン過程に合わない場合がある。",
     "tags": [
       "確率分布",
       "ポアソン分布",
       "概念理解"
     ],
     "family_id": "確率分布/ポアソン分布",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -851,9 +851,9 @@
     "category": "確率分布",
     "subcategory": "正規分布",
     "type": "concept",
-    "question": "独立な正規変数の線形結合は何分布に従うか。ただし分散は正とする。",
-    "answer": "正規分布。",
-    "explanation": "正規分布は独立な線形結合について閉じている。重みや平均が違ってもよい。",
+    "question": "同じ正規母集団からの独立な二観測の差の分布は、元の母平均に依存するか。",
+    "answer": "依存しない。",
+    "explanation": "差の期待値は \\(\\mu-\\mu=0\\)、分散は \\(2\\sigma^2\\)。平均の位置は相殺される。",
     "tags": [
       "確率分布",
       "正規分布",
@@ -869,34 +869,34 @@
     "category": "確率分布",
     "subcategory": "一様分布",
     "type": "concept",
-    "question": "区間0から10の連続一様分布で、2から4と6から8に入る確率はどちらが大きいか。",
-    "answer": "等しい。",
-    "explanation": "密度が一定なので確率は区間長だけで決まる。どちらも長さ2。",
+    "question": "連続一様分布の区間を中心を固定して2倍の長さにすると、密度の高さは何倍になるか。",
+    "answer": "1/2倍。",
+    "explanation": "面積1を維持するため、一定密度は区間長に反比例する。",
     "tags": [
       "確率分布",
       "一様分布",
       "概念理解"
     ],
     "family_id": "確率分布/一様分布",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
     "id": "STAT-UNDER2-A-0050",
     "grade": "2級",
     "category": "確率分布",
-    "subcategory": "確率分布",
+    "subcategory": "分布の選択",
     "type": "concept",
-    "question": "連続的な身長と一日に来た客数のどちらを離散分布で表すのが自然か。",
-    "answer": "客数。",
-    "explanation": "客数は非負整数であり、身長は測定精度を別にすれば連続量として扱える。",
+    "question": "成功回数を記録する実験で試行回数が日によって変わる。日ごとの二項モデルでnは何を表すべきか。",
+    "answer": "その日の実際の試行回数。",
+    "explanation": "成功回数の上限と分散は試行回数に依存するため、日ごとの機会数を区別する。",
     "tags": [
       "確率分布",
-      "確率分布",
+      "分布の選択",
       "概念理解"
     ],
-    "family_id": "確率分布/確率分布",
-    "variant": "application",
+    "family_id": "確率分布/分布の選択",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1049,9 +1049,9 @@
     "category": "標本分布",
     "subcategory": "カイ二乗分布",
     "type": "concept",
-    "question": "独立な標準正規変数を3個二乗して足すと何分布か。",
-    "answer": "自由度3のカイ二乗分布。",
-    "explanation": "独立な標準正規変数の二乗和がカイ二乗分布の構成である。",
+    "question": "自由度kのカイ二乗変数の期待値はいくつか。",
+    "answer": "k。",
+    "explanation": "独立標準正規変数の二乗の期待値は各1で、k個足すとkになる。",
     "tags": [
       "標本分布",
       "カイ二乗分布",
@@ -1067,9 +1067,9 @@
     "category": "標本分布",
     "subcategory": "F分布",
     "type": "concept",
-    "question": "自由度がそれぞれd1,d2のF変数の逆数は何分布か。",
-    "answer": "\\(F(d_2,d_1)\\)。",
-    "explanation": "独立なカイ二乗変数を自由度で割った比を逆にすると、分子と分母の自由度が入れ替わる。",
+    "question": "F分布は分子と分母の自由度が同じなら1を中心とする左右対称な分布か。",
+    "answer": "一般にそうではない。",
+    "explanation": "同じ自由度なら逆数との分布一致が成り立つが、通常の加法的な左右対称性ではない。",
     "tags": [
       "標本分布",
       "F分布",
@@ -1083,17 +1083,17 @@
     "id": "STAT-UNDER2-A-0061",
     "grade": "2級",
     "category": "推定",
-    "subcategory": "母比率",
+    "subcategory": "点推定",
     "type": "concept",
-    "question": "二項標本の成功数をnで割った標本比率を母比率の推定に使う場合、成功を1、失敗を0とした標本平均と同じか。",
-    "answer": "同じ。",
-    "explanation": "1の合計が成功数であり、それを標本数で割ったものが標本比率となる。",
+    "question": "未知の母平均を推定する方法として、全標本の平均と固定値を使う方法を混ぜると、偏りが生じ得るか。",
+    "answer": "生じ得る。",
+    "explanation": "固定値が真の母平均と異なれば、その方向に平均を縮めることで期待値が真値からずれる。",
     "tags": [
       "推定",
-      "母比率",
+      "点推定",
       "概念理解"
     ],
-    "family_id": "推定/母比率",
+    "family_id": "推定/点推定",
     "variant": "interpretation",
     "difficulty": "standard"
   },
@@ -1139,16 +1139,16 @@
     "category": "推定",
     "subcategory": "信頼区間",
     "type": "concept",
-    "question": "同じ標本数で母標準偏差が大きいと、既知分散の母平均信頼区間の幅はどうなるか。",
-    "answer": "広くなる。",
-    "explanation": "幅は \\(2z\\sigma/\\sqrt n\\) なので標準偏差に比例する。",
+    "question": "同じ観測標本で母標準偏差既知の平均信頼区間を作る際、標準誤差の値を誤って半分に入力すると何が起きるか。",
+    "answer": "区間が狭すぎる。",
+    "explanation": "誤差幅が標準誤差に比例するので、所定の信頼水準に対する被覆が不足し得る。",
     "tags": [
       "推定",
       "信頼区間",
       "概念理解"
     ],
     "family_id": "推定/信頼区間",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1193,9 +1193,9 @@
     "category": "推定",
     "subcategory": "母比率",
     "type": "concept",
-    "question": "100件中20件が不良だったという標本結果から、母比率が厳密に20%だと断定できるか。",
-    "answer": "断定できない。",
-    "explanation": "標本比率は点推定であり、別の標本では異なる値が得られ得る。",
+    "question": "母比率の点推定値0.4を40%と表記すると、推定の不確実性は変化するか。",
+    "answer": "変化しない。",
+    "explanation": "同じ量の表記単位を変えただけで、母比率に関する情報は増減しない。",
     "tags": [
       "推定",
       "母比率",
@@ -1245,17 +1245,17 @@
     "id": "STAT-UNDER2-A-0070",
     "grade": "2級",
     "category": "標本調査",
-    "subcategory": "有限母集団",
+    "subcategory": "標本の代表性",
     "type": "concept",
-    "question": "有限母集団から全数を誤差なく観測した場合、母平均の推定に標本抽出による不確実性は残るか。",
-    "answer": "残らない。",
-    "explanation": "対象母集団の全観測値が確定しており、抽出による変動は生じない。",
+    "question": "標本が母集団の男女比と一致していれば、収入の平均も必ず母集団と一致するか。",
+    "answer": "一致するとは限らない。",
+    "explanation": "男女比が合っていても、年齢や職種など他の変数の構成や層内の抽出が偏り得る。",
     "tags": [
       "標本調査",
-      "有限母集団",
+      "標本の代表性",
       "概念理解"
     ],
-    "family_id": "標本調査/有限母集団",
+    "family_id": "標本調査/標本の代表性",
     "variant": "interpretation",
     "difficulty": "standard"
   },
@@ -1391,9 +1391,9 @@
     "category": "仮説検定",
     "subcategory": "母分散の検定",
     "type": "concept",
-    "question": "正規母集団の一つの分散を既知の基準分散と比較するとき使う代表的な帰無分布は？",
-    "answer": "カイ二乗分布。",
-    "explanation": "母平均未知の場合は \\((n-1)S^2/\\sigma_0^2\\) が帰無仮説下で自由度n-1のカイ二乗分布に従う。",
+    "question": "正規母集団で分散の上昇だけを調べる場合、カイ二乗検定統計量のどちら側が棄却域となるか。",
+    "answer": "上側。",
+    "explanation": "不偏分散が仮説値より大きいほど統計量も大きくなるため、上側の極端な値を棄却する。",
     "tags": [
       "仮説検定",
       "母分散の検定",
@@ -1407,18 +1407,18 @@
     "id": "STAT-UNDER2-A-0079",
     "grade": "2級",
     "category": "仮説検定",
-    "subcategory": "独立性の検定",
+    "subcategory": "分割表",
     "type": "concept",
-    "question": "分割表の独立性検定が有意なら、その表の全てのセルが期待度数から大きくずれているか。",
-    "answer": "そうとは限らない。",
-    "explanation": "統計量は各セルの寄与の総和なので、一部のセルが主に差を生むことがある。",
+    "question": "ある行の観測度数合計が0のカテゴリを含む分割表で、通常の独立性検定をそのまま行うと何が問題か。",
+    "answer": "期待度数0のセルが発生する。",
+    "explanation": "Pearson統計量の分母が0になる。観測のない水準の扱いと自由度を見直す。",
     "tags": [
       "仮説検定",
-      "独立性の検定",
+      "分割表",
       "概念理解"
     ],
-    "family_id": "仮説検定/独立性の検定",
-    "variant": "application",
+    "family_id": "仮説検定/分割表",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1427,16 +1427,16 @@
     "category": "仮説検定",
     "subcategory": "適合度検定",
     "type": "concept",
-    "question": "観測度数が全カテゴリーで期待度数と一致したとき、Pearsonのカイ二乗統計量は？",
-    "answer": "0。",
-    "explanation": "各項 \\((O-E)^2/E\\) が0となる。ただし期待度数は正とする。",
+    "question": "観測度数と期待度数の差が正か負かを、カイ二乗統計量の各寄与だけから判断できるか。",
+    "answer": "判断できない。",
+    "explanation": "差を二乗しているため符号情報が失われる。符号付き残差などを確認する。",
     "tags": [
       "仮説検定",
       "適合度検定",
       "概念理解"
     ],
     "family_id": "仮説検定/適合度検定",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1445,9 +1445,9 @@
     "category": "回帰分析",
     "subcategory": "単回帰",
     "type": "concept",
-    "question": "説明変数の値が全観測で同一の場合、切片と傾きを別々に一意推定できるか。",
-    "answer": "できない。",
-    "explanation": "予測値は切片と一定値に掛けた傾きの合計でしか決まらず、傾きの情報がない。",
+    "question": "説明変数を1単位増やしたときの予測値の増分は、説明変数の現在値によって変化するか。通常の直線モデルとする。",
+    "answer": "変化しない。",
+    "explanation": "直線モデルでは傾きが一定なので、どの入力値からでも1単位の増加に対する予測差は同じ。",
     "tags": [
       "回帰分析",
       "単回帰",
@@ -1479,18 +1479,18 @@
     "id": "STAT-UNDER2-A-0083",
     "grade": "2級",
     "category": "回帰分析",
-    "subcategory": "残差",
+    "subcategory": "最小二乗法",
     "type": "concept",
-    "question": "切片あり最小二乗回帰で残差の総和はどうなるか。",
+    "question": "切片ありの単回帰で、残差と説明変数の標本共分散はいくらか。",
     "answer": "0。",
-    "explanation": "切片に関する最小化条件から \\(\\sum_i(y_i-\\hat y_i)=0\\) となる。",
+    "explanation": "傾きに関する正規方程式により、説明変数と残差が直交する。",
     "tags": [
       "回帰分析",
-      "残差",
+      "最小二乗法",
       "概念理解"
     ],
-    "family_id": "回帰分析/残差",
-    "variant": "application",
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1499,9 +1499,9 @@
     "category": "回帰分析",
     "subcategory": "回帰係数",
     "type": "concept",
-    "question": "単回帰で説明変数の単位をmからcmへ変更すると傾きは何倍になるか。",
-    "answer": "1/100倍。",
-    "explanation": "1cmあたりの目的変数変化は1mあたりの変化の100分の1。",
+    "question": "目的変数の単位を千円から円に変え、説明変数は変えずに回帰し直した場合、傾きは何倍になるか。",
+    "answer": "1000倍。",
+    "explanation": "同じ説明変数1単位に対する応答の金額を円で表すため、係数も1000倍となる。",
     "tags": [
       "回帰分析",
       "回帰係数",
@@ -1535,16 +1535,16 @@
     "category": "回帰分析",
     "subcategory": "決定係数",
     "type": "concept",
-    "question": "目的変数の分散が正の切片あり単回帰で、傾きが0なら決定係数は？",
-    "answer": "0。",
-    "explanation": "予測値は目的変数の平均と同じで、平均だけのモデルから平方和を改善していない。",
+    "question": "目的変数の分散が正で、切片あり単回帰が全観測を誤差なく予測できた場合、決定係数はいくらか。",
+    "answer": "1。",
+    "explanation": "残差平方和が0なので、決定係数 \\(1-SSE/SST\\) は1になる。",
     "tags": [
       "回帰分析",
       "決定係数",
       "概念理解"
     ],
     "family_id": "回帰分析/決定係数",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1607,9 +1607,9 @@
     "category": "回帰分析",
     "subcategory": "最小二乗法",
     "type": "concept",
-    "question": "観測値をすべて一定額だけ増やし、切片あり単回帰を再計算すると残差は変わるか。",
+    "question": "目的変数をすべて同じ正の定数倍して切片あり単回帰を再計算すると、決定係数は変わるか。",
     "answer": "変わらない。",
-    "explanation": "ここで増やすのは目的変数のみ。切片が同額だけ増え、観測値と予測値の差が保たれる。",
+    "explanation": "全平方和と残差平方和がともに倍率の二乗で変化し、その比は変わらない。",
     "tags": [
       "回帰分析",
       "最小二乗法",
@@ -1661,16 +1661,16 @@
     "category": "標本調査",
     "subcategory": "集落抽出",
     "type": "concept",
-    "question": "学校を無作為抽出し、選ばれた学校の生徒全員を調査する抽出法は？",
-    "answer": "集落抽出。",
-    "explanation": "自然な集団を抽出単位とする。各校内の生徒が似る場合、独立抽出より精度が下がり得る。",
+    "question": "同じ100人を調査する場合、似た生徒が集まる1校だけから全員選ぶと、多数の学校に分散して選ぶ場合より何に注意するか。",
+    "answer": "学校内の類似性による独立情報量の減少。",
+    "explanation": "同じ学校の生徒は共通環境を持つため、人数だけで推定精度を比較できない。",
     "tags": [
       "標本調査",
       "集落抽出",
       "概念理解"
     ],
     "family_id": "標本調査/集落抽出",
-    "variant": "application",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1712,37 +1712,37 @@
   {
     "id": "STAT-UNDER2-A-0096",
     "grade": "2級",
-    "category": "標本調査",
-    "subcategory": "調査設計",
+    "category": "実験計画",
+    "subcategory": "対照群",
     "type": "concept",
-    "question": "質問文が回答者を特定の答えへ誘導すると、何が問題になるか。",
-    "answer": "回答バイアス。",
-    "explanation": "回答者の真の意見ではなく質問の表現に反応するため、測定結果が系統的に偏る。",
+    "question": "新しい研修を評価するため、通常研修と新研修の二群を設定した。対照群が通常研修を受けていてもよいか。",
+    "answer": "よい。",
+    "explanation": "対照は無処置に限定されない。既存方式との比較で新方式の追加効果を評価できる。",
     "tags": [
-      "標本調査",
-      "調査設計",
+      "実験計画",
+      "対照群",
       "概念理解"
     ],
-    "family_id": "標本調査/調査設計",
+    "family_id": "実験計画/対照群",
     "variant": "interpretation",
     "difficulty": "standard"
   },
   {
     "id": "STAT-UNDER2-A-0097",
     "grade": "2級",
-    "category": "標本調査",
-    "subcategory": "実験計画",
+    "category": "実験計画",
+    "subcategory": "無作為化",
     "type": "concept",
-    "question": "新薬試験で見た目の同じプラセボを使う主な理由は？",
-    "answer": "期待による影響を比較から除くため。",
-    "explanation": "投薬されるという心理的・行動的効果を両群でそろえ、薬の効果を分離しやすくする。",
+    "question": "処置を割り付ける担当者が次にどちらの群になるか予測できる場合、無作為割付の効果が損なわれ得るのはなぜか。",
+    "answer": "対象の登録を操作できるため。",
+    "explanation": "割付が予測可能だと対象選択が群に依存する可能性があり、割付の隠蔽が重要となる。",
     "tags": [
-      "標本調査",
       "実験計画",
+      "無作為化",
       "概念理解"
     ],
-    "family_id": "標本調査/実験計画",
-    "variant": "application",
+    "family_id": "実験計画/無作為化",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
