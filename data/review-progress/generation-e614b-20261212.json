@@ -1,0 +1,31 @@
+{
+  "worker": "generate-e614b-20261212",
+  "source": "data/staging/batch-20261212-e614b-experimental-design.json",
+  "policy": "v3.8",
+  "base_main": "16e37ee5bf95bb7dc6fcd5ea8a91f2c264a94f25",
+  "stage": "generated_pending_independent_review",
+  "count": 20,
+  "grade": "2級",
+  "type": "concept",
+  "topic": "実験計画",
+  "scope_reference": "https://www.toukei-kentei.jp/grade/grade2/",
+  "inventory_files": [
+    "data/questions.json",
+    "data/questions-applied-20261212-g2-a7f3.json",
+    "data/questions-concepts-applied-grade2-20261212.json",
+    "data/questions-concepts-ar1-20261212.json",
+    "data/questions-concepts-ar2-20261212.json",
+    "data/questions-concepts-bulk-20261212.json",
+    "data/questions-concepts-coverage-20261212-grade2.json",
+    "data/questions-concepts-extra.json",
+    "data/questions-concepts-japanese-20261212.json",
+    "data/questions-reasoning-grade2-20261212.json",
+    "data/questions-understanding-2kyu-20261212-a.json",
+    "data/staging/batch-20261212-1939-3f8a96d2-71cb-4e15-a032-9df0b7c6e421.json",
+    "data/staging/batch-20261212-c84d7a21-91e3-4e68-b25f-83d1f709c642.json",
+    "data/staging/batch-20261212-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61.json"
+  ],
+  "inventory_rows": 2363,
+  "exact_duplicate": 0,
+  "notes": "本番およびmain主要候補14ファイルとNFKC空白除去小文字比較。全並行候補PR横断・Python casefold本体・独立数理/教材審査・正式承認は未実施。関連概念の反復は許容。公式範囲の線形モデル（実験計画）に準拠。既存本番不変更。"
+}
