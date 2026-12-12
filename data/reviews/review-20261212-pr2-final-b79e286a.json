@@ -1,0 +1,110 @@
+[
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0061",
+    "question_sha256": "52903007f93856e6a58a9a1fd25f71958fd5aa1a0fd8f6a701f2ad848dad8c1a",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1227-b79e286a-58d2-4d24-99c7-9aee2d564be1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "母傾き0の検定は線形条件付き平均の変化を問う。非線形関係の否定ではない。0041の単位・解釈や本番STAT-0136の係数推定とは別目的。 独立数理 math-20261212-1219-f22b7f93-c7a6-4d3e-9dc8-89d735f45f10-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643322622、独立教材 qa-20261212-1223-7e816be9-b2c1-49a5-86e8-1f2078c6ac42 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643387196 の同一blob/内容SHA・個別点数・2018/12/14公式2級範囲表p1を照合。旧holdは検証未完了のみ、原文を履歴保存。最終担当が正規化JSON SHA-256を実計算し一致、本番173件とのID・正規化文一致なし、関連論点を確認。LaTeX静的目視、実表示は後追い。",
+    "revision_plan": "不要（MathJax実表示・統合CIは別工程）"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0065",
+    "question_sha256": "aab50b47fc4dd2e048a8a43b252b9218947eb04b233c598252bad97d7473eae6",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1227-b79e286a-58d2-4d24-99c7-9aee2d564be1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "固定設計の通常の等分散単回帰でSE=σ/√Sxx、誤差尺度のみ2倍ならSEも2倍。標準誤差の意味を問う本番STAT-0116とは異なり、尺度変化に対する感度を問う。 独立数理 math-20261212-1219-f22b7f93-c7a6-4d3e-9dc8-89d735f45f10-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643322622、独立教材 qa-20261212-1223-7e816be9-b2c1-49a5-86e8-1f2078c6ac42 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643387196 の同一blob/内容SHA・個別点数・2018/12/14公式2級範囲表p1を照合。旧holdは検証未完了のみ、原文を履歴保存。最終担当が正規化JSON SHA-256を実計算し一致、本番173件とのID・正規化文一致なし、関連論点を確認。LaTeX静的目視、実表示は後追い。",
+    "revision_plan": "不要（MathJax実表示・統合CIは別工程）"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0074",
+    "question_sha256": "0497efabd99154a52e275018fcbab041527e7c8d4a8cfbf6c355dfe240221c47",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1227-b79e286a-58d2-4d24-99c7-9aee2d564be1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "観測20～30度の高い決定係数が100度の外挿を保証しない。STAT-JP-BULK-0089/0090は外挿の定義・一般的注意、ここは適合度指標による保証という誤解の判定。 独立数理 math-20261212-1219-f22b7f93-c7a6-4d3e-9dc8-89d735f45f10-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643322622、独立教材 qa-20261212-1223-7e816be9-b2c1-49a5-86e8-1f2078c6ac42 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643387196 の同一blob/内容SHA・個別点数・2018/12/14公式2級範囲表p1を照合。旧holdは検証未完了のみ、原文を履歴保存。最終担当が正規化JSON SHA-256を実計算し一致、本番173件とのID・正規化文一致なし、関連論点を確認。LaTeX静的目視、実表示は後追い。",
+    "revision_plan": "不要（MathJax実表示・統合CIは別工程）"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0075",
+    "question_sha256": "ed8c6d6bd26db4681d7215179ca03f5bcd6803d0b97241e12146e31b0805b249",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1227-b79e286a-58d2-4d24-99c7-9aee2d564be1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "t=(1.8−0)/0.6=3。回帰係数検定の数値操作で、STAT-0157の対応差検定（SEの算出も必要）や本番STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0051の検定名再生とは学習目的が異なる。 独立数理 math-20261212-1219-f22b7f93-c7a6-4d3e-9dc8-89d735f45f10-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643322622、独立教材 qa-20261212-1223-7e816be9-b2c1-49a5-86e8-1f2078c6ac42 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643387196 の同一blob/内容SHA・個別点数・2018/12/14公式2級範囲表p1を照合。旧holdは検証未完了のみ、原文を履歴保存。最終担当が正規化JSON SHA-256を実計算し一致、本番173件とのID・正規化文一致なし、関連論点を確認。LaTeX静的目視、実表示は後追い。",
+    "revision_plan": "不要（MathJax実表示・統合CIは別工程）"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0076",
+    "question_sha256": "09892d1825bc00a5ac9bb0d31f59f03eff5aedc8d72a661f90d220e2ebe13675",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1227-b79e286a-58d2-4d24-99c7-9aee2d564be1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "−0.7±2×0.2=[−1.1,−0.3]。係数推定値とSE・臨界値から区間を構成する課題。STAT-0021は既知母分散の標本平均の区間、STAT-0151は比率の区間、0062は区間と検定の双対性で別課題。 独立数理 math-20261212-1219-f22b7f93-c7a6-4d3e-9dc8-89d735f45f10-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643322622、独立教材 qa-20261212-1223-7e816be9-b2c1-49a5-86e8-1f2078c6ac42 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643387196 の同一blob/内容SHA・個別点数・2018/12/14公式2級範囲表p1を照合。旧holdは検証未完了のみ、原文を履歴保存。最終担当が正規化JSON SHA-256を実計算し一致、本番173件とのID・正規化文一致なし、関連論点を確認。LaTeX静的目視、実表示は後追い。",
+    "revision_plan": "不要（MathJax実表示・統合CIは別工程）"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0078",
+    "question_sha256": "908d6736dd3fb3f04a762e9fc533c4d4c219b8d03df761dec52168c9b7a0848e",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1227-b79e286a-58d2-4d24-99c7-9aee2d564be1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "説明平方和36>0なので切片付き通常単回帰の回帰自由度1、F=(36/1)/4=9。0077の残差平均平方や0079の自由度算定とは評価操作が異なる。 独立数理 math-20261212-1219-f22b7f93-c7a6-4d3e-9dc8-89d735f45f10-b https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643322622、独立教材 qa-20261212-1223-7e816be9-b2c1-49a5-86e8-1f2078c6ac42 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643387196 の同一blob/内容SHA・個別点数・2018/12/14公式2級範囲表p1を照合。旧holdは検証未完了のみ、原文を履歴保存。最終担当が正規化JSON SHA-256を実計算し一致、本番173件とのID・正規化文一致なし、関連論点を確認。LaTeX静的目視、実表示は後追い。",
+    "revision_plan": "不要（MathJax実表示・統合CIは別工程）"
+  }
+]
