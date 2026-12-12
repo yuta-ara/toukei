@@ -1,0 +1,43 @@
+'use strict';
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+(async () => {
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    const errors = [];
+    page.on('pageerror', err => errors.push(err.message));
+    const url = process.argv[2];
+    const data = await (await page.request.get(new URL('data/questions.json', url).href)).json();
+    assert.ok(Array.isArray(data) && data.length > 0);
+    await page.goto(url);
+    await page.locator('#reveal').waitFor({state:'visible'});
+    await page.waitForFunction(() => !document.getElementById('reveal').disabled);
+    assert.match(await page.locator('#summary').innerText(), new RegExp('全 ' + data.length + ' 問'));
+    assert.ok((await page.locator('#question').innerText()).trim());
+    assert.equal(await page.locator('#solution').isVisible(), false);
+    assert.equal(await page.locator('#explanation-panel').isVisible(), false);
+    await page.locator('#reveal').click();
+    assert.ok(await page.locator('#solution').isVisible());
+    assert.equal(await page.locator('#explanation-panel').isVisible(), false);
+    await page.locator('#reveal-explanation').click();
+    assert.ok(await page.locator('#explanation-panel').isVisible());
+    await page.locator('#reveal').click();
+    assert.equal(await page.locator('#solution').isVisible(), false);
+    assert.ok(await page.locator('#explanation-panel').isVisible());
+    await page.locator('#next').click();
+    await page.waitForFunction(() => !document.getElementById('reveal').disabled);
+    assert.equal(await page.locator('#solution').isVisible(), false);
+    assert.equal(await page.locator('#explanation-panel').isVisible(), false);
+    await page.locator('#grade').selectOption('2級');
+    await page.locator('#type').selectOption('concept');
+    await page.waitForFunction(() => !document.getElementById('reveal').disabled);
+    assert.match(await page.locator('#tag').innerText(), /2級 \/ 概念問題/);
+    assert.equal(await page.locator('#solution').isVisible(), false);
+    await page.locator('#reveal').click();
+    assert.ok((await page.locator('#answer').innerText()).trim());
+    assert.equal(errors.length, 0, errors.join('\n'));
+    console.log('Browser smoke test passed:', data.length, 'questions; mobile viewport, filters, independent answer/explanation, next/reset.');
+    console.log('MathJax available:', await page.evaluate(() => typeof window.MathJax?.typesetPromise === 'function'));
+  } finally { await browser.close(); }
+})().catch(e => { console.error(e); process.exitCode = 1; });

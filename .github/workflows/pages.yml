@@ -1,0 +1,85 @@
+name: Publish quiz to GitHub Pages
+on:
+  pull_request:
+    paths: ['index.html', 'engine.js', 'data/questions.json', 'scripts/pages-smoke.cjs', '.github/workflows/pages.yml']
+  push:
+    branches: [main]
+    paths: ['index.html', 'engine.js', 'data/questions.json', 'scripts/pages-smoke.cjs', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate production questions
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        shell: bash
+        run: |
+          if [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ ]] && [[ "$BASE_SHA" != "0000000000000000000000000000000000000000" ]]; then
+            python scripts/question_bank.py check --base "$BASE_SHA"
+          else
+            python scripts/question_bank.py check
+          fi
+      - name: Prepare public files only
+        run: |
+          mkdir -p _site/data
+          cp index.html engine.js _site/
+          cp data/questions.json _site/data/
+          touch _site/.nojekyll
+      - name: Install browser test dependency
+        run: |
+          npm install --no-save --package-lock=false playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Browser smoke test
+        shell: bash
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory _site > /tmp/pages-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for attempt in {1..20}; do
+            if curl --fail --silent http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/pages-smoke.cjs http://127.0.0.1:8765/
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Check public HTTP response
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        shell: bash
+        run: |
+          curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 "${SITE_URL%/}/" -o /tmp/live-index.html
+          grep -q 'reveal-explanation' /tmp/live-index.html
+          curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 "${SITE_URL%/}/data/questions.json" -o /tmp/live-questions.json
+          python3 -c 'import json; q=json.load(open("/tmp/live-questions.json")); assert isinstance(q,list) and q; print("Published questions:",len(q))'
