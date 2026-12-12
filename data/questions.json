@@ -5699,5 +5699,124 @@
     "family_id": "統計的因果推論/フロントドア基準",
     "variant": "interpretation",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0083",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "無作為化",
+    "type": "concept",
+    "question": "20人が同じ時間帯に新処置、別の20人が翌日に旧処置を受ける。処置日程は固定されている。 標本数を両群1000人に増やせば日付の交絡は自動的に消えるか。",
+    "answer": "消えない。",
+    "explanation": "交絡は設計による系統的な問題で標本数だけでは解消しない。",
+    "tags": [
+      "実験計画",
+      "無作為化"
+    ],
+    "family_id": "実験計画/無作為化",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0085",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "多重比較",
+    "type": "concept",
+    "question": "共通対照と4処置を比較する実験を計画する。 4つの平均差推定値は対照群を共有するため一般に独立か。",
+    "answer": "独立ではない。",
+    "explanation": "共通の対照平均の変動が全比較に入る。",
+    "tags": [
+      "実験計画",
+      "多重比較"
+    ],
+    "family_id": "実験計画/多重比較",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0093",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "比推定",
+    "type": "calculation",
+    "question": "標本の売上総計が50、店舗面積総計が25で、母集団の店舗面積総計は1000と既知。 単純な比推定による母集団売上総計は？",
+    "answer": "2000。",
+    "explanation": "売上と面積の標本比2を既知母集団総計1000に掛ける。",
+    "tags": [
+      "標本調査",
+      "比推定"
+    ],
+    "family_id": "標本調査/比推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0095",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "比推定",
+    "type": "concept",
+    "question": "標本の売上総計が50、店舗面積総計が25で、母集団の店舗面積総計は1000と既知。 分子・分母の各総計推定量が不偏なら比も必ず不偏か。",
+    "answer": "不偏とは限らない。",
+    "explanation": "比は非線形変換なので期待値の比と比の期待値は一般に異なる。",
+    "tags": [
+      "標本調査",
+      "比推定"
+    ],
+    "family_id": "標本調査/比推定",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0096",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "比推定",
+    "type": "concept",
+    "question": "標本の売上総計が50、店舗面積総計が25で、母集団の店舗面積総計は1000と既知。 面積と売上の関係に切片が大きく存在する場合、別の補助変数推定法候補は？",
+    "answer": "回帰推定。",
+    "explanation": "切片を含む線形関係を利用して既知補助総計に調整する。",
+    "tags": [
+      "標本調査",
+      "比推定"
+    ],
+    "family_id": "標本調査/比推定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0098",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "相関行列 \\(\\begin{pmatrix}1&0.6\\\\0.6&1\\end{pmatrix}\\) にPCAを適用する。 第1主成分は元の2変数を同方向と逆方向のどちらに組み合わせるか。",
+    "answer": "同方向。",
+    "explanation": "正相関により和方向の分散が大きい。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0100",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "相関行列 \\(\\begin{pmatrix}1&0.6\\\\0.6&1\\end{pmatrix}\\) にPCAを適用する。 元の相関が-0.6に変わると最大固有値も0.4に減るか。",
+    "answer": "減らない。",
+    "explanation": "固有値は1±|r|。最大の方向が差方向に変わる。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
