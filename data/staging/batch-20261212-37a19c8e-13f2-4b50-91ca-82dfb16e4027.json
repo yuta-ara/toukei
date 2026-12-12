@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0021",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "formula",
+    "question": "事象 \\(A\\) が起きない確率を \\(P(A)\\) で表せ。",
+    "answer": "\\(P(A^c)=1-P(A)\\)",
+    "explanation": "事象とその余事象は排反で、合わせると全事象になる。",
+    "tags": [
+      "事象",
+      "公式暗記"
+    ],
+    "family_id": "確率/事象",
+    "variant": "formula_recall_complement",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0022",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "formula",
+    "question": "任意の2事象 \\(A,B\\) の少なくとも一方が起こる確率を、各確率と共通部分の確率で表せ。",
+    "answer": "\\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\)",
+    "explanation": "両方起こる部分は足し算で二重計上されるため一度引く。排反なら共通部分はゼロ。",
+    "tags": [
+      "事象",
+      "公式暗記"
+    ],
+    "family_id": "確率/事象",
+    "variant": "formula_recall_union",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0023",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "formula",
+    "question": "\\(P(B)>0\\) のとき、事象 \\(B\\) が発生した条件下で \\(A\\) が発生する確率を表せ。",
+    "answer": "\\(P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}\\)",
+    "explanation": "標本空間をBに限定し、その中でAにも属する部分の比率を取る。条件事象の確率は正である必要がある。",
+    "tags": [
+      "条件付き確率",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "formula_recall_definition",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0024",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "formula",
+    "question": "\\(P(A)>0\\) のとき、積事象 \\(A\\cap B\\) の確率を \\(P(A)\\) と条件付き確率で表せ。",
+    "answer": "\\(P(A\\cap B)=P(A)P(B\\mid A)\\)",
+    "explanation": "Aが起きる確率に、Aの下でBが起きる確率を掛ける。独立性は不要。",
+    "tags": [
+      "条件付き確率",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "formula_recall_product",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0025",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "独立と排反",
+    "type": "formula",
+    "question": "独立な2事象 \\(A,B\\) の同時発生確率をそれぞれの発生確率で表せ。",
+    "answer": "\\(P(A\\cap B)=P(A)P(B)\\)",
+    "explanation": "独立性の定義に相当する。排反とは異なり、両事象が同時に起こり得る。",
+    "tags": [
+      "独立と排反",
+      "公式暗記"
+    ],
+    "family_id": "確率/独立と排反",
+    "variant": "formula_recall_independence",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0026",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "formula",
+    "question": "互いに排反で全事象を分割する \\(A_1,\\ldots,A_k\\)（各確率正）があるとき、事象 \\(B\\) の全確率を条件付き確率で表せ。",
+    "answer": "\\(P(B)=\\sum_{i=1}^k P(B\\mid A_i)P(A_i)\\)",
+    "explanation": "Bを各分割事象との共通部分に分けて足す。各条件付き確率の重みは分割事象の確率。",
+    "tags": [
+      "ベイズの定理",
+      "公式暗記"
+    ],
+    "family_id": "確率/ベイズの定理",
+    "variant": "formula_recall_total",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0027",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "formula",
+    "question": "\\(A_1,\\ldots,A_k\\) が全事象の排反な分割（各確率正）で \\(P(B)>0\\) とする。\\(B\\) 観測後の \\(A_j\\) の確率をベイズの定理で表せ。",
+    "answer": "\\(P(A_j\\mid B)=\\frac{P(B\\mid A_j)P(A_j)}{\\sum_{i=1}^k P(B\\mid A_i)P(A_i)}\\)",
+    "explanation": "分子はA_jとBの同時確率、分母はBの全確率。事前確率と尤度を掛けた後に正規化する。",
+    "tags": [
+      "ベイズの定理",
+      "公式暗記"
+    ],
+    "family_id": "確率/ベイズの定理",
+    "variant": "formula_recall_posterior",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0028",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "有限個の値 \\(x_i\\) を確率 \\(p_i\\) で取る離散確率変数 \\(X\\) の期待値を表せ。",
+    "answer": "\\(E[X]=\\sum_i x_ip_i\\)",
+    "explanation": "確率を重みとした加重平均。確率の総和は1である。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall_discrete",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0029",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "密度 \\(f(x)\\) を持ち有限な絶対一次モーメントを持つ連続確率変数 \\(X\\) の期待値を積分で表せ。",
+    "answer": "\\(E[X]=\\int_{-\\infty}^{\\infty}xf(x)\\,dx\\)",
+    "explanation": "離散の確率加重和に対応する積分。密度そのものを平均するわけではない。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall_continuous",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0030",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "有限の期待値を持つ \\(X,Y\\) と定数 \\(a,b,c\\) について \\(E[aX+bY+c]\\) を表せ。",
+    "answer": "\\(aE[X]+bE[Y]+c\\)",
+    "explanation": "期待値は線形である。XとYの独立性は不要。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall_linearity",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0031",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限二次モーメントを持つ確率変数 \\(X\\) の分散を、一次・二次の原点周りのモーメントで表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=E[X^2]-(E[X])^2\\)",
+    "explanation": "平均との差の二乗の期待値を展開した式。期待値の二乗を引く。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall_moment",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0032",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限分散の確率変数 \\(X\\) と定数 \\(a,b\\) について \\(\\operatorname{Var}(aX+b)\\) の公式は？",
+    "answer": "\\(a^2\\operatorname{Var}(X)\\)",
+    "explanation": "定数の加算は散らばりを変えない。倍率aは偏差をa倍するため分散はaの二乗倍。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall_affine",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0033",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限二次モーメントを持つ2変数 \\(X,Y\\) の和の分散を共分散を使って表せ。",
+    "answer": "\\(\\operatorname{Var}(X+Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)+2\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "和の偏差を二乗すると交差項が二つ現れる。独立なら共分散はゼロになる。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall_sum",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0034",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限二次モーメントを持つ2変数 \\(X,Y\\) の差の分散を共分散も含めて表せ。",
+    "answer": "\\(\\operatorname{Var}(X-Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)-2\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "差でもYの分散は加算される。交差項だけが負になる。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall_difference",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0035",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "共分散",
+    "type": "formula",
+    "question": "有限二次モーメントを持つ \\(X,Y\\) の母共分散を \\(E[XY],E[X],E[Y]\\) で表せ。",
+    "answer": "\\(\\operatorname{Cov}(X,Y)=E[XY]-E[X]E[Y]\\)",
+    "explanation": "偏差の積の期待値を展開した公式。独立ならゼロだが、逆は一般に成立しない。",
+    "tags": [
+      "共分散",
+      "公式暗記"
+    ],
+    "family_id": "確率/共分散",
+    "variant": "formula_recall_moment",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0036",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ベルヌーイ分布",
+    "type": "formula",
+    "question": "成功を1、失敗を0とし、成功確率 \\(p\\) のベルヌーイ変数の期待値を答えよ。",
+    "answer": "\\(E[X]=p\\)",
+    "explanation": "成功時の値1と失敗時の値0を各確率で重み付けするとpになる。",
+    "tags": [
+      "ベルヌーイ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ベルヌーイ分布",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0037",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "formula",
+    "question": "成功確率 \\(p\\) の独立ベルヌーイ試行を \\(n\\) 回行ったときの成功数 \\(X\\) の平均を答えよ。",
+    "answer": "\\(E[X]=np\\)",
+    "explanation": "成功数はn個のベルヌーイ変数の和であり、各期待値pを加える。",
+    "tags": [
+      "二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0038",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン分布",
+    "type": "formula",
+    "question": "単位区間内の発生回数が母数 \\(\\lambda>0\\) のポアソン分布に従うとき、その回数の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\lambda\\)",
+    "explanation": "ポアソン分布は期待値と分散が同じ母数になる。標準偏差はその平方根。",
+    "tags": [
+      "ポアソン分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ポアソン分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0039",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "一様分布",
+    "type": "formula",
+    "question": "連続一様分布 \\(U(a,b)\\)（\\(a<b\\)）の期待値を端点で表せ。",
+    "answer": "\\(E[X]=\\frac{a+b}{2}\\)",
+    "explanation": "密度は区間内で一定で、中心について対称である。区間の長さではなく中点が平均。",
+    "tags": [
+      "一様分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/一様分布",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0040",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率母数 \\(\\lambda>0\\) の指数分布の平均待ち時間を式で答えよ。",
+    "answer": "\\(E[X]=\\frac1\\lambda\\)",
+    "explanation": "率が大きいほど待ち時間は短い。尺度母数を用いる記法ではその尺度が平均になる。",
+    "tags": [
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  }
+]
