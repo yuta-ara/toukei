@@ -1,0 +1,420 @@
+[
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0003",
+    "question_sha256": "333cfa4cc9580cace6baaf9980f0ce29a626491a5223ea706bc3c5896f7bf03e",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "局所管理の目的を問う既存候補STAT-JP-20261212-0053および#8末尾0112と同一目的。土地への場面置換のみ。先行main候補を優先。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：ブロック内で似た肥沃度を揃え、処理間比較からブロック差を除く局所管理。精度改善は目的であって必ず改善するとの断言ではない。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：局所管理の目的を問う既存候補STAT-JP-20261212-0053および#8末尾0112と同一目的。土地への場面置換のみ。先行main候補を優先。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0005",
+    "question_sha256": "47b437a8f6317f4ff27678d8d454e32ead734173035c9c4dca35c7817b9fe729",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：反実仮想の無処置結果が観測されず、自然回復や併用治療との識別が不能。全員改善は因果効果の十分条件でない。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：対照なしで全員改善したという観察から効果を断定できない理由を問う。STAT-COV2-20261212-0097は対照群の一般目的、こちらは因果推論の誤りへの適用。自然回復・他治療の説明が具体的。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0006",
+    "question_sha256": "5a16038366144fa27d484bbff8184d99a4a9932273188dd425144e58129a4aad",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：無作為化は割付と交絡因子の関連を期待上抑え、評価者盲検は測定・評価バイアスを抑制する。操作の主目的の区別は妥当。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：割付時の偏りと評価時の偏りを区別する比較問題。STAT-R20261212-2-090とSTAT-AR2-20261212-100は盲検のみ、STAT-UNDER2-A-0097は割付隠蔽。比較目的が別。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0007",
+    "question_sha256": "0b27a4516595f106b00954e480c1c25ffc5f5d24276ff531c3af95b65f3d4908",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "STAT-JP-APPLIED-P1-20261212-058は処置と時間の交絡、#6末尾0156は処置とブロックの交絡。完全に重なる時間帯の例は同一識別問題。先行main候補を代表にする。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：機械指示変数と時間帯指示変数が一致し、両者を含む回帰の列が線形従属。別々の効果を識別できない。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：STAT-JP-APPLIED-P1-20261212-058は処置と時間の交絡、#6末尾0156は処置とブロックの交絡。完全に重なる時間帯の例は同一識別問題。先行main候補を代表にする。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0008",
+    "question_sha256": "1b1da5bb975a225c00a58e2fa73a7974e42d070f95adfa66de4d032a1298e844",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 16
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：操作変数が温度、設定値の集合が低・中・高。因子と水準の定義に一致。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：操作する要因とその設定値を一例で区別する。STAT-0092は交互作用、STAT-AP-A7F3-GP1-069は組合せ数。定義を再生する概念目的は別。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0009",
+    "question_sha256": "e0eec9d57deb6d5b069ed2521f5daca06df9a3f455f52d87b5f3df1d290a247a",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 16
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：観測する結果Yが表面粗さ、操作変数Xが時間・圧力。応答変数の特定は一意。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：応答を表面粗さ、因子を研磨時間と圧力と特定する。候補中の目的変数関連は回帰・GLMの尺度や係数が主題であり、実験の応答特定と異なる。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0011",
+    "question_sha256": "a70c304a1d4d9f0eef3399019e7a46692be9f0ab79d50cab98a2a9455f64885a",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "STAT-JP-BULK-0174の反復で誤差推定する目的を否定形で問うもの。STAT-0166も反復の役割を説明する。新しい学習目的が薄く、代表を優先。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：一元配置で各水準1観測なら誤差自由度N-k=0。モデルによる別の誤差推定があり得るため『場合がある』も適切。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：STAT-JP-BULK-0174の反復で誤差推定する目的を否定形で問うもの。STAT-0166も反復の役割を説明する。新しい学習目的が薄く、代表を優先。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0018",
+    "question_sha256": "ba6781934151db2f35eb95893ab708b23f3efa2f0931c7dc30427ae230e255de",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 16
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：同じ12人の前後の差D_iを各1つ作り、差の標本サイズn=12。元の測定数24とは別。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：12人の完全な前後測定から差を12個得る具体的な標本サイズ計算。STAT-0157は差のt統計量、STAT-COV2-20261212-0071はペア破壊、STAT-UNDER2-A-0077は欠測。計算は易しいため範囲点を1減点。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0020",
+    "question_sha256": "6eb8aba718db407778849c01dd83bfd95cce460da6584ef1dd3b2a0dca179f6e",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "#9第4バッチ0045の6人から3人の割付パターン数と組合せ数の値替え。後者は続く置換検定の設問と連動するため代表を後者に選定する。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642693272）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：処理群と対照群はラベル付き。処理群4人の選択数8!/(4!4!)=70。対照群は補集合なので2で割らない。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：#9第4バッチ0045の6人から3人の割付パターン数と組合せ数の値替え。後者は続く置換検定の設問と連動するため代表を後者に選定する。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0021",
+    "question_sha256": "b075c308817208c5026abac8d1d0fbe2d1da9112179b9e94c358754bd4424741",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：独立正規等分散の3群平均を比較するF検定は一元配置ANOVA。H0: μ1=μ2=μ3。複数の個別t検定を使う必要はない。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：独立・正規・等分散を条件に3群平均比較の手法を選ぶ。STAT-JP-BULK-0171は定義、0172は変動比の意味・意義であり、手法選択の問いとして独立。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0022",
+    "question_sha256": "534654061c55c3be30706403acec81b8e49e82efded1e754791ea64da65c3470",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：通常のF検定はH0:すべての群の母平均が等しい、を検定。等分散はモデルの仮定であり検定対象ではない。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：母分散の等しさという誤解を母平均の等しさと訂正。STAT-AR1-20261212-051とSTAT-AP-A7F3-GP1-067はなぜ変動比で平均差を評価できるかという機構、こちらは検定対象の識別。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0023",
+    "question_sha256": "90a71dc6b21a4658163c0f22e404597289092aa711918b90e648c39e44c3d512",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：SSB=Σ n_j(ȳ_j−ȳ)^2。重み付き群平均の全平均からの偏差の二乗和で、群間の変動を表す。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：群間平方和を群平均と全体平均の差として説明、群サイズの重みも明示。#6末尾0152は重みを無視するかの限定、STAT-R20261212-P1-071は有意性に必要な比較。意味を答える目的が別。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0024",
+    "question_sha256": "eb079d8a67589b4d51e488903ce2ac053ac7b3ff0cc71f9a95973088809c7e77",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "STAT-R20261212-P1-072は各観測値から所属群平均を引くことをそのまま問う。級が異なるだけで同一目的。先行main候補を優先。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：SSW=Σ_jΣ_i(y_ij−ȳ_j)^2。所属群の平均を引くので群平均間のずれは除外される。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：STAT-R20261212-P1-072は各観測値から所属群平均を引くことをそのまま問う。級が異なるだけで同一目的。先行main候補を優先。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0025",
+    "question_sha256": "c8fa366ac9f49d62447f78a951793938a1ecf2f99dcdebd6196babd3fd98dffa",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "STAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0171と全群標本平均が等しい・群内平方和正・F=0の条件と解答が一致。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：全群平均が同一ならSSB=0、群間自由度>0でMSB=0。MSW>0が問題に明示されるためF=0。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：STAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0171と全群標本平均が等しい・群内平方和正・F=0の条件と解答が一致。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0028",
+    "question_sha256": "ca3f6e60e10f0a56eeee7f97a4c65cca1ba04d2addb59fdf4aac67909ad7eeed",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "STAT-UNDER1-A-0081と検定結果から厳密な群平均同一を証明できないという学習目的が近く、一般の非棄却の解釈の単純適用。代表を一つにする。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：非棄却は等値性の証明でない。真に異なる母平均があっても有限の検出力により非棄却が起こり得る。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：STAT-UNDER1-A-0081と検定結果から厳密な群平均同一を証明できないという学習目的が近く、一般の非棄却の解釈の単純適用。代表を一つにする。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0029",
+    "question_sha256": "32f4092e2dee2852c07d0a89e2d8bc0fba414b57b1e1e674d110ec6f40f0a68f",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：通常の一元配置等分散モデルでH0のもとE(SSB)=(k−1)σ²、E(SSW)=(N−k)σ²。各自由度で割れば同じ分散を推定する量になる。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：F比の平方和を自由度で割る理由を問う。STAT-JP-BULK-0056は平均推定後の自由度制約、STAT-0196はFの数値計算。平均平方を使う統計的理由が別。通常の一元配置・等分散を問題で明示するとさらに明確。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0030",
+    "question_sha256": "a98f0f3a2aa2baa5cc701fc48cdecc2a7e1e4d550f58b03d07497738abb4b109",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 0
+    },
+    "blockers": [
+      "STAT-JP-APPLIED-P1-20261212-053とSTAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0179は同一対象の反復を独立扱いできない理由を問う。独立性の同一学習目的。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：同じ人の3測定は被験者内共通要因により相関し得る。独立群ANOVAの独立性は通常保証されず、反復測定設計を考慮する。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：STAT-JP-APPLIED-P1-20261212-053とSTAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0179は同一対象の反復を独立扱いできない理由を問う。独立性の同一学習目的。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0031",
+    "question_sha256": "f3747815bf5b88b574fa5b78ac14b352e8417e747525a21c64d7afe737c4d5d0",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：群条件付き誤差の正規性と周辺分布の正規性は別。異なる平均の正規分布の混合は一般に正規でない。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：一元配置の群内誤差正規性と全群を混ぜた分布を区別。STAT-AR1-20261212-010は正規分布の混合自体の性質であり、モデル仮定と観測ヒストグラムの区別を学ぶ点が異なる。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0032",
+    "question_sha256": "9ffa2e50684770478d04619c8870235fb3b4c5b638e2d175625f6ed4d1540c61",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：2独立群でSSB=n1n2/(n1+n2)(ȳ1−ȳ2)^2、MSW=プール分散。F=t²、自由度(1,N−2)。同じ有意水準で両側tと上側Fの棄却判断は一致。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：2群の等分散t検定と一元配置ANOVAの等価性を問う。#2末尾0067は回帰のFと傾きt、0040は同一関係の値代入だけのため後者を除外して本問を代表とする。同一有意水準は通常の比較として補足推奨。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0033",
+    "question_sha256": "de5fb92d3bfa9c073522a43ff313f26c112483f1ec1cc4b29c623cfa8474cb82",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 12,
+      "learning": 0
+    },
+    "blockers": [
+      "#9第3バッチ0072は全体F有意後の無補正比較で家族単位誤り率を制御できるかを問う。同一多重性目的。2級詳細範囲に多重比較の明記なし、準1級候補を優先。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：複数の真の帰無仮説の各5%検定では少なくとも1件誤棄却する確率を5%に保証できない。全体F検定後でも部分帰無の誤棄却を一般に制御できないため『高まり得る』は妥当。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：#9第3バッチ0072は全体F有意後の無補正比較で家族単位誤り率を制御できるかを問う。同一多重性目的。2級詳細範囲に多重比較の明記なし、準1級候補を優先。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0035",
+    "question_sha256": "bdc363b543abde50e1e712e6c38ac768298d854d4d69b80ba687c119b661374a",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "本番STAT-0196が既に群間・群内自由度とFの計算を含む。群数と観測数の置換による部分計算だけで増やさない。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：4非空群の群間自由度k−1=3、群内自由度Σ(n_j−1)=24−4=20。合計23=N−1とも一致。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：本番STAT-0196が既に群間・群内自由度とFの計算を含む。群数と観測数の置換による部分計算だけで増やさない。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0040",
+    "question_sha256": "4e3c50657b2b2218ada1157bf0e51b5021489689417394aca45c36cc38a59b54",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 0
+    },
+    "blockers": [
+      "同バッチ0032を代表に選定。F=t²の一回の数値代入のみで学習価値が重なる。"
+    ],
+    "reason": "独立数理担当 math-20261212-1144-3bdb72ce-8f22-4c5d-b609-66a7a1d2c892（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7642707972）の実計算SHA-256・数学30点と旧記録・対象blobを照合。数理根拠：同じデータの2群等分散モデルでF=t²。(-2.3)^2=5.29、符号は消える。。独立教材担当 qa-20261212-a6710f23-0c8d-4a37-9ba2-0618dd6e9a4f（https://github.com/yuta-ara/toukei/pull/2#issuecomment-7643306428）：同バッチ0032を代表に選定。F=t²の一回の数値代入のみで学習価値が重なる。。公式2級202409版のリンク先2018/12/14詳細表（実験計画・仮説検定等）照合。データのみ、静的記法確認、実描画未実施（v3.1後追い可）。",
+    "revision_plan": "同一学習目的の代表を保持し、必要なら異なる学習目的の新候補として再設計。旧ハッシュの承認は不可。"
+  }
+]
