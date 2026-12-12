@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-001",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "多項分布",
+    "type": "concept",
+    "question": "一定人数を互いに排反な3種類に分類すると各種類の人数が負に相関し得る理由は何か。",
+    "answer": "人数の総和が固定されているため。",
+    "explanation": "一種類の人数が増えると他の種類に割り当てられる人数が減る。多項分布では異なるカテゴリの共分散は負になる。",
+    "tags": [
+      "確率分布",
+      "多項分布"
+    ],
+    "family_id": "確率分布/多項分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-002",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "多項分布",
+    "type": "concept",
+    "question": "多項分布のカテゴリのうち二つを一つにまとめた場合、その新カテゴリの確率はどうなるか。",
+    "answer": "元の二カテゴリの確率の和。",
+    "explanation": "排反な分類を統合するので加法定理が適用される。",
+    "tags": [
+      "確率分布",
+      "多項分布"
+    ],
+    "family_id": "確率分布/多項分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-003",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "条件付き独立",
+    "type": "concept",
+    "question": "二変数が第三の変数で条件付けると独立になる場合、条件を外しても独立か。",
+    "answer": "一般には独立でない。",
+    "explanation": "共通原因などを混合すると周辺分布で依存が生じることがある。",
+    "tags": [
+      "確率分布",
+      "条件付き独立"
+    ],
+    "family_id": "確率分布/条件付き独立",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-004",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "混合分布",
+    "type": "concept",
+    "question": "各工場の製造寸法の分散が同じでも、全工場をまとめると分散が大きくなる理由は何か。",
+    "answer": "工場間平均のばらつきが加わるため。",
+    "explanation": "全分散公式では群内分散の平均に群間平均の分散が加算される。",
+    "tags": [
+      "確率分布",
+      "混合分布"
+    ],
+    "family_id": "確率分布/混合分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-005",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "順序統計量",
+    "type": "concept",
+    "question": "独立同分布の標本の最大値が母分布の上側に寄るのはなぜか。",
+    "answer": "多数の観測のうち最大のものを選ぶから。",
+    "explanation": "最大値がx以下となる確率は\\(F(x)^n\\) で、標本数が増えると同じxに対して小さくなる。",
+    "tags": [
+      "確率分布",
+      "順序統計量"
+    ],
+    "family_id": "確率分布/順序統計量",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-006",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "順序統計量",
+    "type": "concept",
+    "question": "標本の中央値の分布を考えるとき、ある値xより小さい観測数に着目する理由は何か。",
+    "answer": "中央値の大小を順位から判定できるため。",
+    "explanation": "独立同分布の連続標本ではx以下の個数が成功確率F(x)の二項分布に従う。",
+    "tags": [
+      "確率分布",
+      "順序統計量"
+    ],
+    "family_id": "確率分布/順序統計量",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-007",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "積率",
+    "type": "concept",
+    "question": "平均と分散が等しい二つの分布を区別するために三次以上の積率を調べる理由は何か。",
+    "answer": "非対称性や尾など形状の違いを捉えるため。",
+    "explanation": "最初の二つの積率だけで分布全体が決まるとは限らない。",
+    "tags": [
+      "確率分布",
+      "積率"
+    ],
+    "family_id": "確率分布/積率",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-008",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "確率不等式",
+    "type": "concept",
+    "question": "チェビシェフの不等式による確率上限を正規分布の正確な尾確率と同一視できない理由は何か。",
+    "answer": "分布形を使わない保守的な上限だから。",
+    "explanation": "有限分散の広い分布に成立するが、その境界が各分布で達成されるわけではない。",
+    "tags": [
+      "確率分布",
+      "確率不等式"
+    ],
+    "family_id": "確率分布/確率不等式",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-009",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "対数正規分布",
+    "type": "concept",
+    "question": "対数正規分布の対数尺度の平均を指数変換すれば元尺度の平均になるか。",
+    "answer": "ならない。",
+    "explanation": "\\(\\exp(E[\\log X])\\) は幾何平均に対応する。元尺度の平均は対数分散の影響も受ける。",
+    "tags": [
+      "確率分布",
+      "対数正規分布"
+    ],
+    "family_id": "確率分布/対数正規分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-010",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "確率過程",
+    "type": "concept",
+    "question": "一定率ポアソン過程で互いに重ならない時間区間の発生件数はどう関係するか。",
+    "answer": "独立である。",
+    "explanation": "独立増分の仮定により、ある区間の件数は別の区間の件数に影響しない。",
+    "tags": [
+      "確率過程",
+      "確率過程"
+    ],
+    "family_id": "確率過程/確率過程",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-011",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "推定量",
+    "type": "concept",
+    "question": "パラメータが0以上という制約を無視した推定値が負になったとき、0に切り上げる操作で不偏性は保存されるか。",
+    "answer": "一般には保存されない。",
+    "explanation": "負の推定値だけを変更する非対称な操作なので期待値が変わる。",
+    "tags": [
+      "統計的推測",
+      "推定量"
+    ],
+    "family_id": "統計的推測/推定量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-012",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ラオ・ブラックウェル化",
+    "type": "concept",
+    "question": "推定量を十分統計量で条件付けた期待値に置き換えると、元の推定量の期待値はどうなるか。",
+    "answer": "変わらない。",
+    "explanation": "全期待値の公式により期待値が保存される。分散は増加しない。",
+    "tags": [
+      "統計的推測",
+      "ラオ・ブラックウェル化"
+    ],
+    "family_id": "統計的推測/ラオ・ブラックウェル化",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-013",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "完全性",
+    "type": "concept",
+    "question": "十分性に加え完全性が成立する統計量が不偏推定に役立つ理由は何か。",
+    "answer": "最小分散不偏推定量の一意性を保証できるため。",
+    "explanation": "完全十分統計量の不偏関数はレーマン・シェッフェの定理により一意な最小分散不偏推定量になる。",
+    "tags": [
+      "統計的推測",
+      "完全性"
+    ],
+    "family_id": "統計的推測/完全性",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-014",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "concept",
+    "question": "測定精度を落として観測値を丸めると母数に関する情報が一般に増えないのはなぜか。",
+    "answer": "丸めで元の観測情報の一部が失われるため。",
+    "explanation": "丸め後の観測は元の観測から得られる関数であり、正則条件下では情報量は増加しない。",
+    "tags": [
+      "統計的推測",
+      "フィッシャー情報量"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-015",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "concept",
+    "question": "正規分布の平均と分散を同時推定するとき、最尤分散の分母がnであっても問題ない理由は何か。",
+    "answer": "最尤性と不偏性は別の基準だから。",
+    "explanation": "尤度を最大にする分散は偏差平方和をnで割る。不偏推定量の分母n-1とは目的が異なる。",
+    "tags": [
+      "統計的推測",
+      "最尤推定"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-016",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "推定方程式",
+    "type": "concept",
+    "question": "モーメント法で理論平均が母数について単調でない場合、どんな問題が起き得るか。",
+    "answer": "同じ標本平均に複数の母数解が対応する。",
+    "explanation": "モーメント条件だけでは母数を識別できない場合があり、他の条件が必要となる。",
+    "tags": [
+      "統計的推測",
+      "推定方程式"
+    ],
+    "family_id": "統計的推測/推定方程式",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-017",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "区間推定",
+    "type": "concept",
+    "question": "分散が正でなければならない母数に対しワルド型区間が負の値を含む場合、どう考えるか。",
+    "answer": "近似や母数尺度を再検討する。",
+    "explanation": "正規近似は母数の値域を自動的に守らない。対数尺度や尤度に基づく区間などが候補となる。",
+    "tags": [
+      "統計的推測",
+      "区間推定"
+    ],
+    "family_id": "統計的推測/区間推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-018",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "検定理論",
+    "type": "concept",
+    "question": "帰無仮説が複合仮説の場合、有意水準を保証するためどの帰無母数を考慮する必要があるか。",
+    "answer": "帰無仮説に含まれる全ての母数。",
+    "explanation": "第一種過誤確率の上限が設定水準以下になるよう検定を設計する。",
+    "tags": [
+      "統計的推測",
+      "検定理論"
+    ],
+    "family_id": "統計的推測/検定理論",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-019",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "検定理論",
+    "type": "concept",
+    "question": "検定で同じデータを見ながら標本収集を繰り返し止めると何が問題になるか。",
+    "answer": "通常の固定標本検定の第一種過誤率が保たれなくなることがある。",
+    "explanation": "有意になるまで繰り返し判定することで誤棄却の機会が増える。逐次検定用の規則が必要である。",
+    "tags": [
+      "統計的推測",
+      "検定理論"
+    ],
+    "family_id": "統計的推測/検定理論",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-020",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "決定理論",
+    "type": "concept",
+    "question": "誤判定の損失が偽陽性と偽陰性で大きく異なる場合、正解率最大の判定規則が最適とは限らない理由は何か。",
+    "answer": "損失の重みを考慮していないため。",
+    "explanation": "期待損失最小化では各誤判定の確率と損失を掛けて比較する。",
+    "tags": [
+      "統計的推測",
+      "決定理論"
+    ],
+    "family_id": "統計的推測/決定理論",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-021",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "重回帰",
+    "type": "concept",
+    "question": "他の説明変数を固定するという偏回帰係数の解釈が、現実にその条件を実現できることを保証するか。",
+    "answer": "保証しない。",
+    "explanation": "強い依存関係がある変数では実際に一方だけ変化させる条件が観測範囲に存在しない場合がある。",
+    "tags": [
+      "回帰分析",
+      "重回帰"
+    ],
+    "family_id": "回帰分析/重回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-022",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ダミー変数",
+    "type": "concept",
+    "question": "基準カテゴリを変更した重回帰で予測値は変わるか。",
+    "answer": "同じモデル空間なら変わらない。",
+    "explanation": "係数の表現と比較対象が変わるだけで、各カテゴリに対する適合値は同じである。",
+    "tags": [
+      "回帰分析",
+      "ダミー変数"
+    ],
+    "family_id": "回帰分析/ダミー変数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-023",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "重み付き最小二乗法",
+    "type": "concept",
+    "question": "測定精度が異なる観測に逆分散を重みとして使う理由は何か。",
+    "answer": "精度の高い観測を重視するため。",
+    "explanation": "独立で条件付き分散が既知なら逆分散重みは誤差分散を考慮した効率的な線形推定につながる。",
+    "tags": [
+      "回帰分析",
+      "重み付き最小二乗法"
+    ],
+    "family_id": "回帰分析/重み付き最小二乗法",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-024",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化最小二乗法",
+    "type": "concept",
+    "question": "同一装置の連続測定の誤差に相関があるとき、一般化最小二乗法は何を考慮するか。",
+    "answer": "誤差の共分散行列。",
+    "explanation": "独立等分散を仮定せず、誤差間の相関も含めた二次形式を最小化する。",
+    "tags": [
+      "回帰分析",
+      "一般化最小二乗法"
+    ],
+    "family_id": "回帰分析/一般化最小二乗法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-025",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "回帰診断",
+    "type": "concept",
+    "question": "回帰の外れ値を削除した結果だけを報告することが望ましくない理由は何か。",
+    "answer": "結論が削除の判断に依存するか分からなくなるため。",
+    "explanation": "データの妥当性を調査し、含めた場合と除いた場合の感度分析を示すとよい。",
+    "tags": [
+      "回帰分析",
+      "回帰診断"
+    ],
+    "family_id": "回帰分析/回帰診断",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-026",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "concept",
+    "question": "二値データである説明変数が陽性と陰性を完全に分離する場合、通常の最尤係数に何が起き得るか。",
+    "answer": "有限な最尤推定値が存在しなくなる。",
+    "explanation": "係数を極端に大きくすると予測が観測に近づき続け、尤度の最大が有限点にない。",
+    "tags": [
+      "回帰分析",
+      "ロジスティック回帰"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-027",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化線形モデル",
+    "type": "concept",
+    "question": "デビアンスを使うモデル適合度の評価では基準として何を用いるか。",
+    "answer": "飽和モデルの最大尤度。",
+    "explanation": "観測を最大限再現する飽和モデルと対象モデルの対数尤度差から適合の不足を評価する。",
+    "tags": [
+      "回帰分析",
+      "一般化線形モデル"
+    ],
+    "family_id": "回帰分析/一般化線形モデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-028",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ポアソン回帰",
+    "type": "concept",
+    "question": "対数リンクを用いたポアソン回帰で係数が負の場合、他条件一定で発生率はどの方向に変化するか。",
+    "answer": "低下する。",
+    "explanation": "説明変数1単位増加で平均は\\(\\exp(\\beta)\\) 倍となり、負の係数なら倍率は1未満である。",
+    "tags": [
+      "回帰分析",
+      "ポアソン回帰"
+    ],
+    "family_id": "回帰分析/ポアソン回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-029",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "モデル選択",
+    "type": "concept",
+    "question": "目的変数を対数変換したモデルと元尺度のモデルのAICをそのまま比較してよいか。",
+    "answer": "原則として比較には注意が必要。",
+    "explanation": "同じ観測尺度の尤度で比較する必要があり、変数変換のヤコビアン補正などが必要になる。",
+    "tags": [
+      "回帰分析",
+      "モデル選択"
+    ],
+    "family_id": "回帰分析/モデル選択",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-030",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "予測評価",
+    "type": "concept",
+    "question": "分類モデルで偽陰性の損失が特に大きい場合、陽性判定閾値を下げるとどんな交換関係が生じるか。",
+    "answer": "感度が高まる一方で偽陽性率も高まり得る。",
+    "explanation": "陽性と判定する範囲が広がるため、見逃しは減るが誤警報も増え得る。",
+    "tags": [
+      "回帰分析",
+      "予測評価"
+    ],
+    "family_id": "回帰分析/予測評価",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-031",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "固有値が同じ二つの主成分の軸方向は一意に決まるか。",
+    "answer": "一意とは限らない。",
+    "explanation": "重複固有値に対応する固有空間内で直交基底を回転しても分散は変わらない。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-032",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "一部の主成分だけで元のデータを再構成すると失われるものは何か。",
+    "answer": "除外した主成分方向の情報。",
+    "explanation": "低次元近似では小さい固有値に対応する変動などを捨てる。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-033",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "concept",
+    "question": "斜交回転を用いた場合、因子同士が無相関である必要はあるか。",
+    "answer": "ない。",
+    "explanation": "斜交回転は因子間の相関を許すため、関連する潜在概念を表せる。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-034",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "concept",
+    "question": "標本相関がほぼ全て0のデータで共通因子を抽出しにくい理由は何か。",
+    "answer": "共通変動を説明する根拠が乏しいため。",
+    "explanation": "因子分析は観測変数間の共分散構造を少数の潜在因子で説明する。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-035",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "マハラノビス距離",
+    "type": "concept",
+    "question": "強い正相関を持つ二変量で、相関の方向に沿う偏差とそれに直交する偏差は同じ距離になるか。",
+    "answer": "一般に異なる。",
+    "explanation": "分散が大きい方向のずれは小さく、分散が小さい方向のずれは大きく評価される。",
+    "tags": [
+      "多変量解析",
+      "マハラノビス距離"
+    ],
+    "family_id": "多変量解析/マハラノビス距離",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-036",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "concept",
+    "question": "k-means法でクラスター数を増やすと最適な群内平方和が減ることだけで最適群数を決められない理由は何か。",
+    "answer": "群数を増やすほど適合は良くなるため。",
+    "explanation": "各点を一群にすれば平方和は0になるので解釈性や分離度も考慮する。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-037",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "concept",
+    "question": "極端な外れ値があるとk-means法の中心が影響を受けやすい理由は何か。",
+    "answer": "中心が平均であり二乗距離を使うため。",
+    "explanation": "遠い点の二乗距離の寄与が大きく、中心を引き寄せることがある。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-038",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "多次元尺度構成法",
+    "type": "concept",
+    "question": "対象間距離だけが与えられたとき、低次元の点配置として可視化する手法は何か。",
+    "answer": "多次元尺度構成法。",
+    "explanation": "対象間の距離や非類似度を低次元空間で可能な限り再現する。",
+    "tags": [
+      "多変量解析",
+      "多次元尺度構成法"
+    ],
+    "family_id": "多変量解析/多次元尺度構成法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-039",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "concept",
+    "question": "第一正準相関が高ければ、二組の変数のすべてが強く関連しているといえるか。",
+    "answer": "いえない。",
+    "explanation": "最も相関の高い線形結合の組が存在することを示すだけで、残りの方向の関連は弱い場合がある。",
+    "tags": [
+      "多変量解析",
+      "正準相関分析"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-040",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "concept",
+    "question": "判別モデルの学習データ上の分類誤りが少なくても新データで誤りが増える理由は何か。",
+    "answer": "過剰適合や分布の変化。",
+    "explanation": "学習に用いたデータへの適合度だけでは一般化性能を保証できない。",
+    "tags": [
+      "多変量解析",
+      "判別分析"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-041",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "自己共分散",
+    "type": "concept",
+    "question": "弱定常系列の自己共分散が時間原点に依存しないことをどう解釈するか。",
+    "answer": "同じラグなら観測時点によらず共分散が同じ。",
+    "explanation": "時刻tとt+hの共分散はラグhだけの関数となる。",
+    "tags": [
+      "時系列",
+      "自己共分散"
+    ],
+    "family_id": "時系列/自己共分散",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-042",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "可逆性",
+    "type": "concept",
+    "question": "MAモデルに可逆性の条件を課すと何が可能になるか。",
+    "answer": "観測の過去からショックを安定的に表現できる。",
+    "explanation": "無限AR表現などを通じて過去の観測によるイノベーションの復元を扱える。",
+    "tags": [
+      "時系列",
+      "可逆性"
+    ],
+    "family_id": "時系列/可逆性",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-043",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "concept",
+    "question": "定常AR(1)で係数が負の場合、自己相関の符号はラグとともにどう変わるか。",
+    "answer": "正負が交互に変化する。",
+    "explanation": "ラグhの自己相関は係数のh乗となり、奇数ラグでは負、偶数ラグでは正になる。",
+    "tags": [
+      "時系列",
+      "ARモデル"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-044",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARIMAモデル",
+    "type": "concept",
+    "question": "定常な白色雑音を不要に差分するとどんな現象が生じるか。",
+    "answer": "隣接差分間に負の自己相関が生じる。",
+    "explanation": "差分は一つの雑音を隣接する差分で逆符号に共有するため、過剰差分に注意する。",
+    "tags": [
+      "時系列",
+      "ARIMAモデル"
+    ],
+    "family_id": "時系列/ARIMAモデル",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-045",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "時系列予測",
+    "type": "concept",
+    "question": "時系列の点予測が安定していても予測期間が長くなると区間を広げることが多い理由は何か。",
+    "answer": "将来の未知ショックが累積するため。",
+    "explanation": "モデルによって予測誤差分散が増えたり長期分散に近づいたりする。",
+    "tags": [
+      "時系列",
+      "時系列予測"
+    ],
+    "family_id": "時系列/時系列予測",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-046",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "時系列分解",
+    "type": "concept",
+    "question": "毎年の季節パターンが変化する系列では前年同月との差だけで季節性を完全に除けるか。",
+    "answer": "完全には除けない。",
+    "explanation": "季節差分が消すのは同じ周期で繰り返す一定の加法的成分である。",
+    "tags": [
+      "時系列",
+      "時系列分解"
+    ],
+    "family_id": "時系列/時系列分解",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-047",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "スペクトル分析",
+    "type": "concept",
+    "question": "時系列の特定周波数のスペクトルが大きい場合何を意味するか。",
+    "answer": "その周期付近の変動成分が強い。",
+    "explanation": "スペクトルは分散を周波数ごとの寄与に分けて表現する。",
+    "tags": [
+      "時系列",
+      "スペクトル分析"
+    ],
+    "family_id": "時系列/スペクトル分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-048",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "白色雑音",
+    "type": "concept",
+    "question": "自己相関が0の系列でも二乗値に自己相関が残る場合、何を疑うか。",
+    "answer": "変動の大きさに依存がある可能性。",
+    "explanation": "線形な自己相関がなくても条件付き分散が時間変動する過程はあり得る。",
+    "tags": [
+      "時系列",
+      "白色雑音"
+    ],
+    "family_id": "時系列/白色雑音",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-049",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "時系列予測",
+    "type": "concept",
+    "question": "前日と同じ値を予測するナイーブ法を複雑な時系列モデルの比較対象にする理由は何か。",
+    "answer": "複雑化の実益を検証するため。",
+    "explanation": "単純な基準より精度が改善しなければ複雑なモデルの価値は限定的である。",
+    "tags": [
+      "時系列",
+      "時系列予測"
+    ],
+    "family_id": "時系列/時系列予測",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-050",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "時系列診断",
+    "type": "concept",
+    "question": "ラグ1から複数ラグまでの残差自己相関をまとめて検定する代表的手法は何か。",
+    "answer": "リュング・ボックス検定。",
+    "explanation": "複数の自己相関が同時に0かを検定する。適合モデルの自由度調整に注意する。",
+    "tags": [
+      "時系列",
+      "時系列診断"
+    ],
+    "family_id": "時系列/時系列診断",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-051",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "ブロック計画",
+    "type": "concept",
+    "question": "全ブロックに全処置を含められない場合に用いる実験計画は何か。",
+    "answer": "不完備ブロック計画。",
+    "explanation": "各ブロック内に一部の処置だけを割り付け、ブロック間の情報を利用して処置効果を推定する。",
+    "tags": [
+      "実験計画",
+      "ブロック計画"
+    ],
+    "family_id": "実験計画/ブロック計画",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-052",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "分割区法",
+    "type": "concept",
+    "question": "温度の変更は困難だが測定方法の変更は容易な実験で、異なるランダム化単位を使う理由は何か。",
+    "answer": "実施上の制約に合わせるため。",
+    "explanation": "分割区計画では変更困難因子を主区に割り付け、主区と副区で誤差項を区別する。",
+    "tags": [
+      "実験計画",
+      "分割区法"
+    ],
+    "family_id": "実験計画/分割区法",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-053",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "反復測定",
+    "type": "concept",
+    "question": "同じ対象を複数時点で測定した値を全て独立として扱う問題は何か。",
+    "answer": "対象内の相関を無視すること。",
+    "explanation": "有効な独立情報量を誤認し標準誤差や検定結果が不適切になる場合がある。",
+    "tags": [
+      "実験計画",
+      "反復測定"
+    ],
+    "family_id": "実験計画/反復測定",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-054",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "分散分析",
+    "type": "concept",
+    "question": "群間の標本数が等しくないときに全体平均を求める際、群平均を単純平均すると何が問題か。",
+    "answer": "観測単位の重みが等しくならない。",
+    "explanation": "全体平均は各群の標本数を重みとする平均である。",
+    "tags": [
+      "実験計画",
+      "分散分析"
+    ],
+    "family_id": "実験計画/分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-055",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "分散分析",
+    "type": "concept",
+    "question": "固定効果の分散分析で群の選択自体が研究対象なのに、群を母集団からのランダムな抽出とみなす必要はあるか。",
+    "answer": "ない。",
+    "explanation": "固定効果では指定した水準間の平均差を対象にする。ランダム効果は水準間分散などを対象にする。",
+    "tags": [
+      "実験計画",
+      "分散分析"
+    ],
+    "family_id": "実験計画/分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-056",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "交互作用",
+    "type": "concept",
+    "question": "二因子の効果が相加的なら、一方の効果を他方の水準ごとに描いた線はどうなるか。",
+    "answer": "平均構造上は平行になる。",
+    "explanation": "一方の因子の効果が他方の水準で変わらないので差が一定となる。",
+    "tags": [
+      "実験計画",
+      "交互作用"
+    ],
+    "family_id": "実験計画/交互作用",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-057",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "要因計画",
+    "type": "concept",
+    "question": "高次交互作用を無視できるという仮定が一部実施要因計画で役立つ理由は何か。",
+    "answer": "少ない実験から重要な低次効果を識別しやすくなる。",
+    "explanation": "交絡している効果のうち高次項が小さいとみなせば低次項を解釈できる。",
+    "tags": [
+      "実験計画",
+      "要因計画"
+    ],
+    "family_id": "実験計画/要因計画",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-058",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "実験計画",
+    "type": "concept",
+    "question": "処置の割付順序と装置の経時劣化が重なる場合の問題は何か。",
+    "answer": "処置効果と時間効果の交絡。",
+    "explanation": "順序をランダム化するなどして装置劣化の影響が特定処置に偏らないようにする。",
+    "tags": [
+      "実験計画",
+      "実験計画"
+    ],
+    "family_id": "実験計画/実験計画",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-059",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "多重比較",
+    "type": "concept",
+    "question": "比較する組を結果を見た後で選んだ場合、事前に一組だけ決めた検定と同じ扱いでよいか。",
+    "answer": "よくない。",
+    "explanation": "選択自体がデータに依存するため誤棄却の機会が増え、適切な多重性調整が必要になる。",
+    "tags": [
+      "実験計画",
+      "多重比較"
+    ],
+    "family_id": "実験計画/多重比較",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-060",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "実験計画",
+    "type": "concept",
+    "question": "応答曲面法で中心点を追加する目的の一つは何か。",
+    "answer": "曲率を検出すること。",
+    "explanation": "2水準の端点から推定した一次的関係と中心点の応答を比較し、非線形性を評価できる。",
+    "tags": [
+      "実験計画",
+      "実験計画"
+    ],
+    "family_id": "実験計画/実験計画",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-061",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "階層ベイズ",
+    "type": "concept",
+    "question": "製造ラインごとのデータが少ない場合に階層モデルを使う利点は何か。",
+    "answer": "ライン間で情報を共有できる。",
+    "explanation": "共通の上位分布を通じて少数データのラインの推定が全体傾向へ適度に縮小される。",
+    "tags": [
+      "ベイズ統計",
+      "階層ベイズ"
+    ],
+    "family_id": "ベイズ統計/階層ベイズ",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-062",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前予測分布",
+    "type": "concept",
+    "question": "データ観測前に事前分布からデータを生成して確認する目的は何か。",
+    "answer": "事前設定が現実的な観測値を生むか検討するため。",
+    "explanation": "母数の事前分布と観測モデルを合わせた結果を確認し、非現実的な予測を発見できる。",
+    "tags": [
+      "ベイズ統計",
+      "事前予測分布"
+    ],
+    "family_id": "ベイズ統計/事前予測分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-063",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後予測分布",
+    "type": "concept",
+    "question": "観測済みデータの特徴と事後予測で生成したデータを比較する目的は何か。",
+    "answer": "モデルの適合性を診断すること。",
+    "explanation": "観測した特徴が予測データで再現されにくければモデル構造を再検討する。",
+    "tags": [
+      "ベイズ統計",
+      "事後予測分布"
+    ],
+    "family_id": "ベイズ統計/事後予測分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-064",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前分布",
+    "type": "concept",
+    "question": "弱情報事前分布が広い一様分布と必ず同じではない理由は何か。",
+    "answer": "弱情報は現実的な尺度で極端な母数を抑えることも含むため。",
+    "explanation": "推定を安定化しつつデータの情報を尊重するように設定される。",
+    "tags": [
+      "ベイズ統計",
+      "事前分布"
+    ],
+    "family_id": "ベイズ統計/事前分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-065",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ベイズ推定",
+    "type": "concept",
+    "question": "連続母数を非線形に変換したとき、変換前のMAP推定値を変換しても変換後のMAPと一致するか。",
+    "answer": "一般には一致しない。",
+    "explanation": "密度の最大点はヤコビアンで変わるためMAPは再母数化に対して一般に不変でない。",
+    "tags": [
+      "ベイズ統計",
+      "ベイズ推定"
+    ],
+    "family_id": "ベイズ統計/ベイズ推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-066",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "信用区間",
+    "type": "concept",
+    "question": "事後確率が同じ95%の領域を複数構成できる理由は何か。",
+    "answer": "領域の取り方が一意に定まらないため。",
+    "explanation": "確率質量が0.95になる条件だけではどの尾をどれだけ除くか決まらない。",
+    "tags": [
+      "ベイズ統計",
+      "信用区間"
+    ],
+    "family_id": "ベイズ統計/信用区間",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-067",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "メトロポリス法で提案を全て採択することが必ず優れているわけではない理由は何か。",
+    "answer": "提案の移動幅が小さすぎる可能性がある。",
+    "explanation": "採択率が高くても連鎖の移動が遅ければ分布全体を効率的に探索できない。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-068",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "MCMCのバーンインを除いた後の標本だけを使えば収束が保証されるか。",
+    "answer": "保証されない。",
+    "explanation": "連鎖がまだ初期値に依存する領域にいる可能性があり複数連鎖などで診断する必要がある。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-069",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "ギブスサンプリングが同時分布から直接抽出しなくても利用できる理由は何か。",
+    "answer": "各成分の完全条件付き分布を順次利用するから。",
+    "explanation": "適切な条件下で目的の同時分布を不変分布とするマルコフ連鎖を構成できる。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-070",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ベイズモデル比較",
+    "type": "concept",
+    "question": "ベイズ因子が事前分布の広さに影響される理由は何か。",
+    "answer": "周辺尤度が母数の事前分布で平均された尤度だから。",
+    "explanation": "データに適合しない領域へ多くの事前確率を配分すると平均尤度が下がり得る。",
+    "tags": [
+      "ベイズ統計",
+      "ベイズモデル比較"
+    ],
+    "family_id": "ベイズ統計/ベイズモデル比較",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-071",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "打ち切り",
+    "type": "concept",
+    "question": "右打ち切りの対象者はイベント時刻が欠測しているだけとして全て除外してよいか。",
+    "answer": "よくない。",
+    "explanation": "打ち切り時刻までイベントが生じていないという情報を持つため、生存解析に利用できる。",
+    "tags": [
+      "生存時間解析",
+      "打ち切り"
+    ],
+    "family_id": "生存時間解析/打ち切り",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-072",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "打ち切り",
+    "type": "concept",
+    "question": "体調が悪化した人ほど追跡調査から脱落する場合、通常の生存解析で何を疑うか。",
+    "answer": "情報のある打ち切り。",
+    "explanation": "脱落とイベント時刻が関連し、非情報打ち切りの仮定が破れる可能性がある。",
+    "tags": [
+      "生存時間解析",
+      "打ち切り"
+    ],
+    "family_id": "生存時間解析/打ち切り",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-073",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "生存関数",
+    "type": "concept",
+    "question": "生存曲線が0.5まで低下しない観測期間では中央値生存時間をどう扱うか。",
+    "answer": "観測範囲内で推定できない。",
+    "explanation": "生存確率が50%以下になる時点が観測範囲内に存在しないためである。",
+    "tags": [
+      "生存時間解析",
+      "生存関数"
+    ],
+    "family_id": "生存時間解析/生存関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-074",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "生存関数",
+    "type": "concept",
+    "question": "二群の生存曲線が交差する場合、片方が全期間で良好と断定できるか。",
+    "answer": "できない。",
+    "explanation": "時点によって生存確率の大小が変わるため、比較する期間や指標を明確にする。",
+    "tags": [
+      "生存時間解析",
+      "生存関数"
+    ],
+    "family_id": "生存時間解析/生存関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-075",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "カプラン・マイヤー法",
+    "type": "concept",
+    "question": "打ち切り時点だけではカプラン・マイヤー曲線が下がらない理由は何か。",
+    "answer": "イベントが発生したわけではないため。",
+    "explanation": "打ち切りは以降のリスク集合から対象を除くが、その時点の生存率を直接減少させない。",
+    "tags": [
+      "生存時間解析",
+      "カプラン・マイヤー法"
+    ],
+    "family_id": "生存時間解析/カプラン・マイヤー法",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-076",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "累積ハザード",
+    "type": "concept",
+    "question": "連続時間モデルで累積ハザードが増加すると生存確率はどうなるか。",
+    "answer": "減少する。",
+    "explanation": "\\(S(t)=\\exp(-H(t))\\) なので累積ハザードが増加すると生存確率は小さくなる。",
+    "tags": [
+      "生存時間解析",
+      "累積ハザード"
+    ],
+    "family_id": "生存時間解析/累積ハザード",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-077",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "比例ハザード",
+    "type": "concept",
+    "question": "ハザード比が2であれば観測期間中の死亡確率も必ず2倍か。",
+    "answer": "必ずしも2倍ではない。",
+    "explanation": "ハザードは生存中の瞬間発生率であり累積イベント確率とは異なる。",
+    "tags": [
+      "生存時間解析",
+      "比例ハザード"
+    ],
+    "family_id": "生存時間解析/比例ハザード",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-078",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "比例ハザード",
+    "type": "concept",
+    "question": "Coxモデルの基準ハザードに特定の確率分布を仮定しなくても回帰係数を推定できる仕組みは何か。",
+    "answer": "部分尤度。",
+    "explanation": "イベント時点のリスク集合内で相対的な発生確率を比較し、基準ハザードを相殺する。",
+    "tags": [
+      "生存時間解析",
+      "比例ハザード"
+    ],
+    "family_id": "生存時間解析/比例ハザード",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-079",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "競合リスク",
+    "type": "concept",
+    "question": "別の原因による死亡が目的のイベントを不可能にする場合、何という問題か。",
+    "answer": "競合リスク。",
+    "explanation": "競合イベントが目的イベントの発生機会を奪うため単純な独立打ち切りとして扱うと累積発生率を誤り得る。",
+    "tags": [
+      "生存時間解析",
+      "競合リスク"
+    ],
+    "family_id": "生存時間解析/競合リスク",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-080",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "生存時間解析",
+    "type": "concept",
+    "question": "ある時点を生き残った人に対してさらに一定期間生存する確率は、無条件の生存確率と同じか。",
+    "answer": "一般には異なる。",
+    "explanation": "時点sまで生存した条件下で時点tまで生存する確率は\\(S(t)/S(s)\\) である。",
+    "tags": [
+      "生存時間解析",
+      "生存時間解析"
+    ],
+    "family_id": "生存時間解析/生存時間解析",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-081",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "高所得者が所得を回答しにくく、観測された属性で調整してもその傾向が残る場合の欠測機構は何か。",
+    "answer": "MNAR。",
+    "explanation": "欠測確率が欠測した所得そのものに依存するため、観測情報だけで説明できない。",
+    "tags": [
+      "欠測データ",
+      "欠測機構"
+    ],
+    "family_id": "欠測データ/欠測機構",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-082",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "観測済みの年齢だけが回答率に影響する場合、年齢で条件付けた欠測をどう分類できるか。",
+    "answer": "MAR。",
+    "explanation": "欠測確率が観測済み情報で説明され、条件付け後に未観測値に依存しない。",
+    "tags": [
+      "欠測データ",
+      "欠測機構"
+    ],
+    "family_id": "欠測データ/欠測機構",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-083",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "観測データだけでMARとMNARを一般に確実に区別できるか。",
+    "answer": "できない。",
+    "explanation": "未観測値と欠測確率の関係は直接検証できず追加仮定や感度分析が必要となる。",
+    "tags": [
+      "欠測データ",
+      "欠測機構"
+    ],
+    "family_id": "欠測データ/欠測機構",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-084",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測補完",
+    "type": "concept",
+    "question": "欠測した値を全て平均で補完するとデータの分散にどんな影響が出やすいか。",
+    "answer": "過小評価されやすい。",
+    "explanation": "平均に置き換えた値は偏差が0となり、実際の欠測値の変動を失う。",
+    "tags": [
+      "欠測データ",
+      "欠測補完"
+    ],
+    "family_id": "欠測データ/欠測補完",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-085",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測補完",
+    "type": "concept",
+    "question": "平均補完したデータを通常の完全データとして検定する問題は何か。",
+    "answer": "補完の不確実性を無視すること。",
+    "explanation": "補完値を確定した観測とみなすため標準誤差が過小になる場合がある。",
+    "tags": [
+      "欠測データ",
+      "欠測補完"
+    ],
+    "family_id": "欠測データ/欠測補完",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-086",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "多重代入",
+    "type": "concept",
+    "question": "多重代入で補完済みデータ間の推定値の違いも集計する理由は何か。",
+    "answer": "欠測値の不確実性を反映するため。",
+    "explanation": "ルービンの規則では各データ内の分散とデータ間の推定値の変動を組み合わせる。",
+    "tags": [
+      "欠測データ",
+      "多重代入"
+    ],
+    "family_id": "欠測データ/多重代入",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-087",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "完全ケース分析",
+    "type": "concept",
+    "question": "全項目が揃った対象だけを使うと分析ごとに標本数が変わり得る理由は何か。",
+    "answer": "必要な変数の組によって欠測対象が異なるため。",
+    "explanation": "モデル間の比較で標本自体が変わることに注意する。",
+    "tags": [
+      "欠測データ",
+      "完全ケース分析"
+    ],
+    "family_id": "欠測データ/完全ケース分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-088",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "感度分析",
+    "type": "concept",
+    "question": "MNARの可能性がある場合に欠測値の仮定を変えた複数分析を行う目的は何か。",
+    "answer": "結論が未検証の仮定にどれだけ依存するか調べる。",
+    "explanation": "観測データだけで識別できない部分について仮定を変えて頑健性を評価する。",
+    "tags": [
+      "欠測データ",
+      "感度分析"
+    ],
+    "family_id": "欠測データ/感度分析",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-089",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測補完",
+    "type": "concept",
+    "question": "近い属性を持つ実際の回答者の値を欠測者に割り当てる補完法は何か。",
+    "answer": "ホットデック補完。",
+    "explanation": "類似した観測済み対象を供与者にして、実測された値を補完に使う。",
+    "tags": [
+      "欠測データ",
+      "欠測補完"
+    ],
+    "family_id": "欠測データ/欠測補完",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-090",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "故障したセンサーが特定の高温範囲だけ測定できなくなる場合、単純なMCARとみなせない理由は何か。",
+    "answer": "欠測が測定対象の値に依存する可能性があるため。",
+    "explanation": "高温値が選択的に欠落すると観測分布が偏る。",
+    "tags": [
+      "欠測データ",
+      "欠測機構"
+    ],
+    "family_id": "欠測データ/欠測機構",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-091",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "層化抽出",
+    "type": "concept",
+    "question": "層の大きさが等しくても変動の大きい層へ多く標本を配分する方法は何か。",
+    "answer": "ネイマン配分。",
+    "explanation": "抽出費用が同じ場合、層の大きさと標準偏差の積に比例した配分が平均推定の分散を抑える。",
+    "tags": [
+      "標本調査",
+      "層化抽出"
+    ],
+    "family_id": "標本調査/層化抽出",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-092",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "集落抽出",
+    "type": "concept",
+    "question": "同じ学校の生徒が似た性質を持つ場合、集落抽出の精度が同人数の単純無作為抽出より低くなり得る理由は何か。",
+    "answer": "集落内の正の相関。",
+    "explanation": "同じ集落から多数抽出しても独立な情報が同人数分増えるわけではない。",
+    "tags": [
+      "標本調査",
+      "集落抽出"
+    ],
+    "family_id": "標本調査/集落抽出",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-093",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "抽出確率",
+    "type": "concept",
+    "question": "抽出確率が個体ごとに違う標本の母集団総計推定で逆確率を重みに使う理由は何か。",
+    "answer": "抽出されにくい個体を適切に代表させるため。",
+    "explanation": "ホーヴィッツ・トンプソン推定では各値を包含確率で割ることで総計の不偏推定を行う。",
+    "tags": [
+      "標本調査",
+      "抽出確率"
+    ],
+    "family_id": "標本調査/抽出確率",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-094",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "有限母集団補正",
+    "type": "concept",
+    "question": "非復元抽出で母集団全体を調査すると標本抽出に由来する分散はどうなるか。",
+    "answer": "0になる。",
+    "explanation": "全数を観測するため抽出の偶然性がなくなり有限母集団補正が0となる。",
+    "tags": [
+      "標本調査",
+      "有限母集団補正"
+    ],
+    "family_id": "標本調査/有限母集団補正",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-095",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "比推定",
+    "type": "concept",
+    "question": "既知の母集団総計を持つ補助変数と調査値が強く比例する場合、比推定が役立つ理由は何か。",
+    "answer": "補助情報を利用して標本変動を減らせる。",
+    "explanation": "調査値と補助変数の比を推定し、既知の補助総計に掛けて総計を推定する。",
+    "tags": [
+      "標本調査",
+      "比推定"
+    ],
+    "family_id": "標本調査/比推定",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-096",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "デザイン効果",
+    "type": "concept",
+    "question": "複雑な標本設計の推定分散を同じ標本数の単純無作為抽出の分散と比較する指標は何か。",
+    "answer": "デザイン効果。",
+    "explanation": "分散の比として設計による精度の変化を評価する。",
+    "tags": [
+      "標本調査",
+      "デザイン効果"
+    ],
+    "family_id": "標本調査/デザイン効果",
+    "variant": "comparison",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-097",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "事後層化",
+    "type": "concept",
+    "question": "調査後に既知の年齢構成比へ標本の重みを調整する目的は何か。",
+    "answer": "母集団の構成を反映させること。",
+    "explanation": "標本と母集団の層別構成の差を補正し、推定の偏りや分散を抑える場合がある。",
+    "tags": [
+      "標本調査",
+      "事後層化"
+    ],
+    "family_id": "標本調査/事後層化",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-098",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "抽出枠",
+    "type": "concept",
+    "question": "抽出枠に同一人物が重複登録されている場合に生じる問題は何か。",
+    "answer": "包含確率の不均等。",
+    "explanation": "複数登録された人が選ばれやすくなり、補正しなければ推定に偏りが生じ得る。",
+    "tags": [
+      "標本調査",
+      "抽出枠"
+    ],
+    "family_id": "標本調査/抽出枠",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-099",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "系統抽出",
+    "type": "concept",
+    "question": "工程の周期的な変動と抽出間隔が一致する場合、どんな問題が起き得るか。",
+    "answer": "特定の周期位置に偏った標本になる。",
+    "explanation": "同じ周期位置ばかり観測し、全周期の変動を代表しにくくなる。",
+    "tags": [
+      "標本調査",
+      "系統抽出"
+    ],
+    "family_id": "標本調査/系統抽出",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-JP-APPLIED-P1-20261212-100",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "標本設計",
+    "type": "concept",
+    "question": "標本重みを使った推定で通常の独立同分布用標準誤差をそのまま使わない理由は何か。",
+    "answer": "抽出確率や集落相関などを反映しないため。",
+    "explanation": "複雑な標本設計に対応する分散推定法を利用する必要がある。",
+    "tags": [
+      "標本調査",
+      "標本設計"
+    ],
+    "family_id": "標本調査/標本設計",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  }
+]
