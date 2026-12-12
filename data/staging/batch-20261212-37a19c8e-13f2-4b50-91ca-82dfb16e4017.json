@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0001",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "観測値 \\(x_1,\\ldots,x_n\\)（\\(n\\ge1\\)）の算術平均を総和記号で表せ。",
+    "answer": "\\(\\bar x=\\frac1n\\sum_{i=1}^n x_i\\)",
+    "explanation": "全観測値を同じ重みで加え、個数で割る。平均は総和そのものではない。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0002",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "値 \\(x_i\\) と非負の重み \\(w_i\\)（総重み正）が与えられたとき、加重平均の式を再生せよ。",
+    "answer": "\\(\\bar x_w=\\frac{\\sum_i w_i x_i}{\\sum_i w_i}\\)",
+    "explanation": "重みを総重みで正規化する。重みがすべて等しい場合は算術平均に戻る。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "formula_recall_weighted",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0003",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "formula",
+    "question": "観測値 \\(x_1,\\ldots,x_n\\) の記述統計としての分散（分母を \\(n\\) とする）を平均 \\(\\bar x\\) で表せ。",
+    "answer": "\\(v=\\frac1n\\sum_{i=1}^n(x_i-\\bar x)^2\\)",
+    "explanation": "平均との差の二乗平均であり、負にはならない。母分散の不偏推定量とは分母が異なる。",
+    "tags": [
+      "分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "formula_recall_descriptive",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0004",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "formula",
+    "question": "分母 \\(n\\) の記述統計の分散を、観測値の二乗平均と算術平均 \\(\\bar x\\) を用いた計算式で表せ。",
+    "answer": "\\(v=\\frac1n\\sum_{i=1}^n x_i^2-\\bar x^2\\)",
+    "explanation": "偏差平方和を展開し、偏差の和がゼロになることを使う。平均の二乗と二乗平均を混同しない。",
+    "tags": [
+      "分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "formula_recall_shortcut",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0005",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準偏差",
+    "type": "formula",
+    "question": "記述統計の分散を \\(v\\ge0\\) とするとき、同じデータの標準偏差 \\(s_d\\) の式は何か。",
+    "answer": "\\(s_d=\\sqrt v\\)",
+    "explanation": "非負の平方根を取る。分散と異なり元のデータと同じ単位になる。",
+    "tags": [
+      "標準偏差",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準偏差",
+    "variant": "formula_recall_sd",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0006",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "四分位数",
+    "type": "formula",
+    "question": "第1四分位数 \\(Q_1\\)、第3四分位数 \\(Q_3\\) から四分位範囲を求める式を答えよ。",
+    "answer": "\\(\\mathrm{IQR}=Q_3-Q_1\\)",
+    "explanation": "中央50%のデータの広がりの指標。最大値と最小値の差である範囲とは異なる。",
+    "tags": [
+      "四分位数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/四分位数",
+    "variant": "formula_recall_iqr",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0007",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "箱ひげ図",
+    "type": "formula",
+    "question": "箱ひげ図の1.5 IQR規則で外れ値候補を判定する下側境界を \\(Q_1,Q_3\\) で表せ。",
+    "answer": "\\(Q_1-1.5(Q_3-Q_1)\\)",
+    "explanation": "四分位範囲の1.5倍だけ第1四分位数から下げる。境界より小さい観測を外れ値候補とし、必ず異常とは限らない。",
+    "tags": [
+      "箱ひげ図",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/箱ひげ図",
+    "variant": "formula_recall_lower_fence",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0008",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "箱ひげ図",
+    "type": "formula",
+    "question": "箱ひげ図の1.5 IQR規則における上側の外れ値判定境界を第1・第3四分位数で表せ。",
+    "answer": "\\(Q_3+1.5(Q_3-Q_1)\\)",
+    "explanation": "第3四分位数から四分位範囲の1.5倍を足す。ひげの端は通常、この境界内の最大観測値である。",
+    "tags": [
+      "箱ひげ図",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/箱ひげ図",
+    "variant": "formula_recall_upper_fence",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0009",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "共分散",
+    "type": "formula",
+    "question": "対応のある \\(n\\) 組のデータ \\((x_i,y_i)\\) の記述共分散（分母 \\(n\\)）を両平均で表せ。",
+    "answer": "\\(c_{xy}=\\frac1n\\sum_{i=1}^n(x_i-\\bar x)(y_i-\\bar y)\\)",
+    "explanation": "各組の偏差の積を平均する。正なら同方向の偏差が優勢であり、因果関係の証明ではない。",
+    "tags": [
+      "共分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/共分散",
+    "variant": "formula_recall_covariance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0010",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "記述共分散 \\(c_{xy}\\) と同じ分母で計算した正の標準偏差 \\(s_x,s_y\\) を用いてピアソンの相関係数を表せ。",
+    "answer": "\\(r=\\frac{c_{xy}}{s_xs_y}\\)",
+    "explanation": "共分散を尺度で割り無次元化する。どちらかの標準偏差がゼロなら定義できない。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall_pearson",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0011",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "両変数が定数でない対応データ \\((x_i,y_i)\\) のピアソン相関係数を偏差の総和だけで表せ。",
+    "answer": "\\(r=\\frac{\\sum_i(x_i-\\bar x)(y_i-\\bar y)}{\\sqrt{\\sum_i(x_i-\\bar x)^2\\sum_i(y_i-\\bar y)^2}}\\)",
+    "explanation": "共分散と標準偏差の共通分母が相殺される。分母が正であることが必要。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/相関係数",
+    "variant": "formula_recall_sum",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0012",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準化",
+    "type": "formula",
+    "question": "平均 \\(\\bar x\\)、正の標準偏差 \\(s\\) のデータ中の値 \\(x\\) を標準得点へ変換する式を答えよ。",
+    "answer": "\\(z=\\frac{x-\\bar x}{s}\\)",
+    "explanation": "平均との差を標準偏差単位に換算する。正の値は平均より上を意味する。",
+    "tags": [
+      "標準化",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準化",
+    "variant": "formula_recall_z_score",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0013",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準化",
+    "type": "formula",
+    "question": "平均 \\(\\bar x\\)、正の標準偏差 \\(s\\) に基づく標準得点が \\(z\\) のとき、元の値 \\(x\\) に戻す式は？",
+    "answer": "\\(x=\\bar x+sz\\)",
+    "explanation": "標準化の逆変換。標準偏差を掛けて尺度を戻し、平均を足す。",
+    "tags": [
+      "標準化",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準化",
+    "variant": "formula_recall_inverse",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0014",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "formula",
+    "question": "分散 \\(v\\) を持つ観測データを一律に \\(y_i=ax_i+b\\) に変換したとき、分母を同じにした変換後の分散は？",
+    "answer": "\\(v_y=a^2v\\)",
+    "explanation": "平行移動は偏差を変えず、倍率は偏差をa倍する。二乗するので倍率の符号には依存しない。",
+    "tags": [
+      "分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "formula_recall_linear_transform",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0015",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "算術平均が \\(\\bar x\\) であるデータ全体を \\(y_i=ax_i+b\\) に変換した場合の平均を表せ。",
+    "answer": "\\(\\bar y=a\\bar x+b\\)",
+    "explanation": "和の線形性から従う。分散の変換式と違って平行移動の項も残る。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "formula_recall_linear_transform",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0016",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準偏差",
+    "type": "formula",
+    "question": "標準偏差 \\(s_x\\) のデータを \\(y_i=ax_i+b\\) に変換した後の標準偏差を表せ。",
+    "answer": "\\(s_y=|a|s_x\\)",
+    "explanation": "分散は倍率の二乗で変わるため、平方根は倍率の絶対値になる。",
+    "tags": [
+      "標準偏差",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準偏差",
+    "variant": "formula_recall_linear_transform",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0017",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "人数 \\(n_1,n_2>0\\)、算術平均 \\(m_1,m_2\\) の重複しない2群を合わせた算術平均の公式は？",
+    "answer": "\\(m=\\frac{n_1m_1+n_2m_2}{n_1+n_2}\\)",
+    "explanation": "各群の合計を人数と平均の積で復元して全体人数で割る。群の人数が異なれば単純な平均の平均ではない。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "formula_recall_pooled",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0018",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "分散",
+    "type": "formula",
+    "question": "2群の人数 \\(n_j>0\\)、平均 \\(m_j\\)、分母 \\(n_j\\) の群内分散 \\(v_j\\)（\\(j=1,2\\)）、全体平均 \\(m\\) が既知のとき、全体の分母 \\(n_1+n_2\\) の分散を表せ。",
+    "answer": "\\(v=\\frac{\\sum_{j=1}^2 n_j[v_j+(m_j-m)^2]}{n_1+n_2}\\)",
+    "explanation": "群内の偏差平方和と群平均の全体平均からの偏差平方和を加える。群間の差を無視してはいけない。",
+    "tags": [
+      "分散",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/分散",
+    "variant": "formula_recall_pooled_descriptive",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0019",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "標準偏差",
+    "type": "formula",
+    "question": "正の算術平均 \\(\\bar x\\) と標準偏差 \\(s\\) から、百分率ではない変動係数を表せ。",
+    "answer": "\\(\\mathrm{CV}=\\frac{s}{\\bar x}\\)",
+    "explanation": "平均に対する相対的散らばりを示す。原点に意味のある比率尺度での比較に適する。",
+    "tags": [
+      "標準偏差",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/標準偏差",
+    "variant": "formula_recall_cv",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0020",
+    "grade": "2級",
+    "category": "記述統計",
+    "subcategory": "平均",
+    "type": "formula",
+    "question": "度数表で値 \\(x_j\\) の度数が \\(f_j\\)、総度数が正の場合、算術平均を度数から求める式を答えよ。",
+    "answer": "\\(\\bar x=\\frac{\\sum_j f_jx_j}{\\sum_j f_j}\\)",
+    "explanation": "同じ値が度数分だけ現れるとして合計を求める。階級値を使う場合は通常近似になる。",
+    "tags": [
+      "平均",
+      "公式暗記"
+    ],
+    "family_id": "記述統計/平均",
+    "variant": "formula_recall_frequency",
+    "difficulty": "standard"
+  }
+]
