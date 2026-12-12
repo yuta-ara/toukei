@@ -1,0 +1,72 @@
+[
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0104",
+    "question_sha256": "c186c7cc603d1709a2db6a3e7fbf3f947a3c7b59a9ca76c8cc757c89813577ef",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "review-20261212-1018-largest-pr8",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "公式範囲・全候補の意味的重複・MathJax実描画の最終確認未完"
+    ],
+    "reason": "問題・回答・解説を一次審査済み。ただし全審査項目を検証完了していないため正式採点・合格を保留。",
+    "revision_plan": "未完の検証を実施し、既存の保留記録を監査履歴付きで更新する。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0106",
+    "question_sha256": "733de3c977cb7aba45bdb878513b8aab926d2d211c536d30fe738820bdda0ab6",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "review-20261212-1018-largest-pr8",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "公式範囲・全候補の意味的重複・MathJax実描画の最終確認未完"
+    ],
+    "reason": "問題・回答・解説を一次審査済み。ただし全審査項目を検証完了していないため正式採点・合格を保留。",
+    "revision_plan": "未完の検証を実施し、既存の保留記録を監査履歴付きで更新する。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0107",
+    "question_sha256": "d0ad8e19473c203a21a3efaae59828229efb65256c7681692a2fd27a6a951049",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "review-20261212-1018-largest-pr8",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "公式範囲・全候補の意味的重複・MathJax実描画の最終確認未完"
+    ],
+    "reason": "問題・回答・解説を一次審査済み。ただし全審査項目を検証完了していないため正式採点・合格を保留。",
+    "revision_plan": "未完の検証を実施し、既存の保留記録を監査履歴付きで更新する。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0108",
+    "question_sha256": "042ae28ab67e4d207610b5f50a41a96aa7a0013ae12ea225ff234a5bd089128f",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "review-20261212-1018-largest-pr8",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "公式範囲・全候補の意味的重複・MathJax実描画の最終確認未完"
+    ],
+    "reason": "問題・回答・解説を一次審査済み。ただし全審査項目を検証完了していないため正式採点・合格を保留。",
+    "revision_plan": "未完の検証を実施し、既存の保留記録を監査履歴付きで更新する。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0120",
+    "question_sha256": "086c2d0804caef7d3dee5d7dabd51c7738d51d6842ed5537ca1990fc55715a2c",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "review-20261212-1018-largest-pr8",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "公式範囲・全候補の意味的重複・MathJax実描画の最終確認未完"
+    ],
+    "reason": "問題・回答・解説を一次審査済み。ただし全審査項目を検証完了していないため正式採点・合格を保留。",
+    "revision_plan": "未完の検証を実施し、既存の保留記録を監査履歴付きで更新する。"
+  }
+]
