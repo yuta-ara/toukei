@@ -1,0 +1,272 @@
+[
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0045",
+    "question_sha256": "3c7581001fb9b32c7268a8f6254ea3140572b1af9c6d2feea7732da920c17dc7",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643807196：。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647524533：有限和の微分の関係を言葉と式で対応させる。#6-0117は情報量の加法性と交差項が目的であり本問はスコアの和そのもの。微分可能な1母数の文脈、静的TeX正常。総94。。公式準1級2027-01-01範囲表、同一blob df6ac5d50011de784e5c362386d5b6fa80cad5da、SHA256実計算で両証跡と一致、合計94、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0050",
+    "question_sha256": "220fced5db336c7814d3e0142da7a25930dbe8afdd2cb2fb8474e8a3cd744ee4",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 12,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643807196：。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647524533：同一標本で中心の推定値が変わらないことを問う。STAT-0080は反復被覆、#2-0141は幅の大小、AR2-065は基準値の包含。別目的。基本だが準1級範囲p1区間推定内。総91。。公式準1級2027-01-01範囲表、同一blob df6ac5d50011de784e5c362386d5b6fa80cad5da、SHA256実計算で両証跡と一致、合計91、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0055",
+    "question_sha256": "1bf732af5f416b0b9d9b506b89154730313a1a38c079d4094e0b07eab2c5a65c",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643827716：fhat=fならMSE=E[ε²]=σ²。σ²>0でゼロ不可、σ²=0ならゼロ。『必ず』への否定と原解説の条件一致。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647524533：真の回帰関数を知ってもσ²>0で新観測の誤差が残る。0053は3成分列挙、0054は柔軟性の効果、STAT-AP-A7F3-GP1-026は推定量のMSE比較で異なる。総93。。公式準1級2027-01-01範囲表、同一blob df6ac5d50011de784e5c362386d5b6fa80cad5da、SHA256実計算で両証跡と一致、合計93、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0191",
+    "question_sha256": "3e99d8751e1c3b7938c0b621a41876ec38671a6321a0e8d83138a5bfbe068d4a",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646293852：相補半実施C=-ABの4点を追加すれば8点全実施、CとABの内積4-4=0となり分離可能。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647601919：相補分割を加える設計変更という別目的。C=-AB側を追加すると符号が反転し両列の同一性が消える。既存のエイリアス定義・解像度III・完全実施との比較とは異なる。。公式準1級2027-01-01範囲表、同一blob 1ae2bddc156bea1a3241d34521315aff294519c5、SHA256実計算で両証跡と一致、合計95、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0216",
+    "question_sha256": "d1c521d783a46945e7e121e79233c2fb959bdd82d2efe10abd07a77304c89e2a",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：乱数種固定の再現性と系列の統計的性質は両立する。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：決定論的再現性と統計的性質の両立。AR1-080/0213は種固定の利点、0214は反復の独立性で別目的。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計93、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0218",
+    "question_sha256": "0b80d6aaac7aaa5d9986892095a357db464016bbaf5063fb345635b32da112f9",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：相対MC標準誤差はsqrt((1-p)/(np))で稀な事象ほど大きい。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：希少事象の相対精度不足を問う。JP-BULK-0190の重要度サンプリングの利用とは課題と解決策で別目的。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計94、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0220",
+    "question_sha256": "4f660da0bb7487615d319e2875c1e8443dc91067d5911ed6a3296b612355148b",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：0回観測の確率(1-p)^1000は0<p<1でも正。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：有限反復のゼロ観測と真の確率0の区別。0218は相対精度、ここでは誤った断定を防ぐ。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計94、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0222",
+    "question_sha256": "5246356c204220a177bf4f5c3b7de79224744525f51fc7ba78b48ab438ca2be1",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：2,6を各2回復元抽出した平均は2,4,6。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：全4順序の平均の可能値を具体的に再現する代表計算。STAT-0094の手順定義と異なる。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計96、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0224",
+    "question_sha256": "60798a9ffad4034bf65fe1a59e4c7f93686ea266165cf79b3a4a4bbd51ef695a",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：並べ替えても標本平均は変化しない。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：非復元で全標本を使うと平均が不変で分布退化する誤解防止。STAT-0094/AR1-081の手順・重複理由とは別。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計96、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0225",
+    "question_sha256": "da44dcd33baa37b94c80f2f95757a7a4a2a110d00dc4f792596d244ffb9ab109",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：経路上のZ,Yは非合流点で条件付けなしなら開いている。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：条件付けなしの非合流点を含む経路の開閉。0226の条件付けによる遮断とは状態が異なる。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計94、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0226",
+    "question_sha256": "2a8eec7562b3849e8fc071a17cc922fc90e3628dc8c6ec7ff9573e33d8adf6e4",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：非合流点Zへの条件付けで当該経路が遮断される。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：非合流点Zの条件付けで唯一の経路を遮断する操作。0225の無条件経路との対比。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計94、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0229",
+    "question_sha256": "30d8add8135ca401b49b403f20553445c0dc7b1fbc85e418633b636bfb938da6",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：0.25×4+0.75×(-2)=-0.5。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：層別効果を対象母集団の構成比で加重する計算。交換可能性等を明示、符号と代入の根拠が明瞭。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計96、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0232",
+    "question_sha256": "1d7f8c96a2288666c640369f0e74084f4e6bea1a5592a948aa8973235c41ea68",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：層の構成比変更で加重平均が変化する。同じ層別効果なら逆の比率で2.5。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：異質性と対象母集団の構成比の変化によるATE移送可能性を問う。0229は単一母集団の値、0230は異質性の定義。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計95、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0234",
+    "question_sha256": "1ea817f7c180b0a7e8c3bc55426c70019d5004e814e1fc1a337553cbdbfa79e7",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：標準化回帰係数.6と決定係数.36は区別する。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：標準化パス係数と分散説明割合の区別。0233は残差分散、901-0089は潜在因子と観測項目の関係で異なる。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計94、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0236",
+    "question_sha256": "0823bbcc9318e514d2f6d5ebcdd932e0f2c6fbd7a064a6a44eddcfc1740a4073",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-2c84a6e1-59d8-4a31-bbce-8cf7e20513c9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別実行コンテキスト独立数理 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587822：測定モデルは真値と測定誤差を分離して扱う。識別仮定が必要。。独立教材 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647661370：測定誤差を観測変数と潜在真値に分ける目的。901-0089の係数意味や901-0091の因果方向とは別。。公式準1級2027-01-01範囲表、同一blob f10f504eae6795cf4e82e612ca360dcaddd34695、SHA256実計算で両証跡と一致、合計94、各80%以上。main/candidateの既存レビュー44固有ファイルおよびPR12追加レビューを照合し対象IDの相反なし。関連語による意味比較、静的LaTeX確認。CI・実表示は別途確認。",
+    "revision_plan": "不要"
+  }
+]
