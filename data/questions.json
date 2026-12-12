@@ -3081,5 +3081,90 @@
     "family_id": "ベイズ統計/MCMC",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0126",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "設計効果",
+    "type": "calculation",
+    "question": "設計効果4の場合、同じ標本数の単純無作為抽出に対する標準誤差比は？",
+    "answer": "2倍。",
+    "explanation": "設計効果は分散比であり標準誤差比は平方根。",
+    "tags": [
+      "標本調査",
+      "設計効果"
+    ],
+    "family_id": "標本調査/設計効果",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0133",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ベイズ更新",
+    "type": "concept",
+    "question": "母数を条件に独立な2データ群を順次更新する場合と同時更新する場合、同じモデルと事前分布なら事後分布は？",
+    "answer": "一致する。",
+    "explanation": "尤度が積に分解され掛ける順序に依存しない。",
+    "tags": [
+      "ベイズ統計",
+      "ベイズ更新"
+    ],
+    "family_id": "ベイズ統計/ベイズ更新",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0135",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後予測分布",
+    "type": "calculation",
+    "question": "成功確率pの事後分布がBeta(3,7)。次の条件付き独立Bernoulli試行の成功予測確率は？",
+    "answer": "0.3。",
+    "explanation": "pを事後分布で平均する。3/(3+7)=0.3。",
+    "tags": [
+      "ベイズ統計",
+      "事後予測分布"
+    ],
+    "family_id": "ベイズ統計/事後予測分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0138",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "階層ベイズ",
+    "type": "concept",
+    "question": "部分プーリングによって全群の推定値が必ず同一になるか。",
+    "answer": "ならない。",
+    "explanation": "群別情報を残し共通分布で情報共有する。完全プーリングとは異なる。",
+    "tags": [
+      "ベイズ統計",
+      "階層ベイズ"
+    ],
+    "family_id": "ベイズ統計/階層ベイズ",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0140",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "受理率が100%に近いことは目標分布を十分探索した証拠か。",
+    "answer": "証拠ではない。",
+    "explanation": "提案幅が小さすぎると受理されても移動が遅い。自己相関や混合も確認する。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
