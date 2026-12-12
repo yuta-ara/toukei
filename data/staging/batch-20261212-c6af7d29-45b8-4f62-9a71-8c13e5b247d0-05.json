@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0081",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "事後分布",
+    "type": "formula",
+    "question": "連続母数 θ の事前密度 π(θ) と観測 y の尤度 L(θ;y) があり、周辺尤度が正で有限とする。事後密度の正規化式を答えよ。",
+    "answer": "\\(\\pi(\\theta\\mid y)=\\frac{L(\\theta;y)\\pi(\\theta)}{\\int L(u;y)\\pi(u)\\,du}\\)",
+    "explanation": "分母は母数の台全体で積分する。観測後の母数の不確実性を表す確率密度となる。",
+    "tags": [
+      "事後分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/事後分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0082",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "ベータ・二項モデル",
+    "type": "formula",
+    "question": "成功確率 p の事前分布が Beta(α,β)、独立なベルヌーイ n 試行の成功数が x であるとき、事後分布を答えよ。",
+    "answer": "\\(p\\mid x\\sim\\operatorname{Beta}(\\alpha+x,\\beta+n-x)\\)",
+    "explanation": "α,β>0。尤度を掛けると成功と失敗の回数がそれぞれ形状母数に加算される。",
+    "tags": [
+      "ベータ・二項モデル",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/ベータ・二項モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0083",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "ガンマ・ポアソンモデル",
+    "type": "formula",
+    "question": "ポアソン率 λ の事前分布が形状 a、率 b のガンマ分布である。独立同分布 n 観測 x_i を得たとき、事後分布を形状・率で答えよ。",
+    "answer": "\\(\\lambda\\mid x\\sim\\operatorname{Gamma}(a+\\sum_{i=1}^n x_i,b+n)\\)",
+    "explanation": "a,b>0、各観測は単位露出量とする。総カウントが形状に、標本数が率に加わる。",
+    "tags": [
+      "ガンマ・ポアソンモデル",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/ガンマ・ポアソンモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0084",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "メトロポリス・ヘイスティングス法",
+    "type": "formula",
+    "question": "現在値 x から候補 y を提案密度 q(y｜x) で生成する。標的密度 π と双方の提案密度が正の点で、MH 法の受理確率を答えよ。",
+    "answer": "\\(a(x,y)=\\min\\left(1,\\frac{\\pi(y)q(x\\mid y)}{\\pi(x)q(y\\mid x)}\\right)\\)",
+    "explanation": "逆向き提案密度によって非対称な提案を補正する。標的密度の未知の正規化定数は比で相殺する。",
+    "tags": [
+      "メトロポリス・ヘイスティングス法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/メトロポリス・ヘイスティングス法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0085",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "ギブスサンプリング",
+    "type": "formula",
+    "question": "二成分の標的同時密度 π(x,y) があり、ギブス法で y を現在値 y^(t) に固定する。次の x の生成分布を答えよ。",
+    "answer": "\\(X^{(t+1)}\\sim\\pi(x\\mid y^{(t)})\\)",
+    "explanation": "完全条件付き分布から直接標本を生成する。周辺分布から独立に生成するのではない。",
+    "tags": [
+      "ギブスサンプリング",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/ギブスサンプリング",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0086",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "AIC",
+    "type": "formula",
+    "question": "最大対数尤度 ℓ̂ と自由母数数 k を使い、赤池情報量規準 AIC を答えよ。",
+    "answer": "\\(\\mathrm{AIC}=-2\\hat\\ell+2k\\)",
+    "explanation": "適合度と母数数の罰則を組み合わせ、小さいモデルを選ぶ。同じ観測と尤度規約で比較する。",
+    "tags": [
+      "AIC",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/AIC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0087",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "BIC",
+    "type": "formula",
+    "question": "独立同分布の n 観測に対する通常の正則モデルで最大対数尤度 ℓ̂、自由母数数 k を使い BIC を答えよ。",
+    "answer": "\\(\\mathrm{BIC}=-2\\hat\\ell+k\\log n\\)",
+    "explanation": "標本数の自然対数が罰則に入る。同じデータで比較し小さい方を選択する。",
+    "tags": [
+      "BIC",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/BIC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0088",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "クロスバリデーション",
+    "type": "formula",
+    "question": "K 分割交差検証で各検証集合 V_j が全 n 観測の分割をなし、検証点 i に対する学習外損失 L_i が与えられる。全検証点を等重みとする誤差推定式を答えよ。",
+    "answer": "\\(\\widehat R_{\\mathrm{CV}}=\\frac1n\\sum_{j=1}^K\\sum_{i\\in V_j}L_i\\)",
+    "explanation": "各点は一度だけ検証用に使い、その点を除いた分割で学習したモデルの損失を集計する。分割サイズが不等でも点を等重みにする。",
+    "tags": [
+      "クロスバリデーション",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/クロスバリデーション",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0089",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "formula",
+    "question": "観測データ y、潜在データ z、完全データ対数尤度 ℓ_c(θ;y,z) を用い、EM 法の E ステップの補助関数 Q(θ｜θ^(t)) を答えよ。",
+    "answer": "\\(Q(\\theta\\mid\\theta^{(t)})=E_{\\theta^{(t)}}[\\ell_c(\\theta;y,Z)\\mid Y=y]\\)",
+    "explanation": "潜在データの条件付き分布は現在の母数で評価する。次の M ステップで θ について最大化する。",
+    "tags": [
+      "EMアルゴリズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0090",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立同分布の X_1,…,X_m から可積分な g(X) の期待値を推定する単純モンテカルロ推定量を答えよ。",
+    "answer": "\\(\\hat I_m=\\frac1m\\sum_{i=1}^m g(X_i)\\)",
+    "explanation": "標本平均で期待値を近似する。大数の法則により標本数の増加に伴い真の期待値に収束する。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/モンテカルロ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0091",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "採択・棄却法",
+    "type": "formula",
+    "question": "正規化済み標的密度 f と提案密度 g があり、全域で f(x)≦M g(x) とする。g から生成した候補 x で g(x)>0 のとき、採択確率を答えよ。",
+    "answer": "\\(a(x)=\\frac{f(x)}{Mg(x)}\\)",
+    "explanation": "上界条件で採択確率は1以下になる。採択された候補の密度は f に一致する。",
+    "tags": [
+      "採択・棄却法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/採択・棄却法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0092",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ブートストラップ法",
+    "type": "formula",
+    "question": "B≧2 回のブートストラップ再標本で得た統計量 T_b^* とその平均 T̄^* を使い、標準誤差のモンテカルロ推定式を答えよ。",
+    "answer": "\\(\\widehat{\\mathrm{SE}}_{\\mathrm{boot}}=\\sqrt{\\frac{1}{B-1}\\sum_{b=1}^B(T_b^*-\\bar T^*)^2}\\)",
+    "explanation": "再標本間の統計量の散らばりを推定する。元標本の観測値の標準偏差や B の平方根で割った平均の標準誤差とは異なる。",
+    "tags": [
+      "ブートストラップ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ブートストラップ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0093",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "標本数 n≧2 の leave-one-out 推定値 T_{(i)} とその平均 T̄_(・) からジャックナイフ分散推定量を答えよ。",
+    "answer": "\\(\\widehat V_{\\mathrm{jack}}=\\frac{n-1}{n}\\sum_{i=1}^n(T_{(i)}-\\bar T_{(\\cdot)})^2\\)",
+    "explanation": "1個ずつ削除した推定値の変動を補正する。通常の不偏標本分散とは係数が異なる。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ジャックナイフ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0094",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "有限修正",
+    "type": "formula",
+    "question": "有限母集団 N 個から単純無作為非復元抽出で n 個選ぶ。母集団分散 S²=(N−1)^{-1}Σ(y_i−Ȳ)² と定義した場合の標本平均の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(\\bar y)=\\left(1-\\frac nN\\right)\\frac{S^2}{n}\\)",
+    "explanation": "有限母集団修正が非復元抽出の負の依存を反映する。n=N なら分散は0。分散の分母規約に注意。",
+    "tags": [
+      "有限修正",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/有限修正",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0095",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "層 h の母集団サイズ N_h、層内単純無作為抽出平均 ȳ_h、全サイズ N=ΣN_h とする。層化標本の母平均推定量を答えよ。",
+    "answer": "\\(\\hat{\\bar Y}_{\\mathrm{st}}=\\sum_{h=1}^H\\frac{N_h}{N}\\bar y_h\\)",
+    "explanation": "各層の母集団構成比で重み付けする。標本数の構成比が異なるときの単純平均とは区別する。",
+    "tags": [
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0096",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "一元配置",
+    "type": "formula",
+    "question": "独立・等分散の正規誤差をもつ一元配置で群数 k≧2、総観測数 N>k、群間平方和 SS_B と群内平方和 SS_W>0 がある。平均の等しさの検定 F 比を答えよ。",
+    "answer": "\\(F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}\\)",
+    "explanation": "群間平均平方を群内平均平方で割る。帰無仮説下の自由度は k−1 と N−k。",
+    "tags": [
+      "一元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/一元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0097",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "二元配置",
+    "type": "formula",
+    "question": "因子 A の水準数 a、B の水準数 b、各セルの反復数 r≧2 の均衡二元配置で、交互作用平方和 SS_AB の自由度を答えよ。",
+    "answer": "\\((a-1)(b-1)\\)",
+    "explanation": "各因子の主効果の自由度の積になる。反復による誤差の自由度 ab(r−1) とは異なる。",
+    "tags": [
+      "二元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/二元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0098",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "平均因果効果",
+    "type": "formula",
+    "question": "二値処置について潜在結果 Y(1),Y(0) が可積分である。平均処置効果 ATE を答えよ。",
+    "answer": "\\(\\mathrm{ATE}=E[Y(1)-Y(0)]\\)",
+    "explanation": "同じ対象の処置あり・なしの潜在結果の差を母集団で平均する。観測群間の単純平均差とは一般に異なる。",
+    "tags": [
+      "平均因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/平均因果効果",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0099",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア調整",
+    "type": "formula",
+    "question": "離散共変量 Z が X から Y へのバックドア基準を満たし、各正確率の層で処置 x の正値性があるとき、介入後の期待値 E[Y｜do(X=x)] を観測分布で答えよ。",
+    "answer": "\\(E[Y\\mid do(X=x)]=\\sum_z E[Y\\mid X=x,Z=z]P(Z=z)\\)",
+    "explanation": "交絡を層内で調整し、元の母集団の Z 分布で標準化する。処置群内の Z 分布を重みにしない。",
+    "tags": [
+      "バックドア調整",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/バックドア調整",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0100",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "構造方程式モデル",
+    "type": "formula",
+    "question": "線形の媒介モデル M=aX+ε_M、Y=c'X+bM+ε_Y が構造因果モデルとして正しく、交互作用がないとする。X の Y への間接効果を答えよ。",
+    "answer": "\\(ab\\)",
+    "explanation": "X から M、M から Y への経路係数の積。総効果は直接効果 c' とこの間接効果の和になる。",
+    "tags": [
+      "構造方程式モデル",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/構造方程式モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
