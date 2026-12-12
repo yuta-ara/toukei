@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0066",
+    "question_sha256": "66e1533045603445d81cb62e4f2982790fcb67c1697e12179640176938c9c0dd",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646291673：n1+n2=Nなら n1n2最大は均等（奇数は差1）。分散σ²N/(n1n2)が最小。独立同分散で成立。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831454：合計94（数学30）。等分散・等費用の固定総標本数配分。分散式で均等の根拠が明確、奇数なら差1は補足推奨。近接候補の検出力一般論とは異なる設計判断。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0067",
+    "question_sha256": "1ebaf63fe84da50f426148943397d1a3be8b19de8b5d8a49ed0b368c9dd49115",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646291673：過去の有意性は効果・分散・有意水準・検出力を特定しない。原答一致。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831454：合計94。過去の有意性だけで標本数設計できない理由と設計パラメータを列挙。必要検出力の目的を問うAP-A7F3-G2-077と別目的。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0070",
+    "question_sha256": "e15a86b671fbd2d32cfda6c08191eca0059c659d0d648e4f9f8d81105d43c597",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646291673：E>0なら(0−E)^2/E=E>0。原答一致。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831454：合計91。観測0を寄与0と誤認しない学習目的。既存AR2-074の負寄与誤認とは別。Eは期待度数と文脈で判別できるが明記推奨。冒頭の6カテゴリ・母数数は不要。LaTeX区切り正常。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0072",
+    "question_sha256": "4d10296ef16aef82a0a462bf4e6c4148797fea6f3d3117384c11cce9f0efa209",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646292172：非棄却は帰無の証明ではない。検出力不足や複数モデル整合の可能性。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831950：合計93。適合度の非棄却によるモデルの一意性の誤解を対象とし、他分布の整合性と検出力の限界を説明。不要な6カテゴリ導入は改善推奨。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0073",
+    "question_sha256": "c6dec03c92b863add33d3429797383e589de4f0d15beba6aa49e110c308806c5",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646292172：昇順1,2,3,4でAの順位1,3→4。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831950：合計94。 pooled rankの実計算、順序・対象群・同順位なし明示。Uのペア数を求める0074とは操作が異なる。1+3=4を追記推奨。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0074",
+    "question_sha256": "a35aa1e1ff9753cd0821361122713fdf0e54b729a931624a42343b30742e9c7d",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646292172：A=1は0勝、A=3はB=2に1勝、合計1。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831950：合計94。群間比較によるUの具体的計算、向き明記。候補ae04d9be-386c-4ee9-8c57-8d23900fd468-0174は定義、こちらは短い代表計算。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0078",
+    "question_sha256": "356b446e3eef8fafa0a2850be4098a16ba03b0b5e5b75e763979402d8f4104dc",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646292172：正の差+2,+5の順位1.5,3で4.5。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831950：合計93。符号付き順位の同順位処理を含む代表計算。ae04d9be-386c-4ee9-8c57-8d23900fd468-0175は同順位なしであり平均順位処理が実質的な追加目的。正の差+2,+5の順位を足す根拠あり。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0079",
+    "question_sha256": "821a5612b4cec1e0625d500e3344a630e0cfc334faf27d3d2edb96b3ee655ef1",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646292172：同順位は平均順位の統計量と帰無分布を変えるので連続無同順位の表をそのまま適用不可。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831950：合計94。無同順位の正確帰無分布の流用誤りに特化。平均順位の算出0077/0078とは別の適用条件。補正方法は設問の要求外。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0080",
+    "question_sha256": "9b01420bda0eb23a24e18df2f5fd5c4935350e08a9f6c997a1f050483aa521e1",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1522-43b76d1e-8d4d-4c75-bf5a-38c774e1a956 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646292172：順位は順序情報のみで、絶対値の比を保存しない。原答一致。 独立教材担当 qa-20261212-1554-7b2f1ca9-81d4-4f06-9c38-5e72a0c64b19 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646831950：合計93。絶対値の比を順位和が保存するとする誤解を正す。COVP1-20261212-0099の符号検定との情報比較と異なり、尺度変換による情報喪失の理解。 実SHA256一致・39レビュー原本717件に対象ID相反なし・main395問の未収載確認・準1級概念/計算枠内。",
+    "revision_plan": "不要（軽微な改善推奨は教材証跡を参照）"
+  }
+]
