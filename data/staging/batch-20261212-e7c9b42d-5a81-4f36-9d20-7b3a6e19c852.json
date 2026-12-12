@@ -338,5 +338,345 @@
     "family_id": "確率と分布/多変量正規分布",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0021",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度",
+    "type": "formula",
+    "question": "独立同分布の観測 \\(x_1,\\ldots,x_n\\) と母数 \\(\\theta\\)、密度 \\(f(x;\\theta)\\) から尤度を表せ。",
+    "answer": "\\(L(\\theta)=\\prod_{i=1}^n f(x_i;\\theta)\\)",
+    "explanation": "観測値を固定し母数の関数とみなす。独立性で積になる。",
+    "tags": [
+      "統計的推測",
+      "尤度"
+    ],
+    "family_id": "統計的推測/尤度",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0022",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度",
+    "type": "formula",
+    "question": "独立標本の密度 \\(f(x_i;\\theta)>0\\) から対数尤度を表せ。",
+    "answer": "\\(\\ell(\\theta)=\\sum_{i=1}^n\\log f(x_i;\\theta)\\)",
+    "explanation": "積を和に変える。対数は単調なので尤度の最大点を変えない。",
+    "tags": [
+      "統計的推測",
+      "尤度"
+    ],
+    "family_id": "統計的推測/尤度",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0023",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "母数空間 \\(\\Theta\\) 上で最大値が存在するとき、尤度 \\(L\\) を使った最尤推定量の定義を表せ。",
+    "answer": "\\(\\hat\\theta\\in\\operatorname*{argmax}_{\\theta\\in\\Theta}L(\\theta)\\)",
+    "explanation": "最大化する母数を選ぶ。最大点が複数あり得るため集合への所属で表す。",
+    "tags": [
+      "統計的推測",
+      "最尤推定"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0024",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "独立なポアソン標本 \\(X_1,\\ldots,X_n\\) の共通平均 \\(\\lambda\\ge0\\) の最尤推定量を表せ。",
+    "answer": "\\(\\hat\\lambda=\\bar X\\)",
+    "explanation": "対数尤度の微分から標本平均が得られる。全観測0なら境界解0となる。",
+    "tags": [
+      "統計的推測",
+      "最尤推定"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0025",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "正規母集団からの独立標本 \\(X_1,\\ldots,X_n\\) で平均・分散が未知、標本が非定数のとき、母分散の最尤推定量を表せ。",
+    "answer": "\\(\\hat\\sigma^2=\\frac1n\\sum_{i=1}^n(X_i-\\bar X)^2\\)",
+    "explanation": "尤度最大化では分母n。不偏分散の分母n−1とは異なる。",
+    "tags": [
+      "統計的推測",
+      "最尤推定"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0026",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "モーメント法",
+    "type": "formula",
+    "question": "母数1個の分布で平均 \\(m(\\theta)\\) が有限かつ可逆とする。第1モーメント法による推定量を表せ。",
+    "answer": "\\(\\hat\\theta=m^{-1}(\\bar X)\\)",
+    "explanation": "母集団の理論平均と標本平均を等置して解く。逆関数の定義域内で使用する。",
+    "tags": [
+      "統計的推測",
+      "モーメント法"
+    ],
+    "family_id": "統計的推測/モーメント法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0027",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "平均二乗誤差",
+    "type": "formula",
+    "question": "二次モーメントが有限な推定量 \\(T\\) に対し、母数 \\(\\theta\\) の推定におけるMSEの定義を表せ。",
+    "answer": "\\(\\operatorname{MSE}(T)=E_\\theta[(T-\\theta)^2]\\)",
+    "explanation": "真値からの二乗誤差を平均する。分散だけでは偏りを評価できない。",
+    "tags": [
+      "統計的推測",
+      "平均二乗誤差"
+    ],
+    "family_id": "統計的推測/平均二乗誤差",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0028",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "平均二乗誤差",
+    "type": "formula",
+    "question": "母数 \\(\\theta\\) の推定量 \\(T\\) のMSEを、分散とバイアスを用いて分解せよ。",
+    "answer": "\\(\\operatorname{MSE}(T)=\\operatorname{Var}_\\theta(T)+(E_\\theta[T]-\\theta)^2\\)",
+    "explanation": "平均周りと真値との差に分けると交差項の期待値が0となる。二次モーメントの有限性を仮定。",
+    "tags": [
+      "統計的推測",
+      "平均二乗誤差"
+    ],
+    "family_id": "統計的推測/平均二乗誤差",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0029",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "不偏推定",
+    "type": "formula",
+    "question": "母数 \\(\\theta\\) に対する推定量 \\(T\\) のバイアスを期待値で表せ。",
+    "answer": "\\(\\operatorname{Bias}_\\theta(T)=E_\\theta[T]-\\theta\\)",
+    "explanation": "真値との差の平均である。0なら不偏だが個々の誤差が0という意味ではない。",
+    "tags": [
+      "統計的推測",
+      "不偏推定"
+    ],
+    "family_id": "統計的推測/不偏推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0030",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "正則な一母数モデルで密度 \\(f(X;\\theta)\\) のスコアの二乗期待値として1観測のフィッシャー情報量を表せ。",
+    "answer": "\\(I_1(\\theta)=E_\\theta[(\\partial_\\theta\\log f(X;\\theta))^2]\\)",
+    "explanation": "スコアの変動が母数への感度を示す。正則条件下でスコア平均は0。",
+    "tags": [
+      "統計的推測",
+      "フィッシャー情報量"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0031",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "正則条件下で、対数密度の2階微分を使った1観測のフィッシャー情報量を表せ。",
+    "answer": "\\(I_1(\\theta)=-E_\\theta[\\partial_\\theta^2\\log f(X;\\theta)]\\)",
+    "explanation": "微分と積分を交換できるなどの条件でスコア二乗の期待値と等しい。",
+    "tags": [
+      "統計的推測",
+      "フィッシャー情報量"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0032",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "正則な独立同分布の \\(n\\) 観測で、1観測当たりの情報量 \\(I_1(\\theta)\\) から標本全体の情報量を表せ。",
+    "answer": "\\(I_n(\\theta)=nI_1(\\theta)\\)",
+    "explanation": "独立な平均0のスコアの和の分散は各分散の和。",
+    "tags": [
+      "統計的推測",
+      "フィッシャー情報量"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0033",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "クラメール・ラオの下限",
+    "type": "formula",
+    "question": "正則な一母数モデルで標本情報量 \\(I_n(\\theta)>0\\) が有限なとき、不偏推定量 \\(T\\) の分散下限を表せ。",
+    "answer": "\\(\\operatorname{Var}_\\theta(T)\\ge\\frac1{I_n(\\theta)}\\)",
+    "explanation": "スコアとの共分散にコーシー・シュワルツの不等式を適用する。不偏性と正則性が必要。",
+    "tags": [
+      "統計的推測",
+      "クラメール・ラオの下限"
+    ],
+    "family_id": "統計的推測/クラメール・ラオの下限",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0034",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "通常の正則条件と一致性のもとで、内点の真値 \\(\\theta_0\\) に対する一母数MLEの漸近分布を1観測情報量 \\(I_1(\\theta_0)>0\\) で表せ。",
+    "answer": "\\(\\sqrt n(\\hat\\theta-\\theta_0)\\xrightarrow{d}N(0,I_1(\\theta_0)^{-1})\\)",
+    "explanation": "大標本では標本誤差が情報量に反比例する分散を持つ正規分布で近似される。",
+    "tags": [
+      "統計的推測",
+      "最尤推定"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0035",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度比検定",
+    "type": "formula",
+    "question": "帰無制約空間 \\(\\Theta_0\\subset\\Theta\\) での最大尤度と全空間での最大尤度を使い、尤度比 \\(\\Lambda\\) を表せ。",
+    "answer": "\\(\\Lambda=\\frac{\\sup_{\\theta\\in\\Theta_0}L(\\theta)}{\\sup_{\\theta\\in\\Theta}L(\\theta)}\\)",
+    "explanation": "分母は分子以上であり、比が小さいほど帰無制約に不利な証拠となる。最大尤度は有限かつ分母正とする。",
+    "tags": [
+      "統計的推測",
+      "尤度比検定"
+    ],
+    "family_id": "統計的推測/尤度比検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0036",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度比検定",
+    "type": "formula",
+    "question": "正則な入れ子モデルの尤度比 \\(\\Lambda\\) から、ウィルクスの定理で用いる検定統計量を表せ。",
+    "answer": "\\(-2\\log\\Lambda\\)",
+    "explanation": "通常の正則条件下で帰無仮説のもと漸近カイ二乗分布となり、自由度は母数次元の差。",
+    "tags": [
+      "統計的推測",
+      "尤度比検定"
+    ],
+    "family_id": "統計的推測/尤度比検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0037",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "デルタ法",
+    "type": "formula",
+    "question": "\\(\\sqrt n(T_n-\\theta)\\xrightarrow{d}N(0,v)\\) で \\(g\\) が真値で微分可能、\\(g'(\\theta)\\ne0\\) のとき、一次デルタ法による変換後の漸近分布を表せ。",
+    "answer": "\\(\\sqrt n(g(T_n)-g(\\theta))\\xrightarrow{d}N(0,[g'(\\theta)]^2v)\\)",
+    "explanation": "一次テイラー展開で誤差を微分係数倍するので分散はその二乗倍。",
+    "tags": [
+      "統計的推測",
+      "デルタ法"
+    ],
+    "family_id": "統計的推測/デルタ法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0038",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "十分統計量",
+    "type": "formula",
+    "question": "支配測度を持つモデルの同時密度 \\(f(x;\\theta)\\) について、統計量 \\(T(x)\\) の十分性を示す因子分解形を表せ。",
+    "answer": "\\(f(x;\\theta)=g(T(x),\\theta)h(x)\\)",
+    "explanation": "非負のgとhに分解し、hが母数に依存しなければTは十分統計量となる。",
+    "tags": [
+      "統計的推測",
+      "十分統計量"
+    ],
+    "family_id": "統計的推測/十分統計量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0039",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "一致性",
+    "type": "formula",
+    "question": "推定量列 \\(T_n\\) が真値 \\(\\theta\\) に弱一致であることを、任意の \\(\\varepsilon>0\\) に対する確率の極限で表せ。",
+    "answer": "\\(\\lim_{n\\to\\infty}P_\\theta(|T_n-\\theta|>\\varepsilon)=0\\)",
+    "explanation": "確率収束の定義。有限標本で不偏であることとは別の性質。",
+    "tags": [
+      "統計的推測",
+      "一致性"
+    ],
+    "family_id": "統計的推測/一致性",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-e7c9b42d-5a81-4f36-9d20-7b3a6e19c852-0040",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "formula",
+    "question": "正則な一母数モデルの内点の微分可能な対数尤度 \\(\\ell(\\theta)\\) で、内点MLEが満たすスコア方程式を表せ。",
+    "answer": "\\(\\ell'(\\hat\\theta)=0\\)",
+    "explanation": "内点での極値の必要条件。解が最大値であることや境界解は別途確認する。",
+    "tags": [
+      "統計的推測",
+      "最尤推定"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
