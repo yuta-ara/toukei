@@ -209,7 +209,7 @@ def report(rows, baseline, reviews):
     print("approved quota progress (recorded classification):")
     counts = Counter((q.get("grade"), q.get("type")) for q in rows if approved(q, reviews))
     for grade in ("2級", "準1級"):
-        for kind, target in (("concept", 500), ("formula", 200), ("calculation", 300)):
+        for kind, target in (("concept", 600), ("formula", 300), ("calculation", 100)):
             n = counts[grade, kind]
             print(f"{grade} {kind}: {n}/{target} remaining={max(0, target-n)} excess={max(0, n-target)}")
 
