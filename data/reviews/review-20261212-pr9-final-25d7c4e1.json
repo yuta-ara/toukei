@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0121",
+    "question_sha256": "9c8a341fd26c9b9bf24123aebce0736a2238657c4d4fb02f445dd0da29b283bf",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：唯一のバックドア候補 X←U→Y←M はYが合流点、無条件で閉じる。未観測の追加交絡なしの前提で整合。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：フロントドアのX→M識別という独立した学習目的。合流点Yが経路を閉じる具体的理由あり。直接推定という語は因果効果を指す文脈で理解可能だが、因果効果と明記するとより明確。904-0185は交絡ありの逆条件。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計92・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0122",
+    "question_sha256": "53344627e1192418c5d52014cb438bcb8588e9b5757252774adba0338bf959c5",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：M←X←U→Y はXが非合流点なのでX条件付けで閉じる。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：媒介から結果へのバックドア遮断条件を問う。X固定・非合流点という理由があり、0121の別条件と区別。初学者には非合流点の語の補足余地。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計93・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0123",
+    "question_sha256": "e8a9a89e18d43a5745fbd1af8d4763e464855c45774c40a4f125ba3d2c1431ad",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：X→Y はMを通らないため全有向経路遮断条件が破れる。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：媒介を通らない直接矢印を追加する反例。経路遮断の条件を具体化しており、904-0187の交絡条件不足とは異なる。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計95・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0125",
+    "question_sha256": "58de4195059e19196dcd5733d5951427c5413f8188ef818fffffce57d95a6c8b",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：介入差 ΔM=2、媒介経路によるΔY=3×2=6。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：構造式から2×3=6を得る代表計算。904-0181は同じ学習目的の数値替えとして先行QA#7645986537で既にfail、こちらを代表とする。総効果計算904-0182とは異なる。因果的な構造式の前提がある。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計94・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0126",
+    "question_sha256": "a06914e2b957efeb740559a68c416554313274c6c429922e1d8e82739ce03465",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：M固定でΔM=0、ΔY=4×1=4。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：媒介を介入固定した場合の係数4を数値回答する問題。0125は係数積で別操作。単なる相関係数の解釈ではなく介入固定を明示する点で既存の偏回帰係数問題と区別。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計93・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0127",
+    "question_sha256": "1fc96fed1f41aff46029780736800f84f2deb458c35a6a1e79e3c1408722d20c",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：M自然変化の総効果は4+3×2=10、固定下は4。異なる。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：実験で媒介を自然に変化させるか固定するかの推定対象差。0118は観察データの調整集合選択で、こちらは介入の比較。説明に総効果10と直接効果4の対照を添える余地。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計92・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0128",
+    "question_sha256": "cb812e36e03954bb11598a864c854fb9c30c34f15e17f92c66e23b7d96b8c4c0",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：YにγXMを追加すれば固定M=mの直接効果は4+γm。一般には一定4でない。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：交互作用下の制御直接効果の水準依存性。既存STAT-COVP1-20261212-0034は回帰主効果一般であり、介入固定の因果効果という別の学習目的。例としてγXMの式を添える余地。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計94・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0129",
+    "question_sha256": "2ff0ab68962c1a76a3d0018f992ed5edcb305110301dea155980141995720e6f",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 13,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：Xを先頭、Yを次、Zを最後とすれば全矢印が前から後へ向く。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：DAGの順序付けを具体的に問う。公式DAGの補助論点として範囲内だがトポロジカル順序自体は公式用語例にないため範囲13。0131は閉路を追加した際のDAG判定で別目的。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計91・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0130",
+    "question_sha256": "ef5179b879ab3e867b3a9da525ca82d9bb6763534f61bce881d94bcd7ceee8f5",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646275726：直接X→Zと間接X→Y→Zの2経路。。独立教材担当 qa-20261212-1521-25d7c4e1-6b93-48fa-9a12-74ce8340b621-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646340425：直接・媒介経路を列挙する一問一答。0119は直接経路削除後に調整して残る経路、0127は介入固定による推定対象差、904-0182は数値総効果であり別目的。。公式2027-01-01準1級範囲表p2、同一blob・実SHA256一致、数学満点・合計93・各項目80%以上、致命的不備なし。mainと候補の有効レビュー34ファイル・PR #12の差分に対象IDの相反なし。",
+    "revision_plan": "不要"
+  }
+]
