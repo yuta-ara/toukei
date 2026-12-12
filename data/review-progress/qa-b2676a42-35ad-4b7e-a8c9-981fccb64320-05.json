@@ -1,0 +1,360 @@
+{
+  "role": "qa",
+  "status": "partial",
+  "source_path": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+  "source_blob": "ec53df708ce037507ce721e185d28bec3c62af4d",
+  "source_main": "5af1ce9a1c8bbbb3b5144ff5c61b255f16ca5666",
+  "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+  "reviewer": "b2676a42-35ad-4b7e-a8c9-981fccb64320",
+  "scope_reference": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）",
+  "hash_method": "sorted-key UTF8 compact JSON SHA256 JS; abc known test passed",
+  "duplicate_check": "main 19問題JSON全件とのNFKC・空白除去・小文字比較で100件一致なし（source_blobと同一）。並行候補横断未実施。",
+  "unperformed": [
+    "Python lint",
+    "実レンダリング",
+    "独立数理",
+    "全並行候補の完全一致"
+  ],
+  "records": [
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0081",
+      "question_sha256": "efce2a6bc679d67317f9e4412043e5f24028898128e19694aa2b819c6b3af6ca",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "Sxx正とSxyの定義、切片付きOLSの正規方程式、定数xでの非識別を明示。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0082",
+      "question_sha256": "627c4e62ce5c9dcc2182a337a508e3f0542251e12ce2aac7fd20f212d3daffb9",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "切片推定式と標本平均を通る性質。傾きとの関係を別方向から想起。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0083",
+      "question_sha256": "3c249b7588aa101c9565a060f8d5b4d2895cdccf5f70b00a44cffad54bd8826c",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "相関と標準偏差による傾き、単位の確認と分散共分散からの変換。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0084",
+      "question_sha256": "0801e8bfe6c6162ea91d8361dfcfb1916674b56bcbc9c831241ae84efc88aa5a",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "説明変数値から線形予測。個別応答との差を区別。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0085",
+      "question_sha256": "f4571af477b5812364c830b613ed5bfd50adcf18009678c07a7401898ee31105",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "観測−当てはめと正残差の解釈。符号を混同しない。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0086",
+      "question_sha256": "5c7acb54d938f7b3bbd1a22deffc5df48017ad9054c9e628bc15b7068242f25d",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "残差二乗和と符号相殺を防ぐ意味、OLSの最小化目的。nは観測数と書くとなお明瞭。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0087",
+      "question_sha256": "23f9b48b6da4827a7f4819fd2c9da229842e831d9ee5ab2d5b7af5a3b3512c79",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "切片・SST正、残差比と因果の区別を明記。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0088",
+      "question_sha256": "501122d12dbff723fd2a8f6ab2d4898479d468ea545360ed28441f58fcf3d0d6",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "正分散・単回帰・切片付きに限定、重回帰では一般に不成立と説明。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0089",
+      "question_sha256": "26e7c88911e488efe08aa787915988afdf5f12e4062646df5ffc232e0cbb42dc",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "切片付きOLSの平方和分解と直交、切片なしへの誤適用を防止。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0090",
+      "question_sha256": "292b7cf8af0542ba7d718c16a5b1132b35ebf13851629aaf5423f01f4aa917ad",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 16,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "n>2だけでなく設計の階数2（Sxx>0）と固定xまたは条件付き平均0・等分散を明記。x一定なら自由度n−2は保証されない。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0091",
+      "question_sha256": "73071fb2a0a7077aa74cd80be0551b8d7b6f835cabecbf77e1872e0c29139cd0",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 18,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "Sxx正、独立等分散誤差、固定xという適用条件を明記。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0092",
+      "question_sha256": "693ed267779fb7d2cdb16dcc248f480ba303ef014575e7b4ae2180109342273d",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 14,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "傾き0、正の標準誤差、正規独立等分散誤差、自由度n−2。通常のフルランク回帰を前提。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0093",
+      "question_sha256": "649bda9c5813137ef461dc701eadde158526d78be3233ad6bbd3bc368a6859ad",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "p個の線形寄与と切片、xijの記号定義あり。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0094",
+      "question_sha256": "8c2bd3f4b4e982a19568a524a2928431370208764e0ffb85b63c2f6596025dcf",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 17,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "n>p+1だけでは設計フルランクを保証しない。自由度n−p−1には説明変数の線形独立（切片含む）を明記。『上がる』は『下がらない』に修正。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0095",
+      "question_sha256": "d79d9cd5e0a1e59bdaf824ccd1d9c5768126b7e36bc29178d1edbd1d1ee366bb",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "群サイズ・平均・全平均を定義し群間平方和の重みを説明。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0096",
+      "question_sha256": "27c2d1d495f3690f0563ba0a1dc895a9d6a596592bd9cba6a20712c4fd68054e",
+      "state": "fail",
+      "scores": {
+        "clarity": 11,
+        "explanation": 16,
+        "scope": 15,
+        "learning": 18
+      },
+      "reason": "解答にk,n_jが未定義。非空のk群と群jの標本サイズn_jを明記し単独設問にする。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0097",
+      "question_sha256": "9edc48136216c72c6e83e41f84e91940be2ad021ccdf86abaf9ae9cc241da1be",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "非空群数と総観測数、群平均1個ずつによる自由度減少。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0098",
+      "question_sha256": "b1b1e1cabdd2b0677853af792d056421fff5e90f4206a63769f0a39bdf7f66e6",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "k>1と非空群、重み付き偏差和0の制約で導出。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0099",
+      "question_sha256": "f1a93d0e4714b905a171078c8b7e02c8505cbaed42144d6348fac3eed49aaf99",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "独立正規等分散、SSW正、N>k>1、帰無仮説とF分布を解説。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    },
+    {
+      "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0100",
+      "question_sha256": "996951ec3142caf8bbfcc215e653f3e7268fcc467ca6a12312cff3ffa00ca08f",
+      "state": "qa_pass",
+      "scores": {
+        "clarity": 15,
+        "explanation": 19,
+        "scope": 15,
+        "learning": 19
+      },
+      "reason": "同じx、0/1ダミーの条件付き平均差、交互作用なしを明示。",
+      "unperformed": [
+        "独立数理（別担当）",
+        "並行候補横断完全一致",
+        "MathJax実表示"
+      ]
+    }
+  ]
+}
