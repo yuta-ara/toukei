@@ -1,0 +1,110 @@
+[
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0101",
+    "question_sha256": "ad5d4015879f3dfd1b70ab04b1d29f0602088b0988613ee7a2b76eaed8fa84ac",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "層構成比0.5対0.1を比較する目的は既存の重み付き平均計算と異なる。問題単独成立。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643299457 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645772158 の採点・内容SHA-256実計算一致を照合。候補の有効レビュー9ファイルとmainのPR9記録4ファイルに相反するIDなし、最新本番279問に対象IDなし・関連論点比較済み。公式2027年版p2、静的検査済み。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0111",
+    "question_sha256": "789545c31591ecc3c5532593ffa0c20127dadefebad9d5983cb287e055f271e9",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "分母0の未定義とソフト規約の違いが明確。既存の通常の適合率算出とは異なる目的。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643299457 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645772158 の採点・内容SHA-256実計算一致を照合。候補の有効レビュー9ファイルとmainのPR9記録4ファイルに相反するIDなし、最新本番279問に対象IDなし・関連論点比較済み。公式2027年版p2、静的検査済み。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0114",
+    "question_sha256": "9003c025318bddb2aae3c598d9c9f80f51178c78afaa9053386bcb63aa20a9ee",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "高特異度という運用目的から低FPR領域を選ぶ。既存FPR=1−特異度の関係式とは学習目的が別。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643299457 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645772158 の採点・内容SHA-256実計算一致を照合。候補の有効レビュー9ファイルとmainのPR9記録4ファイルに相反するIDなし、最新本番279問に対象IDなし・関連論点比較済み。公式2027年版p2、静的検査済み。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0116",
+    "question_sha256": "ba7ce5877761a0dfbfb430cc6ddc062323cbe3be49ea2b83da5cb26ef4446e79",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "理論ROCの事前比率不変性。クラス内条件付き確率という説明で既存AUC単調変換不変性と別。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643299457 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645772158 の採点・内容SHA-256実計算一致を照合。候補の有効レビュー9ファイルとmainのPR9記録4ファイルに相反するIDなし、最新本番279問に対象IDなし・関連論点比較済み。公式2027年版p2、静的検査済み。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0117",
+    "question_sha256": "9db2afeaf6c718af8026c9dbf7fdd90fd179228f01f48594e4c494ad0df4d6b2",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "数量化I類の推定原理を問う。既存の手法名称回答とは異なり残差平方和を明示。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643299457 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645772158 の採点・内容SHA-256実計算一致を照合。候補の有効レビュー9ファイルとmainのPR9記録4ファイルに相反するIDなし、最新本番279問に対象IDなし・関連論点比較済み。公式2027年版p2、静的検査済み。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0118",
+    "question_sha256": "f1112b9bda964d3a708b9e20656289c3f8cac00ff427cf96e80b965480a12164",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "カテゴリ得点が目的変数・他変数・制約依存で物理尺度ではないという誤解防止。 独立数理 math-20261212-1219-5ea92c7b-8f21-4d0c-b11a-9e56b3c0427f https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643299457 と独立教材 qa-20261212-1448-8d621cfe-99e4-40b9-b3ee-68b02a983175 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645772158 の採点・内容SHA-256実計算一致を照合。候補の有効レビュー9ファイルとmainのPR9記録4ファイルに相反するIDなし、最新本番279問に対象IDなし・関連論点比較済み。公式2027年版p2、静的検査済み。",
+    "revision_plan": "不要。本文変更時は独立再審査。"
+  }
+]
