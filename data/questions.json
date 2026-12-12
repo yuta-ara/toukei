@@ -4067,5 +4067,192 @@
     "family_id": "統計的推測/フィッシャー情報量",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0106",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対応のあるt検定",
+    "type": "concept",
+    "question": "対応のあるt検定で個人ごとの差を取ると、個人差を抑えやすいのはなぜか。",
+    "answer": "両測定に共通する個人の特徴が打ち消されやすいから",
+    "explanation": "個人固有の水準が前後に共通なら差を取ることでその影響を減らせる。",
+    "tags": [
+      "仮説検定",
+      "対応のあるt検定"
+    ],
+    "family_id": "仮説検定/対応のあるt検定",
+    "variant": "interpretation",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0107",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "対応のあるt検定",
+    "type": "concept",
+    "question": "前後測定のうち後の値が1人分だけ欠けている。通常の対応のあるt検定でその人の差を計算できるか。",
+    "answer": "できない",
+    "explanation": "前後の両方がなければ差は求められない。欠測の理由にも注意が必要。",
+    "tags": [
+      "仮説検定",
+      "対応のあるt検定"
+    ],
+    "family_id": "仮説検定/対応のあるt検定",
+    "variant": "application",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0111",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "母比率の検定",
+    "type": "concept",
+    "question": "同じ被験者に治療前後で陽性・陰性を記録した。独立2標本の比率検定と同じ扱いでよいか。",
+    "answer": "よくない",
+    "explanation": "前後の結果は対応している。独立した2群を仮定する手法では依存関係を無視してしまう。",
+    "tags": [
+      "仮説検定",
+      "母比率の検定"
+    ],
+    "family_id": "仮説検定/母比率の検定",
+    "variant": "comparison",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0112",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "検定の解釈",
+    "type": "concept",
+    "question": "A群では平均0の検定が有意、B群では有意でない。これだけでAとBの母平均に有意差があると言えるか。",
+    "answer": "言えない",
+    "explanation": "それぞれの有意性を比較するのではなく、平均差を直接検定する必要がある。",
+    "tags": [
+      "仮説検定",
+      "検定の解釈"
+    ],
+    "family_id": "仮説検定/検定の解釈",
+    "variant": "error_identification",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0115",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "二標本t検定",
+    "type": "calculation",
+    "question": "独立2群で標本数が7と11。等分散を仮定した2標本t検定の自由度はいくつか。",
+    "answer": "16",
+    "explanation": "自由度は \\(7+11-2=16\\)。",
+    "tags": [
+      "仮説検定",
+      "二標本t検定"
+    ],
+    "family_id": "仮説検定/二標本t検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0116",
+    "grade": "2級",
+    "category": "仮説検定",
+    "subcategory": "二標本t検定",
+    "type": "calculation",
+    "question": "2群の不偏分散が4と10、標本数は6と11とする。共通分散のプール推定値はいくらか。",
+    "answer": "8",
+    "explanation": "自由度で重み付けして \\((5\\times4+10\\times10)/15=8\\)。",
+    "tags": [
+      "仮説検定",
+      "二標本t検定"
+    ],
+    "family_id": "仮説検定/二標本t検定",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0104",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "ポアソン過程",
+    "type": "calculation",
+    "question": "一定率毎分2回のポアソン過程で最初の到着までの平均待ち時間は？",
+    "answer": "0.5分。",
+    "explanation": "待ち時間は率2の指数分布で、平均は率の逆数。",
+    "tags": [
+      "確率過程",
+      "ポアソン過程"
+    ],
+    "family_id": "確率過程/ポアソン過程",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0106",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "ブラウン運動",
+    "type": "calculation",
+    "question": "標準ブラウン運動の時点2から5の増分の分布は？",
+    "answer": "\\(N(0,3)\\)。",
+    "explanation": "増分の分散は経過時間3、平均は0である。",
+    "tags": [
+      "確率過程",
+      "ブラウン運動"
+    ],
+    "family_id": "確率過程/ブラウン運動",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0107",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "ランダムウォーク",
+    "type": "calculation",
+    "question": "0から毎期独立に±1を等確率で加える。4期後に0にいる確率は？",
+    "answer": "3/8。",
+    "explanation": "+1が2回となる6通りを全16通りで割る。",
+    "tags": [
+      "確率過程",
+      "ランダムウォーク"
+    ],
+    "family_id": "確率過程/ランダムウォーク",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0108",
+    "grade": "準1級",
+    "category": "確率過程",
+    "subcategory": "マルコフ性",
+    "type": "concept",
+    "question": "マルコフ性は遷移確率が時刻に依存しないことも要求するか。",
+    "answer": "要求しない。",
+    "explanation": "過去への条件付き依存の制限と時間一様性は別の条件である。",
+    "tags": [
+      "確率過程",
+      "マルコフ性"
+    ],
+    "family_id": "確率過程/マルコフ性",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0120",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "対比",
+    "type": "calculation",
+    "question": "4群の対比係数1,1,-1,-1は前半2群の平均と後半2群の平均との差の何倍を表すか。",
+    "answer": "2倍。",
+    "explanation": "各2群の平均は合計を2で割るので、指定された対比は平均との差の2倍になる。",
+    "tags": [
+      "実験計画",
+      "対比"
+    ],
+    "family_id": "実験計画/対比",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
