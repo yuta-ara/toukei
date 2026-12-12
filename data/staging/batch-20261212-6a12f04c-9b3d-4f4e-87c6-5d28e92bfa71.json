@@ -1,0 +1,362 @@
+[
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0001",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "同時分布",
+    "type": "formula",
+    "question": "連続型の同時密度を f(x,y) とする。X の周辺密度を積分で表せ。",
+    "answer": "\\(f_X(x)=\\int_{-\\infty}^{\\infty}f(x,y)\\,dy\\)",
+    "explanation": "Y の全範囲を積分して消去する。密度は支持外で0とする。条件付き密度ではない。",
+    "tags": [
+      "確率と分布",
+      "同時分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/同時分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0002",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "条件付き分布",
+    "type": "formula",
+    "question": "連続型の同時密度 f(x,y) と周辺密度 f_Y(y)>0 がある。Y=y における X の条件付き密度を表せ。",
+    "answer": "\\(f_{X\\mid Y}(x\\mid y)=f(x,y)/f_Y(y)\\)",
+    "explanation": "同時密度を条件側の周辺密度で正規化し、x に関する積分を1にする。",
+    "tags": [
+      "確率と分布",
+      "条件付き分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/条件付き分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0003",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "条件付き密度 f_{X|Y}(x|y) が存在し、期待値が有限とする。E[X|Y=y] を積分で表せ。",
+    "answer": "\\(E[X\\mid Y=y]=\\int_{-\\infty}^{\\infty}x f_{X\\mid Y}(x\\mid y)\\,dx\\)",
+    "explanation": "固定した y の条件下で x の重み付き平均を求める。周辺密度ではなく条件付き密度を使う。",
+    "tags": [
+      "確率と分布",
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/条件付き期待値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0004",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "E[|X|] が有限であるとき、反復期待値の法則によって E[X] を Y による条件付き期待値で表せ。",
+    "answer": "\\(E[X]=E[E[X\\mid Y]]\\)",
+    "explanation": "各条件での平均を Y の分布で再度平均すると元の期待値になる。",
+    "tags": [
+      "確率と分布",
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/条件付き期待値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0005",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "条件付き分散",
+    "type": "formula",
+    "question": "E[X²] が有限とする。全分散の法則で Var(X) を条件付き分散と条件付き期待値から表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=E[\\operatorname{Var}(X\\mid Y)]+\\operatorname{Var}(E[X\\mid Y])\\)",
+    "explanation": "第1項は条件内のばらつきの平均、第2項は条件間の平均のばらつきである。",
+    "tags": [
+      "確率と分布",
+      "条件付き分散",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/条件付き分散",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0006",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "確率変数 X の積率母関数 M_X(t) を期待値で定義せよ。t は期待値が有限となる範囲とする。",
+    "answer": "\\(M_X(t)=E[e^{tX}]\\)",
+    "explanation": "指数関数の期待値である。原点近傍で有限なら微分から積率を取り出せる。",
+    "tags": [
+      "確率と分布",
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/積率母関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0007",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "積率母関数 M_X(t) が原点の近傍で有限とする。X の第 k 次原点積率を M_X の微分で表せ。",
+    "answer": "\\(E[X^k]=M_X^{(k)}(0)\\)",
+    "explanation": "k は正整数。指数を k 回微分して t=0 を代入すると X の k 乗になる。",
+    "tags": [
+      "確率と分布",
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/積率母関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0008",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "独立な X,Y の積率母関数が原点近傍で有限である。和 X+Y の積率母関数を表せ。",
+    "answer": "\\(M_{X+Y}(t)=M_X(t)M_Y(t)\\)",
+    "explanation": "指数関数が積に分かれ、独立性によって期待値も積になる。独立性なしでは一般に成立しない。",
+    "tags": [
+      "確率と分布",
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/積率母関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0009",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "確率母関数",
+    "type": "formula",
+    "question": "非負整数値確率変数 X の確率母関数 G_X(s) を確率質量 p_k=P(X=k) で表せ。0≤s≤1 とする。",
+    "answer": "\\(G_X(s)=\\sum_{k=0}^{\\infty}p_k s^k\\)",
+    "explanation": "各確率が冪級数の係数になる。s=1 では確率の総和なので1になる。",
+    "tags": [
+      "確率と分布",
+      "確率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/確率母関数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0010",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "変数変換",
+    "type": "formula",
+    "question": "連続確率変数 X の密度が f_X、Y=g(X) が単調な微分可能一対一変換で、逆関数 h が微分可能とする。Y の支持内の密度を表せ。",
+    "answer": "\\(f_Y(y)=f_X(h(y))|h'(y)|\\)",
+    "explanation": "微小区間の確率を保存するため逆変換の微分の絶対値を掛ける。減少変換でも密度は非負。",
+    "tags": [
+      "確率と分布",
+      "変数変換",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/変数変換",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0011",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "変数変換",
+    "type": "formula",
+    "question": "正の観測値 x に対する Box-Cox 変換 T_λ(x) を λ≠0 の場合に表せ。",
+    "answer": "\\(T_\\lambda(x)=\\frac{x^\\lambda-1}{\\lambda}\\)",
+    "explanation": "べき変換の原点調整と尺度調整を行う。λ→0 の極限は log x になる。",
+    "tags": [
+      "確率と分布",
+      "変数変換",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/変数変換",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0012",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率 λ>0 の指数分布 X の生存関数 S(t)=P(X>t) を t≥0 に対して表せ。",
+    "answer": "\\(S(t)=e^{-\\lambda t}\\)",
+    "explanation": "密度 λe^{-λx} を t から無限大まで積分する。λは単位時間当たりの率。",
+    "tags": [
+      "確率と分布",
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/指数分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0013",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α>0、率 β>0 のガンマ分布の確率密度を x>0 で表せ。Γ はガンマ関数とする。",
+    "answer": "\\(f(x)=\\frac{\\beta^\\alpha}{\\Gamma(\\alpha)}x^{\\alpha-1}e^{-\\beta x}\\)",
+    "explanation": "率パラメータ化の密度。尺度を使う場合は 1/β なので指数部と係数が変わる。",
+    "tags": [
+      "確率と分布",
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/ガンマ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0014",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α、率 β のガンマ分布（α,β>0）の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\alpha/\\beta^2\\)",
+    "explanation": "同じパラメータ化で平均は α/β。尺度 θ=1/β なら分散は αθ² になる。",
+    "tags": [
+      "確率と分布",
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/ガンマ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0015",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状 α,β>0 のベータ分布の平均を表せ。",
+    "answer": "\\(E[X]=\\frac{\\alpha}{\\alpha+\\beta}\\)",
+    "explanation": "0から1の確率変数の平均で、αとβの相対的な大きさで決まる。",
+    "tags": [
+      "確率と分布",
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/ベータ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0016",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状 α,β>0 のベータ分布の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\frac{\\alpha\\beta}{(\\alpha+\\beta)^2(\\alpha+\\beta+1)}\\)",
+    "explanation": "平均を m とすれば m(1-m)/(α+β+1) と同値。形状の総和が増えると平均固定で集中する。",
+    "tags": [
+      "確率と分布",
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/ベータ分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0017",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "log X が平均 μ、分散 σ² の正規分布に従う（σ>0）。X の平均を表せ。",
+    "answer": "\\(E[X]=e^{\\mu+\\sigma^2/2}\\)",
+    "explanation": "正規変数の積率母関数を t=1 で評価する。中央値 e^μ とは異なる。",
+    "tags": [
+      "確率と分布",
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/対数正規分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0018",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "log X が平均 μ、分散 σ² の正規分布に従う（σ>0）。X の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=(e^{\\sigma^2}-1)e^{2\\mu+\\sigma^2}\\)",
+    "explanation": "E[X²]=e^{2μ+2σ²} から E[X]² を引く。対数尺度の分散 σ² とは別である。",
+    "tags": [
+      "確率と分布",
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/対数正規分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0019",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "多項分布",
+    "type": "formula",
+    "question": "n 回の独立試行で各回は k カテゴリのいずれかに入り、確率 p_i の総和は1とする。度数 x_i の総和が n のとき同時確率を表せ。",
+    "answer": "\\(P(X_1=x_1,\\ldots,X_k=x_k)=\\frac{n!}{\\prod_{i=1}^k x_i!}\\prod_{i=1}^k p_i^{x_i}\\)",
+    "explanation": "x_i は非負整数。多項係数は同じ度数を生む順序の数で、各順序の確率を掛ける。確率0のカテゴリでは0乗を1とする。",
+    "tags": [
+      "確率と分布",
+      "多項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/多項分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0020",
+    "grade": "準1級",
+    "category": "確率と分布",
+    "subcategory": "多項分布",
+    "type": "formula",
+    "question": "n 回の独立カテゴリ試行でカテゴリ i,j の確率を p_i,p_j とする。異なる i,j の度数 X_i,X_j の共分散を表せ。",
+    "answer": "\\(\\operatorname{Cov}(X_i,X_j)=-np_ip_j\\)",
+    "explanation": "各試行で両カテゴリへの所属は排反なので共分散は負または0。試行間の独立性で n 倍する。",
+    "tags": [
+      "確率と分布",
+      "多項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と分布/多項分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  }
+]
