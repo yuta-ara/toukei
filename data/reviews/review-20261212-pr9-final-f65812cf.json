@@ -1,0 +1,92 @@
+[
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0144",
+    "question_sha256": "4517c6daa7ba71b9a9c7e4e085fe57de6d9805f185868c3d3317661d799abae6",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "強い誤事前により事後平均が真値より事前平均に近づく反例。共役性のモデル妥当性とは別目的。 独立数理 math-20261212-1250-91cf81e5-7139-47c6-a153-1f1a45da45e2 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643828367 (30/30)、独立教材 qa-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645558375 の各個別採点と根拠。内容SHA-256をPython同等正規化で実計算し双方と一致。起点mainと候補有効レビューに相反なし、最新本番250問にID・正規化文重複なし、公式2027/1/1版p2、候補横断比較・静的LaTeXは教材証跡。",
+    "revision_plan": "不要（教材コメントの改善提案は任意。本文変更時は新ハッシュ再審査）"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0151",
+    "question_sha256": "e12b6eede14999d9844353a1db2ece41c22efc68b89903de5d45e6c82a111d25",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立標本平均の分散はVar(g)/N。反復数固定で関数の分散の影響を問う。反復数変更の問題とは別。 独立数理 math-20261212-1250-91cf81e5-7139-47c6-a153-1f1a45da45e2 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643828881 (30/30)、独立教材 qa-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645558375 の各個別採点と根拠。内容SHA-256をPython同等正規化で実計算し双方と一致。起点mainと候補有効レビューに相反なし、最新本番250問にID・正規化文重複なし、公式2027/1/1版p2、候補横断比較・静的LaTeXは教材証跡。",
+    "revision_plan": "不要（教材コメントの改善提案は任意。本文変更時は新ハッシュ再審査）"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0152",
+    "question_sha256": "89e586045fb93c64e3eda729719b6d17c7e77b80f2f4368ee78dc38bbe385b9c",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "g(u)=1/uの積分発散により有限期待値なし。反復増加で有限な値にはならないという適用限界。 独立数理 math-20261212-1250-91cf81e5-7139-47c6-a153-1f1a45da45e2 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643828881 (30/30)、独立教材 qa-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645558375 の各個別採点と根拠。内容SHA-256をPython同等正規化で実計算し双方と一致。起点mainと候補有効レビューに相反なし、最新本番250問にID・正規化文重複なし、公式2027/1/1版p2、候補横断比較・静的LaTeXは教材証跡。",
+    "revision_plan": "不要（教材コメントの改善提案は任意。本文変更時は新ハッシュ再審査）"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0154",
+    "question_sha256": "a734d0975408e639542f36c02f80176df7c7ca0ba33105969724bd7d6cc287ae",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "骨格が同じで非遮蔽合流点が共に存在しないためマルコフ同値。観測条件付き独立による方向識別限界を問う。 独立数理 math-20261212-1250-91cf81e5-7139-47c6-a153-1f1a45da45e2 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643828881 (30/30)、独立教材 qa-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645558375 の各個別採点と根拠。内容SHA-256をPython同等正規化で実計算し双方と一致。起点mainと候補有効レビューに相反なし、最新本番250問にID・正規化文重複なし、公式2027/1/1版p2、候補横断比較・静的LaTeXは教材証跡。",
+    "revision_plan": "不要（教材コメントの改善提案は任意。本文変更時は新ハッシュ再審査）"
+  },
+  {
+    "id": "STAT-76b0a903-79cd-4f12-955e-814906ba142e-0160",
+    "question_sha256": "8d93fd78a1f0e716875f0c6969dfbb18a72bc7f7fce9b83206e8e012f90054b9",
+    "source": "data/staging/batch-20261212-76b0a903-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-c",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "限定集団のE[Y(1)-Y(0)|S=1]は一般に元ATEと異なる。対象集団の報告はATT層重みや調整式と別目的。 独立数理 math-20261212-1250-91cf81e5-7139-47c6-a153-1f1a45da45e2 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643828881 (30/30)、独立教材 qa-20261212-1434-f65812cf-a404-4ec8-9c81-2afab07a1109-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645558375 の各個別採点と根拠。内容SHA-256をPython同等正規化で実計算し双方と一致。起点mainと候補有効レビューに相反なし、最新本番250問にID・正規化文重複なし、公式2027/1/1版p2、候補横断比較・静的LaTeXは教材証跡。",
+    "revision_plan": "不要（教材コメントの改善提案は任意。本文変更時は新ハッシュ再審査）"
+  }
+]
