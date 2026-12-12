@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0001",
+    "question_sha256": "ecbb43716f34962d045806ce28c4c4c52799b73eeee57c3a9b5b887e792c73a7",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： Σx_i/n。各観測の等重み平均、元の単位を保持。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 等重み平均の総和式、nの意味と単位を示す。基本の中心傾向。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0002",
+    "question_sha256": "45224dc6e97984b46583ec560e11aba906c19a7ad0ae48b6d21536eb981d7973",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： Σf_j x_j/Σf_j。度数展開した観測平均、非空表が前提。階級値なら近似。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 度数を重みとする平均、階級値では近似という注意が有用。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0003",
+    "question_sha256": "b6632185a50fcc0b0fd97ed5014520e12c66465f159fec4535eb28de8ca0443a",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： Σ(x_i−x̄)²/(n−1)。iid有限分散で偏差平方和の期待値は(n−1)σ²。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： n>1、独立同分布と有限分散、自由度n−1の条件を明記。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0004",
+    "question_sha256": "50c96355b62bc9e1b59a857bc24231203754fe2f76056d408b5a220469cb3442",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： Σ(x_i−x̄)²=Σx_i²−n x̄²。n−1で除す式と一致。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 平方和展開を想起させる別形式、分母nとの区別あり。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0005",
+    "question_sha256": "70198f4918a9b3127314f29fce5b60777c50e087a28d39773aed571878ea69f6",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： s=√s²≥0。平方根は非線形なので標準偏差の不偏性は保証されない。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 非負平方根・単位・不偏性の誤解防止が明確。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0006",
+    "question_sha256": "4104e15c1f967c30e98aae58a76dd3cde358414f3d209b48b9104bd56a6add26",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： Q3−Q1。中央の四分位幅、レンジとは別。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： Q3−Q1の定義とレンジの区別。中央50%は近似的説明として適切。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0007",
+    "question_sha256": "4927cec28b158608489bde00566255e45e930a27576d0521b096fd9675a31a6f",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： 下側フェンスQ1−1.5(Q3−Q1)。厳密に下回る値を候補とする。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 下側フェンスを想起。IQRの略号は解説で展開、異常の保証ではない。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0008",
+    "question_sha256": "db332dc8a16ea9a23639dc1e20b5ae28f16df46b9601f600c6dd9eddd0c0d3a2",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： 上側フェンスQ3+1.5(Q3−Q1)。ひげは境界内の最大観測値。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 上側フェンスとひげ端の区別が適切。IQRは標準的略号。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0009",
+    "question_sha256": "f53071e91a01db3a80ff82de0ea82aa8780a96e41b2046f34de67c275ef86d40",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： (x−μ)/σ。σ>0で尺度を除く、符号は平均との差。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 正の標準偏差を明示し、負の標準得点の意味まで説明。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0010",
+    "question_sha256": "bce1765fa56492cce84e52d349664e813169bcc453e7f86a221bc4937667888a",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： zσ=x−μを解きx=μ+σz。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 標準得点からの逆変換という別方向想起。尺度と中心の復元。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0011",
+    "question_sha256": "3032fa10dd30bbabdfe24c59b8390f25245f98c5581492c0a3e9da5e9a77b54c",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： s/x̄。正の平均・比率尺度を前提とし、百分率は100倍。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 正の平均、比率尺度、百分率表記との区別が明確。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0012",
+    "question_sha256": "5cc9cdba635f0d8c7a40bb202aff8949d7b5a2aa97b50ee10166ff100ae867e9",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： Σ(x_i−x̄)(y_i−ȳ)/(n−1)。対の共偏差を自由度で除す。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 対応する組、分母n−1を指定。符号の直感を解説。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0013",
+    "question_sha256": "155a0e242be78b6fdd9432d59618d8eb1b88e44a6a6ed9aefaa714b9d25ed7d0",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： 共分散/(s_x s_y)、同じ分母規約なら偏差平方和によるPearson rに一致。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 両標準偏差正、共分散と標準偏差の分母整合を明記。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0014",
+    "question_sha256": "2bfd353f5592b6ff19a7117057bafd46611dea351093c836da58c7bd18e511f5",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： 標準化残差共分散rxy−rxz ryz、残差分散1−rxz²,1−ryz²の積の平方根で除す。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 分母正の条件、残差相関と因果の区別。zは第三変数として読み取れる。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0015",
+    "question_sha256": "28b60abce2a5ed377d6023913fb97b4c65d388c6ce64a21176a159276611e0a9",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： 積の1/n乗。正値ならexp(Σlog x_i/n)と同値。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 正値条件、積のn乗根、複利の利用例。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0016",
+    "question_sha256": "a061740a3f1b525c731349ba75b2a2f645bdbf6610d70b7e3a684b0d01ac74c3",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： (x_t−x_{t−1})/x_{t−1}。基準正、倍率−1と同値。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 前年の正値・小数表示を指定。百分率への変換も明記。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0017",
+    "question_sha256": "27499d629d2dac46e0f3598dfa8f257ccb8b9482d0bdedf33db180a5b2532e01",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： (x_T/x_0)^(1/T)−1。正の成長倍率でT期累乗を逆算。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 初期・最終値正、期間数正、累乗式から導出し算術平均との違いを示す。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0018",
+    "question_sha256": "b27c98e76e22735717d8f2036f6e06d620651df09756a5aa27f217f6e7f93ac6",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： 100 x_t/x_0。基準時点100。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 基準値正と基準100が明示。120の解釈例が有用。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0019",
+    "question_sha256": "8daecf7ba0d205812528cd8e10c87599b5235d9b99c4e2b4e07f0a1b604347b6",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： Σ_{j=0}^{m−1}x_{t−j}/m。時点tを含む直近m観測。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 後方移動平均の範囲が明確、中心化移動平均との差を示す。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0020",
+    "question_sha256": "3ce9805852ccf410ce782adbcc043c544e5eb34437efa74f0c5804c28178a98e",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648097738： max x_i−min x_i。非空観測の範囲、外れ値に敏感。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-01.json： 最大最小差と極端値への感度。単独の式再生問題。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（本文・画像確認）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0021",
+    "question_sha256": "85075e67faf91ddc1bbcd79c0b8522644c03535a913a5b606ef947022c699948",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： AとAcの排反和は全事象。1−P(A)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 余事象の全事象・排反による導出。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0022",
+    "question_sha256": "82cdbded031fb0f6e2b197f7effcf71b715cfc3c81224b7e00cfa19f970640bd",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： 包除原理で交差を一回引く。P(A)+P(B)−P(A∩B)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 任意の事象、共通部分の二重計数と独立不要を明示。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0023",
+    "question_sha256": "6a8e2a64c1aca0676d2256b4cfd08bf38b7c96d6d718e0ca7a25be6bd474e1c0",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： P(A∩B)/P(B)、B正。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 条件事象の確率正、分母の意味が明瞭。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0024",
+    "question_sha256": "cb8df1a4cc1869fe96826889a1a442b1b81d6d81e0b46a481abe39295fd6a798",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： P(A)P(B|A)、条件付き確率の定義を変形。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： P(A)>0、条件付き確率の乗法と独立不要の区別。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0025",
+    "question_sha256": "8c5b9cb8536620700f9f583232e09bb0632f9d8a397dd2c2d42633d48b9392d5",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： 独立の定義P(A∩B)=P(A)P(B)、ゼロ確率も含む。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 独立の積の定義、排反と区別。条件付きの直感は条件事象正のときと補足するとさらによい。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0026",
+    "question_sha256": "1862dc328df20aa558085850e976afddbed7f5d81be5f0bc9855a434a45d0097",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： Aを排反なA∩Bjに分解、ΣP(A|Bj)P(Bj)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 排反・全事象・正確率を指定し分割和の根拠あり。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0027",
+    "question_sha256": "f3cd5f436e1e7b7b3fd71e8b8ef907c187e070abaa1910e675c0022ec75ba8d7",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： P(Bi|A)=P(A|Bi)P(Bi)/ΣP(A|Bj)P(Bj)。分母正。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 分割と正確率、観測事象正を指定、分母の全確率と事前の意味。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0028",
+    "question_sha256": "87cf09b8f59063cc2514b77e7541c260d2641a32dbb63eb74350ae876c24037c",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： Σx_j p_j。有限支持または可積分性により存在。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 離散期待値の確率重みと実現値との違い。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0030",
+    "question_sha256": "10f25211985943bff12cc24f36a866b5a367666cb4c375fca2b3e16495e8aabb",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： E[(X−EX)²]を展開、EX²−(EX)²。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 有限二次モーメント、偏差平方の展開、二次モーメント単独との区別。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0031",
+    "question_sha256": "72150dcf814b9e31583f8b805813b6adcdcff9c4af6fc8c469f499030362d698",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： 線形性、EaX+Eb=aEX+b。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 有限期待値と定数、線形性と平行移動。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0032",
+    "question_sha256": "ff37d4822cf69b3b7caeadc0e2c1a2aae48a4254ed83eba7997538ce57a715da",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： 中心化でb消去、a²Var(X)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 有限分散、定数移動と倍率二乗の根拠。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0033",
+    "question_sha256": "da49fd12e0bdcf9aec96a6ee434fb9ea718d592b301ef2937e4dd80ebc1979bb",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： E[(X−EX)(Y−EY)]=EXY−EX EY、二次有限で積可積分。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 二次モーメント有限、中心化積と独立・無相関の違い。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0034",
+    "question_sha256": "e59a017219cc21703bfb0befb5f3e25027f00498a8b93a33eea510a10725bd85",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： 中心化和の二乗からVX+VY+2Cov。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 和の交差項+2、無相関でも消える点を明記。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0035",
+    "question_sha256": "8c2b4df4019e858f4155f89b85949655aad02f5c6757da5127c6928dbb3351ac",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： 中心化差の二乗からVX+VY−2Cov。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 差で共分散項のみ符号反転する誤解防止。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0036",
+    "question_sha256": "ea990c557746ea6ec7fd38bd50a4155c9576b84c480fd80d588f6487ff72a28c",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： E[aX+bY]=aEX+bEY。独立不要。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 有限期待値と定数、線形性に独立不要と明記。導出は簡潔。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0037",
+    "question_sha256": "3f88b38d99c36c3fa887c671c64147c9cf3890ee65d900eac98e11ac3fd6cf68",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： Cov/(σXσY)、正の有限標準偏差で定義可。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 有限正標準偏差、無次元化と非線形依存の注意。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0038",
+    "question_sha256": "398a2aa3e4f85d6830f36bf99cc7e695b2a31436ff47149fa3f3fd42bf270c09",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： ∫_a^b f(x)dx、密度を持つため端点質量ゼロ。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 連続型の区間確率と端点0。密度と確率の違い。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0039",
+    "question_sha256": "495957eac7889699c463bfd9d63528fd3240ce64fbf0bc6dac46e2a203bcca67",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： Σ_y pXY(x,y)。Yの全支持上で周辺化。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 同時質量関数のY全支持上の和、有限離散Xと明記。Yも離散であることは質量関数の表記から明らか。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0040",
+    "question_sha256": "22ed324132ce30d050bb201b2209a1e49120083ccf29a93c5e178e3890d806fc",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-b https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648118846： a²VX+b²VY+2abCov。定数の積と交差項の符号確認。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-02.json： 二次モーメント有限・定数・交差項と独立時の簡約。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（確率・確率変数）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0041",
+    "question_sha256": "6d374e4d6f3ca1ef1d19eee03b3a0064803e5bddabf8b59447ecc03fee93bd64",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 線形性でΣμ/n=μ。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 母平均を明示、線形性で平均の期待値を導く。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0043",
+    "question_sha256": "65d64a33c97d5fb402a1fbaeebf9aa957626473a0eddc82c563da971980c387d",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 平均の分散σ²/nの非負平方根σ/√n。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 母標準偏差と平均の標準誤差の違いを明示。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0045",
+    "question_sha256": "1bd83c77cb26672156b602d50cf99518b1f3f34b24bccc5ef3598572bf5a9b80",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 成功指示変数の平均、独立でp(1−p)/n。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 独立ベルヌーイ、指示変数の平均から標本比率分散。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0046",
+    "question_sha256": "e639bb7f4c8c6caedb18b3777bc08e3e4a8a67ad78d7992c6c0a05d199197ac3",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： pをp̂に置き換え平方根。境界で0でも真のSEが0とは限らない。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 代入推定と端点での近似限界。nは試行数と明示するとさらに良い。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0047",
+    "question_sha256": "d6a02c3a38fa4a81d657e807d9ff70c69d50343ec9eefb358b9a28e274e63be7",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： √n(X̄−μ)/σが分布収束N(0,1)。iid有限正分散。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 独立同分布・有限正分散、標準化と極限分布の区別。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0048",
+    "question_sha256": "a3109bda619868d1ad4baca637304d83a5a04275cc5d2107df190a237c6d743f",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 偏差平方へのMarkovよりP(|X−μ|≥ε)≤σ²/ε²。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 平均・有限分散・閾値正。マルコフ不等式への関連を説明。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0049",
+    "question_sha256": "271d581a2b5aeab165fd2eded306f6ba4f78863e4da512086b1354147c149bc8",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 独立N(0,1)の二乗和がχ²ν、各項自由度1。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 独立標準正規の二乗和という構成と自由度。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0050",
+    "question_sha256": "f9465514b8a570873fb330d9e46254e84464daab87506bbd88930715bb95015d",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 独立Z,UからZ/√(U/ν)~tν。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 独立性、自由度で規格化した分母、裾の性質。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0051",
+    "question_sha256": "91072c63f59570a25fa23aa3ee379764e2fd23cda7839c6c62bd09dac19f6865",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 独立χ²を自由度で標準化して比(U/ν1)/(V/ν2)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 独立カイ二乗比、自由度と分子分母の順序。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0052",
+    "question_sha256": "00efd7b5425a7a0cc21f879c1cda76fb877bf8c4cd5dbcfed9d2d9c40d6593f2",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 正規標本の中心化平方和/σ²=(n−1)s²/σ²~χ²(n−1)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 正規独立標本・母分散正・不偏分散の指定。自由度からn>1は読み取れる。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0053",
+    "question_sha256": "184d15493bd438e0fd8d68aa802ed84d4ff679cb9d972b43d9c8bb4c89c0142a",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 母数ごとにEθ θ̂=θ、不偏性は実現値の一致ではない。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 母数に対する期待値条件、個々の推定値との区別。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0054",
+    "question_sha256": "794d9f6377274b70129c736185b3f46aad4e4901895fe6e9e31229f1b258e80a",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 正規既知分散で標準正規ピボットを反転、x̄±z σ/√n。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 正規・既知母標準偏差・下側分位点、解説で中央確率を指定。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0055",
+    "question_sha256": "62ffd12192f9917044f33f9d6418e2767053caf99b267fd7ede51ec9e4d9ecc4",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 正規未知分散のtピボット反転、x̄±t_{n−1} s/√n。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 正規独立・n>1・分散未知とt自由度、sの定義。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0056",
+    "question_sha256": "37b2a2e7336a3e8e4b850568454ddbf89d4a13b3de79a5733b486de944bb98e8",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： Wald近似p̂±z√[p̂(1−p̂)/n]。小標本・境界注意。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： Wald型と成功失敗数の条件、境界と小標本の限界。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0060",
+    "question_sha256": "14da93d2aa27c5c67de0691d982ff9287e461762bdd38c05b447ded31fb08429",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-c https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648140167： 上下端の中心からの距離c SE、全幅2c SE。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-03.json： 半幅と全幅の区別、臨界値と標準誤差を明示。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（標本分布・推定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0061",
+    "question_sha256": "b4b63cf07df9fde55cf1e4b57950f86fddf42c436b239770d3664fa1ea6afa0c",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 帰無平均μ0を引きσ/√nで割る、H0でN(0,1)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 正規独立標本、既知正標準偏差、帰無値との差と帰無分布。nは標本数と明記するとより良い。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0062",
+    "question_sha256": "5539137eb41c3735f130d3eec12f68ac78c62a4ff6361d739a3dd7740d6289eb",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： (X̄−μ0)/(s/√n)、正規標本でt_{n−1}。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 正規独立・未知分散、sの定義と自由度。n>1はtの自由度から読み取れる。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0064",
+    "question_sha256": "97b9539d03f5a4c50befe0fb4cea44c7bb3dde7d88a70ae2a7134da7f19f042c",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 各群残差平方和の和/(n1+n2−2)。共通分散の推定。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 等分散・独立群、不偏分散を自由度で加重。標本サイズの異なる場合の注意。n_iを明記するとよい。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0067",
+    "question_sha256": "c5b4f7765a022207aa6d799bb50d32f09a5fbb07d59b9d10875018895cc90503",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： Satterthwaite近似(a+b)²/[a²/(n1−1)+b²/(n2−1)]、分母正。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 近似自由度と分母正、n_i>1。高度な補助公式として妥当だがn_i,s_i²を定義するとよい。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0068",
+    "question_sha256": "4a9a1fe9689ad39e8719aa91774ea851a52a6ecaddbef207aa7d5b27cadc90c5",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 帰無p0による標準誤差√[p0(1−p0)/n]で標本比率差を標準化。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： p0の範囲と近似条件、分母は帰無値であることを明示。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0069",
+    "question_sha256": "9563a163dda97ce10252b5880037e0c34cec9fa546890a70718ab485a85f9c63",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 共通Bernoulli尤度を最大化すると(x1+x2)/(n1+n2)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 群別成功数・標本数、共通比率と単純平均の違い。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0071",
+    "question_sha256": "913bd9b58d486f0e4156e33f6a22015af30700ff12d5b25086ab47a37ba3bdc4",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 正規標本のχ²ピボット(n−1)s²/σ0²、自由度n−1。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 正規独立・帰無分散正、不偏分散と自由度。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0073",
+    "question_sha256": "9536c6bec45d7a392a9aa34204fa651bf037d167c849ac88cd103335ad1405c3",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： Σ(Oj−Ej)²/Ej、各Ej正。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 観測・正期待度数、ずれの二乗加重とカイ二乗近似条件。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0074",
+    "question_sha256": "08b1180604a982be58987acacc638a80c68dbe5fc0ff52fce40425a30d9aa1be",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 度数の指示変数和の期待値np_j。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 指定帰無分布のカテゴリ確率、n回の指示変数の和の期待値。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0075",
+    "question_sha256": "03b93022185cbdb0df7fd1e2315226a20d8ef802030e970502163e007f1f8aa1",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： k個の度数に総和制約1つ、既知確率ならk−1。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 既知正カテゴリ確率、合計固定制約と母数推定時の自由度調整。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0076",
+    "question_sha256": "151a22a6a27525a9587727e206faa6b9f8557e56795dc419d66e9b977b6c34d9",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 独立仮説下でN(Ri/N)(Cj/N)=RiCj/N。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 行列周辺比率積とNの指定、独立性帰無仮説での推定。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0077",
+    "question_sha256": "88a9142852d5a4c6238a306a68410add992876e7e42df2624f5e38d31fadbf28",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 飽和次元rc−1から独立モデル次元r+c−2を引き(r−1)(c−1)。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 構造的ゼロなし・正周辺度数、制約と期待度数の近似条件。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0078",
+    "question_sha256": "3214939380f799097cae68337e7177f63c6c407efc68d66dec63ad1f1998626d",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 棄却しない確率βの補集合1−β。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 対立仮説の具体的な値に依存する検出力、βとの補数関係。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0079",
+    "question_sha256": "047aba376692a3dbe6cd80ea3572f39cbb4309e629da1736e93df188efe5314e",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-d https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648162961： 対称な標準正規両側尾確率2[1−Φ(|z|)]。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-04.json： 対称両側、標準正規CDFを定義し絶対値の両尾を解説。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（仮説検定）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0081",
+    "question_sha256": "efce2a6bc679d67317f9e4412043e5f24028898128e19694aa2b819c6b3af6ca",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 正規方程式でSxx β̂1=Sxy。Sxx正。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： Sxx正とSxyの定義、切片付きOLSの正規方程式、定数xでの非識別を明示。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0082",
+    "question_sha256": "627c4e62ce5c9dcc2182a337a508e3f0542251e12ce2aac7fd20f212d3daffb9",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 残差和0よりβ̂0=ȳ−β̂1 x̄。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 切片推定式と標本平均を通る性質。傾きとの関係を別方向から想起。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0083",
+    "question_sha256": "3c249b7588aa101c9565a060f8d5b4d2895cdccf5f70b00a44cffad54bd8826c",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： Sxy/Sxx=(r sx sy)/sx²=r sy/sx。共分散と分散の分母規約を揃える。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 相関と標準偏差による傾き、単位の確認と分散共分散からの変換。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0084",
+    "question_sha256": "0801e8bfe6c6162ea91d8361dfcfb1916674b56bcbc9c831241ae84efc88aa5a",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 推定直線のx0への評価β̂0+β̂1 x0。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 説明変数値から線形予測。個別応答との差を区別。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0085",
+    "question_sha256": "f4571af477b5812364c830b613ed5bfd50adcf18009678c07a7401898ee31105",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 観測−当てはめ値、正なら過小予測。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 観測−当てはめと正残差の解釈。符号を混同しない。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0086",
+    "question_sha256": "5c7acb54d938f7b3bbd1a22deffc5df48017ad9054c9e628bc15b7068242f25d",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 残差平方和Σe_i²、非負。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 残差二乗和と符号相殺を防ぐ意味、OLSの最小化目的。nは観測数と書くとなお明瞭。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0087",
+    "question_sha256": "23f9b48b6da4827a7f4819fd2c9da229842e831d9ee5ab2d5b7af5a3b3512c79",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： R²=1−SSE/SST、SST正。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 切片・SST正、残差比と因果の区別を明記。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0088",
+    "question_sha256": "501122d12dbff723fd2a8f6ab2d4898479d468ea545360ed28441f58fcf3d0d6",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 切片付き単回帰ではSSR=Sxy²/Sxx、SST=Syyよりr²。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 正分散・単回帰・切片付きに限定、重回帰では一般に不成立と説明。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0089",
+    "question_sha256": "26e7c88911e488efe08aa787915988afdf5f12e4062646df5ffc232e0cbb42dc",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： OLS残差と当てはめ偏差の直交性からSST=SSR+SSE。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 切片付きOLSの平方和分解と直交、切片なしへの誤適用を防止。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0091",
+    "question_sha256": "73071fb2a0a7077aa74cd80be0551b8d7b6f835cabecbf77e1872e0c29139cd0",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 固定x、等分散独立誤差ならVar(β̂1|x)=σ²/Sxx、推定SE=se/√Sxx。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： Sxx正、独立等分散誤差、固定xという適用条件を明記。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0092",
+    "question_sha256": "693ed267779fb7d2cdb16dcc248f480ba303ef014575e7b4ae2180109342273d",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 帰無傾き0のt=β̂1/推定SE、正規固定デザイン通常条件でt_{n−2}。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 傾き0、正の標準誤差、正規独立等分散誤差、自由度n−2。通常のフルランク回帰を前提。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0093",
+    "question_sha256": "649bda9c5813137ef461dc701eadde158526d78be3233ad6bbd3bc368a6859ad",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 切片＋Σβ̂j xij。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： p個の線形寄与と切片、xijの記号定義あり。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0095",
+    "question_sha256": "d79d9cd5e0a1e59bdaf824ccd1d9c5768126b7e36bc29178d1edbd1d1ee366bb",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： Σn_j(ȳ_j−ȳ)²。群サイズによる重み。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 群サイズ・平均・全平均を定義し群間平方和の重みを説明。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0097",
+    "question_sha256": "9edc48136216c72c6e83e41f84e91940be2ad021ccdf86abaf9ae9cc241da1be",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： Σ(n_j−1)=N−k、非空群。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 非空群数と総観測数、群平均1個ずつによる自由度減少。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0098",
+    "question_sha256": "b1b1e1cabdd2b0677853af792d056421fff5e90f4206a63769f0a39bdf7f66e6",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： 群平均偏差の加重和ゼロ制約でk−1。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： k>1と非空群、重み付き偏差和0の制約で導出。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0099",
+    "question_sha256": "f1a93d0e4714b905a171078c8b7e02c8505cbaed42144d6348fac3eed49aaf99",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： MSB/MSW=(SSB/(k−1))/(SSW/(N−k))。N>k>1、等平均帰無下のF分布。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 独立正規等分散、SSW正、N>k>1、帰無仮説とF分布を解説。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0100",
+    "question_sha256": "996951ec3142caf8bbfcc215e653f3e7268fcc467ca6a12312cff3ffa00ca08f",
+    "source": "data/staging/batch-20261212-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58.json",
+    "generator": "generate-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58",
+    "reviewer": "integrate-20261212-61c8a4f2-retry",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1716-4e8b3a91-1d62-4d90-a17e-760bdb50eb2f-e https://github.com/yuta-ara/toukei/issues/13#issuecomment-7648185048： E[Y|x,1]−E[Y|x,0]=β2。交互作用なし、同じxを固定。。独立教材 b2676a42-35ad-4b7e-a8c9-981fccb64320 https://github.com/yuta-ara/toukei/blob/69cf844153869e3c12b0b47094b4bc62979c7a6c/data/review-progress/qa-b2676a42-35ad-4b7e-a8c9-981fccb64320-05.json： 同じx、0/1ダミーの条件付き平均差、交互作用なしを明示。。公式範囲 https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf p1 2018/12/14（回帰と実験計画）。最終候補PR #88 HEAD 84fb104f51ad629cf53cc2ca105ccc5bb1d55cc9 と両証跡の正規化SHA256実計算一致。必須項目・静的LaTeX・本番及び今回選択内完全一致なし。",
+    "revision_plan": "不要"
+  }
+]
