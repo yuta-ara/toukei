@@ -1358,5 +1358,345 @@
     "family_id": "推定と検定/p値",
     "variant": "formula_recall",
     "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0081",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で \\(S_{xx}=\\sum_i(x_i-\\bar x)^2>0\\)、\\(S_{xy}=\\sum_i(x_i-\\bar x)(y_i-\\bar y)\\) とすると、最小二乗傾きは？",
+    "answer": "\\(\\hat\\beta_1=\\frac{S_{xy}}{S_{xx}}\\)",
+    "explanation": "残差平方和を最小化する正規方程式から得られる。xの変動が0の場合は傾きを一意に求められない。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0082",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰の最小二乗傾き \\(\\hat\\beta_1\\) が求まったとき、切片の推定式は？",
+    "answer": "\\(\\hat\\beta_0=\\bar y-\\hat\\beta_1\\bar x\\)",
+    "explanation": "切片付き最小二乗直線は標本平均の点 \\((\\bar x,\\bar y)\\) を通る。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0083",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰でピアソン標本相関を \\(r\\)、正の標本標準偏差を \\(s_x,s_y\\) とすると、傾きの推定式は？",
+    "answer": "\\(\\hat\\beta_1=r\\frac{s_y}{s_x}\\)",
+    "explanation": "共分散をxの分散で割る公式を相関で書き換えたもの。単位はyの単位をxの単位で割ったもの。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0084",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片 \\(\\hat\\beta_0\\) と傾き \\(\\hat\\beta_1\\) を推定した単回帰で、説明変数値 \\(x_0\\) の予測値を表せ。",
+    "answer": "\\(\\hat y_0=\\hat\\beta_0+\\hat\\beta_1x_0\\)",
+    "explanation": "推定直線に説明変数の値を入れる。個々の応答は残差の分だけ予測値からずれ得る。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0085",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "観測応答 \\(y_i\\) と予測応答 \\(\\hat y_i\\) から残差を表せ。",
+    "answer": "\\(e_i=y_i-\\hat y_i\\)",
+    "explanation": "観測値から当てはめ値を引く。正の残差はモデルがその観測値を過小予測したことを意味する。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0086",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "観測値と当てはめ値の残差を \\(e_i\\) とする。残差平方和を式で表せ。",
+    "answer": "\\(SSE=\\sum_{i=1}^n e_i^2\\)",
+    "explanation": "符号が相殺されないよう残差を二乗して合計する。最小二乗法はこの量を最小化する。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0087",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰で全平方和 \\(SST=\\sum_i(y_i-\\bar y)^2>0\\)、残差平方和 \\(SSE\\) とする。決定係数を表せ。",
+    "answer": "\\(R^2=1-\\frac{SSE}{SST}\\)",
+    "explanation": "全変動のうちモデルで説明できなかった割合を1から引く。因果関係の強さを保証しない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0088",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗単回帰でx,yの標本分散が正の場合、決定係数を標本相関係数 \\(r\\) だけで表せ。",
+    "answer": "\\(R^2=r^2\\)",
+    "explanation": "説明変数が1個の切片付き最小二乗回帰では相関の二乗に等しい。多変量回帰では個々の相関の二乗ではない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0089",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰の全平方和 \\(SST\\)、回帰平方和 \\(SSR\\)、残差平方和 \\(SSE\\) の関係は？",
+    "answer": "\\(SST=SSR+SSE\\)",
+    "explanation": "当てはめ値の偏差と残差が直交するため交差項が消える。切片なしの場合は同じ分解を保証しない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0090",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で \\(n>2\\)、残差平方和 \\(SSE\\) のとき、誤差分散の通常の不偏推定量は？",
+    "answer": "\\(s_e^2=\\frac{SSE}{n-2}\\)",
+    "explanation": "切片と傾きの2係数を推定した分だけ自由度が減る。独立・等分散で平均0の誤差モデルを仮定する。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0091",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "独立・等分散の誤差を持つ切片付き単回帰で、誤差標準偏差の推定値を \\(s_e\\)、説明変数偏差平方和を \\(S_{xx}>0\\) とすると傾きの推定標準誤差は？",
+    "answer": "\\(SE(\\hat\\beta_1)=\\frac{s_e}{\\sqrt{S_{xx}}}\\)",
+    "explanation": "説明変数の広がりが大きいほど傾きを精密に推定しやすい。固定されたxのもとでの通常の標準誤差。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0092",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "正規独立等分散誤差の切片付き単回帰で傾き0の検定に用いるt統計量を、傾き推定値とその正の標準誤差で表せ。",
+    "answer": "\\(T=\\frac{\\hat\\beta_1}{SE(\\hat\\beta_1)}\\)",
+    "explanation": "推定値と帰無値0の差を標準誤差で割る。帰無仮説下の自由度はn-2。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0093",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "説明変数が \\(p\\) 個の切片付き線形重回帰で、観測iの当てはめ値を推定係数で表せ。",
+    "answer": "\\(\\hat y_i=\\hat\\beta_0+\\sum_{j=1}^p\\hat\\beta_jx_{ij}\\)",
+    "explanation": "xijは観測iの第j説明変数の値。切片と各説明変数の線形寄与を合計する。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0094",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き重回帰で \\(n>p+1\\)、説明変数 \\(p\\) 個、通常の決定係数 \\(R^2\\) のとき、自由度調整済み決定係数は？",
+    "answer": "\\(R_{\\mathrm{adj}}^2=1-(1-R^2)\\frac{n-1}{n-p-1}\\)",
+    "explanation": "残差と全変動の平均平方を比較する。説明変数を増やすだけで通常の決定係数が上がる性質を補正する。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0095",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "分散分析",
+    "type": "formula",
+    "question": "一元配置分散分析で \\(k\\) 群、群jの標本サイズ \\(n_j\\)、群平均 \\(\\bar y_j\\)、全体平均 \\(\\bar y\\) とすると群間平方和は？",
+    "answer": "\\(SS_B=\\sum_{j=1}^k n_j(\\bar y_j-\\bar y)^2\\)",
+    "explanation": "群平均の全体平均からのずれを群の観測数で重み付けして合計する。",
+    "tags": [
+      "分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/分散分析",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0096",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "分散分析",
+    "type": "formula",
+    "question": "一元配置分散分析で群jの観測値 \\(y_{ij}\\) と群平均 \\(\\bar y_j\\) から群内平方和を表せ。",
+    "answer": "\\(SS_W=\\sum_{j=1}^k\\sum_{i=1}^{n_j}(y_{ij}-\\bar y_j)^2\\)",
+    "explanation": "各群の中で観測値がその群平均からどれだけ散らばるかを合計する。",
+    "tags": [
+      "分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/分散分析",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0097",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "分散分析",
+    "type": "formula",
+    "question": "一元配置分散分析で全観測数 \\(N\\)、非空の群数 \\(k\\) のとき、群内平方和に対応する自由度は？",
+    "answer": "\\(\\nu_W=N-k\\)",
+    "explanation": "各群内で群平均を1個ずつ推定するため、群内自由度は各群の \\(n_j-1\\) の合計。",
+    "tags": [
+      "分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/分散分析",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0098",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "分散分析",
+    "type": "formula",
+    "question": "一元配置分散分析で \\(k>1\\) 個の非空の群があるとき、群間平方和の自由度は？",
+    "answer": "\\(\\nu_B=k-1\\)",
+    "explanation": "k個の群平均の全体平均との差には重み付き和0の制約があるため自由度が1減る。",
+    "tags": [
+      "分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/分散分析",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0099",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "分散分析",
+    "type": "formula",
+    "question": "独立・正規・等分散の一元配置分散分析で群間平方和 \\(SS_B\\)、群内平方和 \\(SS_W>0\\)、群数k、全標本数Nを使ってF統計量を表せ。",
+    "answer": "\\(F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}\\)",
+    "explanation": "群間平均平方を群内平均平方で割る。\\(N>k>1\\) で全群平均が等しい帰無仮説下ではF分布に従う。",
+    "tags": [
+      "分散分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/分散分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0100",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "切片付き重回帰で連続説明変数xと0/1ダミーDを用いた \\(E[Y\\mid x,D]=\\beta_0+\\beta_1x+\\beta_2D\\) において、同じxでのD=1群とD=0群の条件付き平均差を式で表せ。",
+    "answer": "\\(\\Delta=\\beta_2\\)",
+    "explanation": "両条件の予測平均を引くと切片とxの項が消える。交互作用を含まないモデルの場合に成立する。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/重回帰",
+    "variant": "formula_recall",
+    "difficulty": "basic"
   }
 ]
