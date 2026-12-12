@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0041",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "n×p 計画行列 X が列フルランクで、観測ベクトル y の通常最小二乗回帰を行う。係数推定ベクトルを答えよ。",
+    "answer": "\\(\\hat{\\beta}=(X^\\top X)^{-1}X^\\top y\\)",
+    "explanation": "残差平方和を最小にする正規方程式から導く。列フルランクなので逆行列が存在する。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0042",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "列フルランクの計画行列 X に対し、通常最小二乗回帰の当てはめ値を y から得るハット行列 H を答えよ。",
+    "answer": "\\(H=X(X^\\top X)^{-1}X^\\top\\)",
+    "explanation": "当てはめ値は Hy。列空間への直交射影であり、H は対称かつ冪等である。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0043",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "計画行列 X は n×p の列フルランク、誤差の条件付き平均は0、共分散は σ²I とする。通常最小二乗係数推定量の条件付き共分散行列を答えよ。",
+    "answer": "\\(\\operatorname{Cov}(\\hat{\\beta}\\mid X)=\\sigma^2(X^\\top X)^{-1}\\)",
+    "explanation": "誤差を線形変換して得る。誤差の正規性はこの共分散の導出に不要。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0044",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "残差分析",
+    "type": "formula",
+    "question": "列フルランクの n×p 計画行列 X を使う通常最小二乗回帰で n>p、誤差の条件付き共分散は σ²I とする。残差ベクトル e を使う σ² の不偏推定式を答えよ。",
+    "answer": "\\(s^2=\\frac{e^\\top e}{n-p}\\)",
+    "explanation": "p は切片列も含む係数数。残差空間の次元 n−p で割り、単純に n で割らない。",
+    "tags": [
+      "残差分析",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/残差分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0045",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化最小二乗法",
+    "type": "formula",
+    "question": "誤差共分散行列 Ω が既知かつ正定値で、X が列フルランクの線形回帰 y=Xβ+ε を考える。一般化最小二乗推定量を答えよ。",
+    "answer": "\\(\\hat{\\beta}_{\\mathrm{GLS}}=(X^\\top\\Omega^{-1}X)^{-1}X^\\top\\Omega^{-1}y\\)",
+    "explanation": "誤差の分散と相関を考慮した二次形式を最小化する。Ω が単位行列の定数倍なら通常最小二乗に一致する。",
+    "tags": [
+      "一般化最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/一般化最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0046",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "リッジ回帰",
+    "type": "formula",
+    "question": "全係数を罰するリッジ回帰で、目的関数を残差のL2ノルム二乗と λ 倍の係数L2ノルム二乗の和、λ>0 と定める。推定係数を行列式で答えよ。",
+    "answer": "\\(\\hat{\\beta}_\\lambda=(X^\\top X+\\lambda I)^{-1}X^\\top y\\)",
+    "explanation": "微分して正規方程式を解く。切片を罰しない一般的実装では対応する対角要素を0にする必要がある。",
+    "tags": [
+      "リッジ回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/リッジ回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0047",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ラッソ回帰",
+    "type": "formula",
+    "question": "中心化された y と X で切片なしのラッソ回帰を考える。残差平方和を半分にする規約で、λ>0 の最小化目的関数を答えよ。",
+    "answer": "\\(\\frac12\\lVert y-X\\beta\\rVert_2^2+\\lambda\\sum_{j=1}^p\\lvert\\beta_j\\rvert\\)",
+    "explanation": "L1 罰則が係数を厳密にゼロにすることがある。損失の定数倍によって λ の数値の意味は変わる。",
+    "tags": [
+      "ラッソ回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ラッソ回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0048",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "自由度調整済み決定係数",
+    "type": "formula",
+    "question": "切片ありの重回帰で標本数 n、切片以外の説明変数数 k、n>k+1、全変動が正のとき、通常の R² から自由度調整済み決定係数を答えよ。",
+    "answer": "\\(\\bar R^2=1-(1-R^2)\\frac{n-1}{n-k-1}\\)",
+    "explanation": "残差と全変動を各自由度で補正した比を使う。説明変数の追加で必ず増えるとは限らない。",
+    "tags": [
+      "自由度調整済み決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/自由度調整済み決定係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0049",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "多重共線性",
+    "type": "formula",
+    "question": "説明変数 x_j を残りの説明変数と切片で回帰した決定係数 R_j²<1 を用い、分散拡大係数を答えよ。",
+    "answer": "\\(\\mathrm{VIF}_j=\\frac{1}{1-R_j^2}\\)",
+    "explanation": "他変数との線形関係が強いほど係数推定の分散が拡大する。R_j²=1 では完全共線性となる。",
+    "tags": [
+      "多重共線性",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/多重共線性",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0050",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "回帰診断法",
+    "type": "formula",
+    "question": "列フルランクの通常最小二乗回帰で計画行列 X の i 行を x_i^T とする。観測 i のてこ比 h_ii を答えよ。",
+    "answer": "\\(h_{ii}=x_i^\\top(X^\\top X)^{-1}x_i\\)",
+    "explanation": "ハット行列の対角要素である。説明変数空間での特異さを測り、残差の大きさとは別の指標。",
+    "tags": [
+      "回帰診断法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/回帰診断法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0051",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "回帰診断法",
+    "type": "formula",
+    "question": "通常最小二乗回帰で残差 e_i、残差分散推定 s²>0、係数数 p、てこ比 h_ii<1 のとき、Cook の距離 D_i を答えよ。",
+    "answer": "\\(D_i=\\frac{e_i^2}{ps^2}\\frac{h_{ii}}{(1-h_{ii})^2}\\)",
+    "explanation": "残差の大きさとてこ比を組み合わせ、観測除去が全当てはめ値に与える影響を評価する。",
+    "tags": [
+      "回帰診断法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/回帰診断法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0052",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "二値応答のロジスティック回帰で線形予測子 η=x^Tβ のとき、成功確率 π を η で表せ。",
+    "answer": "\\(\\pi=\\frac{1}{1+e^{-\\eta}}\\)",
+    "explanation": "逆ロジットにより任意の実数を0と1の間の確率に変換する。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0053",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "成功確率 0<π<1 に対するロジットリンクの定義式を答えよ。",
+    "answer": "\\(\\operatorname{logit}(\\pi)=\\log\\frac{\\pi}{1-\\pi}\\)",
+    "explanation": "オッズの自然対数である。確率そのものの対数ではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0054",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "交互作用のないロジスティック回帰で、他の説明変数を固定して連続説明変数 x_j を1単位増やしたときのオッズ比を係数 β_j で答えよ。",
+    "answer": "\\(e^{\\beta_j}\\)",
+    "explanation": "対数オッズ差が β_j なので指数化する。確率の比ではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0055",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "プロビットモデル",
+    "type": "formula",
+    "question": "二値応答のプロビット回帰で線形予測子 η が与えられる。標準正規累積分布関数 Φ を用い成功確率 π を答えよ。",
+    "answer": "\\(\\pi=\\Phi(\\eta)\\)",
+    "explanation": "逆リンクが標準正規分布の累積分布関数である。ロジスティック関数とは異なる。",
+    "tags": [
+      "プロビットモデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/プロビットモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0056",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "対数リンクのポアソン回帰で線形予測子 η を用い、条件付き平均 μ を答えよ。",
+    "answer": "\\(\\mu=e^\\eta\\)",
+    "explanation": "対数リンクを逆変換することで正の平均を得る。基本ポアソンモデルでは条件付き分散も μ。",
+    "tags": [
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ポアソン回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0057",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化線形モデル",
+    "type": "formula",
+    "question": "応答の条件付き平均 μ_i、リンク関数 g、線形予測子 x_i^Tβ を用い一般化線形モデルの平均構造を答えよ。",
+    "answer": "\\(g(\\mu_i)=x_i^\\top\\beta\\)",
+    "explanation": "平均をリンク関数で変換して線形予測子に結び付ける。応答そのものを変換した式ではない。",
+    "tags": [
+      "一般化線形モデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/一般化線形モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0058",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "比例ハザードモデル",
+    "type": "formula",
+    "question": "Cox 比例ハザードモデルで共変量 x、係数 β、ベースラインハザード h_0(t) のとき、時刻 t の条件付きハザードを答えよ。",
+    "answer": "\\(h(t\\mid x)=h_0(t)e^{x^\\top\\beta}\\)",
+    "explanation": "時間依存共変量がない標準形。共変量の効果はベースラインハザードへの乗法効果となる。",
+    "tags": [
+      "比例ハザードモデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/比例ハザードモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0059",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "カプラン・マイヤー推定量",
+    "type": "formula",
+    "question": "独立な右打切りを仮定し、異なるイベント時刻 t_j、直前リスク集合人数 n_j、イベント数 d_j を用い、時刻 t のカプラン・マイヤー生存推定量を答えよ。",
+    "answer": "\\(\\hat S(t)=\\prod_{t_j\\le t}(1-d_j/n_j)\\)",
+    "explanation": "各イベント時刻の条件付き生存割合を掛け合わせる。打切りはイベントではなくその後のリスク集合から外れる。",
+    "tags": [
+      "カプラン・マイヤー推定量",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/カプラン・マイヤー推定量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0060",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "MallowsのCp規準",
+    "type": "formula",
+    "question": "同じ n 観測を使う候補線形回帰の残差平方和 RSS_p、切片を含む係数数 p、十分な全モデルの誤差分散推定 s_full²>0 を用い Mallows の Cp を答えよ。",
+    "answer": "\\(C_p=\\frac{\\mathrm{RSS}_p}{s_{\\mathrm{full}}^2}-n+2p\\)",
+    "explanation": "全モデルの分散推定を共通に使い、適合と係数数を釣り合わせる。候補ごとの残差分散で割るのではない。",
+    "tags": [
+      "MallowsのCp規準",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/MallowsのCp規準",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
