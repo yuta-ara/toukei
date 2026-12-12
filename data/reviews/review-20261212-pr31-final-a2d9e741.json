@@ -1,0 +1,294 @@
+[
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0001",
+    "question_sha256": "9091c1bc44f8b7818172d8e13a5598c3ef4dc434b487ac9cadd2106d8df66af3",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 成功位置をn個中k個選ぶC(n,k)通り、各列p^k(1-p)^(n-k)。二項定理で総和1。k=0,…,n。p=0,1は退化分布として扱う（端点を問題文で明示する改善余地）。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：成功位置の組合せと独立性が根拠。端点の退化ケースは説明の非退化範囲外。STAT-0011は値代入、0343は分布定義で別目的。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0002",
+    "question_sha256": "85976951dfdf6db9e469b745fd623326a54b25d3f377ffd70e2ff48d8622b6fa",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: X=ΣI_i、I_i^2=I_i、Var I_i=p-p²、共分散0なのでnp(1-p)。p=0,1で0。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：成功指標の分散の加法・平均との区別。STAT-0011は具体計算で式再生と異なる。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0003",
+    "question_sha256": "0a9c73e0bfb3ceb6d4f6ffd6fa85638086f976981d55638e8bd68413e166c99f",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 非負整数kで質量はλ^k/k!に比例。指数級数Σλ^k/k!=e^λで正規化、平均ΣkP(k)=λ。正解一致。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：平均母数・支持・規格化を説明。STAT-0145は数値代入、0076は平均分散。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0004",
+    "question_sha256": "599f64a67e1fac2faf8c143d5f8275b4212e68f3f051bcb201efdc0dd617ac7c",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 11,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [
+      "設問にp>0がなくp=0では有限の初成功回数が存在しない。0<p<1を設問にも明記して再審査。"
+    ],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 最初のk−1回全失敗かつk回目成功、積(1−p)^(k−1)p、k≥1。0<p≤1で有限待ち時間。p=0では有限のXが定義されない。解説は0<p<1を明示しているが設問にp>0を補うとより厳密（教材側確認）。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：設問にp>0がなくp=0では有限の初成功回数が存在しない。0<p<1を設問にも明記して再審査。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "教材指摘を修正し新ハッシュで独立二審査"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0005",
+    "question_sha256": "2a88bbc5f6a646031178bffedbd44fb1d6ed01bc3e43366139343b9f7aefee97",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 15,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [
+      "平均待ち回数の直感と定義差はあるが1/pの理由がない。E[X]=1+(1-p)E[X]等を補う。AP-A7F3-G2-034は増減の概念で別目的。"
+    ],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 尾和 E[X]=Σ_{j≥0}P(X>j)=Σ(1−p)^j=1/p、p>0。p=1でも1、失敗数なら1/p−1。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：平均待ち回数の直感と定義差はあるが1/pの理由がない。E[X]=1+(1-p)E[X]等を補う。AP-A7F3-G2-034は増減の概念で別目的。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "教材指摘を修正し新ハッシュで独立二審査"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0006",
+    "question_sha256": "d523d95d3b66f74fd0f50de3a962a7e5846c721b8543198d8b9c75ed37867d6e",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: k回目がr回目成功、前k−1回のr−1成功位置を選択、C(k−1,r−1)p^r(1−p)^(k−r)。r正整数、k≥r。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：最終試行固定・残りの成功位置・支持・定義の違いを説明。JP-BULK-0045は分布定義のみ。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0007",
+    "question_sha256": "69e61b871d2e2335f89d0274963498ee4a5649c199372c3f11c3b434c9853a8d",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 成功間の待ち時間G_iは独立同分布、幾何の母関数pt/(1−(1−p)t)の微分からVar G=(1−p)/p²、和の分散r倍。r=1で幾何に還元。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：独立な幾何待ち時間への分解で根拠がある。006は確率質量、007は分散で目的が異なる。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0008",
+    "question_sha256": "592f0fc4da5fdcdcbde06e0629e51fc4fa6253012f675d0a854158e93b39c73c",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 等確率なn部分集合C(N,n)個のうち当たりk個とはずれn−k個を選ぶC(K,k)C(N−K,n−k)。範囲max(0,n−N+K)≤k≤min(n,K)。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：非復元・組合せ比・支持の範囲を明示。JP-BULK-0041は分布選択で別目的。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0009",
+    "question_sha256": "c288ed7fd5bb4330ab2d45d4f5777af6072cf47db4504097690a11ddf3a6498f",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 当たり指標の各分散p(1−p)、異なる位置の共分散−p(1−p)/(N−1)。n個の和でnp(1−p)[1−(n−1)/(N−1)]。n=Nで0。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：非復元で有限母集団補正が必要、全数抽出の境界例あり。R20261212-2-022は境界のみ。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0010",
+    "question_sha256": "5c4654b7e3949b57c51ad09f8c5484aa64300161e46f8d0a795de5737e4ed50b",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 区間内の定数cに対して積分c(b−a)=1なのでc=1/(b−a)。端点は任意の密度バージョンで確率不変。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：面積1と支持外・端点の区別。CX-0008は密度と一点確率の概念、UNDER2-A-0049は幅変更の結果。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0011",
+    "question_sha256": "84d13a6f9e50af02485854e7ad431c66af59937fbdd46987992b9a94e98122c5",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: U~U(0,1)、X=a+(b−a)U。E[U]=1/2、E[U²]=1/3、Var=1/12、よって(b−a)²/12。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：中心と二乗偏差の積分・平行移動不変性・幅二乗の説明。010とは密度と分散の別目的。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0012",
+    "question_sha256": "99e46be2c9eb18a7c6f7098023f9446e41a202b3f82650f12efe6e2f607e2d26",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: ∫_0^x λexp(−λt)dt=1−exp(−λx)、x≥0、F(0)=0、F(∞)=1。負領域0。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：率母数、密度の積分、負の領域と生存関数を説明。013は分散。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0013",
+    "question_sha256": "31bfe9beca336e13742ce7f1b7e3214770fa725b113762cd64df0922b27f06a1",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 指数密度のモーメントは部分積分でE[X]=1/λ、E[X²]=2/λ²、差=1/λ²。率母数の明示あり。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：既知の標準偏差から二乗、率と尺度を区別。独立した導出は薄いので減点。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0014",
+    "question_sha256": "479c8db3cf5723ca890cabb9ad12eca8997248f164d5701150c440f1dba094a4",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 標準正規密度φ(z)=exp(−z²/2)/√(2π)、z=(x−μ)/σ、変数変換のJacobian 1/σを掛ける。σ>0、積分1。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：標準偏差と規格化・一点確率ではない点を説明。STAT-0112は分布概念、密度の式再生とは別目的。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0015",
+    "question_sha256": "aa4517d920ab5b5841fb499d50664687af264c76f2718b067229d10f2db2ef82",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: X²=X、E[X²]=E[X]=p、差p−p²。p=0,1で退化し0。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：X²=Xから分散の定義で導出。STAT-0342は定義、002はn個の和で異なる。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35-0016",
+    "question_sha256": "df91209ed7707bee1844770d551120b62c1bcc8471d8df0ea6a1c9dfe4a22b55",
+    "source": "data/staging/batch-20261212-8a3fbc72-145e-4d9c-91eb-ef6e1f4a8c35.json",
+    "generator": "generate-20261212-1315-5a97bfe4-3379-4871-9b56-2f7938d472ac-b",
+    "reviewer": "finalize-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1434-c7326f91-64ec-4a5a-a6c2-ef20112a7ecb https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645528716：独立導出: 二項の平均np、分散np(1−p)、整数kまでの質量を連続近似でk+1/2までの面積へ対応させ標準化。np,n(1−p)十分大、近似記号あり。kが支持範囲外なら厳密確率0/1を優先。。独立教材担当 qa-20261212-1434-a2d9e741-5baf-4a67-8c10-1d73e09c5f28 https://github.com/yuta-ara/toukei/pull/31#issuecomment-7645564066：連続修正、標準化、近似条件を説明。STAT-0148は具体値、JP-BULK-0052は修正の意味で別目的。。2級2018/12/14出題範囲p1、両工程SHA一致、候補blob a889c1e65b14ae0bb2285f395797c140343c50b4。MathJax実表示未実施、静的確認済み。",
+    "revision_plan": "不要"
+  }
+]
