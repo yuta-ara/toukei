@@ -1,0 +1,356 @@
+[
+  {
+    "id": "STAT-COVP1-20261212-0069",
+    "question_sha256": "f468d16700eb5c2df1ac0a088edb1ab22c25ed09eb7431785c1700d0c92f24d3",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "個々の95%被覆と同時被覆は異なる。独立な2区間なら同時被覆は0.95の二乗になる例で確認。多重比較の個別・同時という別の学習目的。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0070",
+    "question_sha256": "7c521362d1f26f14b57d3cccc8c9107bfecff0cfe4fcf5c750f4b9e59bab2673",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "中央と両端平均の差は係数和0の対比であり、(1,-2,1)はその定数倍。対比の定義を具体的に確認できる。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0071",
+    "question_sha256": "ba9377e5248cf4d460ce1bdb910ef020fe94cd04f698aa995c92adf1a90489e1",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "平均0分散1で分布形の異なる独立変数を交互に並べる反例で弱定常と強定常の違いを確認。既存の弱定常条件の定義とは別の問い。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0072",
+    "question_sha256": "daa57018edfe847b530a58a6f8d934e3b5a61caedf430f2a31939b9f8c3970ea",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "STAT-UNDER1-A-0071、STAT-AP-A7F3-GP1-074と同じ自己共分散の対称性。",
+    "revision_plan": "重複候補と比較し一つに絞る。"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0074",
+    "question_sha256": "3282b797f5daaea07258825d40f0dbbc7df131682bd2170949edaa800d41d745",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "定常性から両辺の期待値を取りμ=c+φμ、よってμ=c/(1-φ)。定数項と平均の区別に独自性がある。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0075",
+    "question_sha256": "9efbbf7902167c659261b39f284ea2fc4afe38e96c290fd1850776cd45122427",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "STAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0184等とショックの減衰速度の論点が重なる。",
+    "revision_plan": "重複候補と比較し一つに絞る。"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0077",
+    "question_sha256": "c67e4cb96d0f8801962eb74f3d4e38dbef899c2c2e0d33ed4069a25c8e8a1b58",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "STAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0186とAR/MA共通因子による識別の論点が重なる。",
+    "revision_plan": "重複候補と比較し一つに絞る。"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0081",
+    "question_sha256": "366c19f60d902dcff340dc3613bd2fbbf31c6dec14aa4b4aca8f50b38e0c6292",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "事前測度が非正規化でも尤度との積の積分が有限かつ正なら事後を正規化可能。不適切事前の名称問題と異なり事後の存在条件を問う。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0083",
+    "question_sha256": "f93c39238d2988af6f611d39cb6a976b7c0010184a6fdbfa5ddfdad2fd27fca3",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "非識別モデルまたは真値近傍を除く事前の反例で確認。データ増加だけでは事後集中を保証しない。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0084",
+    "question_sha256": "0ef1f8bc9c3bf593fcacde3bf94f3a85cf8a6e3c59ab051e47b9df412647e3ea",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "誤判定損失だけの二択なら陽性閾値は偽陽性損失/(偽陽性損失+偽陰性損失)。説明に条件が明示され、閾値変更後の感度の問いとは異なる。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0085",
+    "question_sha256": "6600e518fbfbde5a4ca057334c50f4bb0f6e0184c4c30f576aaf61c34d00f510",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "STAT-AR1-20261212-076と二峰性HPD領域の非連結性が同一。",
+    "revision_plan": "重複候補と比較し一つに絞る。"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0086",
+    "question_sha256": "e184be9c60eb7d3665906e021d5b9685ee68eccd088491cfa9fac82f94aa27cd",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "STAT-c84d7a21-91e3-4e68-b25f-83d1f709c642-0195と間引きで情報が増えないという論点が同一。",
+    "revision_plan": "重複候補と比較し一つに絞る。"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0087",
+    "question_sha256": "1222f9e15790e49ab5f5f5e470c9ecc2c98498aa2223b7eaa80475d01eb93244",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "MH受容確率は目標密度と前後の提案密度の比から構成し、不受容時は現状態に残る。採択率の効率性ではなく定常分布維持の仕組みを問う。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0089",
+    "question_sha256": "2bd20a29db44908f544fa5a178ba96569b1044a094f7b74321479adc3da45006",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "可積分な独立同分布標本の関数値平均に大数の法則を適用。MC標準誤差の問題とは別の近似根拠を問う。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0090",
+    "question_sha256": "1d91b694564aadbe9c19bb1114d1b17d7fa01ffc1a477de56a0fd4fc94728cfc",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "経験分布からの復元抽出では元最大値超が不可能。端点推定の非正則性を扱い、一般的なブートストラップ定義とは別。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0092",
+    "question_sha256": "002a49e849f53760cada4bb4e1208be5e84abb47ce722dbe5c1bec2d9d81e614",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "登録時までイベントなしの対象だけが観測される左切断と、観測対象が存在する右打ち切りは異なる。左打ち切りとの混同も防げる。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0095",
+    "question_sha256": "3fca38f98e66283061cf947176d494afd8c235d3e19fa18dfba77d32e7a5b739",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 0
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "STAT-UNDER1-A-0094の生存関数公式に1を代入するだけの類題。",
+    "revision_plan": "重複候補と比較し一つに絞る。"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0099",
+    "question_sha256": "b5cbd5a49e724e92ba0cacff402c1193a28fa1078620e130ef2845aad2bac781",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "符号検定は正負、符号付順位検定は絶対差の順位と符号を利用。両手法の比較が学習目的で対称性への注意も正しい。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-COVP1-20261212-0100",
+    "question_sha256": "1ee64a7cc252cf502a8dab03c1d03fbebd193219f39d202b8311848311f61997",
+    "source": "data/questions-concepts-coverage-20261212-pre1.json",
+    "generator": "external-coverage-batch-STAT-COVP1-20261212",
+    "reviewer": "independent-review-applied-session-20261212-9f31",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "処置群の重み1/e、対照群1/(1-e)により実際の割付と逆の小確率で極端な重みが発生。既存のIPW定義と異なり重なり・安定性の診断。",
+    "revision_plan": "不要"
+  }
+]
