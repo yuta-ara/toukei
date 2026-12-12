@@ -1,0 +1,362 @@
+[
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0001",
+    "question_sha256": "50170d994cc57bbe08432ae91c0148e57847dec34bcd74c25fea4b5a8ace6195",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 同時密度をy全域で積分すると周辺密度。支持外0で正しい。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 連続同時密度のY全範囲積分、支持外ゼロの規約と条件付き密度との相違を明記。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0002",
+    "question_sha256": "d237e98fc6e5b7a07f28259fe93d17e52cb2517d4c72a929f30a44f19a5543f4",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 同時密度÷正の周辺密度。x積分が1。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 条件側周辺密度が正と指定され、x方向に積分1となる規格化が明確。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0003",
+    "question_sha256": "c9fcb97b9bca3a6b403f47b30189991488c6653233acb2cb53afbb21bcf61a39",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 条件付き密度の一次積率 ∫x f(x|y)dx（a.e.）。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 条件付き密度と有限期待値を指定。条件固定の重み付き平均を周辺平均と区別。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0004",
+    "question_sha256": "ce48f19a4b80e2530468a6aeca38d54448febc202edc9c83cce7875463d555f5",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 塔則 E(E(X|σ(Y)))=EX。可積分条件あり。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 絶対可積分性を明示し、Yの分布について再平均する意味を説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0005",
+    "question_sha256": "7b43518d8fe6d37083c4d1d7976b70616b063743b9652c395fa193f27772a82f",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: X-E(X|Y)とE(X|Y)-EXの交差項が0、二乗分解。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 二次モーメント有限を指定し、条件内と条件間の変動を日本語で明確に区別。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0006",
+    "question_sha256": "8f00f305b4f20c0e0fbac377051daacf56911e1b89e0362f3d699133aa080880",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: MGFの定義 E exp(tX)。有限域明示。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 定義域と原点近傍有限の場合の積率導出を区別して説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0007",
+    "question_sha256": "4d369f8445062b4fab258d01adaf37f78002be2850d43cd9651f7d8d6c7bc8b2",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 原点近傍有限なら微分交換可、k階微分の0評価。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 原点近傍の有限性と正整数kを指定し、微分して0を代入する意味を説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0008",
+    "question_sha256": "e50729f1ec0f17fddfbcac0023eb8628a62573483c7a26ea36aabbf6d489e15b",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 独立性から E[e^{tX}e^{tY}]=積。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 独立性を指定し、指数の積と期待値の積の違いを説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0009",
+    "question_sha256": "aa044f19e1aa4e6d8183edbba28d0bfaf713b4dc32d23d83c7a9b650323958de",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 非負整数の期待値 E s^X を質量で展開、s=1で1。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 非負整数・確率質量・sの範囲を明示。s=1の規格化で意味を確認できる。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0010",
+    "question_sha256": "850d21f0a7b663ae5c4d1dee76471780704498760f12a676f972dd3ad1749b21",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: CDF変換を微分して f_X(h(y))|h'|、単調逆写像の条件あり。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 一対一・逆関数微分可能・支持内を指定し、減少変換でも絶対値を取る理由を説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0011",
+    "question_sha256": "2386a7802e4950ca2e819afb5220973c6f6dc7fa50ba3a4fbae947ed0f6b4a38",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 正値上の標準Box-Cox式 (x^λ−1)/λ、極限log xも正しい。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 正値・λ非ゼロを指定し、対数変換との連続性を説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0012",
+    "question_sha256": "e8113ad4b99fdbed11a4107004d150b0e72edb2db70b994197a8bad38fbe1f3c",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: ∫_t^∞ λe^(−λx)dx=e^(−λt)。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 率の正値と非負時点を指定し、密度の尾部積分と率の単位を説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0013",
+    "question_sha256": "c6d42f4db853ee46217fa6ea2ad35851ffbaeb5fe7aebeeda2a3ba62208f13a7",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: Γ積分で規格化、率βならβ^α x^(α−1)e^(−βx)/Γ(α)。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 形状・率の区別と支持を明示、尺度母数化による違いを説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0014",
+    "question_sha256": "e820d6e79a6a4d7a9f97555d3597adc3668e9b93a0c99567d429a1e12c9e24d1",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: Γ積率 E X²=α(α+1)/β² から平均平方を引く。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 形状と率の規約を明示し尺度による等価分散も示す。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0015",
+    "question_sha256": "97c0389c1259721135a14e867177254b9cca892b2bad441e85d9d96fe5b179eb",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: B(α+1,β)/B(α,β)=α/(α+β)。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 形状の正値と0〜1の支持を説明。相対的な形状による平均の変化が明確。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0016",
+    "question_sha256": "d7215308c793bc8d81c4da5c24f244d7f243b8257be7ab91364135d18aacdd1f",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 二次積率 α(α+1)/[(α+β)(α+β+1)]−平均平方。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 形状の正値と平均を固定した集中度の解釈が有益。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0017",
+    "question_sha256": "b3e468566d4df0fd7eb712859802dde7021724b7797d30a9b6149a16d1cfa09d",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: Z=log XのMGFを1評価、exp(μ+σ²/2)。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 対数正規の平均と中央値の違い、正規MGFの利用が説明される。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0018",
+    "question_sha256": "3e5c971132a8b4083aa4d3681dfe3db31d44eb90acb5abccdef2203bedad4112",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: MGFの2評価−1評価の二乗、exp(2μ+σ²)(exp(σ²)−1)。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 二次積率から平均の二乗を引く導出と対数尺度分散との区別。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0019",
+    "question_sha256": "571b053ffb6b15d69adae44f79c2f477e9e10f92ec1aa2b6765d2e3350d00bb6",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 同一度数を生む順列数 n!/∏x_i! に各系列の確率∏p_i^x_i。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 独立カテゴリ試行と総度数nを明記、非負整数と0乗規約、多項係数の意味を説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0020",
+    "question_sha256": "1b2b86db44a5363674357515ca4c975f9501434872eefb8907f43cb0db503fd0",
+    "source": "data/staging/batch-20261212-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71.json",
+    "generator": "generate-20261212-1715-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-pre1",
+    "reviewer": "integrate-20261212-owner-priority-94",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-2f4c9d81 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649225325: 同一試行の指示変数積0、共分散−p_i p_j、独立試行n個の和。。独立教材 qa-20261212-1832-67d3fbc1 https://github.com/yuta-ara/toukei/pull/94#issuecomment-7649309964: 数理30（先行20件全通過） | 異なるカテゴリの度数を指定し、一試行の排反性と試行間独立による共分散の加法性を説明。。候補blob 9ea57a977c426094f431da6d36514114a471b8d0、正規化SHA256実計算、現行本番ID・設問・既存有効レビュー52ファイル照合済。",
+    "revision_plan": "不要"
+  }
+]
