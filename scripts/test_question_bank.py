@@ -55,5 +55,20 @@ class TestBank(unittest.TestCase):
         r[(q["id"], digest(q))].append(dict(r[(q["id"],digest(q))][0], verdict="rejected"))
         self.assertFalse(approved(q, r))
 
+    def test_audited_legacy_retirement(self):
+        q = question()
+        r = review(q, verdict="rejected", blockers=["duplicate"])
+        self.assertEqual(check_bank([], [q], r, [q], [q]), [])
+        self.assertTrue(check_bank([], [q], {}, [q], [q]))
+        self.assertTrue(check_bank([], [q], r, [q], [dict(q, answer="changed")]))
+        self.assertTrue(check_bank([q], [q], r, [q], [q]))
+        self.assertTrue(check_bank([q], [q], r))
+        self.assertTrue(check_bank([], [], r, [q], [q]))
+    def test_hold_is_not_approved(self):
+        q = question()
+        r = review(q, verdict="hold", blockers=["needs correction"])
+        self.assertEqual(check_bank([], [q], r, [q], [q]), [])
+        self.assertFalse(approved(q, r))
+
 if __name__ == "__main__":
     unittest.main()
