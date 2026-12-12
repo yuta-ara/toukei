@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0041",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "formula",
+    "question": "\\(X\\sim N(\\mu,\\sigma^2)\\)、\\(\\sigma>0\\) のとき、標準正規変数に変換する公式は？",
+    "answer": "\\(Z=\\frac{X-\\mu}{\\sigma}\\)",
+    "explanation": "平均を引いて中心をゼロにし、標準偏差で割ると分散1になる。",
+    "tags": [
+      "正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "formula_recall_standardize",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0042",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "formula",
+    "question": "\\(X\\sim N(\\mu,\\sigma^2)\\)、\\(\\sigma>0\\) の累積確率 \\(P(X\\le x)\\) を標準正規分布関数 \\(\\Phi\\) で表せ。",
+    "answer": "\\(\\Phi\\left(\\frac{x-\\mu}{\\sigma}\\right)\\)",
+    "explanation": "正の標準偏差で割るので不等号の向きは変わらない。",
+    "tags": [
+      "正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "formula_recall_cdf",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0043",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立試行で、最初の成功を含む試行回数 \\(X\\) の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\frac{1-p}{p^2}\\)",
+    "explanation": "成功までの待ち回数は幾何分布に従う。失敗回数で定義しても定数1の差なので分散は同じ。",
+    "tags": [
+      "幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0044",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "負の二項分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立試行で第 \\(r\\) 回の成功を含めた総試行回数 \\(X\\) の平均を答えよ。",
+    "answer": "\\(E[X]=\\frac rp\\)",
+    "explanation": "r回の成功間隔は平均1/pの幾何分布の和とみなせる。失敗数だけを数える場合とは平均が異なる。",
+    "tags": [
+      "負の二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/負の二項分布",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0045",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "超幾何分布",
+    "type": "formula",
+    "question": "\\(N\\) 個中 \\(K\\) 個が当たりの集団から \\(n\\) 個を単純無作為に非復元抽出する。当たりの個数の期待値を表せ。",
+    "answer": "\\(E[X]=\\frac{nK}{N}\\)",
+    "explanation": "各抽出位置の当たり確率はK/Nなので、指示変数の期待値をn個分加える。独立性は不要。",
+    "tags": [
+      "超幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/超幾何分布",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0046",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率母数 \\(\\lambda>0\\) の指数分布の確率密度を \\(x\\ge0\\) の範囲で表せ。",
+    "answer": "\\(f(x)=\\lambda e^{-\\lambda x}\\)",
+    "explanation": "生存確率の負の微分が密度になる。負のxでは密度は0。",
+    "tags": [
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "formula_recall_density",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0047",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\) の同一分布から得た \\(n\\) 個の標本の平均 \\(\\bar X\\) の期待値を答えよ。",
+    "answer": "\\(E[\\bar X]=\\mu\\)",
+    "explanation": "期待値の線形性による。各観測の期待値が等しければ独立性は不要。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "formula_recall_expectation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0048",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "母分散 \\(\\sigma^2<\\infty\\) の母集団からの独立同分布標本 \\(n\\) 個について、標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar X)=\\frac{\\sigma^2}{n}\\)",
+    "explanation": "独立性から和の分散はn倍、平均では全体をnで割るため分散はnの二乗で割られる。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "formula_recall_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0049",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標準誤差",
+    "type": "formula",
+    "question": "母標準偏差 \\(\\sigma\\) の母集団からの独立同分布標本 \\(n\\) 個の平均の標準誤差を表せ。",
+    "answer": "\\(\\operatorname{SE}(\\bar X)=\\frac{\\sigma}{\\sqrt n}\\)",
+    "explanation": "標本平均の分散の平方根である。個々の観測の標準偏差とは異なる。",
+    "tags": [
+      "標準誤差",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標準誤差",
+    "variant": "formula_recall_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0050",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標準誤差",
+    "type": "formula",
+    "question": "独立同分布の標本で、不偏分散の平方根を \\(s\\)、標本サイズを \\(n>1\\) とする。標本平均の標準誤差の推定値を答えよ。",
+    "answer": "\\(\\widehat{\\operatorname{SE}}(\\bar X)=\\frac{s}{\\sqrt n}\\)",
+    "explanation": "未知の母標準偏差の代わりにsを使う。推定された標準誤差であり真値そのものではない。",
+    "tags": [
+      "標準誤差",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標準誤差",
+    "variant": "formula_recall_estimated",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0051",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "不偏推定",
+    "type": "formula",
+    "question": "独立同分布の標本 \\(X_1,\\ldots,X_n\\)（\\(n>1\\)）から母分散を不偏推定する式を表せ。",
+    "answer": "\\(S^2=\\frac1{n-1}\\sum_{i=1}^n(X_i-\\bar X)^2\\)",
+    "explanation": "標本平均を同じ標本から推定したため偏差の自由度はn−1。有限母分散が前提。",
+    "tags": [
+      "不偏推定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/不偏推定",
+    "variant": "formula_recall_sample_variance",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0052",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "サイズ \\(N>1\\) の有限母集団で \\(\\sigma_N^2=N^{-1}\\sum_{i=1}^N(x_i-\\mu)^2\\) とする。サイズ \\(n\\) の単純無作為非復元抽出の標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar X)=\\frac{\\sigma_N^2}{n}\\frac{N-n}{N-1}\\)",
+    "explanation": "抽出が非復元なので負の共分散を補正する。全数抽出では分散がゼロになる。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "formula_recall_finite_population",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0053",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "チェビシェフの不等式",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\)、有限分散 \\(\\sigma^2\\) の確率変数 \\(X\\) に対し、\\(\\varepsilon>0\\) のとき \\(P(|X-\\mu|\\ge\\varepsilon)\\) のチェビシェフ上界を答えよ。",
+    "answer": "\\(\\frac{\\sigma^2}{\\varepsilon^2}\\)",
+    "explanation": "偏差平方にマルコフの不等式を適用する。分布形を仮定しない上界である。",
+    "tags": [
+      "チェビシェフの不等式",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/チェビシェフの不等式",
+    "variant": "formula_recall_bound",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0054",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "中心極限定理",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\)、有限の正の分散 \\(\\sigma^2\\) の独立同分布標本で、中心極限定理により標準正規分布へ分布収束する標本平均の標準化式を答えよ。",
+    "answer": "\\(\\frac{\\sqrt n(\\bar X-\\mu)}{\\sigma}\\)",
+    "explanation": "標本平均を中心化し真の標準誤差で割る。一般の母集団で有限nの厳密な正規性を保証しない。",
+    "tags": [
+      "中心極限定理",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/中心極限定理",
+    "variant": "formula_recall_standardized_mean",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0055",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "カイ二乗分布",
+    "type": "formula",
+    "question": "独立な標準正規変数 \\(Z_1,\\ldots,Z_\\nu\\) から自由度 \\(\\nu\\) のカイ二乗変数を構成する式は？",
+    "answer": "\\(Q=\\sum_{i=1}^{\\nu}Z_i^2\\)",
+    "explanation": "独立な標準正規変数の二乗和で定義され、自由度は加えた個数。",
+    "tags": [
+      "カイ二乗分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/カイ二乗分布",
+    "variant": "formula_recall_definition",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0056",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "t分布",
+    "type": "formula",
+    "question": "\\(Z\\sim N(0,1)\\)、\\(Q\\sim\\chi^2_\\nu\\) が独立であるとき、自由度 \\(\\nu\\) のt変数を構成する式は？",
+    "answer": "\\(T=\\frac{Z}{\\sqrt{Q/\\nu}}\\)",
+    "explanation": "分母はカイ二乗変数を自由度で割ったものの平方根。分子と分母の独立性が必要。",
+    "tags": [
+      "t分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/t分布",
+    "variant": "formula_recall_definition",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0057",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "F分布",
+    "type": "formula",
+    "question": "独立な \\(U\\sim\\chi^2_{\\nu_1}\\)、\\(V\\sim\\chi^2_{\\nu_2}\\) から自由度 \\((\\nu_1,\\nu_2)\\) のF変数を構成せよ。",
+    "answer": "\\(F=\\frac{U/\\nu_1}{V/\\nu_2}\\)",
+    "explanation": "それぞれのカイ二乗変数を固有の自由度で割り比を作る。分子と分母の自由度の順序に注意。",
+    "tags": [
+      "F分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/F分布",
+    "variant": "formula_recall_definition",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0058",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "t分布",
+    "type": "formula",
+    "question": "正規母集団の独立同分布標本 \\(n>1\\) 個で、母平均 \\(\\mu\\)、不偏分散の平方根 \\(S\\) を用いて自由度 \\(n-1\\) のt統計量を表せ。",
+    "answer": "\\(T=\\frac{\\bar X-\\mu}{S/\\sqrt n}\\)",
+    "explanation": "母分散未知の正規標本では平均と不偏分散が独立なのでt分布になる。母標準偏差を用いたZ統計量とは区別する。",
+    "tags": [
+      "t分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/t分布",
+    "variant": "formula_recall_mean_pivot",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0059",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "カイ二乗分布",
+    "type": "formula",
+    "question": "正規母集団の独立同分布標本 \\(n>1\\) 個について、不偏分散 \\(S^2\\) と母分散 \\(\\sigma^2>0\\) から自由度 \\(n-1\\) のカイ二乗統計量を構成せよ。",
+    "answer": "\\(Q=\\frac{(n-1)S^2}{\\sigma^2}\\)",
+    "explanation": "平均推定後の残差平方和を母分散で割る。正規性が厳密なカイ二乗分布の前提。",
+    "tags": [
+      "カイ二乗分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/カイ二乗分布",
+    "variant": "formula_recall_variance_pivot",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-37a19c8e-13f2-4b50-91ca-82dfb16e4017-0060",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標準誤差",
+    "type": "formula",
+    "question": "独立な成功確率 \\(p\\) のベルヌーイ試行 \\(n\\) 回の標本比率 \\(\\hat p\\) の真の標準誤差を表せ。",
+    "answer": "\\(\\operatorname{SE}(\\hat p)=\\sqrt{\\frac{p(1-p)}n}\\)",
+    "explanation": "標本比率はベルヌーイ変数の平均である。未知pを標本比率で置き換えると標準誤差の推定値になる。",
+    "tags": [
+      "標準誤差",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標準誤差",
+    "variant": "formula_recall_proportion",
+    "difficulty": "standard"
+  }
+]
