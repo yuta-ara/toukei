@@ -2758,5 +2758,192 @@
     "family_id": "ノンパラメトリック/クラスカル・ウォリス検定",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0005",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "対照群",
+    "type": "concept",
+    "question": "新薬を投与した患者が全員改善したが、比較群がない。新薬の効果を断定できない主な理由は何か。",
+    "answer": "自然回復などと区別できないため",
+    "explanation": "時間経過や別の治療でも改善する可能性がある。比較対象があると薬剤の効果を評価しやすい。",
+    "tags": [
+      "実験計画",
+      "対照群"
+    ],
+    "family_id": "実験計画/対照群",
+    "variant": "application",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0006",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "盲検化",
+    "type": "concept",
+    "question": "処理の無作為割付と、評価者に処理内容を知らせない工夫は、同じ目的の操作か。",
+    "answer": "異なる",
+    "explanation": "前者は割付時の偏りを抑え、後者は処理を知ることによる評価の偏りを抑える。",
+    "tags": [
+      "実験計画",
+      "盲検化"
+    ],
+    "family_id": "実験計画/盲検化",
+    "variant": "comparison",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0008",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "因子と水準",
+    "type": "concept",
+    "question": "温度を低・中・高の3段階に設定する実験で、因子と水準はそれぞれ何か。",
+    "answer": "因子は温度、水準は低・中・高",
+    "explanation": "操作する条件の種類を因子、設定した具体的な段階を水準という。",
+    "tags": [
+      "実験計画",
+      "因子と水準"
+    ],
+    "family_id": "実験計画/因子と水準",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0009",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "応答変数",
+    "type": "concept",
+    "question": "研磨時間と研磨圧力を変え、表面粗さを測定する実験の応答変数は何か。",
+    "answer": "表面粗さ",
+    "explanation": "応答変数は処理の結果として測る量で、時間と圧力は説明側の因子である。",
+    "tags": [
+      "実験計画",
+      "応答変数"
+    ],
+    "family_id": "実験計画/応答変数",
+    "variant": "application",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0018",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "対応のある設計",
+    "type": "calculation",
+    "question": "12人の被験者を処理前と処理後に測定した。対応のあるt検定で使う差の個数は何個か。",
+    "answer": "12個",
+    "explanation": "1人につき前後差を1個作る。24個の測定値があっても差は12個。",
+    "tags": [
+      "実験計画",
+      "対応のある設計"
+    ],
+    "family_id": "実験計画/対応のある設計",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0021",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "3種類の洗剤の平均洗浄力をまとめて比較したい。独立な観測、正規性、等分散を仮定すると何を使うか。",
+    "answer": "一元配置分散分析",
+    "explanation": "一つの因子で3群以上の平均を比較する標準的な方法。すべての母平均が等しいという仮説を調べる。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "application",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0022",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "分散分析という名前だが、通常の一元配置分散分析で直接検定するのは母分散の等しさか。",
+    "answer": "いいえ、母平均の等しさ",
+    "explanation": "群間の平均差を表す変動と群内変動を比較することで、母平均の等しさを検定する。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "interpretation",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0023",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "一元配置分散分析で群間平方和が表すものは何か。",
+    "answer": "各群平均と全体平均の差に由来する変動",
+    "explanation": "群平均のずれを群の大きさで重み付けして集計する。処理間の平均差が大きいほど増えやすい。",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ],
+    "family_id": "実験計画/分散分析表",
+    "variant": "definition",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0029",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "平方和をそのまま割るのではなく自由度で割ってからF値を作るのはなぜか。",
+    "answer": "変動の大きさを自由度に応じて比較するため",
+    "explanation": "平方和は自由度にも依存する。平均平方を使うと帰無仮説の下で共通分散を推定する量同士を比較できる。",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ],
+    "family_id": "実験計画/分散分析表",
+    "variant": "comparison",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0031",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "群内の正規性を仮定するとは、全群を混ぜたヒストグラムが必ず正規形になるという意味か。",
+    "answer": "違う",
+    "explanation": "各群の誤差分布についての仮定である。平均が異なる群を混ぜれば正規形でなくてもよい。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "interpretation",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0032",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "2群の通常の等分散t検定と一元配置分散分析は、同じ両側平均差仮説でどんな関係があるか。",
+    "answer": "同じ棄却判断になる",
+    "explanation": "独立正規・等分散の条件でF統計量はt統計量の二乗になる。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "comparison",
+    "difficulty": "basic"
   }
 ]
