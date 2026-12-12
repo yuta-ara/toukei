@@ -1,0 +1,146 @@
+[
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0143",
+    "question_sha256": "95e311e20e51e03e9db3cca91df56cf7905ff274f4b745e96cd3fd216587c294",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "被覆率95%は反復手続きの性質。非被覆標本が起こるので外側が真値でないという断定は不可。 本番STAT-0080は被覆率定義、本問は区間外の真値を排除できるという誤解の否定。区間が真値を含まない場合を明示。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0145",
+    "question_sha256": "4a6846769b6f816582aac370bad36ddce7674c7a52b76c40e5bc21615a259268",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "p̂=0,1で√[p̂(1−p̂)/n]=0、Wald区間は一点に退化。有限nでは母p確定しない。 標本比率端点でWald幅ゼロという具体的破綻。c84-0049の真のp端点の標準誤差0とは別。有限標本の不確実性と代替区間を示す。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 19
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0156",
+    "question_sha256": "4187b69393dc219e7d4223d414041eb0757c1a48bda1f2540dfbb1f2c441da99",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "s=√100=10、SE=10/5=2、半幅2.064×2=4.128。指定t式一致。厳密被覆の正規独立条件は教材補足候補。 与えられたt臨界値による未知分散の半幅計算は既知σのz全区間とは別。SE=2、t×SE=4.128の2段階。通常の独立正規標本を想定するt区間。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0157",
+    "question_sha256": "409466a8c2c956c2756dfd2defadc041888d57d389666f8e6e61d4f6db3ff3f6",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "p̂=100/400=.25、SE=√(.25×.75/400)=.021650635…→.0217。 Wald区間そのものの計算（本番STAT-0151）ではなく標本比率から推定SEを求める中間知識。0.0216506→0.0217の丸め適切。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0158",
+    "question_sha256": "16c69f9cd07f86a2344603eda2efbaf1dfba1c942ac119f65ffe25f0c579e499",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "1.96×10/√n≤2 ⇒n≥96.04、最小整数97。96は不足。 既知σと臨界値から半幅制約をnについて解き整数切上げ。pの保守的設計や区間の計算と別目的。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0159",
+    "question_sha256": "b88a03cfc127c5f8fc124cbeb9ee85e49805bbac47328527295150dcb4efdc64",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "自由度10、χ²上側2.5%点20.483、下限90/20.483=4.393887…→4.39。 カイ二乗分位点の左右対応を問う#6-0055とは異なり具体的下限の短い計算。上側確率点20.483と自由度10を使用。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0160",
+    "question_sha256": "a193592e7bf831b9aab7321218ca76aee730467005a5a3d0023473f8863614d0",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "差5±2.1×2=5±4.2、[.8,9.2]。 独立2群の平均差・既知SEから区間を再構成する問題。単一母平均区間や回帰傾き区間と対象が異なる。臨界値が与えられ水準不要。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    }
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0165",
+    "question_sha256": "40cc105757b5e2d643bb11c7a2e553b98c4788393a3fff661f4712a8741f0e5d",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "finalize-20261212-1637-4cf68e21-c",
+    "verdict": "approved",
+    "blockers": [],
+    "reason": "古典的iid CLTの√n規格化は有限分散が前提。無限分散では一般には成立せず別の極限定理が必要。 古典的iid CLTの有限分散条件の反例を問う。中心極限定理の定義や生データ正規化誤解と別目的。 独立数理 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647480256 (math-20261212-1638-2edb7f86-48e5-4e52-86b7-721a584c73f2)、独立教材 https://github.com/yuta-ara/toukei/pull/2#issuecomment-7647572298 (qa-20261212-1637-4cf68e21-b)。同一SHA-256、旧holdは検証未完了のみ。main39原本・候補差分照合、相反なし。",
+    "revision_plan": "不要。MathJax実表示はIssue #13で後追い。",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 18
+    }
+  }
+]
