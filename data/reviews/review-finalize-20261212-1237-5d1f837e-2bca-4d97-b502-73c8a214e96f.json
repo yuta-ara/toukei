@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0181",
+    "question_sha256": "888283a8f82ede147ede282b47cf55664ede7c29ec853df5372d5f15d83b8152",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 12,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。相対リスク0.1/0.2=0.5。STAT-0167の期待度数、候補0091のオッズ比とは計算対象が違う。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0190",
+    "question_sha256": "1eecc09fbce3286a695e86668c425d5621be79a02f7c253e54a54860e663faa8",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。構造的ゼロで支持集合が制約され自由度は通常式と異なる。STAT-0167の通常自由度と条件が異なる。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0191",
+    "question_sha256": "a1d7f1724f3a6800ccef51673ef037721204751bc6ce74f438cef7677b07247e",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 13,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。同一個人の潜在結果は片方のみ観測できる。STAT-0225はATEの定義で異なる。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0192",
+    "question_sha256": "3fac928704f37dadda0974483297497f35510958698c01787217b205d5e26179",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。ATEは対象母集団、ATTは処置群条件付き期待値。STAT-0225はATE定義、ATTとの比較ではない。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0194",
+    "question_sha256": "dc5155a871cc3cb68e8f4377796fefa5b31bfc44a833ea4eac0e3a2023f81402",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 13,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。観測共変量のバランスは未観測交絡なしを保証しない。STAT-0227のIPW公式とは異なる。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0195",
+    "question_sha256": "fe18effaed83e48fb718b08a454bbaadbe32cf183ea604cffcf972b600b1c8f6",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 12,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。非安定化ATE重みは処置群1/e=1/0.2=5。STAT-0227の母集団式とは評価目的が違う。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0198",
+    "question_sha256": "958ecc7dc1f06de325ff8d414a24f425f1df93ac28bb99c4a84c3c11bb0f579b",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。弱い第一段階は通常推論の近似・有限標本偏りを悪化させ得る。除外制約の候補とは別論点。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0199",
+    "question_sha256": "2d1338f187992dc2bfeb89545d99a20eeb7750530744feb8b0b547f874d2c8b9",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。採用が両能力の共通結果で条件付けすると非因果経路を開く。STAT-0226のバックドア式とは異なる。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0200",
+    "question_sha256": "5f34ce016668facb9c42f949209114f84bdfbe7b4d8dd40ebd2b6787336a23da",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1237-5d1f837e-2bca-4d97-b502-73c8a214e96f",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-91bd60af-c741-4ee2-9a2c-ecb480f632d9-b https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643304294、独立教材担当 qa-20261212-1227-8b0c5f6e-945d-4c8b-bd1f-3b0c5f34a122 https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643469382 の同一blob・ハッシュ・点数を照合。割付後脱落が処置と結果に関連すれば完了者比較で交換可能性を失い得る。STAT-0229の欠測機構分類とは異なる。 教材担当の2027年1月1日版範囲表p2・候補3672レコード比較・静的LaTeX所見を確認。旧holdは未完了のみ、原文を履歴へ保存。最新main a6dc8f53c23707074152a8ecd65887334d41cee4 の本番181問とのID/正規化問題文重複なし。公式範囲・意味比較は独立教材証跡に基づく。",
+    "revision_plan": "不要。実表示と統合CIは統合担当が記録。"
+  }
+]
