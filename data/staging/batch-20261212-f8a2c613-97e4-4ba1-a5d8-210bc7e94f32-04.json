@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0061",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "順位相関係数",
+    "type": "formula",
+    "question": "同順位がないn組（\\(n\\ge2\\)）のデータについて、2変数の順位差を \\(d_i\\) とする。Spearmanの順位相関係数を表せ。",
+    "answer": "\\(r_s=1-\\frac{6\\sum_i d_i^2}{n(n^2-1)}\\)",
+    "explanation": "同順位なしの順位列のPearson相関を整理した式。同順位ありでは平均順位の相関を使う。",
+    "tags": [
+      "順位相関係数",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/順位相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0062",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "順位相関係数",
+    "type": "formula",
+    "question": "同順位がないn組の観測について、順序が一致するペア数をC、不一致ペア数をDとする。Kendallの順位相関係数を表せ。",
+    "answer": "\\(\\tau=\\frac{C-D}{n(n-1)/2}\\)",
+    "explanation": "全ペアに占める一致と不一致の差。\\(n\\ge2\\)。同順位を含む場合の補正とは別。",
+    "tags": [
+      "順位相関係数",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/順位相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0063",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "ウィルコクソン検定",
+    "type": "formula",
+    "question": "独立2標本を合わせて順位付けし、標本1のサイズ \\(n_1\\)、順位和 \\(R_1\\) とする。標本1の値が標本2より大きいペアを数える向きのMann–Whitney U統計量を表せ。",
+    "answer": "\\(U_1=R_1-n_1(n_1+1)/2\\)",
+    "explanation": "平均順位を使うと同値ペアは半分ずつ数える。最小順位和を引くと標本間の比較数になる。",
+    "tags": [
+      "ウィルコクソン検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/ウィルコクソン検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0064",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "ウィルコクソン検定",
+    "type": "formula",
+    "question": "連続同一分布からの独立2標本（サイズ \\(n_1,n_2\\)）で同順位なしとする。帰無仮説のMann–Whitney U統計量の期待値を表せ。",
+    "answer": "\\(n_1n_2/2\\)",
+    "explanation": "どちらの群の値が大きいかは帰無仮説下で等確率なので全ペア数の半分。",
+    "tags": [
+      "ウィルコクソン検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/ウィルコクソン検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0065",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "ウィルコクソン検定",
+    "type": "formula",
+    "question": "同順位なしの独立2標本（サイズ \\(n_1,n_2\\)）の同一連続分布仮説下で、Mann–Whitney U統計量の分散を表せ。",
+    "answer": "\\(n_1n_2(n_1+n_2+1)/12\\)",
+    "explanation": "順位和の無作為抽出分散から得られる。同順位があれば補正が必要。",
+    "tags": [
+      "ウィルコクソン検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/ウィルコクソン検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0066",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "符号付き順位検定",
+    "type": "formula",
+    "question": "対応差からゼロ差を除き、絶対差の順位を \\(r_i\\)、差を \\(d_i\\) とする。Wilcoxon符号付き順位検定の正順位和を表せ。",
+    "answer": "\\(W_+=\\sum_{i:d_i>0}r_i\\)",
+    "explanation": "絶対差の順位に元の差の符号を対応させる。同順位は平均順位とする。",
+    "tags": [
+      "符号付き順位検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/符号付き順位検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0067",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "符号付き順位検定",
+    "type": "formula",
+    "question": "ゼロ差なし・絶対差の同順位なしでn個の独立な連続対称差がある。差の中心0の帰無仮説下で正順位和 \\(W_+\\) の期待値は？",
+    "answer": "\\(n(n+1)/4\\)",
+    "explanation": "各順位の符号が正になる確率は1/2。順位総和の半分が期待値。",
+    "tags": [
+      "符号付き順位検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/符号付き順位検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0068",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "符号付き順位検定",
+    "type": "formula",
+    "question": "n個の独立な連続対称差（ゼロ差・絶対差の同順位なし）で中心0とする。正順位和 \\(W_+\\) の帰無分散を表せ。",
+    "answer": "\\(n(n+1)(2n+1)/24\\)",
+    "explanation": "符号が独立なBernoulli(1/2)なので順位平方和の1/4となる。",
+    "tags": [
+      "符号付き順位検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/符号付き順位検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0069",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "クラスカル・ウォリス検定",
+    "type": "formula",
+    "question": "同順位なしの独立k群で各群の標本数 \\(n_j\\)、順位和 \\(R_j\\)、総数 \\(N\\) とする。Kruskal–Wallis統計量を表せ。",
+    "answer": "\\(H=\\frac{12}{N(N+1)}\\sum_{j=1}^k\\frac{R_j^2}{n_j}-3(N+1)\\)",
+    "explanation": "群別平均順位の差を集計する。同一分布仮説下で十分な標本数なら漸近カイ二乗。",
+    "tags": [
+      "クラスカル・ウォリス検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/クラスカル・ウォリス検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0070",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "クラスカル・ウォリス検定",
+    "type": "formula",
+    "question": "総数Nの順位データに同順位群があり、それぞれの群の大きさを \\(t_j\\) とする。未補正Kruskal–Wallis統計量Hを補正するために割る係数を表せ（全観測同順位ではない）。",
+    "answer": "\\(1-\\frac{\\sum_j(t_j^3-t_j)}{N^3-N}\\)",
+    "explanation": "同順位により順位分散が減少するため補正する。全観測同値なら係数0で検定不能。",
+    "tags": [
+      "クラスカル・ウォリス検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/クラスカル・ウォリス検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0071",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "並べ替え検定",
+    "type": "formula",
+    "question": "帰無仮説下で交換可能な全ラベル割当集合を \\(\\mathcal P\\)、観測統計量を \\(T_{obs}\\)、並べ替え値を \\(T_\\pi\\) とする。大きい値を棄却側とする正確なp値を表せ。",
+    "answer": "\\(\\frac{\\#\\{\\pi\\in\\mathcal P:T_\\pi\\ge T_{obs}\\}}{|\\mathcal P|}\\)",
+    "explanation": "観測以上に極端な割当の割合。同値を含め、観測割当も集合に含める。",
+    "tags": [
+      "並べ替え検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/並べ替え検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0072",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "多重比較",
+    "type": "formula",
+    "question": "m個の仮説を全体の有意水準 \\(\\alpha\\) でBonferroni補正して検定する。各検定に共通の有意水準を表せ。",
+    "answer": "\\(\\alpha/m\\)",
+    "explanation": "和事象の確率が個別確率の和以下なのでFWERを制御する。検定間の独立性は不要。",
+    "tags": [
+      "多重比較",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/多重比較",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0073",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "多重比較",
+    "type": "formula",
+    "question": "m個の検定で各p値が独立な連続一様帰無分布とする。全帰無下のFWERを \\(\\alpha\\) にするŠidákの個別水準を表せ。",
+    "answer": "\\(1-(1-\\alpha)^{1/m}\\)",
+    "explanation": "すべて棄却しない確率を \\((1-a)^m=1-\\alpha\\) として個別水準aを解く。",
+    "tags": [
+      "多重比較",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/多重比較",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0074",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "多重比較",
+    "type": "formula",
+    "question": "個別p値を昇順 \\(p_{(1)}\\le\\cdots\\le p_{(m)}\\) に並べる。Holmの逐次棄却法における第i段階の比較閾値を表せ。",
+    "answer": "\\(\\alpha/(m-i+1)\\)",
+    "explanation": "最初の非棄却で停止する。Bonferroni型の段階的改善であり独立性は不要。",
+    "tags": [
+      "多重比較",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/多重比較",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0075",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "検出力",
+    "type": "formula",
+    "question": "棄却域をC、特定の対立母数を \\(\\theta_1\\)、検定統計量をTとする。第二種過誤確率を表せ。",
+    "answer": "\\(\\beta(\\theta_1)=P_{\\theta_1}(T\\notin C)\\)",
+    "explanation": "対立仮説が真のときに棄却できない確率。検出力の補数。",
+    "tags": [
+      "検出力",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/検出力",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0076",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "検出力",
+    "type": "formula",
+    "question": "特定の対立仮説で第二種過誤確率が \\(\\beta\\) と与えられる。検出力を式で表せ。",
+    "answer": "\\(1-\\beta\\)",
+    "explanation": "真の対立仮説のもとで帰無仮説を棄却する確率。1−第一種過誤ではない。",
+    "tags": [
+      "検出力",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/検出力",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0077",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "サンプルサイズの決定",
+    "type": "formula",
+    "question": "既知分散 \\(\\sigma^2\\) の正規母平均を上側z検定する。真の差 \\(\\delta=\\mu_1-\\mu_0>0\\)、目標検出力 \\(1-\\beta\\)、水準 \\(\\alpha\\)、標準正規分位点 \\(z_q\\) とする（通常 \\(\\alpha,\\beta<1/2\\)）。必要標本数の連続値を表せ。",
+    "answer": "\\(n=\\frac{\\sigma^2(z_{1-\\alpha}+z_{1-\\beta})^2}{\\delta^2}\\)",
+    "explanation": "対立仮説下の標準化平均のシフトを分位点の和に等しくする。実際は切り上げる。",
+    "tags": [
+      "サンプルサイズの決定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/サンプルサイズの決定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0078",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "尤度比検定",
+    "type": "formula",
+    "question": "制約付きモデルの最大尤度を \\(L_0>0\\)、制約なしモデルの最大尤度を \\(L_1\\ge L_0\\) とする。大きな値を棄却側とする尤度比検定統計量を表せ。",
+    "answer": "\\(-2\\log(L_0/L_1)\\)",
+    "explanation": "対数尤度差の2倍で非負。正則な入れ子モデルなら漸近カイ二乗。",
+    "tags": [
+      "尤度比検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/尤度比検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0079",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "ワルド型検定",
+    "type": "formula",
+    "question": "一母数推定値 \\(\\hat\\theta\\) の推定標準誤差を \\(s>0\\) とする。帰無仮説 \\(\\theta=\\theta_0\\) の二乗Wald統計量を表せ。",
+    "answer": "\\(W=(\\hat\\theta-\\theta_0)^2/s^2\\)",
+    "explanation": "標準化した推定値の帰無値からの距離の二乗。正則条件下で漸近カイ二乗1自由度。",
+    "tags": [
+      "ワルド型検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/ワルド型検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32-0080",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "スコア検定",
+    "type": "formula",
+    "question": "邪魔母数のない正則な一母数モデルで、帰無値 \\(\\theta_0\\) のスコアを \\(U(\\theta_0)\\)、全標本のFisher情報量を \\(I(\\theta_0)>0\\) とする。二乗スコア統計量を表せ。",
+    "answer": "\\(U(\\theta_0)^2/I(\\theta_0)\\)",
+    "explanation": "帰無値における対数尤度勾配を情報量で尺度化する。制約なしMLEは不要。",
+    "tags": [
+      "スコア検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/スコア検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  }
+]
