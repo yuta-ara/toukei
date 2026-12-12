@@ -1,0 +1,362 @@
+[
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0081",
+    "question_sha256": "8d8387eed4c807e25efc87bbb3f370cc3266e5cc33bf5604b9c072e98e962a09",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: Bayesの同時密度を周辺尤度で割り積分1。分母正有限の前提が明示。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 周辺尤度の正・有限、母数台の積分と事後密度の意味。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0082",
+    "question_sha256": "3a5bb0a627d38b0bb4ec989c7d5cde4abccda4bb8b3fbc3fa1f976f62ce69b81",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: Bernoulli尤度p^x(1-p)^(n-x)をBeta密度に掛け形状α+x,β+n−x。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 成功・失敗数を別母数へ加算、事前分布の正条件。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0083",
+    "question_sha256": "b0b57c3ca67d9c1c4e9c95d7c5614123dcccd1b5aeda9548ad4b4352a4075fd5",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: Poisson尤度λ^Σx exp(−nλ)をGamma率bの密度に掛け形状a+Σx、率b+n。単位露出明示。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 率規約と単位露出量を解説に明記、形状と率の更新を区別。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0084",
+    "question_sha256": "8853cd24bc51bbfd700e4f55b25d428e3c7a2dee48e6666ccf8ffcd969110c42",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: 詳細釣合いを満たす受理率min(1,π(y)q(x | y)/(π(x)q(y | x)))。方向正しい。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 正の密度、逆向き提案補正、定数相殺の説明。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0085",
+    "question_sha256": "080f18ffe1b1bf639149fafe3a53d9669ee3b0a79bfd05e40cd51aa09740a51b",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: Gibbsは固定yで完全条件付きπ(x | y)から更新する。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 完全条件付き分布と周辺分布を区別。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0086",
+    "question_sha256": "42cd2930a3015a6764baaf6e1159f72509b408245abcff1872f14e50c74dc3ca",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: AICは−2ℓ̂+2k。同じ観測・尤度規約で比較。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 適合と複雑度、同一データ・尤度規約で比較。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0087",
+    "question_sha256": "f85156ed8218a0a595cee5ae7bc0ffc1ee0b75f05fdcf932cb49368a98e622b8",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: BICは−2ℓ̂+k ln n。正則i.i.d.条件と一致。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 標本数による罰則と比較方向の説明。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0088",
+    "question_sha256": "bfdb60b016ae8dbb8741878ece7c8d7e6d12d274307369ca7a72837751d83559",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: 検証集合の分割で各観測は1回検証される。総損失/n。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 各点等重みの明示は良い。学習は点単体でなくV_j全体を除くと解説を明確化できる。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0089",
+    "question_sha256": "04084ba4a4a5a4c6f7d880274f03d8c934b7456c333cec716e1219cbc2d29fac",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: Qは現母数でのZ | Yの完全対数尤度期待値。θは最大化候補で区別。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 期待値の評価母数と最大化母数の区別が明確。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0090",
+    "question_sha256": "83e6b7ac56f163598667a3854623d73fe493f369af35c70f431fbf049c286de4",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: 可積分i.i.d.標本平均Σg/mは不偏、LLNで収束。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 可積分・独立同分布と大数の法則による収束。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0091",
+    "question_sha256": "7431d6990c0df322fcf98fbc59bc48d476dbb68a1a0088c8278f4cbe9815af67",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: gから候補を出しf/(Mg)で受理すると受理密度がfに比例、正規化済でf。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 包絡条件、採択確率上限と採択分布を明示。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0092",
+    "question_sha256": "6fd60a8e2d0e35b69e322cf9db0dae905f92c67f57f38fb55bda8ee7fe3531dc",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: B回の統計量の標本標準偏差、B−1分母。平均のSEと区別。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: B≥2、統計量の散らばりと元観測・平均SEの区別。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0093",
+    "question_sha256": "24569b3bf55e1b94cf925f138df7c3e7450d67b2d8d664ac18bf1a3de9f8c7b8",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: leave-one-outの偏差平方和に(n−1)/n。擬似値の分散/nと一致。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 削除標本と係数の意味、通常の標本分散との差。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0094",
+    "question_sha256": "0c68b473ee72c8bd906b467aacbaa4f7650b7882059d60f4ced96a0aa5938abc",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: S²の分母N−1規約でVar(mean)=(1−n/N)S²/n。n=Nで0。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 分母規約と有限修正、全数調査でゼロを確認。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0095",
+    "question_sha256": "6d84cb854531307fc93d82119f097ecd256bea6667659e69904ecf50059cd89d",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: 層平均の期待値は層母平均。母集団比N_h/Nで重み付けし不偏。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 母集団比率と標本構成比を区別。Hは層数と明記すると良い。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0096",
+    "question_sha256": "df453458e6cc64f4c26a111086618b5c4e582a5c00a241edfa7262875e8f8054",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: F=MS_B/MS_W、df k−1,N−k。正規独立等分散帰無下でF。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 誤差条件、群数・自由度・分母正を明示。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0097",
+    "question_sha256": "9bf7d24126818383c16fbb544dd737552407fbc7536fb0210a6d2a206032bf0f",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: 交互作用コントラスト空間の次元(a−1)(b−1)、誤差dfとは別。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 交互作用と誤差自由度を区別、均衡設計を明記。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0098",
+    "question_sha256": "62152e0116daaea39e28ab9a66cafa2ce2263211141716a189339248680cf354",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: 潜在結果差の期待値。観測平均差と無条件に同一視していない。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 同一対象の潜在結果差、観測群間差との区別。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0099",
+    "question_sha256": "efb19cd2e3c0af17f64912840f51d8b31ffd0ada4dab9cedf6b7f490142fa463",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: バックドア調整の標準化Σ_z E[Y | X=x,Z=z]P(Z=z)。正値性明示。期待値が存在する通常の設定。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: バックドア調整、正値性、母集団の重み。期待値の存在を補足すると良い。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0100",
+    "question_sha256": "417381f25e1fd1fbb9855f71d046ed47c6aec44b5acff1b5d863a3713531bf77",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-05.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f8a2c613-97e4-4ba1-a5d8-210bc7e94f32 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648240115: 媒介経路の単位変化a×b、総効果c'+ab。構造モデル・交互作用なしが明示。。独立教材 qa-20261212-1832-c64a7f91-d https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649267562: 構造モデルと交互作用なし、経路積・総効果の分解。。候補blob 1e14e86ffa2c1b4232f95c425e6f1c19baf9da83・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  }
+]

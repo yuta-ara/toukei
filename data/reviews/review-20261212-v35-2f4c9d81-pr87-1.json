@@ -1,0 +1,326 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0001",
+    "question_sha256": "34943b7f32a8a13fb3250577a7839aa354e4f744a4245fa30b69f4b2abd39f51",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: 正規方程式 XᵀXβ=Xᵀy、列フルランクで可逆。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 完全列ランクの指定、正規方程式の説明、OLSの基本式として適切。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0002",
+    "question_sha256": "0d8a4269375ff7e88e457eaa18d49fe86e1bcd04e6150a88a621a453b8a17f40",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: A=(XᵀX)⁻¹Xᵀ として Cov(Aε)=σ²AAᵀ=σ²(XᵀX)⁻¹。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 固定Xと誤差共分散が明記され、推定誤差から共分散を導く説明が有用。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0005",
+    "question_sha256": "9ad3444df8722bb3d71cc00730f42d1951d0b795195ed0a425f8a2f65347b365",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: 重みΣ⁻¹で正規方程式 XᵀΣ⁻¹Xβ=XᵀΣ⁻¹y、正定値と列フルランクで一意。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 正定値共分散と列ランクを指定、重み付き最小二乗との関係明瞭。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0006",
+    "question_sha256": "38aecdbf72ef0f137f14fad284b22bbd6f0abdcba60b9aa97f68e14a10ac65c1",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: RSS+λβᵀβ の微分から (XᵀX+λI)β=Xᵀy、λ>0 で可逆。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 中心化・罰則係数の流儀と切片除外が明示され識別可能。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0007",
+    "question_sha256": "b8e675d16aaf705883feb03e93eeb11ebe5c896311df492f9d51155eebbda0d9",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: 目的関数 RSS+λΣ | β_j | 、切片除外の中心化条件と一致。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: RSS流儀とL1罰則の意味、疎性を説明する基礎問題。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0008",
+    "question_sha256": "5c299fbeb11de3d562b199c9df7ce96bce1cbf4115f298dff4c535e3b754a19f",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: 予測値 Xβ̂ を代入すると H=X(XᵀX)⁻¹Xᵀ。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 射影とレバレッジの関係を説明、ハット行列の想起に適切。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0009",
+    "question_sha256": "ce9988e6d2bafb4f6c6ee1d76e2b8530b46c05d65b58ac7f8a4b9f230975d49e",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: Hの第i対角成分 x_iᵀ(XᵀX)⁻¹x_i。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 行ベクトルの向きまで指定、対角成分と応答非依存性を説明。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0010",
+    "question_sha256": "601d8c0e0e3b316157232a6f0af802fd5bcf3684af41514c3a5daf20a8674f81",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: Cook D_i=e_i² h_ii/[p s²(1−h_ii)²]。削除後の当てはめ差平方和で定義、h<1と正MSEを確認。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 分母の条件と影響度の二要素が明確、診断の意義を説明。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0011",
+    "question_sha256": "e9aa33bc95b17849ddc71102040e9f51b7770186563e802b5b35d67c9cbf063f",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: Cov(e)=σ²(I−H)、内部標準化は e_i/(s√(1−h_ii))。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 内部標準化を特定、分母の残差分散の根拠あり。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0012",
+    "question_sha256": "8fcfba2039c3012cf8ccd1c90cce7f1d614b750c3c3f3b3d111a694e34b2f237",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: log[p/(1−p)]=η をpについて解くと 1/(1+e^(−η))。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 逆リンクと確率範囲の対応が明確、短い基本式。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0013",
+    "question_sha256": "e608def6d18e6ba1388278253f44c381f4e788db9d52e17a1f12487d55c1d3eb",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: logit(p)=log(p/(1−p))、0<p<1。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 確率の範囲と自然対数、確率を直接線形化しない注意あり。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0014",
+    "question_sha256": "ab5dbb800123b511f902ef7300fb18811f6a377bff0129ff603a9fa8abf2facb",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: 他変数固定・加法logitで対数オッズ差 β_j、オッズ比 exp(β_j)。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 他変数固定・交互作用なし、確率比との誤解を防止。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0015",
+    "question_sha256": "580c8e1fdb3c7a662d244c62e95117e9b5fdbf49c8ea631ad5e063572fdb8b15",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: probitリンク Φ⁻¹(p)=η の逆関数 p=Φ(η)。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 標準正規CDFを明示、逆リンクの役割を説明。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0016",
+    "question_sha256": "64c89f84b02c0ab440ccdeaec651a64a3f4017a51b16a89139c8563acff54f42",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: log μ=η の逆変換 μ=e^η。条件付きPoissonなら分散もμ。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 正の平均と条件付き分散の性質を関連づける。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0017",
+    "question_sha256": "0be0745f7d22d8e490a63ac87cf31d1a9731b9a9cac46c7b2120a13e7ae3f5fc",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: μ_i=t_i exp(x_iᵀβ)、対数をとり log t_i+x_iᵀβ。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 曝露量の正値と単位当たり率を指定、オフセットの係数固定を説明。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0018",
+    "question_sha256": "7c4b0cac4bc43205ce3d4c4c4a2e27dca13ab90ebf699251d041887fa602848f",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: 比例ハザード h(t | x)=h₀(t) exp(xᵀβ)、時間不変共変量条件。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 時間不変共変量と基準ハザード指定、比例性の意味も明確。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0019",
+    "question_sha256": "dfc68eedcf79633fc366e9c0d0bb2f8f93e46b4ebfa97c86bba22f50d0471da6",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: KM積限推定 ∏_{t_j≤t}(1−d_j/n_j)、イベント直前リスク集合と同時イベント数を使用。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 独立右打切り・リスク集合・イベント数明記、打切りの処理説明あり。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0020",
+    "question_sha256": "306022fe23978da23bc9e8fdc0a62c8d219c1a1a3855a8b50f9f1d798734af36",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-01.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648215042: ハザード lim_{Δ→0+}P(t≤T<t+Δ | T≥t)/Δ=f(t)/S(t)、連続分布でS(t)>0。。独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649225697: 絶対連続と生存関数正の条件、率と確率を区別。候補blob 24d1d2f0dc0d9db1f5253b7d8e26e1e40e7f13e3・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  }
+]

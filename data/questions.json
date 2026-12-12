@@ -10459,5 +10459,1926 @@
     "family_id": "多変量解析/主成分負荷量",
     "variant": "error_identification",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0001",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "積率母関数が原点の近傍で有限な確率変数 X の積率母関数 M_X(t) の定義式を答えよ。",
+    "answer": "\\(M_X(t)=E[e^{tX}]\\)",
+    "explanation": "指数関数の期待値である。原点近傍で有限なら微分から積率が得られる。特性関数の虚数単位は使わない。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/積率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0002",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "原点近傍で有限な積率母関数 M_X(t) を用いて X の第 r 次原点積率を表せ（r は正整数）。",
+    "answer": "\\(E[X^r]=M_X^{(r)}(0)\\)",
+    "explanation": "指数関数を r 回微分して t=0 とする。原点積率であり中心積率ではない。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/積率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0003",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "積率母関数",
+    "type": "formula",
+    "question": "独立な X,Y の積率母関数が原点近傍で有限である。和 X+Y の積率母関数を両者で表せ。",
+    "answer": "\\(M_{X+Y}(t)=M_X(t)M_Y(t)\\)",
+    "explanation": "独立性により指数関数の積の期待値が分解する。単なる無相関では一般に成り立たない。",
+    "tags": [
+      "積率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/積率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0004",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "確率母関数",
+    "type": "formula",
+    "question": "非負整数値確率変数 X の確率母関数 G_X(s) を確率質量関数 p_k=P(X=k) の級数で表せ。",
+    "answer": "\\(G_X(s)=\\sum_{k=0}^{\\infty}p_k s^k\\)",
+    "explanation": "少なくとも実数の 0≦s≦1 で定義できる。係数が各確率で、積率母関数とは変数の入り方が異なる。",
+    "tags": [
+      "確率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/確率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0005",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "確率母関数",
+    "type": "formula",
+    "question": "非負整数値 X の確率母関数 G_X(s) から P(X=k) を k 階微分で復元する式を答えよ（k は非負整数）。",
+    "answer": "\\(P(X=k)=\\frac{G_X^{(k)}(0)}{k!}\\)",
+    "explanation": "べき級数の k 次係数を原点での微分から復元する。k=0 では G_X(0) そのものを用いる。",
+    "tags": [
+      "確率母関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/確率母関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0006",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "E[X^2] が有限な確率変数 X,Y について、全分散の公式を Y で条件付けた形で答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=E[\\operatorname{Var}(X\\mid Y)]+\\operatorname{Var}(E[X\\mid Y])\\)",
+    "explanation": "X の二乗可積分性があれば成立する。条件内のばらつきの平均と条件間の平均のばらつきを足す。Y の二乗積率は不要。",
+    "tags": [
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/条件付き期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0007",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "条件付き期待値",
+    "type": "formula",
+    "question": "可積分な確率変数 X について、条件付き期待値 E[X｜ Y] と全体平均の関係（反復期待値の法則）を式で答えよ。",
+    "answer": "\\(E[E[X\\mid Y]]=E[X]\\)",
+    "explanation": "条件ごとの平均を Y の分布で平均する。独立性は不要である。",
+    "tags": [
+      "条件付き期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/条件付き期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0008",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "周辺分布",
+    "type": "formula",
+    "question": "連続型の同時密度 f_{X,Y}(x,y) から X の周辺密度を得る積分式を答えよ。密度は台の外でゼロとする。",
+    "answer": "\\(f_X(x)=\\int_{-\\infty}^{\\infty} f_{X,Y}(x,y)\\,dy\\)",
+    "explanation": "不要な変数 Y を積分消去する。離散型では積分ではなく和を取る。",
+    "tags": [
+      "周辺分布",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/周辺分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0009",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "条件付き密度",
+    "type": "formula",
+    "question": "同時密度 f_{X,Y} と周辺密度 f_Y が与えられる。f_Y(y)>0 のとき X の Y=y における条件付き密度を答えよ。",
+    "answer": "\\(f_{X\\mid Y}(x\\mid y)=\\frac{f_{X,Y}(x,y)}{f_Y(y)}\\)",
+    "explanation": "固定した y で x について積分すると1になるよう規格化する。分母がゼロの点にはこの式を直接適用できない。",
+    "tags": [
+      "条件付き密度",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/条件付き密度",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0010",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "生存関数",
+    "type": "formula",
+    "question": "連続確率変数 T の累積分布関数 F_T(t) で生存関数 S(t)=P(T>t) を表せ。",
+    "answer": "\\(S(t)=1-F_T(t)\\)",
+    "explanation": "累積分布関数は T≦t の確率であり、その補事象を取る。密度を1から引くわけではない。",
+    "tags": [
+      "生存関数",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/生存関数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0011",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "変数変換",
+    "type": "formula",
+    "question": "連続型 X の密度を f_X とする。微分可能な単調な一対一変換 Y=g(X) で逆関数 h が微分可能なとき、変換後の台内の密度を答えよ。",
+    "answer": "\\(f_Y(y)=f_X(h(y))\\left|h'(y)\\right|\\)",
+    "explanation": "逆変換で密度を評価し、区間の伸縮率の絶対値を掛ける。減少変換でも密度は非負。",
+    "tags": [
+      "変数変換",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/変数変換",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0012",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "Box-Cox変換",
+    "type": "formula",
+    "question": "正値 x に対する Box-Cox 変換を、パラメータ λ≠0 の場合について式で答えよ。",
+    "answer": "\\(g_\\lambda(x)=\\frac{x^\\lambda-1}{\\lambda}\\)",
+    "explanation": "正値が前提である。λ がゼロに近づくと自然対数変換に連続的につながる。",
+    "tags": [
+      "Box-Cox変換",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/Box-Cox変換",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0013",
+    "grade": "準1級",
+    "category": "確率と確率変数",
+    "subcategory": "デルタ法",
+    "type": "formula",
+    "question": "√n(T_n−θ) が平均0・分散 v の正規分布に分布収束し、g が θ で微分可能かつ g'(θ)≠0 のとき、√n(g(T_n)−g(θ)) の極限分散を答えよ。",
+    "answer": "\\([g'(\\theta)]^2v\\)",
+    "explanation": "一次のテイラー展開による傾きの二乗で分散が変換される。g' がゼロならこの非退化な近似をそのまま使えない。",
+    "tags": [
+      "デルタ法",
+      "公式暗記"
+    ],
+    "family_id": "確率と確率変数/デルタ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0014",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α>0、率 β>0 のガンマ分布の密度を x>0 で答えよ。",
+    "answer": "\\(f(x)=\\frac{\\beta^\\alpha}{\\Gamma(\\alpha)}x^{\\alpha-1}e^{-\\beta x}\\)",
+    "explanation": "β は尺度でなく率である。Γ はガンマ関数で、密度の積分が1になる。負の領域では密度0。",
+    "tags": [
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ガンマ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0015",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ガンマ分布",
+    "type": "formula",
+    "question": "形状 α>0、尺度 θ>0 のガンマ分布の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\alpha\\theta^2\\)",
+    "explanation": "尺度の二乗が分散に効く。率 β=1/θ で書けば α/β² となる。",
+    "tags": [
+      "ガンマ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ガンマ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0016",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状パラメータ α,β がともに正であるベータ分布の期待値を答えよ。",
+    "answer": "\\(E[X]=\\frac{\\alpha}{\\alpha+\\beta}\\)",
+    "explanation": "台は0から1である。α が相対的に大きくなるほど平均は1に近づく。",
+    "tags": [
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ベータ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0017",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "ベータ分布",
+    "type": "formula",
+    "question": "形状パラメータ α,β>0 のベータ分布の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\frac{\\alpha\\beta}{(\\alpha+\\beta)^2(\\alpha+\\beta+1)}\\)",
+    "explanation": "平均は α/(α+β)。形状の比を保ち総和を大きくすると分散は小さくなる。",
+    "tags": [
+      "ベータ分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/ベータ分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0018",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "ln X が平均 μ、分散 σ² の正規分布に従うとき、X の期待値を答えよ。",
+    "answer": "\\(E[X]=e^{\\mu+\\sigma^2/2}\\)",
+    "explanation": "正規分布の積率母関数を t=1 で評価する。中央値 e^μ とは異なる。",
+    "tags": [
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/対数正規分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0019",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "対数正規分布",
+    "type": "formula",
+    "question": "ln X が平均 μ、分散 σ² の正規分布に従うとき、X の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(X)=(e^{\\sigma^2}-1)e^{2\\mu+\\sigma^2}\\)",
+    "explanation": "E[X²]−E[X]² から導く。σ² は対数尺度の分散であり X 自身の分散ではない。",
+    "tags": [
+      "対数正規分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/対数正規分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0020",
+    "grade": "準1級",
+    "category": "種々の確率分布",
+    "subcategory": "コーシー分布",
+    "type": "formula",
+    "question": "位置 x_0、尺度 γ>0 のコーシー分布の密度を答えよ。",
+    "answer": "\\(f(x)=\\frac{1}{\\pi\\gamma[1+((x-x_0)/\\gamma)^2]}\\)",
+    "explanation": "台は実数全体。裾が重いため平均や分散は存在しない。位置を期待値とみなさない。",
+    "tags": [
+      "コーシー分布",
+      "公式暗記"
+    ],
+    "family_id": "種々の確率分布/コーシー分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0021",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "最尤法",
+    "type": "formula",
+    "question": "独立同分布の観測 x_1,…,x_n と密度 f(x;θ) がある。尤度 L(θ) を式で表せ。",
+    "answer": "\\(L(\\theta)=\\prod_{i=1}^n f(x_i;\\theta)\\)",
+    "explanation": "観測を固定して母数の関数とみなす。積の形は標本の独立性による。",
+    "tags": [
+      "最尤法",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/最尤法",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0022",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "最尤法",
+    "type": "formula",
+    "question": "独立標本 x_i の密度 f(x_i;θ) がすべて正のとき、対数尤度 ℓ(θ) を答えよ。",
+    "answer": "\\(\\ell(\\theta)=\\sum_{i=1}^n\\log f(x_i;\\theta)\\)",
+    "explanation": "積の対数は和になる。対数は単調増加なので尤度と最大点は同じ。",
+    "tags": [
+      "最尤法",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/最尤法",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0023",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "最尤法",
+    "type": "formula",
+    "question": "微分可能な1母数の対数尤度 ℓ(θ) について、内部の最尤推定候補が満たすスコア方程式を答えよ。",
+    "answer": "\\(\\ell'(\\hat\\theta)=0\\)",
+    "explanation": "内部最大点の必要条件である。境界や極小点もあり、これだけでは最大とは限らない。",
+    "tags": [
+      "最尤法",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/最尤法",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0024",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "モーメント法",
+    "type": "formula",
+    "question": "母分布の第 j 次原点積率が m_j(θ) と書けるとき、独立標本 x_1,…,x_n に基づくモーメント法の第 j 方程式を答えよ。",
+    "answer": "\\(m_j(\\theta)=\\frac{1}{n}\\sum_{i=1}^n x_i^j\\)",
+    "explanation": "存在する母積率と対応する標本積率を等置する。未知母数の個数に応じ複数の方程式を選ぶ。",
+    "tags": [
+      "モーメント法",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/モーメント法",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0025",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "バイアス",
+    "type": "formula",
+    "question": "有限な期待値をもつ母数 θ の推定量 T のバイアスを表せ。",
+    "answer": "\\(\\operatorname{Bias}_\\theta(T)=E_\\theta[T]-\\theta\\)",
+    "explanation": "繰り返し標本抽出した平均と真値との差である。一回の推定誤差とは異なる。",
+    "tags": [
+      "バイアス",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/バイアス",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0026",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "平均二乗誤差",
+    "type": "formula",
+    "question": "二乗可積分な推定量 T の母数 θ に対する平均二乗誤差をバイアスと分散に分解せよ。",
+    "answer": "\\(\\operatorname{MSE}_\\theta(T)=\\operatorname{Var}_\\theta(T)+[E_\\theta[T]-\\theta]^2\\)",
+    "explanation": "誤差を期待値からの偏差とバイアスに分けると交差項の期待値がゼロになる。",
+    "tags": [
+      "平均二乗誤差",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/平均二乗誤差",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0027",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "密度 f(x;θ) の台が θ に依存せず通常の微分積分交換条件を満たす1母数モデルで、1観測のフィッシャー情報量をスコアの二乗で答えよ。",
+    "answer": "\\(I_1(\\theta)=E_\\theta[(\\partial_\\theta\\log f(X;\\theta))^2]\\)",
+    "explanation": "スコアの平均は正則条件下で0。情報量はスコアの分散にも等しい。",
+    "tags": [
+      "フィッシャー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/フィッシャー情報量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0028",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "フィッシャー情報量",
+    "type": "formula",
+    "question": "正則な1母数モデルで、独立同分布 n 観測の情報量 I_n(θ) と1観測の情報量 I_1(θ) の関係を答えよ。",
+    "answer": "\\(I_n(\\theta)=nI_1(\\theta)\\)",
+    "explanation": "独立なスコアの和の分散を求める。一般の従属標本ではこの加法性は保証されない。",
+    "tags": [
+      "フィッシャー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/フィッシャー情報量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0029",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "クラメール・ラオの不等式",
+    "type": "formula",
+    "question": "正則な1母数モデルで情報量 I_n(θ)>0 のとき、θ の不偏推定量 T の分散のクラメール・ラオ下限を答えよ。",
+    "answer": "\\(\\operatorname{Var}_\\theta(T)\\geq\\frac{1}{I_n(\\theta)}\\)",
+    "explanation": "スコアとの共分散にコーシー・シュワルツ不等式を適用する。ここでは不偏性と正則性が前提。",
+    "tags": [
+      "クラメール・ラオの不等式",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/クラメール・ラオの不等式",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0030",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "最尤推定量の漸近正規性",
+    "type": "formula",
+    "question": "独立同分布 n 観測の正則な1母数モデルで、一致する内部最尤推定量を θ̂_n とする。通常の漸近正規性の条件下で √n(θ̂_n−θ) の極限分散を答えよ。",
+    "answer": "\\(I_1(\\theta)^{-1}\\)",
+    "explanation": "1観測情報量の逆数である。θ̂_n 自体の近似分散はこれを n で割る。",
+    "tags": [
+      "最尤推定量の漸近正規性",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/最尤推定量の漸近正規性",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0031",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "十分統計量",
+    "type": "formula",
+    "question": "フィッシャー・ネイマンの分解定理で、標本 x に関する尤度が統計量 T(x) を通じてのみ θ に依存する因数分解を答えよ。",
+    "answer": "\\(f(x;\\theta)=g(T(x),\\theta)h(x)\\)",
+    "explanation": "共通の支配測度をもつモデルで h は θ に依存しない。これにより T の十分性が示される。",
+    "tags": [
+      "十分統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/十分統計量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0032",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "順序統計量",
+    "type": "formula",
+    "question": "独立同分布 n 観測の共通累積分布関数を F とする。標本最大値 M_n の累積分布関数を答えよ。",
+    "answer": "\\(P(M_n\\leq x)=F(x)^n\\)",
+    "explanation": "最大値が x 以下であることは全観測が x 以下であることと同値。独立性により確率を掛ける。",
+    "tags": [
+      "順序統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/順序統計量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0033",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "順序統計量",
+    "type": "formula",
+    "question": "独立同分布 n 観測の共通累積分布関数を F とする。標本最小値 m_n の累積分布関数を答えよ。",
+    "answer": "\\(P(m_n\\leq x)=1-[1-F(x)]^n\\)",
+    "explanation": "最小値が x より大きい事象は全観測が x より大きい事象。その補事象を取る。",
+    "tags": [
+      "順序統計量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/順序統計量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0034",
+    "grade": "準1級",
+    "category": "統計的推測（推定）",
+    "subcategory": "カルバック・ライブラー情報量",
+    "type": "formula",
+    "question": "連続密度 p,q について p が正の領域では q も正で積分が存在する。p から q への KL ダイバージェンス D_KL(p‖q) を式で答えよ。",
+    "answer": "\\(D_{\\mathrm{KL}}(p\\Vert q)=\\int p(x)\\log\\frac{p(x)}{q(x)}\\,dx\\)",
+    "explanation": "p に関する対数密度比の期待値。一般に対称ではなく距離の公理を満たさない。",
+    "tags": [
+      "カルバック・ライブラー情報量",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（推定）/カルバック・ライブラー情報量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0036",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "スコア検定",
+    "type": "formula",
+    "question": "正則な1母数モデルで帰無値 θ_0 における全標本スコア U_n(θ_0) と期待情報量 I_n(θ_0)>0 を用い、スコア検定統計量を答えよ。",
+    "answer": "\\(S=\\frac{U_n(\\theta_0)^2}{I_n(\\theta_0)}\\)",
+    "explanation": "帰無値だけで評価できる。正則条件下では漸近的に自由度1のカイ二乗分布に従う。",
+    "tags": [
+      "スコア検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/スコア検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0037",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "尤度比検定",
+    "type": "formula",
+    "question": "入れ子の帰無モデルと全モデルの最大尤度を L_0,L_1>0 とする。大きい値で棄却する尤度比検定統計量を答えよ。",
+    "answer": "\\(-2\\log(L_0/L_1)\\)",
+    "explanation": "全モデルが帰無モデルを含むので非負。正則な内部制約では漸近カイ二乗分布を利用する。",
+    "tags": [
+      "尤度比検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/尤度比検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0038",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "ネイマン・ピアソンの基本定理",
+    "type": "formula",
+    "question": "単純帰無仮説と単純対立仮説の尤度を L_0,L_1 とする。L_0>0 の点で最強力検定の棄却側を尤度比と閾値 c で表せ。",
+    "answer": "\\(L_1/L_0>c\\)",
+    "explanation": "対立仮説の下で相対的に起こりやすい観測を棄却側にする。等号の境界では必要に応じ無作為化する。",
+    "tags": [
+      "ネイマン・ピアソンの基本定理",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/ネイマン・ピアソンの基本定理",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0039",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "順位相関係数",
+    "type": "formula",
+    "question": "同順位のない n≧2 組のデータで二つの順位の差を d_i とする。スピアマン順位相関係数を答えよ。",
+    "answer": "\\(r_s=1-\\frac{6\\sum_{i=1}^n d_i^2}{n(n^2-1)}\\)",
+    "explanation": "順位に対するピアソン相関を展開した式。同順位がある場合は平均順位の相関を用いる。",
+    "tags": [
+      "順位相関係数",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/順位相関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0040",
+    "grade": "準1級",
+    "category": "統計的推測（検定）",
+    "subcategory": "クラスカル・ウォリス検定",
+    "type": "formula",
+    "question": "同順位のない k 群の標本について総数 N、各群の標本数 n_j、全体で付けた順位の群別合計 R_j を用い、クラスカル・ウォリス統計量を答えよ。",
+    "answer": "\\(H=\\frac{12}{N(N+1)}\\sum_{j=1}^k\\frac{R_j^2}{n_j}-3(N+1)\\)",
+    "explanation": "群間で順位の偏りがあるかを調べる。群は独立とし、同順位があれば補正が必要。",
+    "tags": [
+      "クラスカル・ウォリス検定",
+      "公式暗記"
+    ],
+    "family_id": "統計的推測（検定）/クラスカル・ウォリス検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0041",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "n×p 計画行列 X が列フルランクで、観測ベクトル y の通常最小二乗回帰を行う。係数推定ベクトルを答えよ。",
+    "answer": "\\(\\hat{\\beta}=(X^\\top X)^{-1}X^\\top y\\)",
+    "explanation": "残差平方和を最小にする正規方程式から導く。列フルランクなので逆行列が存在する。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0042",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "列フルランクの計画行列 X に対し、通常最小二乗回帰の当てはめ値を y から得るハット行列 H を答えよ。",
+    "answer": "\\(H=X(X^\\top X)^{-1}X^\\top\\)",
+    "explanation": "当てはめ値は Hy。列空間への直交射影であり、H は対称かつ冪等である。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0043",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "計画行列 X は n×p の列フルランク、誤差の条件付き平均は0、共分散は σ²I とする。通常最小二乗係数推定量の条件付き共分散行列を答えよ。",
+    "answer": "\\(\\operatorname{Cov}(\\hat{\\beta}\\mid X)=\\sigma^2(X^\\top X)^{-1}\\)",
+    "explanation": "誤差を線形変換して得る。誤差の正規性はこの共分散の導出に不要。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0045",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化最小二乗法",
+    "type": "formula",
+    "question": "誤差共分散行列 Ω が既知かつ正定値で、X が列フルランクの線形回帰 y=Xβ+ε を考える。一般化最小二乗推定量を答えよ。",
+    "answer": "\\(\\hat{\\beta}_{\\mathrm{GLS}}=(X^\\top\\Omega^{-1}X)^{-1}X^\\top\\Omega^{-1}y\\)",
+    "explanation": "誤差の分散と相関を考慮した二次形式を最小化する。Ω が単位行列の定数倍なら通常最小二乗に一致する。",
+    "tags": [
+      "一般化最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/一般化最小二乗法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0047",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ラッソ回帰",
+    "type": "formula",
+    "question": "中心化された y と X で切片なしのラッソ回帰を考える。残差平方和を半分にする規約で、λ>0 の最小化目的関数を答えよ。",
+    "answer": "\\(\\frac12\\lVert y-X\\beta\\rVert_2^2+\\lambda\\sum_{j=1}^p\\lvert\\beta_j\\rvert\\)",
+    "explanation": "L1 罰則が係数を厳密にゼロにすることがある。損失の定数倍によって λ の数値の意味は変わる。",
+    "tags": [
+      "ラッソ回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ラッソ回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0049",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "多重共線性",
+    "type": "formula",
+    "question": "説明変数 x_j を残りの説明変数と切片で回帰した決定係数 R_j²<1 を用い、分散拡大係数を答えよ。",
+    "answer": "\\(\\mathrm{VIF}_j=\\frac{1}{1-R_j^2}\\)",
+    "explanation": "他変数との線形関係が強いほど係数推定の分散が拡大する。R_j²=1 では完全共線性となる。",
+    "tags": [
+      "多重共線性",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/多重共線性",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0050",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "回帰診断法",
+    "type": "formula",
+    "question": "列フルランクの通常最小二乗回帰で計画行列 X の i 行を x_i^T とする。観測 i のてこ比 h_ii を答えよ。",
+    "answer": "\\(h_{ii}=x_i^\\top(X^\\top X)^{-1}x_i\\)",
+    "explanation": "ハット行列の対角要素である。説明変数空間での特異さを測り、残差の大きさとは別の指標。",
+    "tags": [
+      "回帰診断法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/回帰診断法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0051",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "回帰診断法",
+    "type": "formula",
+    "question": "通常最小二乗回帰で残差 e_i、残差分散推定 s²>0、係数数 p、てこ比 h_ii<1 のとき、Cook の距離 D_i を答えよ。",
+    "answer": "\\(D_i=\\frac{e_i^2}{ps^2}\\frac{h_{ii}}{(1-h_{ii})^2}\\)",
+    "explanation": "残差の大きさとてこ比を組み合わせ、観測除去が全当てはめ値に与える影響を評価する。",
+    "tags": [
+      "回帰診断法",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/回帰診断法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0052",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "二値応答のロジスティック回帰で線形予測子 η=x^Tβ のとき、成功確率 π を η で表せ。",
+    "answer": "\\(\\pi=\\frac{1}{1+e^{-\\eta}}\\)",
+    "explanation": "逆ロジットにより任意の実数を0と1の間の確率に変換する。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0053",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "成功確率 0<π<1 に対するロジットリンクの定義式を答えよ。",
+    "answer": "\\(\\operatorname{logit}(\\pi)=\\log\\frac{\\pi}{1-\\pi}\\)",
+    "explanation": "オッズの自然対数である。確率そのものの対数ではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0054",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "交互作用のないロジスティック回帰で、他の説明変数を固定して連続説明変数 x_j を1単位増やしたときのオッズ比を係数 β_j で答えよ。",
+    "answer": "\\(e^{\\beta_j}\\)",
+    "explanation": "対数オッズ差が β_j なので指数化する。確率の比ではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0055",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "プロビットモデル",
+    "type": "formula",
+    "question": "二値応答のプロビット回帰で線形予測子 η が与えられる。標準正規累積分布関数 Φ を用い成功確率 π を答えよ。",
+    "answer": "\\(\\pi=\\Phi(\\eta)\\)",
+    "explanation": "逆リンクが標準正規分布の累積分布関数である。ロジスティック関数とは異なる。",
+    "tags": [
+      "プロビットモデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/プロビットモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0056",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "対数リンクのポアソン回帰で線形予測子 η を用い、条件付き平均 μ を答えよ。",
+    "answer": "\\(\\mu=e^\\eta\\)",
+    "explanation": "対数リンクを逆変換することで正の平均を得る。基本ポアソンモデルでは条件付き分散も μ。",
+    "tags": [
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/ポアソン回帰",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0057",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化線形モデル",
+    "type": "formula",
+    "question": "応答の条件付き平均 μ_i、リンク関数 g、線形予測子 x_i^Tβ を用い一般化線形モデルの平均構造を答えよ。",
+    "answer": "\\(g(\\mu_i)=x_i^\\top\\beta\\)",
+    "explanation": "平均をリンク関数で変換して線形予測子に結び付ける。応答そのものを変換した式ではない。",
+    "tags": [
+      "一般化線形モデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/一般化線形モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0058",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "比例ハザードモデル",
+    "type": "formula",
+    "question": "Cox 比例ハザードモデルで共変量 x、係数 β、ベースラインハザード h_0(t) のとき、時刻 t の条件付きハザードを答えよ。",
+    "answer": "\\(h(t\\mid x)=h_0(t)e^{x^\\top\\beta}\\)",
+    "explanation": "時間依存共変量がない標準形。共変量の効果はベースラインハザードへの乗法効果となる。",
+    "tags": [
+      "比例ハザードモデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/比例ハザードモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0059",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "カプラン・マイヤー推定量",
+    "type": "formula",
+    "question": "独立な右打切りを仮定し、異なるイベント時刻 t_j、直前リスク集合人数 n_j、イベント数 d_j を用い、時刻 t のカプラン・マイヤー生存推定量を答えよ。",
+    "answer": "\\(\\hat S(t)=\\prod_{t_j\\le t}(1-d_j/n_j)\\)",
+    "explanation": "各イベント時刻の条件付き生存割合を掛け合わせる。打切りはイベントではなくその後のリスク集合から外れる。",
+    "tags": [
+      "カプラン・マイヤー推定量",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/カプラン・マイヤー推定量",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0060",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "MallowsのCp規準",
+    "type": "formula",
+    "question": "同じ n 観測を使う候補線形回帰の残差平方和 RSS_p、切片を含む係数数 p、十分な全モデルの誤差分散推定 s_full²>0 を用い Mallows の Cp を答えよ。",
+    "answer": "\\(C_p=\\frac{\\mathrm{RSS}_p}{s_{\\mathrm{full}}^2}-n+2p\\)",
+    "explanation": "全モデルの分散推定を共通に使い、適合と係数数を釣り合わせる。候補ごとの残差分散で割るのではない。",
+    "tags": [
+      "MallowsのCp規準",
+      "公式暗記"
+    ],
+    "family_id": "回帰分析/MallowsのCp規準",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0061",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "中心化済みの観測ベクトル x と共分散行列の第 j 固有ベクトル a_j（単位長）を用い、第 j 主成分スコアを答えよ。",
+    "answer": "\\(z_j=a_j^\\top x\\)",
+    "explanation": "固有ベクトルの方向への射影。ベクトルの符号は任意なので主成分スコアの符号も反転し得る。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0062",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "共分散行列の固有値を λ_1≧…≧λ_p≧0、総和を正とする。第 j 主成分の寄与率を答えよ。",
+    "answer": "\\(\\frac{\\lambda_j}{\\sum_{k=1}^p\\lambda_k}\\)",
+    "explanation": "固有値は主成分の分散であり、全分散のうちの比率を求める。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0063",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "固有値 λ_1≧…≧λ_p≧0 の総和が正の主成分分析で、第 m 主成分までの累積寄与率を答えよ。",
+    "answer": "\\(\\frac{\\sum_{j=1}^m\\lambda_j}{\\sum_{j=1}^p\\lambda_j}\\)",
+    "explanation": "残す m 個の主成分が説明する総分散の割合。変数を標準化している場合、分母は p。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0064",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "標準化済み p 変数の相関行列による主成分分析で、第 j 固有値 λ_j>0 と単位固有ベクトルの第 i 要素 a_ij を使い、変数 i と主成分 j の相関（主成分負荷量）を答えよ。",
+    "answer": "\\(\\sqrt{\\lambda_j}a_{ij}\\)",
+    "explanation": "元変数は分散1、主成分は分散 λ_j。固有ベクトルの成分だけとは区別する。",
+    "tags": [
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0066",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "二値分類で真陽性 TP、偽陰性 FN、TP+FN>0 のとき感度を答えよ。",
+    "answer": "\\(\\mathrm{TPR}=\\frac{TP}{TP+FN}\\)",
+    "explanation": "実際に陽性の対象のうち検出できた割合。予測陽性を分母にする適合率ではない。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0067",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "真陰性 TN、偽陽性 FP、TN+FP>0 のとき ROC 曲線の横軸である偽陽性率を答えよ。",
+    "answer": "\\(\\mathrm{FPR}=\\frac{FP}{FP+TN}\\)",
+    "explanation": "実際に陰性の対象を誤って陽性とした割合。特異度の補数である。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0068",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "独立に選んだ陽性・陰性のスコアを S_+,S_- とする。高いスコアほど陽性と判定する場合、同点を半分加算する AUC を確率で表せ。",
+    "answer": "\\(\\mathrm{AUC}=P(S_+>S_-)+\\tfrac12P(S_+=S_-)\\)",
+    "explanation": "ランダムな陽性が陰性より上位になる確率として解釈する。同点は半分として処理。",
+    "tags": [
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0069",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "p 次元点 x,y と正定値行列 Σ を用い、マハラノビス距離を答えよ。",
+    "answer": "\\(d(x,y)=\\sqrt{(x-y)^\\top\\Sigma^{-1}(x-y)}\\)",
+    "explanation": "共分散を考慮した距離である。変数の単位差や相関に対応する。平方根を忘れない。",
+    "tags": [
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0070",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "データ x_i を k 個の非空クラスタ C_j に分け、中心を μ_j とする。K-means 法の最小化目的関数を答えよ。",
+    "answer": "\\(\\sum_{j=1}^k\\sum_{i\\in C_j}\\lVert x_i-\\mu_j\\rVert_2^2\\)",
+    "explanation": "各クラスタの中心からの二乗ユークリッド距離の総和。中心は所属点の平均になる。",
+    "tags": [
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0071",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "クラスタ A,B の人数 n_A,n_B と平均ベクトル μ_A,μ_B がある。Ward 法で併合により増える群内平方和を答えよ。",
+    "answer": "\\(\\frac{n_A n_B}{n_A+n_B}\\lVert\\mu_A-\\mu_B\\rVert_2^2\\)",
+    "explanation": "群内平方和の増分を基準とする定義である。実装で報告される距離には平方根や定数倍の規約差がある。",
+    "tags": [
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0072",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "直交因子モデル x=Λf+ε で因子共分散 I、独自成分の共分散 Ψ、因子と独自成分が無相関の場合、観測共分散 Σ を答えよ。",
+    "answer": "\\(\\Sigma=\\Lambda\\Lambda^\\top+\\Psi\\)",
+    "explanation": "共通因子による共分散と独自成分による共分散を加える。標準因子分析では Ψ は対角行列。",
+    "tags": [
+      "因子分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0073",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "標準化した変数 i の直交因子分析で因子分散1、負荷量 λ_ij、因子数 m のとき共通性 h_i² を答えよ。",
+    "answer": "\\(h_i^2=\\sum_{j=1}^m\\lambda_{ij}^2\\)",
+    "explanation": "因子が互いに無相関なので負荷量の二乗和になる。斜交因子では因子間共分散も必要。",
+    "tags": [
+      "因子分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0074",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "formula",
+    "question": "中心化された2変数群 X,Y の共分散ブロック Σ_XX,Σ_YY,Σ_XY と、非零係数 a,b が与えられ、分母の分散は正とする。線形結合 a^TX,b^TY の相関を答えよ。",
+    "answer": "\\(\\frac{a^\\top\\Sigma_{XY}b}{\\sqrt{(a^\\top\\Sigma_{XX}a)(b^\\top\\Sigma_{YY}b)}}\\)",
+    "explanation": "線形結合の共分散を標準偏差の積で割る。正準相関分析ではこれを最大化する方向を求める。",
+    "tags": [
+      "正準相関分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0075",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "オッズ比",
+    "type": "formula",
+    "question": "2×2 分割表で第1行が a,b、第2行が c,d、全セルが正の場合の標本オッズ比を答えよ。",
+    "answer": "\\(\\mathrm{OR}=\\frac{ad}{bc}\\)",
+    "explanation": "第1行のオッズ a/b を第2行のオッズ c/d で割る。行や列の交換で逆数になる。",
+    "tags": [
+      "オッズ比",
+      "公式暗記"
+    ],
+    "family_id": "分割表/オッズ比",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0076",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "ファイ係数",
+    "type": "formula",
+    "question": "2×2 分割表の第1行が a,b、第2行が c,d で、全ての行・列合計が正の場合、対角 a,d が正の関連を示す向きのファイ係数を答えよ。",
+    "answer": "\\(\\phi=\\frac{ad-bc}{\\sqrt{(a+b)(c+d)(a+c)(b+d)}}\\)",
+    "explanation": "二値変数間のピアソン相関に対応する。行列の並べ替えで符号が変わり得る。",
+    "tags": [
+      "ファイ係数",
+      "公式暗記"
+    ],
+    "family_id": "分割表/ファイ係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0077",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "連関係数",
+    "type": "formula",
+    "question": "r×c 分割表（r,c≧2）で全ての周辺度数が正、総数 N、ピアソンのカイ二乗統計量 χ² を用い、クラメールの V を答えよ。",
+    "answer": "\\(V=\\sqrt{\\frac{\\chi^2}{N\\min(r-1,c-1)}}\\)",
+    "explanation": "表の大きさを調整して非負の関連の強さを表す。符号付きの相関係数ではない。",
+    "tags": [
+      "連関係数",
+      "公式暗記"
+    ],
+    "family_id": "分割表/連関係数",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0078",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "正確検定",
+    "type": "formula",
+    "question": "2×2 表の第1行合計 r_1、第2行合計 r_2、第1列合計 c_1、総数 N とする。独立性帰無仮説の下で周辺度数を固定したとき、可能な左上度数 a の確率を答えよ。",
+    "answer": "\\(P(A=a)=\\frac{\\binom{r_1}{a}\\binom{r_2}{c_1-a}}{\\binom{N}{c_1}}\\)",
+    "explanation": "超幾何分布である。フィッシャーの正確検定では可能な表の確率を棄却側で合計する。",
+    "tags": [
+      "正確検定",
+      "公式暗記"
+    ],
+    "family_id": "分割表/正確検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0079",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "残差分析",
+    "type": "formula",
+    "question": "分割表の観測度数 O_ij、独立性モデルによる正の期待度数 E_ij を用い、ピアソン残差を答えよ。",
+    "answer": "\\(r_{ij}=\\frac{O_{ij}-E_{ij}}{\\sqrt{E_{ij}}}\\)",
+    "explanation": "残差の二乗和はピアソンのカイ二乗統計量。調整済み標準化残差とは分母が異なる。",
+    "tags": [
+      "残差分析",
+      "公式暗記"
+    ],
+    "family_id": "分割表/残差分析",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0080",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "対数線形モデル",
+    "type": "formula",
+    "question": "2次元の分割表で独立モデルを仮定する。期待セル度数 m_ij>0 の対数を全体効果 λ、行効果 λ_i^A、列効果 λ_j^B で表せ。",
+    "answer": "\\(\\log m_{ij}=\\lambda+\\lambda_i^A+\\lambda_j^B\\)",
+    "explanation": "交互作用を含まない形が独立モデル。係数の一意化には基準カテゴリなどの制約が別途必要。",
+    "tags": [
+      "対数線形モデル",
+      "公式暗記"
+    ],
+    "family_id": "分割表/対数線形モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0081",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "事後分布",
+    "type": "formula",
+    "question": "連続母数 θ の事前密度 π(θ) と観測 y の尤度 L(θ;y) があり、周辺尤度が正で有限とする。事後密度の正規化式を答えよ。",
+    "answer": "\\(\\pi(\\theta\\mid y)=\\frac{L(\\theta;y)\\pi(\\theta)}{\\int L(u;y)\\pi(u)\\,du}\\)",
+    "explanation": "分母は母数の台全体で積分する。観測後の母数の不確実性を表す確率密度となる。",
+    "tags": [
+      "事後分布",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/事後分布",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0082",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "ベータ・二項モデル",
+    "type": "formula",
+    "question": "成功確率 p の事前分布が Beta(α,β)、独立なベルヌーイ n 試行の成功数が x であるとき、事後分布を答えよ。",
+    "answer": "\\(p\\mid x\\sim\\operatorname{Beta}(\\alpha+x,\\beta+n-x)\\)",
+    "explanation": "α,β>0。尤度を掛けると成功と失敗の回数がそれぞれ形状母数に加算される。",
+    "tags": [
+      "ベータ・二項モデル",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/ベータ・二項モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0083",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "ガンマ・ポアソンモデル",
+    "type": "formula",
+    "question": "ポアソン率 λ の事前分布が形状 a、率 b のガンマ分布である。独立同分布 n 観測 x_i を得たとき、事後分布を形状・率で答えよ。",
+    "answer": "\\(\\lambda\\mid x\\sim\\operatorname{Gamma}(a+\\sum_{i=1}^n x_i,b+n)\\)",
+    "explanation": "a,b>0、各観測は単位露出量とする。総カウントが形状に、標本数が率に加わる。",
+    "tags": [
+      "ガンマ・ポアソンモデル",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/ガンマ・ポアソンモデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0084",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "メトロポリス・ヘイスティングス法",
+    "type": "formula",
+    "question": "現在値 x から候補 y を提案密度 q(y｜x) で生成する。標的密度 π と双方の提案密度が正の点で、MH 法の受理確率を答えよ。",
+    "answer": "\\(a(x,y)=\\min\\left(1,\\frac{\\pi(y)q(x\\mid y)}{\\pi(x)q(y\\mid x)}\\right)\\)",
+    "explanation": "逆向き提案密度によって非対称な提案を補正する。標的密度の未知の正規化定数は比で相殺する。",
+    "tags": [
+      "メトロポリス・ヘイスティングス法",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/メトロポリス・ヘイスティングス法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0085",
+    "grade": "準1級",
+    "category": "ベイズ法",
+    "subcategory": "ギブスサンプリング",
+    "type": "formula",
+    "question": "二成分の標的同時密度 π(x,y) があり、ギブス法で y を現在値 y^(t) に固定する。次の x の生成分布を答えよ。",
+    "answer": "\\(X^{(t+1)}\\sim\\pi(x\\mid y^{(t)})\\)",
+    "explanation": "完全条件付き分布から直接標本を生成する。周辺分布から独立に生成するのではない。",
+    "tags": [
+      "ギブスサンプリング",
+      "公式暗記"
+    ],
+    "family_id": "ベイズ法/ギブスサンプリング",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0086",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "AIC",
+    "type": "formula",
+    "question": "最大対数尤度 ℓ̂ と自由母数数 k を使い、赤池情報量規準 AIC を答えよ。",
+    "answer": "\\(\\mathrm{AIC}=-2\\hat\\ell+2k\\)",
+    "explanation": "適合度と母数数の罰則を組み合わせ、小さいモデルを選ぶ。同じ観測と尤度規約で比較する。",
+    "tags": [
+      "AIC",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/AIC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0087",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "BIC",
+    "type": "formula",
+    "question": "独立同分布の n 観測に対する通常の正則モデルで最大対数尤度 ℓ̂、自由母数数 k を使い BIC を答えよ。",
+    "answer": "\\(\\mathrm{BIC}=-2\\hat\\ell+k\\log n\\)",
+    "explanation": "標本数の自然対数が罰則に入る。同じデータで比較し小さい方を選択する。",
+    "tags": [
+      "BIC",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/BIC",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0088",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "クロスバリデーション",
+    "type": "formula",
+    "question": "K 分割交差検証で各検証集合 V_j が全 n 観測の分割をなし、検証点 i に対する学習外損失 L_i が与えられる。全検証点を等重みとする誤差推定式を答えよ。",
+    "answer": "\\(\\widehat R_{\\mathrm{CV}}=\\frac1n\\sum_{j=1}^K\\sum_{i\\in V_j}L_i\\)",
+    "explanation": "各点は一度だけ検証用に使い、その点を除いた分割で学習したモデルの損失を集計する。分割サイズが不等でも点を等重みにする。",
+    "tags": [
+      "クロスバリデーション",
+      "公式暗記"
+    ],
+    "family_id": "モデル選択/クロスバリデーション",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0089",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "EMアルゴリズム",
+    "type": "formula",
+    "question": "観測データ y、潜在データ z、完全データ対数尤度 ℓ_c(θ;y,z) を用い、EM 法の E ステップの補助関数 Q(θ｜θ^(t)) を答えよ。",
+    "answer": "\\(Q(\\theta\\mid\\theta^{(t)})=E_{\\theta^{(t)}}[\\ell_c(\\theta;y,Z)\\mid Y=y]\\)",
+    "explanation": "潜在データの条件付き分布は現在の母数で評価する。次の M ステップで θ について最大化する。",
+    "tags": [
+      "EMアルゴリズム",
+      "公式暗記"
+    ],
+    "family_id": "不完全データ/EMアルゴリズム",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0090",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "モンテカルロ法",
+    "type": "formula",
+    "question": "独立同分布の X_1,…,X_m から可積分な g(X) の期待値を推定する単純モンテカルロ推定量を答えよ。",
+    "answer": "\\(\\hat I_m=\\frac1m\\sum_{i=1}^m g(X_i)\\)",
+    "explanation": "標本平均で期待値を近似する。大数の法則により標本数の増加に伴い真の期待値に収束する。",
+    "tags": [
+      "モンテカルロ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/モンテカルロ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0091",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "採択・棄却法",
+    "type": "formula",
+    "question": "正規化済み標的密度 f と提案密度 g があり、全域で f(x)≦M g(x) とする。g から生成した候補 x で g(x)>0 のとき、採択確率を答えよ。",
+    "answer": "\\(a(x)=\\frac{f(x)}{Mg(x)}\\)",
+    "explanation": "上界条件で採択確率は1以下になる。採択された候補の密度は f に一致する。",
+    "tags": [
+      "採択・棄却法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/採択・棄却法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0092",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ブートストラップ法",
+    "type": "formula",
+    "question": "B≧2 回のブートストラップ再標本で得た統計量 T_b^* とその平均 T̄^* を使い、標準誤差のモンテカルロ推定式を答えよ。",
+    "answer": "\\(\\widehat{\\mathrm{SE}}_{\\mathrm{boot}}=\\sqrt{\\frac{1}{B-1}\\sum_{b=1}^B(T_b^*-\\bar T^*)^2}\\)",
+    "explanation": "再標本間の統計量の散らばりを推定する。元標本の観測値の標準偏差や B の平方根で割った平均の標準誤差とは異なる。",
+    "tags": [
+      "ブートストラップ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ブートストラップ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0093",
+    "grade": "準1級",
+    "category": "シミュレーション・計算手法",
+    "subcategory": "ジャックナイフ法",
+    "type": "formula",
+    "question": "標本数 n≧2 の leave-one-out 推定値 T_{(i)} とその平均 T̄_(・) からジャックナイフ分散推定量を答えよ。",
+    "answer": "\\(\\widehat V_{\\mathrm{jack}}=\\frac{n-1}{n}\\sum_{i=1}^n(T_{(i)}-\\bar T_{(\\cdot)})^2\\)",
+    "explanation": "1個ずつ削除した推定値の変動を補正する。通常の不偏標本分散とは係数が異なる。",
+    "tags": [
+      "ジャックナイフ法",
+      "公式暗記"
+    ],
+    "family_id": "シミュレーション・計算手法/ジャックナイフ法",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0094",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "有限修正",
+    "type": "formula",
+    "question": "有限母集団 N 個から単純無作為非復元抽出で n 個選ぶ。母集団分散 S²=(N−1)^{-1}Σ(y_i−Ȳ)² と定義した場合の標本平均の分散を答えよ。",
+    "answer": "\\(\\operatorname{Var}(\\bar y)=\\left(1-\\frac nN\\right)\\frac{S^2}{n}\\)",
+    "explanation": "有限母集団修正が非復元抽出の負の依存を反映する。n=N なら分散は0。分散の分母規約に注意。",
+    "tags": [
+      "有限修正",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/有限修正",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0095",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "層 h の母集団サイズ N_h、層内単純無作為抽出平均 ȳ_h、全サイズ N=ΣN_h とする。層化標本の母平均推定量を答えよ。",
+    "answer": "\\(\\hat{\\bar Y}_{\\mathrm{st}}=\\sum_{h=1}^H\\frac{N_h}{N}\\bar y_h\\)",
+    "explanation": "各層の母集団構成比で重み付けする。標本数の構成比が異なるときの単純平均とは区別する。",
+    "tags": [
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0096",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "一元配置",
+    "type": "formula",
+    "question": "独立・等分散の正規誤差をもつ一元配置で群数 k≧2、総観測数 N>k、群間平方和 SS_B と群内平方和 SS_W>0 がある。平均の等しさの検定 F 比を答えよ。",
+    "answer": "\\(F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}\\)",
+    "explanation": "群間平均平方を群内平均平方で割る。帰無仮説下の自由度は k−1 と N−k。",
+    "tags": [
+      "一元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/一元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0097",
+    "grade": "準1級",
+    "category": "分散分析と実験計画法",
+    "subcategory": "二元配置",
+    "type": "formula",
+    "question": "因子 A の水準数 a、B の水準数 b、各セルの反復数 r≧2 の均衡二元配置で、交互作用平方和 SS_AB の自由度を答えよ。",
+    "answer": "\\((a-1)(b-1)\\)",
+    "explanation": "各因子の主効果の自由度の積になる。反復による誤差の自由度 ab(r−1) とは異なる。",
+    "tags": [
+      "二元配置",
+      "公式暗記"
+    ],
+    "family_id": "分散分析と実験計画法/二元配置",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0098",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "平均因果効果",
+    "type": "formula",
+    "question": "二値処置について潜在結果 Y(1),Y(0) が可積分である。平均処置効果 ATE を答えよ。",
+    "answer": "\\(\\mathrm{ATE}=E[Y(1)-Y(0)]\\)",
+    "explanation": "同じ対象の処置あり・なしの潜在結果の差を母集団で平均する。観測群間の単純平均差とは一般に異なる。",
+    "tags": [
+      "平均因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/平均因果効果",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0099",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "バックドア調整",
+    "type": "formula",
+    "question": "離散共変量 Z が X から Y へのバックドア基準を満たし、各正確率の層で処置 x の正値性があるとき、介入後の期待値 E[Y｜do(X=x)] を観測分布で答えよ。",
+    "answer": "\\(E[Y\\mid do(X=x)]=\\sum_z E[Y\\mid X=x,Z=z]P(Z=z)\\)",
+    "explanation": "交絡を層内で調整し、元の母集団の Z 分布で標準化する。処置群内の Z 分布を重みにしない。",
+    "tags": [
+      "バックドア調整",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/バックドア調整",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0100",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "構造方程式モデル",
+    "type": "formula",
+    "question": "線形の媒介モデル M=aX+ε_M、Y=c'X+bM+ε_Y が構造因果モデルとして正しく、交互作用がないとする。X の Y への間接効果を答えよ。",
+    "answer": "\\(ab\\)",
+    "explanation": "X から M、M から Y への経路係数の積。総効果は直接効果 c' とこの間接効果の和になる。",
+    "tags": [
+      "構造方程式モデル",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/構造方程式モデル",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0001",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "完全列ランクの設計行列 \\(X\\) と応答 \\(y\\) によるOLSの係数ベクトルを行列で再生せよ。",
+    "answer": "\\((X^\\top X)^{-1}X^\\top y\\)",
+    "explanation": "残差平方和を微分して正規方程式を解く。完全列ランクなら逆行列が存在する。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "formula_recall_1",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0002",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "重回帰",
+    "type": "formula",
+    "question": "固定された完全列ランクの \\(X\\) に対し、平均ゼロで共分散 \\(\\sigma^2I\\) の誤差を持つ線形回帰のOLS係数推定量の共分散行列は？",
+    "answer": "\\(\\sigma^2(X^\\top X)^{-1}\\)",
+    "explanation": "推定誤差は \\((X^\\top X)^{-1}X^\\top\\varepsilon\\)。その共分散を計算した結果である。",
+    "tags": [
+      "重回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/重回帰",
+    "variant": "formula_recall_2",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0005",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "一般化最小二乗法",
+    "type": "formula",
+    "question": "完全列ランクの \\(X\\)、応答 \\(y\\)、正定値誤差共分散 \\(\\Sigma\\) を使うGLSの係数推定式は？",
+    "answer": "\\((X^\\top\\Sigma^{-1}X)^{-1}X^\\top\\Sigma^{-1}y\\)",
+    "explanation": "共分散の逆行列で重み付けした残差平方和を最小化する。",
+    "tags": [
+      "一般化最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/一般化最小二乗法",
+    "variant": "formula_recall_5",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0006",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化した \\(X,y\\) について残差平方和に \\(\\lambda\\|\\beta\\|_2^2\\) を加えたリッジ回帰の推定式は？ただし \\(\\lambda>0\\)。",
+    "answer": "\\((X^\\top X+\\lambda I)^{-1}X^\\top y\\)",
+    "explanation": "L2罰則の微分が正規方程式に加わる。切片は罰則に含めず、Iは係数次元の単位行列。",
+    "tags": [
+      "正則化",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "formula_recall_6",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0007",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "正則化",
+    "type": "formula",
+    "question": "中心化データ \\(X,y\\) のLASSO回帰で、残差平方和を用いる流儀の目的関数を係数 \\(\\beta\\)、罰則強度 \\(\\lambda>0\\) で表せ。",
+    "answer": "\\(\\|y-X\\beta\\|_2^2+\\lambda\\sum_j|\\beta_j|\\)",
+    "explanation": "L1罰則は係数の絶対値の和であり、係数をゼロにできる。切片は別扱いとする。",
+    "tags": [
+      "正則化",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/正則化",
+    "variant": "formula_recall_7",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0008",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "完全列ランクの \\(X\\) について、OLS予測値を \\(Hy\\) と書くときのハット行列は？",
+    "answer": "\\(H=X(X^\\top X)^{-1}X^\\top\\)",
+    "explanation": "応答をXの列空間へ直交射影する行列で、対角要素はレバレッジ。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_8",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0009",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "完全列ランクの \\(X\\) のi行を転置した列ベクトル \\(x_i\\) を使い、i番目のレバレッジを表せ。",
+    "answer": "\\(h_{ii}=x_i^\\top(X^\\top X)^{-1}x_i\\)",
+    "explanation": "ハット行列の対角要素。応答の値には依存しない。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_9",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0010",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "OLSの係数数 \\(p\\)、残差 \\(e_i\\)、レバレッジ \\(h_{ii}<1\\)、正の残差平均平方 \\(s^2\\) からCookの距離を表せ。",
+    "answer": "\\(D_i=\\frac{e_i^2}{ps^2}\\frac{h_{ii}}{(1-h_{ii})^2}\\)",
+    "explanation": "観測除去による全予測値への影響を測る。大きな残差と高レバレッジの両方が影響する。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_10",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0011",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "回帰診断",
+    "type": "formula",
+    "question": "等分散無相関の誤差を持つOLSで、残差 \\(e_i\\)、残差標準偏差 \\(s>0\\)、レバレッジ \\(h_{ii}<1\\) から内部スチューデント化残差を表せ。",
+    "answer": "\\(r_i=\\frac{e_i}{s\\sqrt{1-h_{ii}}}\\)",
+    "explanation": "残差の分散が母誤差分散の \\(1-h_{ii}\\) 倍になることを利用する。",
+    "tags": [
+      "回帰診断",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/回帰診断",
+    "variant": "formula_recall_11",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0012",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "ロジットが線形予測子 \\(\\eta\\) である二値回帰において成功確率を求める逆リンクは？",
+    "answer": "\\(p=\\frac{1}{1+\\exp(-\\eta)}\\)",
+    "explanation": "任意の実数の予測子を0と1の間の確率へ写す。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "formula_recall_12",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0013",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "二値応答の確率 \\(0<p<1\\) に対するロジットリンクを再生せよ。",
+    "answer": "\\(\\log\\frac{p}{1-p}\\)",
+    "explanation": "オッズの自然対数を取る。確率そのものを線形モデルにするのではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "formula_recall_13",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0014",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ロジスティック回帰",
+    "type": "formula",
+    "question": "交互作用のないロジスティック回帰で他の変数を固定し、変数 \\(x_j\\) を1増やしたときのオッズ比を係数 \\(\\beta_j\\) で表せ。",
+    "answer": "\\(\\exp(\\beta_j)\\)",
+    "explanation": "対数オッズの差が係数に等しいので指数化する。確率比ではない。",
+    "tags": [
+      "ロジスティック回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ロジスティック回帰",
+    "variant": "formula_recall_14",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0015",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "プロビット回帰",
+    "type": "formula",
+    "question": "標準正規分布の累積分布関数 \\(\\Phi\\) と線形予測子 \\(\\eta\\) を用いてプロビット回帰の成功確率を表せ。",
+    "answer": "\\(p=\\Phi(\\eta)\\)",
+    "explanation": "標準正規分布の累積確率を逆リンクに使う。",
+    "tags": [
+      "プロビット回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/プロビット回帰",
+    "variant": "formula_recall_15",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0016",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "対数リンクのポアソン回帰において線形予測子 \\(\\eta\\) に対応する条件付き平均は？",
+    "answer": "\\(\\mu=\\exp(\\eta)\\)",
+    "explanation": "対数リンクの逆変換で平均を正に保つ。ポアソン分布の条件付き分散もこの平均に等しい。",
+    "tags": [
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "formula_recall_16",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0017",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "ポアソン回帰",
+    "type": "formula",
+    "question": "曝露量 \\(t_i>0\\)、単位曝露当たりの率 \\(\\exp(x_i^\\top\\beta)\\) のポアソン回帰でカウント平均の対数を表せ。",
+    "answer": "\\(\\log\\mu_i=\\log t_i+x_i^\\top\\beta\\)",
+    "explanation": "曝露量の対数を係数固定1のオフセットとする。",
+    "tags": [
+      "ポアソン回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/ポアソン回帰",
+    "variant": "formula_recall_17",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0018",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "比例ハザードモデル",
+    "type": "formula",
+    "question": "Coxモデルの基準ハザード \\(h_0(t)\\)、時間不変の共変量 \\(x\\)、係数 \\(\\beta\\) から条件付きハザードを表せ。",
+    "answer": "\\(h(t\\mid x)=h_0(t)\\exp(x^\\top\\beta)\\)",
+    "explanation": "共変量は基準ハザードを倍率で変える。固定共変量間のハザード比は時間に依存しない。",
+    "tags": [
+      "比例ハザードモデル",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/比例ハザードモデル",
+    "variant": "formula_recall_18",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0019",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "カプラン・マイヤー法",
+    "type": "formula",
+    "question": "独立な右打ち切りを仮定し、イベント時点 \\(t_j\\) の直前のリスク集合サイズを \\(n_j\\)、イベント数を \\(d_j\\) とすると、時点 \\(t\\) のKM生存率推定量は？",
+    "answer": "\\(\\widehat S(t)=\\prod_{t_j\\le t}(1-d_j/n_j)\\)",
+    "explanation": "イベント時点ごとの条件付き生存確率を掛け合わせる。打ち切りは後続時点のリスク集合に反映する。",
+    "tags": [
+      "カプラン・マイヤー法",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/カプラン・マイヤー法",
+    "variant": "formula_recall_19",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0020",
+    "grade": "準1級",
+    "category": "回帰とモデル",
+    "subcategory": "生存時間解析",
+    "type": "formula",
+    "question": "絶対連続な生存時間分布の密度 \\(f(t)\\) と生存関数 \\(S(t)>0\\) からハザードを表せ。",
+    "answer": "\\(h(t)=f(t)/S(t)\\)",
+    "explanation": "時点tまで生存した条件下での瞬間的なイベント率であり、確率ではない。",
+    "tags": [
+      "生存時間解析",
+      "公式暗記"
+    ],
+    "family_id": "回帰とモデル/生存時間解析",
+    "variant": "formula_recall_20",
+    "difficulty": "standard"
   }
 ]
