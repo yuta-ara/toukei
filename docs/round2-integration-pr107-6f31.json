@@ -1,0 +1,47 @@
+{
+  "worker": "manager-round2-integrate107-resume-6f31",
+  "base_main": "e46f457db10d606fe93a65f8dbf91f976639a24b",
+  "source_commit": "cab7e2301a75682284c39d192c0d143fb338bf74",
+  "source_blob": "a2889e11d5469013305e4eb91eedf04d09b6f722",
+  "policy": "v3.7",
+  "claim": "https://github.com/yuta-ara/toukei/issues/13#issuecomment-7650728196",
+  "before": 948,
+  "proposed_after": 964,
+  "added": [
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0001",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0003",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0005",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0006",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0007",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0008",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0010",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0011",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0012",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0013",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0014",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0015",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0016",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0018",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0019",
+    "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0020"
+  ],
+  "exclusions": [
+    {
+      "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0002",
+      "reason": "等確率と独立の区別は正しいが、全数抽出等の退化例では残りの選出確率は変化しない。説明の無条件断言が不適切。"
+    },
+    {
+      "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0004",
+      "reason": "各層平均が適切に推定されている前提が欠け、層内不均等確率抽出を含めた一般の層化抽出では単純な層標本平均が妥当とは限らない。"
+    },
+    {
+      "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0009",
+      "reason": "講座選択と事前能力の関連が設問にない。交絡を断定できない。解説にのみ必要条件がある。"
+    },
+    {
+      "id": "STAT-3f8a96d2-71cb-4e15-a032-9df0b7c6e421-0017",
+      "reason": "群内に非一定の観測値があるなら群内平方和は必ず正。答え『正になり得る』は必要な結論より弱く、解説と不整合。"
+    }
+  ],
+  "verification": "原文一致、独立三者、採点、直答4項目、固定blob、現行本番ID・設問と候補内重複、枠、静的LaTeX、既存配列保持を照合。全正式レビュー・正規化SHA256実計算は最新HEAD CI checkで検証（成功必須）。#107の全コメントとIssue #13取得範囲で相反記録なし（保留4件除外）。全並行候補ブランチは未取得。実表示検証はPages CIの通常スモークのみ、追加16問の個別実表示は未実施。"
+}
