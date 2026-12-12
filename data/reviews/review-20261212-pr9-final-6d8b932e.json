@@ -1,0 +1,362 @@
+[
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0001",
+    "question_sha256": "35a613c40421b021237076f056f74a546210d1417f7947ef36f9643cb72e7141",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：P(D∩−)=0.02(1−0.9)=0.002。原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：同時確率D∩陰性の積を求める。感度の補数を用いる明確な短計算。陽性事後確率STAT-0063とは異なる。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0002",
+    "question_sha256": "f87e86918e75d11b71e7e942aac77011e435fc73fc80fa21683520c93a8026ac",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：全確率0.02×0.1+0.98×0.95=0.933。原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：互いに排反の病気・非病気の陰性寄与の合計。全確率則と0001の積則は別の学習目的。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0004",
+    "question_sha256": "b9826d76b9c9de3bf128344214e60c07464b946468f5a4f7563d800ab8f7ef01",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：有病率pに対しf(p)=0.1p/(0.95−0.85p)、導関数0.095/(0.95−0.85p)^2>0。原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：同一尤度比で事前有病率上昇→陰性後事後確率上昇。0003の数値計算とは別の比較・解釈。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0008",
+    "question_sha256": "f28e078576a123d8521a12ad9a5ef9674f092081b79d9e037f05e2d3ca7c8760",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：標準正規は4次モーメント3、±1等確率は1、両方平均0分散1。原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：平均・分散のみから尖度を決められない独立論点。標準正規と±1等確率を例にすればさらに良い。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0009",
+    "question_sha256": "588d494c1fdafd6c70a357a7c8c6c595ea89cc7d3929544fb7fbd7e43b9f7d9f",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：P(N=2)=3/4×1/4=3/16=0.1875。原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：PMFの短い代表計算。#31-0004の一般式再生と形式・目的が異なる。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0010",
+    "question_sha256": "10eab0111d6f13a8252f8be71649162f609d88a20aa3c0cb5e0a4578e79c349f",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：P(N−5=k|N>5)=(3/4)^(k−1)/4 (k≥1)。独立性から原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：幾何分布の無記憶性。試行回数を成功回含むと明示。定義・PMF再生とは別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0012",
+    "question_sha256": "232293b6b38f71e7d25e756646841861664fb11d465f294875cf8edb087bcec6",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：独立でも成功確率p_jが変化すればP(N=k)=p_k∏_{j<k}(1−p_j)、一般に幾何分布ではない。原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：成功確率一定の適用条件違反を識別。定義を答えるJP-BULK-0043とは異なる手法選択。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0015",
+    "question_sha256": "7106ccb2c1621331b74510fdbc85019f5be97d7277c9ac446bcf1438c7eab383",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：Z1=Z2=Z3=ZならW=3Z²、分散18≠6。周辺だけではχ²₃にならない。原答一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：周辺が標準正規だけでは和のχ²分布を保証しない。完全相関の反例が明示され、独立条件の理解に価値。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0019",
+    "question_sha256": "a45e6f91f528dbbda82892672d546bf1c94d5cd63313a2d464144bd18ac02c3a",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-63d8c24a-f0cb-4b8d-98a1-6b972cebdb72 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643647980：Z=√n(X̄−μ)/σ と U=(n−1)S²/σ² が独立、Z/√(U/(n−1))∼t_(n−1)。原答一致（iid非退化正規）。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647520522：正規標本の平均・分散独立性がt統計量導出に必要という理由。c84-0047の一般t分布の構成とは役割が異なる。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0021",
+    "question_sha256": "8e6da6dcd76a8f762778adf4ac0301b16c436b576dbf806e2417d4ef1855f75d",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：弱大数法則で標本平均→μ（確率）、1/n→0、Slutskyで一致。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：大数法則と消えるバイアスの具体例。0023の逆方向と区別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0023",
+    "question_sha256": "e7a184dfda7c306146e1f2f0d88b88120d21d24846c1346c8d5c5b075b468955",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：E[X1]=μ、非退化分布ではP(|X1−μ|>ε)がnに依存せず正となるεがある。一般には一致しない。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：不偏だが非一致の反例。標本サイズ増でもX1固定という独立した学習目的。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0026",
+    "question_sha256": "c1f4ac1dfda9ec47361064089fecb587a7272975e121fe2eb2b11cea2c5959b0",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：BLUEの比較集合は線形不偏のみ。縮小推定などの偏り付き推定量のMSE最小性を保証しない。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：BLUEの最適性の対象集合を問う。正規性の要否と別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0028",
+    "question_sha256": "9a75dff7818a0a9ef76003b6846c940eb35a2b8509a2696eadd8da1a4946ed9c",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：E[βhat|X]=β+(X'X)^−1X'E[ε|X]、追加項が非ゼロなら不偏性を失う。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：外生性破れによる不偏性喪失。異分散だけの問題とは別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0029",
+    "question_sha256": "3bd0b9f83a39cd4ccfae6bd1a793c99196267b0f3a744434b7939330e6a9a7a5",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：対応する片側上限98<100からH0:μ≥100を5%棄却。STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0042は方向選択で本問と別目的。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：片側上限から対応検定の棄却を判断。f3d7-0042は方向選択で区別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0031",
+    "question_sha256": "645645131ebb7124294be18a03648715da9fcbd52da9ac553111c191a1e43733",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：個体分布の上側確率P(X>100)など。予測・許容限界は別目的で有用。0030との学習目的分離を確認。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：超過確率と予測・許容限界という代替手段の選択。0030の誤解確認と別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0033",
+    "question_sha256": "e0f81bcd66399bc7f0f7e02f0484e738dfb067c737a5496ac91e5de9880483a2",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：独立なので差の分散0.04+0.09=0.13、SE=√0.13≈0.360555。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：異なる分散の数値計算と平方根。概念問題UNDER2-A-0034と形式・到達目標が異なる。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0035",
+    "question_sha256": "f57dd7148096a7efe8effa115aaec5106f060283078c53b5d37ca9a4ffcdc5ca",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：例:両SE=1、差3、個別95%区間半幅1.96で重なるが差z=3/√2≈2.12>1.96。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：個別CIの重なりと差の検定の相違。解説の主張は正しい。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0036",
+    "question_sha256": "b6c3211391b644362ed279f4f9c6b0448596e3d4d25433c165be77535c4f3256",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：対応差Di=Ai−Biの分散/SEか共分散情報を保存。個別平均のみでは不足。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：対応情報の保存というデータ設計の判断。差の分散公式とは別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0037",
+    "question_sha256": "26799b50321e1c8ac3c3b334f682ac9f5effce8c12cbceaca7753f3e0bf933cf",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：X~Bin(10,.1)、P(X=0)=.9^10=.3486784401。0038と同じ計算で代表選定を要す。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：二項分布の0件確率の数値計算。0038より代表として維持。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0040",
+    "question_sha256": "b16ee48941e0f9cddeea349cffaa27cff6d50e7464f3d3416e5da6b5dd32e0e5",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-g",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1240-72a9c48e-31bf-4d26-a31a-d9b22f1c589e https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643677426：ゼロ件観測を条件とすれば帰無下の確率.9^nは減少。観測件数が変わればp値単調性は保証されない。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647626175：標本数とゼロ件確率の単調性を問う。0037の単一数値計算とは別。 2027-01-01準1級範囲、候補・本番・隔離の関連論点比較、必須キーとLaTeX静的検査、正規化SHA256再計算一致。既存main40レビューおよび候補固有3レビューで同一IDの相反なし。",
+    "revision_plan": "不要"
+  }
+]
