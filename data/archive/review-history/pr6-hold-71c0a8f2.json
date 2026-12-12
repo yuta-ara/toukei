@@ -1,0 +1,114 @@
+[
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0061",
+    "question_sha256": "a1646014b88a91ae0707e34fdc8d4bcee93a0e2439c6fb743de68776510e115f",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0062",
+    "question_sha256": "821bd4f64b2dd7aaf05649126924a2f8a2727fed48e8bde8965c613adbea4fc6",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0067",
+    "question_sha256": "f2766a1665e4c098b6bee362cfa0a00e982f3c439ff8e5662fe47f96f37ffe23",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0068",
+    "question_sha256": "994a6861456b5b15284f76ed2e9bb790dc0445930be382e10bd396662ce71c5d",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0070",
+    "question_sha256": "05d708c20e5009c0091f85b82a1dfaff8e153dc60dd85165bf49525e168de2df",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0073",
+    "question_sha256": "5e198e8933f38095f565ae4c8e8c27b5eb89205d1d789bc1d37ecb72eb7f7bc1",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0076",
+    "question_sha256": "47489181e5117a644c94b3bf4bee755fd63717b342e5a46938182e40e4e42650",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0077",
+    "question_sha256": "793521f7f86c1abba9fd16ca9e17c74b747fc8c8a77a785f4c7cad249aec9b47",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "independent-review-20261212-1018-pr6",
+    "verdict": "hold",
+    "scores": null,
+    "blockers": [
+      "意味的重複の全件最終照合、範囲・難易度の精査、MathJax実描画が未完了"
+    ],
+    "reason": "問題文・回答・解説の初回独立点検とmain候補との文字列照合を実施。合格確定に必要な追加検証を未実施のため保留。未確定の配点は記録しない。",
+    "revision_plan": "独立審査の残工程を実施し、5観点の採点を確定する。"
+  }
+]
