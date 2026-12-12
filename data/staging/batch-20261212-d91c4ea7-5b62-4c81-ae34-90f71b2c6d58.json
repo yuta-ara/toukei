@@ -338,5 +338,345 @@
     "family_id": "記述統計/範囲",
     "variant": "formula_recall",
     "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0021",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "formula",
+    "question": "事象 \\(A\\) の余事象 \\(A^c\\) の確率を \\(P(A)\\) で表せ。",
+    "answer": "\\(P(A^c)=1-P(A)\\)",
+    "explanation": "事象と余事象は排反で全事象を尽くすため確率の和が1。",
+    "tags": [
+      "事象",
+      "公式暗記"
+    ],
+    "family_id": "確率/事象",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0022",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "formula",
+    "question": "任意の2事象 \\(A,B\\) の和事象の確率を加法定理で表せ。",
+    "answer": "\\(P(A\\cup B)=P(A)+P(B)-P(A\\cap B)\\)",
+    "explanation": "両方に含まれる部分を二重に数えるので一度引く。独立性は不要。",
+    "tags": [
+      "事象",
+      "公式暗記"
+    ],
+    "family_id": "確率/事象",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0023",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "formula",
+    "question": "\\(P(B)>0\\) のとき、\\(B\\) が起きた条件下で \\(A\\) が起きる確率は？",
+    "answer": "\\(P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}\\)",
+    "explanation": "標本空間を事象Bに限定し、そのうちAも起きる割合を求める。",
+    "tags": [
+      "条件付き確率",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0024",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "formula",
+    "question": "\\(P(A)>0\\) のとき、乗法定理で同時確率 \\(P(A\\cap B)\\) を表せ。",
+    "answer": "\\(P(A\\cap B)=P(A)P(B\\mid A)\\)",
+    "explanation": "Aの発生確率と、その条件下のBの確率を掛ける。独立を仮定する必要はない。",
+    "tags": [
+      "条件付き確率",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0025",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "独立と排反",
+    "type": "formula",
+    "question": "独立な2事象 \\(A,B\\) の積事象の確率を周辺確率で表せ。",
+    "answer": "\\(P(A\\cap B)=P(A)P(B)\\)",
+    "explanation": "独立なら片方の発生が他方の発生確率を変えない。排反とは別の性質。",
+    "tags": [
+      "独立と排反",
+      "公式暗記"
+    ],
+    "family_id": "確率/独立と排反",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0026",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "事象",
+    "type": "formula",
+    "question": "互いに排反で全事象を分割する \\(B_1,\\ldots,B_m\\) がすべて正の確率を持つとき、全確率の公式で \\(P(A)\\) を表せ。",
+    "answer": "\\(P(A)=\\sum_{j=1}^m P(A\\mid B_j)P(B_j)\\)",
+    "explanation": "Aを各Bとの共通部分に分割し、乗法定理で表した確率を足し合わせる。",
+    "tags": [
+      "事象",
+      "公式暗記"
+    ],
+    "family_id": "確率/事象",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0027",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "formula",
+    "question": "全事象を分割する排反事象 \\(B_j\\) が正の確率を持ち、\\(P(A)>0\\) のとき、ベイズの定理で \\(P(B_i\\mid A)\\) を表せ。",
+    "answer": "\\(P(B_i\\mid A)=\\frac{P(A\\mid B_i)P(B_i)}{\\sum_j P(A\\mid B_j)P(B_j)}\\)",
+    "explanation": "分子はAとBiの同時確率、分母はAの全確率。事前確率を観測Aで更新する。",
+    "tags": [
+      "ベイズの定理",
+      "公式暗記"
+    ],
+    "family_id": "確率/ベイズの定理",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0028",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "有限の値 \\(x_j\\) を確率 \\(p_j\\) で取る離散確率変数 \\(X\\) の期待値を表せ。",
+    "answer": "\\(E[X]=\\sum_j x_jp_j\\)",
+    "explanation": "値をその確率で重み付けする。確率の総和は1で、期待値は必ずしも実際に取れる値ではない。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0029",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "密度 \\(f(x)\\) を持つ連続確率変数 \\(X\\) の期待値が絶対可積分な場合、その積分式は？",
+    "answer": "\\(E[X]=\\int_{-\\infty}^{\\infty}xf(x)\\,dx\\)",
+    "explanation": "離散型の重み付き総和を積分に置き換える。密度そのものは一点の確率ではない。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0030",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限の二次モーメントを持つ確率変数 \\(X\\) の分散を、1次と2次のモーメントで表せ。",
+    "answer": "\\(V(X)=E[X^2]-(E[X])^2\\)",
+    "explanation": "平均からの偏差平方の期待値を展開すると得られる。2次モーメント単独とは異なる。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0031",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "有限な期待値を持つ確率変数 \\(X\\) と定数 \\(a,b\\) に対し、\\(E[aX+b]\\) を表せ。",
+    "answer": "\\(E[aX+b]=aE[X]+b\\)",
+    "explanation": "期待値の線形性による。定数の加算は中心を移動させる。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0032",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限な分散を持つ \\(X\\) と定数 \\(a,b\\) に対し、\\(V(aX+b)\\) を表せ。",
+    "answer": "\\(V(aX+b)=a^2V(X)\\)",
+    "explanation": "定数bは散らばりを変えず、偏差をa倍すると偏差平方はaの二乗倍になる。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0033",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "共分散",
+    "type": "formula",
+    "question": "二次モーメントが有限の確率変数 \\(X,Y\\) の共分散をモーメントで表せ。",
+    "answer": "\\(\\operatorname{Cov}(X,Y)=E[XY]-E[X]E[Y]\\)",
+    "explanation": "中心化した積の期待値を展開した式。独立なら0だが逆は一般には成立しない。",
+    "tags": [
+      "共分散",
+      "公式暗記"
+    ],
+    "family_id": "確率/共分散",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0034",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "二次モーメントが有限の \\(X,Y\\) の和の分散を、共分散を含めて表せ。",
+    "answer": "\\(V(X+Y)=V(X)+V(Y)+2\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "偏差の和の二乗を展開すると交差項が生じる。独立の場合だけでなく共分散0でも交差項が消える。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0035",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "二次モーメントが有限の \\(X,Y\\) の差の分散を共分散で表せ。",
+    "answer": "\\(V(X-Y)=V(X)+V(Y)-2\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "差の二乗を展開すると交差項が負になる。Yの分散自体は引かない。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0036",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "期待値が有限の \\(X,Y\\) と定数 \\(a,b\\) について、線形結合の期待値 \\(E[aX+bY]\\) は？",
+    "answer": "\\(aE[X]+bE[Y]\\)",
+    "explanation": "期待値の線形性は変数の独立性を必要としない。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0037",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "有限かつ正の標準偏差 \\(\\sigma_X,\\sigma_Y\\) を持つ確率変数の母相関を共分散で表せ。",
+    "answer": "\\(\\rho=\\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X\\sigma_Y}\\)",
+    "explanation": "共分散を標準偏差の積で割って無次元化する。非線形な依存は相関0でも存在し得る。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "確率/相関係数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0038",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "確率変数",
+    "type": "formula",
+    "question": "連続確率変数 \\(X\\) の密度 \\(f\\) と \\(a<b\\) から、区間確率 \\(P(a<X<b)\\) を表せ。",
+    "answer": "\\(\\int_a^b f(x)\\,dx\\)",
+    "explanation": "密度曲線と横軸の間の面積が確率になる。連続型なので端点の確率は0。",
+    "tags": [
+      "確率変数",
+      "公式暗記"
+    ],
+    "family_id": "確率/確率変数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0039",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "確率変数",
+    "type": "formula",
+    "question": "同時確率質量関数 \\(p_{X,Y}(x,y)\\) から、有限離散変数 \\(X\\) の周辺確率質量関数を求める式は？",
+    "answer": "\\(p_X(x)=\\sum_y p_{X,Y}(x,y)\\)",
+    "explanation": "Yの全ての可能値にわたって同時確率を足すことでXだけの分布を得る。",
+    "tags": [
+      "確率変数",
+      "公式暗記"
+    ],
+    "family_id": "確率/確率変数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0040",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限の二次モーメントを持つ \\(X,Y\\) と定数 \\(a,b\\) の線形結合の分散は？",
+    "answer": "\\(V(aX+bY)=a^2V(X)+b^2V(Y)+2ab\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "尺度変更後の偏差平方と交差項を加える。独立なら共分散項は0。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall",
+    "difficulty": "standard"
   }
 ]
