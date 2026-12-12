@@ -444,18 +444,18 @@
   {
     "id": "STAT-JP-APPLIED-2-20261212-027",
     "grade": "2級",
-    "category": "確率",
-    "subcategory": "全確率の公式",
+    "category": "記述統計",
+    "subcategory": "指数",
     "type": "concept",
-    "question": "工場ごとの不良率から混合製品の不良率を求める重みは何か。",
-    "answer": "各工場の製品構成比。",
-    "explanation": "条件付き不良率を混合割合で加重平均する。",
+    "question": "ある商品の価格指数が基準年100から120になった場合、価格が120%増加したといえるか。",
+    "answer": "いえない。20%増加した。",
+    "explanation": "指数120は基準年の1.2倍を表す。増加率は基準100との差を100で割る。",
     "tags": [
-      "確率",
-      "全確率の公式"
+      "記述統計",
+      "指数"
     ],
-    "family_id": "確率/全確率の公式",
-    "variant": "direct",
+    "family_id": "記述統計/指数",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1023,17 +1023,17 @@
     "id": "STAT-JP-APPLIED-2-20261212-061",
     "grade": "2級",
     "category": "仮説検定",
-    "subcategory": "対立仮説",
+    "subcategory": "検定設計",
     "type": "concept",
-    "question": "新工法で作業時間が短くなることだけを事前に検証する対立仮説は何か。",
-    "answer": "新工法の母平均が旧工法より小さい。",
-    "explanation": "方向を事前に定めた下側片側検定に対応する。",
+    "question": "改善前後の母平均が実務的に同等であることを示したい場合、通常の差の検定で棄却できないことだけで十分か。",
+    "answer": "十分ではない。",
+    "explanation": "同等性を示すには許容差を事前に定め、例えば同等性検定で差が許容範囲に収まることを評価する。",
     "tags": [
       "仮説検定",
-      "対立仮説"
+      "検定設計"
     ],
-    "family_id": "仮説検定/対立仮説",
-    "variant": "direct",
+    "family_id": "仮説検定/検定設計",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1091,34 +1091,34 @@
     "id": "STAT-JP-APPLIED-2-20261212-065",
     "grade": "2級",
     "category": "仮説検定",
-    "subcategory": "第一種過誤",
+    "subcategory": "検定設計",
     "type": "concept",
-    "question": "正常品を不良と判定した。正常を帰無仮説とする場合の過誤は何か。",
-    "answer": "第一種過誤。",
-    "explanation": "真の帰無仮説を誤って棄却した。",
+    "question": "二つの検定で有意水準が同じなら、異なる真の母平均に対して第二種過誤率も常に同じか。",
+    "answer": "同じとは限らない。",
+    "explanation": "第二種過誤率は真の母数、標本数、ばらつきや検定方法に依存する。",
     "tags": [
       "仮説検定",
-      "第一種過誤"
+      "検定設計"
     ],
-    "family_id": "仮説検定/第一種過誤",
-    "variant": "direct",
+    "family_id": "仮説検定/検定設計",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
     "id": "STAT-JP-APPLIED-2-20261212-066",
     "grade": "2級",
     "category": "仮説検定",
-    "subcategory": "第二種過誤",
+    "subcategory": "検定統計量",
     "type": "concept",
-    "question": "不良品を正常と判定した。正常を帰無仮説とする場合の過誤は何か。",
-    "answer": "第二種過誤。",
-    "explanation": "偽の帰無仮説を棄却できなかった。",
+    "question": "一標本の平均検定で標本平均が仮説の母平均と一致する場合、標準誤差が正ならz統計量は何か。",
+    "answer": "0。",
+    "explanation": "観測された平均と仮説値の差を標準誤差で割るため分子が0になる。",
     "tags": [
       "仮説検定",
-      "第二種過誤"
+      "検定統計量"
     ],
-    "family_id": "仮説検定/第二種過誤",
-    "variant": "direct",
+    "family_id": "仮説検定/検定統計量",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1141,17 +1141,17 @@
   {
     "id": "STAT-JP-APPLIED-2-20261212-068",
     "grade": "2級",
-    "category": "仮説検定",
-    "subcategory": "対応のあるt検定",
+    "category": "データ収集",
+    "subcategory": "測定",
     "type": "concept",
-    "question": "同じ社員の研修前後の得点を独立二群として扱わない理由は何か。",
-    "answer": "個人内の測定値に関連があるため。",
-    "explanation": "個人差を取り除くため各社員の前後差を分析する。",
+    "question": "工場内の温度を毎日同じ時刻にしか測定しない場合、日平均温度の推定にどんな問題が生じ得るか。",
+    "answer": "日内変動を代表できない。",
+    "explanation": "特定時刻の温度が一日の平均と異なる場合、測定日数を増やしても時刻に由来する偏りは残る。",
     "tags": [
-      "仮説検定",
-      "対応のあるt検定"
+      "データ収集",
+      "測定"
     ],
-    "family_id": "仮説検定/対応のあるt検定",
+    "family_id": "データ収集/測定",
     "variant": "interpretation",
     "difficulty": "standard"
   },
@@ -1244,17 +1244,17 @@
     "id": "STAT-JP-APPLIED-2-20261212-074",
     "grade": "2級",
     "category": "カイ二乗検定",
-    "subcategory": "期待度数",
+    "subcategory": "分割表",
     "type": "concept",
-    "question": "分割表で期待度数が小さいセルが多い場合、何に注意するか。",
-    "answer": "カイ二乗近似の精度。",
-    "explanation": "漸近近似が不正確になり得るため正確検定なども検討する。",
+    "question": "独立性検定の分割表で観測度数を全セル同じ正整数倍にすると、割合が同じでもカイ二乗統計量はどうなるか。",
+    "answer": "同じ倍率になる。",
+    "explanation": "期待度数も同じ倍率になるため、各セルの差の二乗を期待度数で割ると倍率が一つ残る。ただし実際に独立な標本が増えた場合の話である。",
     "tags": [
       "カイ二乗検定",
-      "期待度数"
+      "分割表"
     ],
-    "family_id": "カイ二乗検定/期待度数",
-    "variant": "direct",
+    "family_id": "カイ二乗検定/分割表",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1263,15 +1263,15 @@
     "category": "カイ二乗検定",
     "subcategory": "適合度",
     "type": "concept",
-    "question": "観測度数が期待度数より少ないセルもカイ二乗統計量を増やすか。",
-    "answer": "増やす。",
-    "explanation": "差の二乗を使うため正負にかかわらず非負の寄与を持つ。",
+    "question": "適合度検定で全観測がどのカテゴリにも分類されていない場合、単純に無視してよいか。",
+    "answer": "目的と欠落理由による。",
+    "explanation": "分類漏れが特定のカテゴリに偏ると観測度数の割合が変わる。分類規則と欠落を確認する必要がある。",
     "tags": [
       "カイ二乗検定",
       "適合度"
     ],
     "family_id": "カイ二乗検定/適合度",
-    "variant": "direct",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
@@ -1345,17 +1345,17 @@
   {
     "id": "STAT-JP-APPLIED-2-20261212-080",
     "grade": "2級",
-    "category": "仮説検定",
-    "subcategory": "適合度",
+    "category": "記述統計",
+    "subcategory": "ローレンツ曲線",
     "type": "concept",
-    "question": "適合度検定で同じデータからモデルの母数を推定するとなぜ自由度を調整するのか。",
-    "answer": "独立なずれの数が減るため。",
-    "explanation": "通常の正則な場合カテゴリー数から1と推定母数数を引く。",
+    "question": "所得のローレンツ曲線が完全平等線から大きく離れていることは何を示唆するか。",
+    "answer": "所得の不平等が大きいこと。",
+    "explanation": "所得を低い順に並べた累積人口比と累積所得比を比較する。完全平等なら両者は一致する。",
     "tags": [
-      "仮説検定",
-      "適合度"
+      "記述統計",
+      "ローレンツ曲線"
     ],
-    "family_id": "仮説検定/適合度",
+    "family_id": "記述統計/ローレンツ曲線",
     "variant": "interpretation",
     "difficulty": "standard"
   },
@@ -1416,15 +1416,15 @@
     "category": "回帰分析",
     "subcategory": "残差",
     "type": "concept",
-    "question": "切片ありの通常の最小二乗回帰で残差の合計はいくらか。",
-    "answer": "0。",
-    "explanation": "切片についての最適化条件から残差の総和が0となる。",
+    "question": "観測値の単位をkgからgへ変更した場合、元の説明変数を保って回帰し直すと残差の単位はどうなるか。",
+    "answer": "gになり数値は1000倍になる。",
+    "explanation": "目的変数と予測値が同じ倍率で変わるので両者の差である残差も同じ倍率で変わる。",
     "tags": [
       "回帰分析",
       "残差"
     ],
     "family_id": "回帰分析/残差",
-    "variant": "direct",
+    "variant": "interpretation",
     "difficulty": "standard"
   },
   {
