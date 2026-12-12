@@ -1078,5 +1078,365 @@
     "family_id": "その他/生存時間解析",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0061",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "中心化した観測ベクトル x と第 j 主成分の単位固有ベクトル v_j を用いて、主成分スコア z_j を表せ。",
+    "answer": "\\(z_j=v_j^\\top x\\)",
+    "explanation": "中心化データを固有ベクトル方向へ射影する。標準化に基づくPCAなら x は標準化済みのベクトルとする。",
+    "tags": [
+      "多変量解析",
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0062",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "p 変数の共分散行列の固有値を λ_1≥…≥λ_p≥0 とし、総和は正とする。第 j 主成分の寄与率を表せ。",
+    "answer": "\\(r_j=\\frac{\\lambda_j}{\\sum_{i=1}^p\\lambda_i}\\)",
+    "explanation": "主成分スコアの分散は対応する固有値。総分散で割って説明される割合とする。",
+    "tags": [
+      "多変量解析",
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0063",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "formula",
+    "question": "p 個の非負固有値 λ_1≥…≥λ_p の総和が正とする。第 m 主成分までの累積寄与率を表せ。",
+    "answer": "\\(C_m=\\frac{\\sum_{j=1}^{m}\\lambda_j}{\\sum_{j=1}^{p}\\lambda_j}\\)",
+    "explanation": "上位m成分が説明する分散の割合。m=pでは1だが、予測精度を意味するわけではない。",
+    "tags": [
+      "多変量解析",
+      "主成分分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0064",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "K 群の多変量正規モデルで共通の正定値共分散行列 Σ、群 k の平均 μ_k、正の事前確率 π_k とする。共通項を除いた線形判別スコア δ_k(x) を表せ。",
+    "answer": "\\(\\delta_k(x)=x^\\top\\Sigma^{-1}\\mu_k-\\frac12\\mu_k^\\top\\Sigma^{-1}\\mu_k+\\log\\pi_k\\)",
+    "explanation": "対数事後確率の群別項を展開した式。共分散が共通なので x の二次項は群間で相殺する。",
+    "tags": [
+      "多変量解析",
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0065",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "多変量正規分布に従う群 k の平均 μ_k、群別正定値共分散 Σ_k、正の事前確率 π_k がある。共通定数を除いた二次判別スコアを表せ。",
+    "answer": "\\(\\delta_k(x)=-\\frac12\\log|\\Sigma_k|-\\frac12(x-\\mu_k)^\\top\\Sigma_k^{-1}(x-\\mu_k)+\\log\\pi_k\\)",
+    "explanation": "正規密度の対数と対数事前確率を足す。群ごとに共分散が異なるため二次項は一般に消えない。",
+    "tags": [
+      "多変量解析",
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0066",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "二値分類の混同行列で真陽性 TP、偽陰性 FN とする。実際の陽性が1件以上あるとき感度（真陽性率）を表せ。",
+    "answer": "\\(\\mathrm{TPR}=\\frac{\\mathrm{TP}}{\\mathrm{TP}+\\mathrm{FN}}\\)",
+    "explanation": "実際に陽性の例を分母にして、正しく陽性とした割合を求める。適合率とは分母が異なる。",
+    "tags": [
+      "多変量解析",
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0067",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "formula",
+    "question": "二値分類で偽陽性 FP、真陰性 TN とする。実際の陰性が1件以上あるときROC曲線の横軸となる偽陽性率を表せ。",
+    "answer": "\\(\\mathrm{FPR}=\\frac{\\mathrm{FP}}{\\mathrm{FP}+\\mathrm{TN}}\\)",
+    "explanation": "実際に陰性の例のうち誤って陽性とした割合。1−特異度に等しい。",
+    "tags": [
+      "多変量解析",
+      "判別分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0068",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "p 次元ベクトル x,y と正定値共分散行列 Σ がある。マハラノビス距離を表せ。",
+    "answer": "\\(d(x,y)=\\sqrt{(x-y)^\\top\\Sigma^{-1}(x-y)}\\)",
+    "explanation": "共分散の逆行列で尺度と相関の影響を調整する。平方根を取らない量は距離の二乗である。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0069",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "formula",
+    "question": "K-means法で観測 x_i のクラスタ割当 C_1,…,C_K と各クラスタ中心 μ_k がある。最小化する目的関数を表せ。",
+    "answer": "\\(J=\\sum_{k=1}^K\\sum_{i\\in C_k}\\|x_i-\\mu_k\\|_2^2\\)",
+    "explanation": "各点と所属中心のユークリッド距離の二乗を全点で合計する。固定した非空クラスタの最適中心は平均。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0070",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "中心化した直交因子モデル x=Λf+ε で Cov(f)=I、Cov(ε)=Ψ、fとεは無相関とする。観測変数の共分散行列を表せ。",
+    "answer": "\\(\\Sigma=\\Lambda\\Lambda^\\top+\\Psi\\)",
+    "explanation": "共通因子による共分散と独自誤差の共分散を足す。斜交因子ならΛ Cov(f) Λᵀが必要。",
+    "tags": [
+      "多変量解析",
+      "因子分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0071",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "formula",
+    "question": "m 個の標準化された直交共通因子がある。第 i 観測変数の因子負荷量を λ_ij とすると、その共通性を表せ。",
+    "answer": "\\(h_i^2=\\sum_{j=1}^{m}\\lambda_{ij}^2\\)",
+    "explanation": "因子間無相関かつ各分散1なので共通部分の分散は負荷量の二乗和。斜交回転では因子間共分散も必要になる。",
+    "tags": [
+      "多変量解析",
+      "因子分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0072",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "formula",
+    "question": "中心化した2組の変数ベクトル X,Y の共分散行列を Σ_XX,Σ_YY、相互共分散を Σ_XY とする。分散が正の線形結合 aᵀX,bᵀY の相関を表せ。",
+    "answer": "\\(\\rho(a,b)=\\frac{a^\\top\\Sigma_{XY}b}{\\sqrt{(a^\\top\\Sigma_{XX}a)(b^\\top\\Sigma_{YY}b)}}\\)",
+    "explanation": "分子は線形結合間の共分散。正準相関ではこの比を係数ベクトルについて最大化する。",
+    "tags": [
+      "多変量解析",
+      "正準相関分析",
+      "公式暗記"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0073",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "k 群（各群サイズ n_j、総数 N）の標本平均を x̄_j、全観測の平均を x̄ とする。一元配置分散分析の群間平方和を表せ。",
+    "answer": "\\(\\mathrm{SSB}=\\sum_{j=1}^k n_j(\\bar x_j-\\bar x)^2\\)",
+    "explanation": "各群の平均と全平均の差の二乗を群サイズで重み付けする。不均等な群サイズでも成立する。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0074",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "k 群の観測 x_ij、各群サイズ n_j、群平均 x̄_j とする。一元配置分散分析の群内平方和を表せ。",
+    "answer": "\\(\\mathrm{SSW}=\\sum_{j=1}^k\\sum_{i=1}^{n_j}(x_{ij}-\\bar x_j)^2\\)",
+    "explanation": "各観測と所属群平均との差を二乗して加える。群平均間の変動は含まない。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0075",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "独立・正規・等分散の k≥2 群、全標本数 N>k、群間平方和 SSB と群内平方和 SSW>0 がある。群平均の等しさを検定するF統計量を表せ。",
+    "answer": "\\(F=\\frac{\\mathrm{SSB}/(k-1)}{\\mathrm{SSW}/(N-k)}\\)",
+    "explanation": "群間と群内の平均平方の比。帰無仮説下の自由度は分子k−1、分母N−k。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0076",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "A因子 a 水準、B因子 b 水準、各組合せに同じ r≥2 回の観測がある二元配置分散分析で、交互作用の自由度を表せ。",
+    "answer": "\\(\\mathrm{df}_{AB}=(a-1)(b-1)\\)",
+    "explanation": "各因子の水準の独立な対比の組合せ数。誤差の自由度 ab(r−1)とは別である。",
+    "tags": [
+      "実験計画",
+      "二元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0077",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "A因子 a 水準、B因子 b 水準、各セル r≥2 回の均衡二元配置実験で、交互作用を含むモデルの誤差自由度を表せ。",
+    "answer": "\\(\\mathrm{df}_{E}=ab(r-1)\\)",
+    "explanation": "各セル内で平均を1個推定するので残差自由度はr−1。それを全abセルについて加える。",
+    "tags": [
+      "実験計画",
+      "二元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0078",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "有限修正",
+    "type": "formula",
+    "question": "大きさ N の有限母集団から n 個を単純無作為非復元抽出する。母集団分散を分母 N−1 の S² と定義したとき、標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar X)=\\left(1-\\frac nN\\right)\\frac{S^2}{n}\\)",
+    "explanation": "非復元抽出では観測の共分散が負になるので有限修正を掛ける。全数調査なら分散0。",
+    "tags": [
+      "標本調査法",
+      "有限修正",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/有限修正",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0079",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "L 層の母集団サイズを N_h、全体サイズを N、各層の標本平均を x̄_h とする。層化抽出の母平均推定量を表せ。",
+    "answer": "\\(\\hat{\\bar X}_{\\mathrm{st}}=\\sum_{h=1}^L\\frac{N_h}{N}\\bar x_h\\)",
+    "explanation": "母集団における層の割合で平均を重み付けする。標本の層別割当割合を使うとは限らない。",
+    "tags": [
+      "標本調査法",
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-6a12f04c-9b3d-4f4e-87c6-5d28e92bfa71-0080",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "層化抽出",
+    "type": "formula",
+    "question": "各層で独立に単純無作為非復元抽出を行う。層 h の母集団サイズ N_h、標本数 n_h、分母 N_h−1 の母分散 S_h²、全体サイズ N とする。層化平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\hat{\\bar X}_{\\mathrm{st}})=\\sum_h\\left(\\frac{N_h}{N}\\right)^2\\left(1-\\frac{n_h}{N_h}\\right)\\frac{S_h^2}{n_h}\\)",
+    "explanation": "層間の抽出は独立なので分散を加え、平均に掛けた重みは二乗する。各層の有限修正も必要。",
+    "tags": [
+      "標本調査法",
+      "層化抽出",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/層化抽出",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
