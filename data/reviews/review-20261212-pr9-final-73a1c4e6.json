@@ -1,0 +1,128 @@
+[
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0141",
+    "question_sha256": "2c41b51fb27c8a522a1aa2a6c0867050af34b295fcb332f6f93cbf5e18341678",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 16
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-c8d03f91-4c75-4e3b-a7d2-8f1910f26b5e-b: 100−100/5=80。通常の均等5分割で一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643666508 。独立教材担当 qa-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51: 均等5分割の訓練数を単独で問う。検証20・訓練80と根拠明示。f3d7c298-0184のLOOとの比較とは別目的。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645758036 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算20/20一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番279件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0142",
+    "question_sha256": "60df714a1a0fbf997741b24b1fb41d8a8e870b6cdf42a5ca125f22717dfb992e",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 16
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-c8d03f91-4c75-4e3b-a7d2-8f1910f26b5e-b: 各foldが一度ずつ検証集合になるので各観測1回。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643666508 。独立教材担当 qa-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51: 各点が検証側に1回現れるという手順の理解。0141の訓練数計算とは別目的。5foldを順次選ぶ根拠あり。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645758036 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算20/20一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番279件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0143",
+    "question_sha256": "a86e5a0a295f3193928bacd4516e32991fd2d60bc25115eb308a5b7d1536185c",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-c8d03f91-4c75-4e3b-a7d2-8f1910f26b5e-b: 訓練集合は2つのfold間で60観測を共有する。誤差の独立性は一般に保証されない。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643666508 。独立教材担当 qa-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51: 分割間で学習集合を共有するため誤差の独立性は保証されない。STAT-AP-A7F3-GP1-054の選択バイアスや患者単位分割とは異なる。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645758036 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算20/20一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番279件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0144",
+    "question_sha256": "9801026bb0a9cc1f6b3112d84a9ee07e5b61a510c8091c24e9d43fadd6fdb2ea",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-c8d03f91-4c75-4e3b-a7d2-8f1910f26b5e-b: 独立に分割を生成しCVを反復して分割による変動を測る。同じデータを再使用するので推定誤差の独立性は保証されない。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643666508 。独立教材担当 qa-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51: 分割起因の変動評価に反復CVを選択。0143と異なり対処法の選択、反復誤差の独立性にも注意あり。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645758036 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算20/20一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番279件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0145",
+    "question_sha256": "abf048a23fd690c237bb359a31f09cd9f5ce70232082797c8e91848f33137ecc",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-c8d03f91-4c75-4e3b-a7d2-8f1910f26b5e-b: AIC=−2ℓmax+2k。未知σ²を最尤推定するなら自由母数に1を加える。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643666508 。独立教材担当 qa-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51: 未知分散も推定自由母数に数えるというAICの罰則の具体的解釈。STAT-0066は所与kからの計算、AR1-035は同一尤度での選択。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645758036 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算20/20一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番279件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0157",
+    "question_sha256": "a41ec5bb19923ebbb42ab09eaab2c9b045d7f079fdaf64652e9d2d7fe4bd6c9b",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-c8d03f91-4c75-4e3b-a7d2-8f1910f26b5e-b: MH比3×.1/.2=1.5、min(1,1.5)=1。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643666508 。独立教材担当 qa-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51: 非対称MH受理確率の具体計算で対称提案の#9-901-0145とは異なる。min式で上限1を示す。静的LaTeX正常。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645758403 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算20/20一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番279件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0159",
+    "question_sha256": "30121d990a7be66f3763ec7d0fc0155539172910d13a887b56397347f3efb990",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-c8d03f91-4c75-4e3b-a7d2-8f1910f26b5e-b: 詳細釣合いを満たすMH比には逆方向/順方向の提案密度比が必要。対称提案等でのみ相殺。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643666508 。独立教材担当 qa-20261212-1447-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51: 非対称提案の逆方向密度を無視できないという条件判断。AR1-079の対称時の相殺と異なり、非対称の場合の誤解防止。0157は数値計算。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645758403 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算20/20一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番279件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  }
+]
