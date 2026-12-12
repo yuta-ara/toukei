@@ -1,0 +1,463 @@
+{
+  "version": "1.0.0",
+  "workId": "role2-20261212-7f6a",
+  "sampleRate": 24000,
+  "source": "original procedural compositions; no external samples",
+  "defaults": {
+    "enabled": false,
+    "bgmVolume": 0.22,
+    "effectVolume": 0.35
+  },
+  "tracks": [
+    {
+      "id": "morning-mean",
+      "title": "朝の平均",
+      "usage": "study",
+      "bpm": 84,
+      "melody": [
+        60,
+        64,
+        67,
+        69
+      ],
+      "bass": [
+        60,
+        57,
+        65,
+        67
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 22.857142857142858,
+      "gain": 0.22
+    },
+    {
+      "id": "gentle-variance",
+      "title": "やさしい分散",
+      "usage": "study",
+      "bpm": 76,
+      "melody": [
+        62,
+        65,
+        69,
+        72
+      ],
+      "bass": [
+        62,
+        58,
+        65,
+        60
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 25.263157894736842,
+      "gain": 0.22
+    },
+    {
+      "id": "sample-walk",
+      "title": "標本の散歩",
+      "usage": "study",
+      "bpm": 90,
+      "melody": [
+        65,
+        69,
+        72,
+        74
+      ],
+      "bass": [
+        65,
+        62,
+        58,
+        60
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 21.333333333333332,
+      "gain": 0.22
+    },
+    {
+      "id": "quiet-density",
+      "title": "静かな密度",
+      "usage": "focus",
+      "bpm": 60,
+      "melody": [
+        60,
+        67,
+        69,
+        72
+      ],
+      "bass": [
+        60,
+        57,
+        53,
+        55
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 32,
+      "gain": 0.22
+    },
+    {
+      "id": "bayes-lamp",
+      "title": "ベイズの灯",
+      "usage": "focus",
+      "bpm": 66,
+      "melody": [
+        57,
+        60,
+        64,
+        67
+      ],
+      "bass": [
+        57,
+        53,
+        60,
+        55
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 29.09090909090909,
+      "gain": 0.22
+    },
+    {
+      "id": "regression-line",
+      "title": "回帰直線",
+      "usage": "focus",
+      "bpm": 72,
+      "melody": [
+        62,
+        65,
+        69,
+        72
+      ],
+      "bass": [
+        62,
+        58,
+        60,
+        57
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 26.666666666666668,
+      "gain": 0.22
+    },
+    {
+      "id": "confidence-garden",
+      "title": "信頼区間の庭",
+      "usage": "study",
+      "bpm": 80,
+      "melody": [
+        67,
+        71,
+        74,
+        76
+      ],
+      "bass": [
+        67,
+        64,
+        60,
+        62
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 24,
+      "gain": 0.22
+    },
+    {
+      "id": "tiny-milestone",
+      "title": "小さな達成",
+      "usage": "achievement",
+      "bpm": 104,
+      "melody": [
+        60,
+        64,
+        67,
+        72
+      ],
+      "bass": [
+        60,
+        65,
+        67,
+        60
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 18.46153846153846,
+      "gain": 0.22
+    },
+    {
+      "id": "clear-result",
+      "title": "澄んだ結果",
+      "usage": "result",
+      "bpm": 88,
+      "melody": [
+        65,
+        69,
+        72,
+        77
+      ],
+      "bass": [
+        65,
+        60,
+        62,
+        65
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 21.818181818181817,
+      "gain": 0.22
+    },
+    {
+      "id": "evening-posterior",
+      "title": "夕暮れの事後分布",
+      "usage": "focus",
+      "bpm": 64,
+      "melody": [
+        64,
+        67,
+        71,
+        74
+      ],
+      "bass": [
+        64,
+        60,
+        67,
+        62
+      ],
+      "loop": true,
+      "bars": 8,
+      "durationSeconds": 30,
+      "gain": 0.22
+    }
+  ],
+  "effects": [
+    {
+      "id": "tap",
+      "title": "操作",
+      "notes": [
+        [
+          72,
+          0,
+          0.07,
+          0.45
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.07,
+      "gain": 0.35
+    },
+    {
+      "id": "reveal",
+      "title": "答え表示",
+      "notes": [
+        [
+          72,
+          0,
+          0.11,
+          0.6
+        ],
+        [
+          76,
+          0.09,
+          0.14,
+          0.45
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.23,
+      "gain": 0.35
+    },
+    {
+      "id": "explanation",
+      "title": "解説表示",
+      "notes": [
+        [
+          67,
+          0,
+          0.1,
+          0.5
+        ],
+        [
+          72,
+          0.08,
+          0.16,
+          0.5
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.24,
+      "gain": 0.35
+    },
+    {
+      "id": "next",
+      "title": "次の問題",
+      "notes": [
+        [
+          69,
+          0,
+          0.08,
+          0.5
+        ],
+        [
+          74,
+          0.065,
+          0.11,
+          0.45
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.175,
+      "gain": 0.35
+    },
+    {
+      "id": "previous",
+      "title": "前の問題",
+      "notes": [
+        [
+          74,
+          0,
+          0.08,
+          0.5
+        ],
+        [
+          69,
+          0.065,
+          0.11,
+          0.45
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.175,
+      "gain": 0.35
+    },
+    {
+      "id": "correct",
+      "title": "正解（自己評価導入時）",
+      "notes": [
+        [
+          72,
+          0,
+          0.13,
+          0.65
+        ],
+        [
+          76,
+          0.1,
+          0.13,
+          0.6
+        ],
+        [
+          79,
+          0.2,
+          0.23,
+          0.55
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.43,
+      "gain": 0.35
+    },
+    {
+      "id": "incorrect",
+      "title": "不正解（自己評価導入時）",
+      "notes": [
+        [
+          64,
+          0,
+          0.14,
+          0.55
+        ],
+        [
+          62,
+          0.11,
+          0.17,
+          0.4
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.28,
+      "gain": 0.35
+    },
+    {
+      "id": "achievement",
+      "title": "達成",
+      "notes": [
+        [
+          60,
+          0,
+          0.16,
+          0.6
+        ],
+        [
+          64,
+          0.11,
+          0.16,
+          0.6
+        ],
+        [
+          67,
+          0.22,
+          0.16,
+          0.6
+        ],
+        [
+          72,
+          0.33,
+          0.34,
+          0.6
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.67,
+      "gain": 0.35
+    },
+    {
+      "id": "complete",
+      "title": "学習完了",
+      "notes": [
+        [
+          65,
+          0,
+          0.18,
+          0.6
+        ],
+        [
+          69,
+          0.13,
+          0.18,
+          0.55
+        ],
+        [
+          72,
+          0.26,
+          0.18,
+          0.5
+        ],
+        [
+          77,
+          0.39,
+          0.4,
+          0.5
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.79,
+      "gain": 0.35
+    },
+    {
+      "id": "toggle",
+      "title": "音設定",
+      "notes": [
+        [
+          69,
+          0,
+          0.08,
+          0.4
+        ]
+      ],
+      "loop": false,
+      "durationSeconds": 0.08,
+      "gain": 0.35
+    }
+  ]
+}

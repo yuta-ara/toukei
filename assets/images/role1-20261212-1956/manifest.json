@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "work_id": "role1-20261212-1956-modes-banners",
+  "theme": "white / pale mint / soft green / gold accent",
+  "drive_folder_id": "17Ff1JFOmvTYI8AqFAZ2QXnfvziVmGmMZ",
+  "drive_folder_path": "06_勉強/toukei-image-masters-20261212/role1-1956-modes-banners",
+  "originals": [
+    {
+      "name": "study-mode-sheet-original.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "drive_id": "1DntJQq2Q0a6-lE417QsDPBo7UJ6Yv2FF",
+      "sha256": "4c1cce70c461794428c01c1cbcaa22ad3e23c0adcb2e50a8a58b51e3227382e0"
+    },
+    {
+      "name": "learning-banner-sheet-original.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "drive_id": "1H-eoWl9aLaLNXCTIAK3iEBGpH9BVRUtz",
+      "sha256": "b722e5a55464dff83df2130dc1aebe7fea257c39ee800839ec3554544813c4ea"
+    }
+  ],
+  "assets": [
+    {
+      "id": "concept-book",
+      "screen": "概念学習",
+      "category": "mode-icon",
+      "status": "alternate",
+      "quadrant": 1,
+      "source_sheet": "study-mode-sheet-original.png",
+      "filename": "concept-book.webp",
+      "master_filename": "concept-book.png",
+      "dimensions": [
+        320,
+        320
+      ],
+      "master_dimensions": [
+        627,
+        627
+      ],
+      "bytes": 5208,
+      "sha256": "4edbda91bbdbc2c573b37ee6ba033796cfd736ba41701725f1a0e7bd5635a43c",
+      "drive_id": "1Pjk57EB_mADqM4ufzuMLK3cWFDRBUwN-",
+      "master_drive_id": "1D_CNTTBXQZdWKLXOX9S2aJjJZtagc5e3"
+    },
+    {
+      "id": "formula-cards",
+      "screen": "公式暗記",
+      "category": "mode-icon",
+      "status": "alternate",
+      "quadrant": 2,
+      "source_sheet": "study-mode-sheet-original.png",
+      "filename": "formula-cards.webp",
+      "master_filename": "formula-cards.png",
+      "dimensions": [
+        320,
+        320
+      ],
+      "master_dimensions": [
+        627,
+        627
+      ],
+      "bytes": 5520,
+      "sha256": "dbd1384965afeb8dbf613df1ed8e1a408873263fb5bc0cde6f519e1a31b38281",
+      "drive_id": "1MQt6AZpi3yvJ6-u6X4wGee_iw7SN8yNE",
+      "master_drive_id": "1jtEYP-GRkBM4JGf-MGar9T6iAAC7Z15E"
+    },
+    {
+      "id": "calculation-calculator",
+      "screen": "計算演習",
+      "category": "mode-icon",
+      "status": "candidate",
+      "quadrant": 3,
+      "source_sheet": "study-mode-sheet-original.png",
+      "filename": "calculation-calculator.webp",
+      "master_filename": "calculation-calculator.png",
+      "dimensions": [
+        320,
+        320
+      ],
+      "master_dimensions": [
+        627,
+        627
+      ],
+      "bytes": 5054,
+      "sha256": "e3b5c8c0708a1254ea22aa7d1ef19ffe17a7d099ea31aa66cb2bdd61cd2664df",
+      "drive_id": "1e281YIF9N_QMgOKMs3XQma5L2FDP1yE4",
+      "master_drive_id": "1XUqKW2tLxRV8_EArgkCnAg0RZmxNIwx1",
+      "inline_preview": {
+        "dimensions": [
+          128,
+          128
+        ],
+        "bytes": 1244,
+        "sha256": "e39ffaf6e77f659b131105a092536766fac711ea12d57793af7d92095858b7c2",
+        "data_uri": "data:image/webp;base64,UklGRtQEAABXRUJQVlA4IMgEAABwHACdASqAAIAAPpFCnEklpCMhKxRqeLASCWMA0BDyzwCvvy3J/V3t4ed907RQSkDCapsrkrozuAraOoTA6EPkk+y35CV1pq7bKjQht8U3PeWT5X5xApa7zB3UfYVng5aOm5aDp1gvpe1Kk0FVH+dv5+hRVZSLLyW4ogTxZ9r8PohHbk+I+Hgh3PVDVvROjrfSBIqNg7cLmulRTRl1F5o7EvBmBn84wC/sioFITzeD+PG9pP0VDseUlhVVIeOLnVfmnJ0S9iqBHc2bSrXIUTYCpj9C6W/o+LUwlWx9Eq/tOomYqdEd/9n+0m1M8AD++w0AE27EJOH8/52k+6OrAoPN1y5EKn7ML1TR2trNZD0GEmGY1Hf9ZUO8NODgHUtEGRugrxo53g3uLfwcUxGw1zvhnlECd++5uHuCfciGV57p0mAJ5TT4LFLc5A5/+HM3yiEQ+bwdLIcSGF6xt1+65mQBVuMSh0DzL5t62idj2uYcUZcxvpclezSYPwfLD4xxJj/v8wUQWEPuTNvAYwR7H1ydUW8/TGbjbpGrHHNTEYVnfnvq5uGI5n0m/kVg66/DQBaFpn4KXpDxmssZAIIxTwo2Ce/yueuDCn64FJ+Z6OPaS1madqJn8WBPG4YhP+MEjON8AXs4U1BhWmKXTE/vPaeHGrubznCZN+RUXE4h8MqvwxDk5w7Gkk0xwOS+T71L2Fsz4icdXdi8YbeLldRcBSDqekAeBU2UUWqyMY/MVCXguC7HCUf9dchOCpSSour4mX3YmwKcS9ErWU4v5xuVXnE7BIeXp2TstrPJ1678GLYF9EIKe43ap1y7EuNk8fHF48agznVsZ2J744jQIzh94fmC0tcANIhMbMHhj4UBZFc23Tf0k6kxYSjrkCOGPgeo4RA2Q5/jn5R+0BYLrARXqzkLchksnwPcmi8KMLfMUjfsoKTcBN1eplDC2V4yYQb0mw8RWF8Wxy37lssFNCO6X6eGWTmHR9NZzuFAv0HNyWPPiFkNwwQ7MOg4XrvZXkv1BPWRPBhYmHV5ITyEVjK/DwLEu6mwK0CWXuRjdQU8NNGm9DL4oBf4pgSB+0pI2SUgpoHCAInI5QdTVLmIF+QmgaXSqn7jB2ot+C1csBHr7aGZg2pLFlhoZi8VulNiV6OIf6oTLmqRfswYiDTMCNHiihcO2JnbOGM8cuWctWhXiqTlymzGVh6azn2U7yLyw9Ek7lL3bJV2qwOpek3BO5amt+/6AM2x86SsPb49VnjBDEbwaEFSjRtWtSbRoek7shiMz5OqIJ0liZWQd31OgHaUOStqDMwO9A1apuB3DQYc3o3BT6eC5MWGeU+cSe3N3Aqv6ApXsTSfYqNNjmSF9qH5rSkCRKj3eKfm7m76zaVXiPFa7LRj3k/laOsepHf+GRpF9mO0GkkQ8K6uKnDWx2uHFeRendNVgA3JNGq1//MRygE1ksjDe6FB8WEt0lNEQml/4vaVK7YC1vg3njTzDgNdh0s9PEE0U52jiqSh85PpKZbnEMER7e5Fk6zgCAA5lRCcsDswG/ewRj5bCgqJl5GIIofUAen96o1oTkAS6zJTHHXR+N0SJ1m1MJn9tXXdnqklptI8kJyc+a2a7Iqmmda93B9O6CQqIAAAAAA="
+      }
+    },
+    {
+      "id": "achievement-trophy",
+      "screen": "達成画面",
+      "category": "achievement",
+      "status": "alternate",
+      "quadrant": 4,
+      "source_sheet": "study-mode-sheet-original.png",
+      "filename": "achievement-trophy.webp",
+      "master_filename": "achievement-trophy.png",
+      "dimensions": [
+        320,
+        320
+      ],
+      "master_dimensions": [
+        627,
+        627
+      ],
+      "bytes": 6120,
+      "sha256": "69a65a02a279d0af2c8a555eb6a4aa0e79c6bc37017776c724016887fdacd294",
+      "drive_id": "1FdxK8uOcg09b9q5mDbp076HPBrEBBmji",
+      "master_drive_id": "1uvbna3WVj0UYFQtIdhjZkxrDwFtMQvV0"
+    },
+    {
+      "id": "welcome-banner",
+      "screen": "初回案内",
+      "category": "banner",
+      "status": "candidate",
+      "quadrant": 1,
+      "source_sheet": "learning-banner-sheet-original.png",
+      "filename": "welcome-banner.webp",
+      "master_filename": "welcome-banner.png",
+      "dimensions": [
+        640,
+        427
+      ],
+      "master_dimensions": [
+        768,
+        512
+      ],
+      "bytes": 30678,
+      "sha256": "248a7634e348e925143d058dd6e335e948bc5aca81fa19c15e7e433fb947cbcd",
+      "drive_id": "1phFwvczUtbZlDGKSndTbeqdMM5ecaTTm",
+      "master_drive_id": "1m-sVnCvxsL8ZMKfEhtvD0pdJjAmRW5i2"
+    },
+    {
+      "id": "statistics-overview-banner",
+      "screen": "統計分野紹介",
+      "category": "banner",
+      "status": "candidate",
+      "quadrant": 2,
+      "source_sheet": "learning-banner-sheet-original.png",
+      "filename": "statistics-overview-banner.webp",
+      "master_filename": "statistics-overview-banner.png",
+      "dimensions": [
+        640,
+        427
+      ],
+      "master_dimensions": [
+        768,
+        512
+      ],
+      "bytes": 17594,
+      "sha256": "13e544beab013c1a6e18ff2d8171fad686faad0a07bf69c5d9ab0a723384f52a",
+      "drive_id": "1ReRWntwIGWkggz01PbcSVS3v2QlgKuvg",
+      "master_drive_id": "1LRnyafw8JV53gPOSYGPxEWIeAAfb-1IM"
+    },
+    {
+      "id": "study-workflow-banner",
+      "screen": "学習手順・復習案内",
+      "category": "banner",
+      "status": "candidate",
+      "quadrant": 3,
+      "source_sheet": "learning-banner-sheet-original.png",
+      "filename": "study-workflow-banner.webp",
+      "master_filename": "study-workflow-banner.png",
+      "dimensions": [
+        640,
+        427
+      ],
+      "master_dimensions": [
+        768,
+        512
+      ],
+      "bytes": 19822,
+      "sha256": "fedb8219c688850faff7f166ec43bc21910c72ec068a271741f29cd55e6f9651",
+      "drive_id": "1CbDkOhCIewcN9pXNRWZ1XVgdtQQH5-uZ",
+      "master_drive_id": "15oeYVmE0mg61XAIgGwYk9dfyc_iW3HPN"
+    },
+    {
+      "id": "goal-banner",
+      "screen": "合格目標・結果画面",
+      "category": "banner",
+      "status": "candidate",
+      "quadrant": 4,
+      "source_sheet": "learning-banner-sheet-original.png",
+      "filename": "goal-banner.webp",
+      "master_filename": "goal-banner.png",
+      "dimensions": [
+        640,
+        427
+      ],
+      "master_dimensions": [
+        768,
+        512
+      ],
+      "bytes": 18734,
+      "sha256": "f3d3bbdb8696f1e4a7def0063a04c1d17b1025f659d1a4cc5a0dfacda6e005d0",
+      "drive_id": "109AqwJcl3rmlEaFNildBraL7T1cwnW7f",
+      "master_drive_id": "1-0wWeYSvY0375gIqTe4uDMQ1POmHUDkV"
+    }
+  ],
+  "handoff": [
+    "既存Driveの概念・公式・達成アイコンとの重複を検知したためalternateの3種は予備扱い。既存素材を上書きしない。",
+    "candidateの5種を優先検討。バナー内の文字は固定画像のため、画面の必須情報はHTMLテキストで別途提供する。グラフは装飾であり教材図として使用しない。",
+    "Driveは原本保管先。実行時にDriveの共有URLを直接画像srcに使わず、採用素材だけを静的アセットへ移す。計算アイコンはinline_previewをそのまま利用可能。",
+    "共有設定は変更せず、実画面・CI・本番統合は未確認。既存UI・問題データは変更なし。",
+    "全18ファイルDrive一覧再取得済み。PNG/WebPはPillow verify、サイズ、軽量版SHA256をローカル確認。"
+  ]
+}

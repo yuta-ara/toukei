@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "worker": "role1-20261212-1954",
+  "theme": "白・淡緑・クリーム、柔らかい立体表現、文字なし",
+  "status": "candidate; UI not wired",
+  "original": {
+    "file": "toukei-study-sheet-v1-original.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1775655,
+    "sha256": "2d00afb864d213f48eac45d2b99386253076012372ac7ba7741f64da0930b4a5",
+    "drive_url": "https://drive.google.com/file/d/1iEn0yOp8bxUoWRTWPdOe8bMXi42P1aOF/view?usp=drivesdk",
+    "crop": "2x2, row-major, each 627px"
+  },
+  "notes": [
+    "Driveは原本保管用。公開配信URLとして使用しない。",
+    "アイコンは data_uri を img.src に設定可能。384px/128px はDriveから取得して必要に応じて静的配信。",
+    "装飾用の図であり統計教材の正確なグラフとして使用しない。",
+    "既存画面・問題・音源は未変更。UI担当は必要に応じて装飾画像にalt=''、意味を持つ画像にaltを使用。"
+  ],
+  "assets": [
+    {
+      "id": "home-study",
+      "screen": "ホーム・学習開始",
+      "alt": "開いた本と統計グラフ",
+      "category": "ui-decoration",
+      "quadrant": "top-left",
+      "illustration": {
+        "file": "toukei-home-study-v1.webp",
+        "width": 384,
+        "height": 384,
+        "bytes": 10348,
+        "sha256": "4786547ad92e9779f2db09c566f70080e44d78c1d3790368e59adbb4bf8de277",
+        "drive_url": "https://drive.google.com/file/d/1CGOzUqD6ZixSAXk1OPtblAEDsuK9457g/view?usp=drivesdk"
+      },
+      "icon": {
+        "file": "toukei-home-study-v1-icon.webp",
+        "width": 128,
+        "height": 128,
+        "bytes": 2088,
+        "sha256": "a07a00e8a94ca6081aeb3519eb6feee94136c28e7092aae2d428b65dbd3d10ee",
+        "drive_url": "https://drive.google.com/file/d/1xjoJuQLlq_h90bouOlcYQtHGHPGCfX12/view?usp=drivesdk"
+      },
+      "embedded": {
+        "width": 64,
+        "height": 64,
+        "bytes": 720,
+        "sha256": "7f9b7ffb5d5599db496704dee7029e6a7ce22070d90c8802147cd02276d10d0e",
+        "mime": "image/webp",
+        "data_uri": "data:image/webp;base64,UklGRsgCAABXRUJQVlA4ILwCAACwDwCdASpAAEAAPrVMoUynI6MiKhM8WOAWiWIAtKOlviq0GbvSJt6eeA01Bst+x126EPQVrrBXvWk+xT/WdoN13kozMOfUVFdvMDQOm/x3qWbR5MsRd/AWdw+eb7SEX2oLW8jrteMjx332i4u2+u02tcg3VKu9OogYBuKsIemHFFVzpz3xAAD+/np16WhSk0N7KWCEyeKwxc5na2qp1BX8xSZvk+6XKmKiHz7F2wDlXYzfAZaT2XEMafymIxCxN4L1QtDWtWb3PZn7k5ydU/OYP41bTBlZ7nfcJ0iDyFgqwsQi9aPM5nRiDn3rpujTl7oUiYoLZJiWI3unW3J4HxJ42Lfmj6qgKn9dnEHNn0H614x0S5yFTt+uSzDn4oHCfEkMl9UGDWffW8ryJnqlsYgl4aayXF7pqCNE2vkkTz33Ha+i3gj3QDER1UTqliAALejCjmzeTGObzPOOenoKxX/qbEvU/YyR2F6or2n725sInQvdkwzdOKoZ0bxQz0wl7heTdv2gx8FE/CLxAnIeM4ZlwgeJOhMlJ5F5EUnBHbLXPU/FUO4HpmXut/hNpuN8xvKoYxomAn51jgCjgf732rB76xXPF8ChMDBt6Jc9g70iYz8ggFLKINgf/mZynn8hX/9TI5u2u++NeEN6TJp7oJyRw5GaWTykbI+fN+cXakNYeERJBr8See4OkkJCXM5Rly0fq72da3oqKoM7xlCijhxyzKA99WugL6UcgRqO3QOtvk5N/p7jGT/KwzG9fEBzrZOLk/rISQdxWGohslJ379xhJ+7Xl2DbMbUQ8Ace4gdfkV0GYmMOdhV2ubJwHmFnX8LtItuckjipFCQASaSsazJNSJL7a0CYzrh+Is0pL3nKMHk7onyNUn936/m9rM/mpC8VqV6RM6kNimb2TNPe2QXKzLZkVY9oc7580AAA"
+      }
+    },
+    {
+      "id": "concept-analysis",
+      "screen": "概念学習",
+      "alt": "散布図と虫眼鏡",
+      "category": "ui-decoration",
+      "quadrant": "top-right",
+      "illustration": {
+        "file": "toukei-concept-analysis-v1.webp",
+        "width": 384,
+        "height": 384,
+        "bytes": 8318,
+        "sha256": "c0e17fbfd2fefe2c16c8fab1641b9cf30779b218b5c4c9a404839a5cbfa26fdf",
+        "drive_url": "https://drive.google.com/file/d/1Yd-camkDJVZDkZTWbvbgrUBqGB16ym2l/view?usp=drivesdk"
+      },
+      "icon": {
+        "file": "toukei-concept-analysis-v1-icon.webp",
+        "width": 128,
+        "height": 128,
+        "bytes": 1630,
+        "sha256": "9be37d13fe1f1cd12bc85741cf76a7914067da813e096257c2c324e2c1fb8a77",
+        "drive_url": "https://drive.google.com/file/d/1IHb5w9daQt_MWRtJtt8W0rxf8SY7lh2v/view?usp=drivesdk"
+      },
+      "embedded": {
+        "width": 64,
+        "height": 64,
+        "bytes": 548,
+        "sha256": "f1a52cfd92cee40c65601295ff6b25dbce1e1f522a917bc6c1c368a282710f9d",
+        "mime": "image/webp",
+        "data_uri": "data:image/webp;base64,UklGRhwCAABXRUJQVlA4IBACAAAQDgCdASpAAEAAPrVMoUynI6MiKhZq6OAWiUAZ8KZHdnPbniDM5V/rMIJ/FWy8ERR/KtwuPtR4aSAV4fphTl+WxRVsUt0WTokaenPxKmCpAVGjYOEkSTDTmcawjTt4kZoNhLv+9bGf/Ig6cUBoXiaSz+2Xbjt+pE6MAP7+k6e1KP4ss4keh9Z5dL9NMplX+/HMmMVw0zhCOsdP7zIoZuyhNCn86UCKnASCM17IRTb1ioViW4GMrUkBFh/elsyf3KOPQBb4/jxlGlkmWoZvYxK3OTec2RT6w79R40Y6aSnurna4XgxfPF4FPRhp8h4BYQgmgPVYHeAX/VQ3bJA0bAnLYSoANY9+ce5pPSG3Og2s7EAhBMYdbNvDZe43N4AcvEkVt4cV3ZCDaS2LGS9Dq6+3Y8mUM+9WnQJv3IoURoRoecYVvlCLEMZSmvxJ2JLlG/SgJ5x4co1TvD4P/FZf+UKsC7zT1KMgsW1RfugP4a+BV1xPFkIOXZbc/3SWlsiifgaET2yTysDyRoBS8K5WcYl+mVbe+GiPg2Ewxfn2VvV3KN8P3TSHVYWaxXUG77g5/hi0vL2acb2/A6zpMERnbQHjADTawe35HA/UxYphTB+UIjExEZjWffFSiubmypn16Vg4bko57/OCqGU8M/ETYVPagXwMysC84ejl3cqCTxBib0jZODcXRT41huNUdtYMAAA="
+      }
+    },
+    {
+      "id": "formula-flashcards",
+      "screen": "公式暗記",
+      "alt": "リング式暗記カード",
+      "category": "ui-decoration",
+      "quadrant": "bottom-left",
+      "illustration": {
+        "file": "toukei-formula-flashcards-v1.webp",
+        "width": 384,
+        "height": 384,
+        "bytes": 6390,
+        "sha256": "869fb8b8af9fe73339b33f9dbbfe35aba3204db682d18d403c6b2734ec369a79",
+        "drive_url": "https://drive.google.com/file/d/1tnOwKZwPWEI9-ds629fxvyoZKc_-cjwb/view?usp=drivesdk"
+      },
+      "icon": {
+        "file": "toukei-formula-flashcards-v1-icon.webp",
+        "width": 128,
+        "height": 128,
+        "bytes": 1232,
+        "sha256": "a30c7c0c23d2c820d96e82223498074e7ae1443f6aed109603bb1f381f0b2f82",
+        "drive_url": "https://drive.google.com/file/d/1sUkIfMqDt8MRxdhhq4K7NZMDvYW_5tuP/view?usp=drivesdk"
+      },
+      "embedded": {
+        "width": 64,
+        "height": 64,
+        "bytes": 444,
+        "sha256": "6d43800ccafb7573e79abf2c9e1af4634a31b3c70a283e9bdf74fb0303ed6ad3",
+        "mime": "image/webp",
+        "data_uri": "data:image/webp;base64,UklGRrQBAABXRUJQVlA4IKgBAACQDACdASpAAEAAPqVCm0mmJCKhNfubMMAUiUAXjAVBaggxQHViZjfN25cTZpjBEMBXQy5ZCmc8k3GIOz79ScRE9BuYA1dajDj/aY+MeHQpCgr15F2Bc9PPgX+Q/NiKKjxwYYoj5OY+C15m8LgAAP799yaBwUQq4jwuVhBLhrIiwulHnz+v7iaRt284sEidIbGLEFX4eukr4IfViIRZ9AB2F56IzuvWRC43GQe6uuIW7YNzWG1iNGgAfNG3uvhPG0qfWSCyH6emRSTvNlgev8S9UQgcqDVXH7PGpqRtcqH53suay/mBKM2flaAm+QbFFvmMME114KoqRC51AEbfmWOYqgHBlFco+/+zUKuBqZMD5kE8TS3vom2l3j/zFqhxvMWnPIFXmnJzQwoDMwNnJ0C79nH2+UdWPjYOujXbZmuKzSM8/vJl3VJ/1yPUL3K+Q+UKf1j4lpDblZoD9LMkvJvFRKPGWbuekQlWAsZNNU34gzmIzYCi7PsYKOj0cBvgKxMmynt9K8QqLpFhnTW1OMw8tV0yMiVb4SmViXYj1hCbS/5gHLIVuAAA"
+      }
+    },
+    {
+      "id": "achievement-trophy",
+      "screen": "学習達成・結果",
+      "alt": "星のトロフィー",
+      "category": "ui-decoration",
+      "quadrant": "bottom-right",
+      "illustration": {
+        "file": "toukei-achievement-trophy-v1.webp",
+        "width": 384,
+        "height": 384,
+        "bytes": 7958,
+        "sha256": "593613579a14aaa824dc7d7e494e62129eec8f059db28d93e6ecdb7bf5bd4a52",
+        "drive_url": "https://drive.google.com/file/d/16z05dasuuNPjNvJDKQanBEB-GPRSxmVW/view?usp=drivesdk"
+      },
+      "icon": {
+        "file": "toukei-achievement-trophy-v1-icon.webp",
+        "width": 128,
+        "height": 128,
+        "bytes": 1680,
+        "sha256": "4d4ebb9e8c6fa4eeb799af259c25458430ddd215bb54f10d0a15c32f5452213e",
+        "drive_url": "https://drive.google.com/file/d/1bq3Nl3D9GSlc_xBqe5KAnSbkGuFpTTF5/view?usp=drivesdk"
+      },
+      "embedded": {
+        "width": 64,
+        "height": 64,
+        "bytes": 630,
+        "sha256": "297f2d46c2bc3e853466fcb2f74e221e2f04b562e52273b63f339c9b31270f64",
+        "mime": "image/webp",
+        "data_uri": "data:image/webp;base64,UklGRm4CAABXRUJQVlA4IGICAACQDgCdASpAAEAAPrVMn0unJCKhrBgLMOAWiWgAwyuEVAPjPYXu/POaa5vQbAA8KH0EefBMHEYCzxTzx2WXfDX0ii6tyWd4PY1zJWkea+N08fFj5UjnmYWE77Y4znizb3t56b+HgPZBpp8YfYgUHAFIA4hSYrz9vAqh5cSAAAD+/sKe9EFEBoWOjBHNQjKrmAb8PSXnHRs7onw+n3iacSNfYoNZGWW8D8exn8yhGt1xxL9Za3Cux6oG2j2hcTCHrRNFd78PCEgOQ+GquwX9P+fNxc80gdgMFecBGAq3Klr4hqxWyGs9Bh3F16dFRrlMCpvLEjusr1B3fH00Ji+rdQ2U5thpMGNvvgHuIgufEApkPyoZzoktIlzaNliutqEb50q8s11meWauyVamH364DZO6X8+Ytf787fpSSuuele6zuXWIq0f/r9BNIG1xBkRu9nPiX2yUvoqwGCL+fUZlQ+So/BFlXBJmWQ2uyI0I0OD57C54Fxoq2qU3xQkAjyaf6HxzhAxPILZzN5iQLPuozrdm9OzFJi3/OmrT1cOVUTzK1m7oAZFZk5G9KKgiUnoQ0Vw7OphIrRB0JS/n1XIBSZvKBF4sqp7kQbLM5G1VE3U/t9uUZf9/NVDatjLjHNaKlf9qv+x+nYVPM+2cnVy2w6LjsWu3p+99qAxf8OFXg251M2WWgnVu/IGo85QYRazgdj2sKfhG2FFNgez7lI2uqECmuYsxKVBV/AudTmLqs/4Otg2AOgAJLjPNTm7LeMRAKXAzJONuH4JjvuW9qxA6x9zioSyx0g49MQ+ZoDWimtUlxgAA"
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "version": "2.0.0",
+  "workId": "role1-20261212-95c2",
+  "baseMain": "684de4c762b614c51fe697ed34bf7dcaebd94d45",
+  "source": "original AI-generated 2x2 sheet; cropped into four equal quadrants; resized with Lanczos and encoded WebP",
+  "original": {
+    "filename": "toukei-study-sheet-v2-95c2-original.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1150234,
+    "sha256": "25c1f543066f92c046bf790ffa085f2f0078e8a9cd5a2a979d924a0a008c7415",
+    "driveUrl": "https://drive.google.com/file/d/10_H016UCW8Y1-gZnLyfFy1ViGaikzEQN/view?usp=drivesdk"
+  },
+  "assets": [
+    {
+      "id": "calculation-practice",
+      "label": "計算練習",
+      "screen": "mode-calculation",
+      "motif": "電卓・鉛筆・用紙",
+      "quadrant": "top-left",
+      "category": "ui-illustration",
+      "theme": "white/mint green, soft rounded 3D, no text",
+      "accessibility": {
+        "decorative": true,
+        "alt": "",
+        "note": "Visible text remains authoritative; chart is decorative and not data."
+      },
+      "illustration": {
+        "filename": "toukei-calculation-practice-v2-95c2.webp",
+        "width": 480,
+        "height": 480,
+        "mime": "image/webp",
+        "bytes": 7334,
+        "sha256": "3faecdfea9900ec9bb8f146df8dd9b0b36d92ee0d40d5d52154a65f74448fbf0",
+        "driveUrl": "https://drive.google.com/file/d/1p_ihQKDiMp0H3C6GQE9JkaJu-zRI2Qgv/view?usp=drivesdk"
+      },
+      "icon": {
+        "filename": "toukei-calculation-practice-v2-95c2-icon.webp",
+        "width": 128,
+        "height": 128,
+        "mime": "image/webp",
+        "bytes": 1272,
+        "sha256": "4238c0a0ea748cc36ba0ee98caa7be49ddb5d88155d98178bd1c1d28fd3733a4",
+        "driveUrl": "https://drive.google.com/file/d/1dwsodF6waVGT4JMIyH7SUghiRNS0yPqT/view?usp=drivesdk",
+        "dataUri": "data:image/webp;base64,UklGRvAEAABXRUJQVlA4IOQEAABwHgCdASqAAIAAPm0ylUckIyIhKZQ6eIANiWUA0TzCvwLrWUfTxuDud4sox+ztcWXc/FdmKGLAwbFvIyzVGUoLvNeNrMeLFraeFRhupwKX4pCTOsTtDcwl0t6SSyw+N+Fj/SYMr13Gaiwqf/jMeUpr10ABn3E/UGHkVMUqo2hpW51Kik37K/ymmr9lvAUa37S+AotsBZ10cVlbw7r/1i69fWvVSE9jNSnagmFGdpD1h8xQ81KLNPnSC/z8uZ5R+549sdl40YnWg9MCN+ZYeFWZVwLfTT2aO7mjSr/CKuJAp2Nhg5ew9psV7XT7XjVO0o2q3ECSWqd2NGLh6gAA/vxK3zdAABZADVx5VfZXM3DrUX/C/QaJA6LMbXDWR9yak7uv+636u+TZ+nLy/0kBd+pn9f+fK8by89T0CIIoUGNiTOaf+lHbBc4/vcuoh3riaaTZhtUDXuQJqE7nvqAmunHV7kBJ7T7Vv4oxKo+HrOr+GImhIrFk8PMTVrrfXJYQAx4e92XJlDn5wrtURNzQm5ZZSuS/t2PKS7GSDQSh5GwHY0NulyjTqfp0JoTvr7UUGMAV6pgHnM2sdCFuCmFV1CI3ZpEbVxvUgMeF9kqBY1f6sPyVQkk/7RY3OmwlVHPuTZ6ag9RZA7qc42pok8qMS98uMZf0aSTXDb97X1vkfz0zsZNMPoact7q+wqstyY5p/CWjIwxTDWiXXLQJUrwazA8KP3it3Iw5xW/stfzEwQckpTONrAHXOnEXVpKhD0sh9av+P0qCDhtyypTg6Cn0IozBFtn/mC9Fn61qzGETa2rWceEhxfYKbCsyEMaBKSD+ABOWZM76sAcEPFCwlq/kLlWKdt+ldEuvnzkiEgYknfEYIOxHrA61S1Z8YhLvfFtjKkuD9IhKGnwdA/thetVlyr+PQ4ejg/4Hhm/uRM09DTwrAajYx22WokrTthci3Dang8ZIJ8JnY/WGcbKK20gfZC8nR9Z0AE3zRd3NA1oCdgArdIAvSDp7C776COFcmtj8/gbe+aoSL1gC0THwq+Vqw2e1A+7K+a5YWThPnHaM2oFbHRSce/HxjS79GD9lc1ijn9FjdV+lJh+8r0jZyBLQQI7i5u2/7hIpu1BUGZcWRti8iWG8Ly1oe0MIgpkM39hcjLPq/shvisELiHzcejafA60ZJCR62JIOrR7eFUo7FokaLML8JlindrMy7FcDwc/NMaACQ+wSndi3yfE4ShyxaH0v8HKwHuF5n7nJ4tISOf/10BH9H6m0ZTHmqxxoKWsBoAqo7+Tgx46Rq35m90tNOVb9rBTmaUkTdcnHFDRjLLvOBnjQpoGN5qni3i+jq6b8rshMFVT2eUqG/9SNgIEUXxqv3jujSqLZFRNwzwWHWuCY7aYuvc+bVHdWmMwcIr+4Y1RuTV4oxciTv99+2CCKEH3pUXsiS0YfYi1295fXN/CQYXqhlB/8KTgKxxhRgy+sdwuuotktCzbQFWMxltndXLu8owDNcq57MdaqI5pIQleV31jP835mfz2YA1EnCDXFFAiACn41FV8hJOiJDW9UgX3sXo1jsThuzt5v9yMDtqIafDiiWXnpgJHmLFfRePsBp9pkvlB/Mkxoaw7SG1CQktvgfiOULdC4wVgwfkFPkxVNm0UXTmAs5mkDp0k2JKXqA+dwAAAA"
+      }
+    },
+    {
+      "id": "review-cards",
+      "label": "復習",
+      "screen": "review-mode-future",
+      "motif": "カード・循環矢印",
+      "quadrant": "top-right",
+      "category": "ui-illustration",
+      "theme": "white/mint green, soft rounded 3D, no text",
+      "accessibility": {
+        "decorative": true,
+        "alt": "",
+        "note": "Visible text remains authoritative; chart is decorative and not data."
+      },
+      "illustration": {
+        "filename": "toukei-review-cards-v2-95c2.webp",
+        "width": 480,
+        "height": 480,
+        "mime": "image/webp",
+        "bytes": 6196,
+        "sha256": "3b73281041abeaca97300e54921f845a78a9d5cef4e1a85f2b791719be65664b",
+        "driveUrl": "https://drive.google.com/file/d/1F48KLezSS7nQtuRPR9GUAmA87s_8RfML/view?usp=drivesdk"
+      },
+      "icon": {
+        "filename": "toukei-review-cards-v2-95c2-icon.webp",
+        "width": 128,
+        "height": 128,
+        "mime": "image/webp",
+        "bytes": 1100,
+        "sha256": "cfc70b77e7fd1158f55cc9c4f6cc6d879c00f925f753e04aa3d2c3ab8fc580c2",
+        "driveUrl": "https://drive.google.com/file/d/1_ANRGEgEE3BZuFfmhQN1kXYjw5QnACGL/view?usp=drivesdk",
+        "dataUri": "data:image/webp;base64,UklGRkQEAABXRUJQVlA4IDgEAACwGwCdASqAAIAAPm02l0ekIyIhJBYLAIANiWMA0xzHXCQBPxhrtwJ5gPNs87vfkt6LYBW+QhsNfkNFptpXR7sTaNpy//BHjpl5DdirhsW7IxNjLY8hczOpggR8yw2Xih7kBbkVsxKwq8Plbq0FBU60gDxDvNPYaulronrif5jHZu3M9pCLsMRpqH5KbgUhvRFpEaeXXa3Ct/yxX8T4z/2NdMwaCjpkBLlSbJepPfs4FAiIR6CNIhNPrywdPPl3v2Y6J7JoTH/6fjfeAUb4EvjdXq0RKRBSOBfKb8fYTGl2J1KtnhEX4AD+++hNXV1DAB9skcN9oLu83DxwPfd4X38bLSIVZEyxQ9jz77gp/IJm56CXhyAI2Z7c9hdn1QHoFofgaL2yqauDgd6VpAHGfHpPa8gEohHHIqGhTJoO6LydPrraicJq7pS9TwrAlTy6bPQoWQVHT4KHV1dS1tC7cK0Ey5dnAJmpS579xxjRokxilqRNu33BZ0QrTHGpf/pneQZXjkEVb6e3Ni6C8k1VnNzSsTqUzy0VNuq8Avfx/MJGVnbc66ep9Z6l08forqTHU8+9A/n6FzYt5vmVwBWsZE+N+dsyveLFeou/RJD7/3ZzhVdiuo/D9KytwTcxwryWvaKw5MPm7W6XxgkkewHc/Zn+x1CbCM+HYl1GZrPTQ/asIeq3CzLxZvxEXjCIAuVWyqGo27Jpw+msEtNguWFao+0RMDpOEx2a6UcgXlVOZZUc+4BJC1cmlGtlfdrxJuRCH0ZnXrusmseLUf4KZVAN01eLbE7OotakAq39giiYc1AbWH/E+LJFhRaHSluN46abxliFuuR1FaL/+cdypYvmjHBJmhXeZ+LC+uWXrKViFLAOoMB8hjtQl+6pk9FhiTx2WOBaDxu0L4fqKnHJNK0ZegLdH/WIW32OgQ/VYk6ca6CMwKNLBKtuRPqJahvAkpxwqcz+rdBBIYjvF9wCRPNK1R26aIaxTZd7Gq367giKNTfEOerIB4R3lkCdT9DT+IBeNNM7TzqxdOf0E3Mbp5TuHK8Y10L5uo9QWgf/UZ+/6hUav8tviuZtyx167gKdWPSK11/hXz98QXncE8Oir6G8BL7D4+LtdALeq/RL4LxqyzVjKfd2+ssLyrRp45VVbabR+yTC4I2n10WQdOgDtUZ7dgIhLWuKvbFtvd8wznIvgx5Zc7wsswAd8NTxOBQ2co73VrhzhUunJVWiTc8wUsKYn9NfbQNMX37Jb5tm+ne+Nn6zMUMskfp5lqtaMcXG/G8I+4PQDCZJloTQYOWluM7uq5dJUEvDRbVHiTS9UWuEu3vWhI3U6ZpH1tgGY+RxO8+kfkAvKYgCL0sfGTtMZoV7kXPZtDgFyR+b8ad7bKkjniaEAjT7u1RMLL1eLqS/+DmqB8iDEnS8y4evNQxJaoO+Z05emtKIhjAAAAA="
+      }
+    },
+    {
+      "id": "study-progress",
+      "label": "学習進捗",
+      "screen": "progress-summary",
+      "motif": "成長する棒グラフと若葉",
+      "quadrant": "bottom-left",
+      "category": "ui-illustration",
+      "theme": "white/mint green, soft rounded 3D, no text",
+      "accessibility": {
+        "decorative": true,
+        "alt": "",
+        "note": "Visible text remains authoritative; chart is decorative and not data."
+      },
+      "illustration": {
+        "filename": "toukei-study-progress-v2-95c2.webp",
+        "width": 480,
+        "height": 480,
+        "mime": "image/webp",
+        "bytes": 4480,
+        "sha256": "7e6e5937b1e78aa3bff14443632651a49542f44fb045eb3b9021199b87f3fd3f",
+        "driveUrl": "https://drive.google.com/file/d/1XZbeGRXSv328xjPznNswNqnFuZx0yxuB/view?usp=drivesdk"
+      },
+      "icon": {
+        "filename": "toukei-study-progress-v2-95c2-icon.webp",
+        "width": 128,
+        "height": 128,
+        "mime": "image/webp",
+        "bytes": 886,
+        "sha256": "5ffabdb15031d1d2e19482c8fe3e63e96a6d2bc93c9095f5241236ef5c6df7bc",
+        "driveUrl": "https://drive.google.com/file/d/1uJgmvxqVkGNHRihJHkqDgYeRFl-wCGql/view?usp=drivesdk",
+        "dataUri": "data:image/webp;base64,UklGRm4DAABXRUJQVlA4IGIDAACQFgCdASqAAIAAPm0ylUekIyShKZNp8JANiWUA0hmgid7cLnU9OI3oMsCyfRXqwe8jT1lZqUQyymI+mnjV3rEopeW7PVVSQxKiwR3IAwKhDvOH8Q5C+TVHlPP+muhWoH9JMYfzaC37sC4pqS42uz2bhn2cxuMNtiyE9o4zcnLlf0GeytZ4I0pSJ3nW514Nx0j/C6uukTiC3A6MfkLtMC4WQ5tOBGUVirLf0ZxPeo/zEEwP43WrmYZ0f1PP5oAA/vxK8fcS59gKHZYrYfSKxi3E1wMOCQNXsEhyfCfENDMhRUd7HR2dUkZU6szdAs7L1uqr/6z/NjaqDpbyFv0RO0zymiOVV4Fm8oQ9fOImtHcPhKhSdwvpSdZi/yB/zNwe4hAjBCMw2/zc93bCtr4w74YLVyCcbcGIHhUKYXiy/ftpL+nJmfyftCRcifnWnW1qu/9xkj83OEy/KZqZNSzhGt52XIu7orOUN90IlQjFrJfHHIqmXRHSGTEH6yU3ITVgcimwRY075kRTWgDeiRmNFnuKYcTXwdiZqzkaouLVc8+N+hIXF4q2ic630svTwJ98hqjAzqMGp5jBwsbAh8XK3+8I76LVZKc9VdcpfZZCbirBG9Pra8HFR6g8fFl55WTVxrxTYmbP/1/2enR1MvfM9B5lfWLP+ie6dNm4sWRcM9hHqxeY4R8+/xaA+tM7Sun5wWwLwtPFjOP/aCWoVUdmQSyTykMPwuE3G4kCfeaEV7qAAbMOUAZqfsYlCRZDqgJuj09y8JXuRgxD8zCH/nPIf5ch4JdFEtDnTk6rYK/C4TTq4u19PurgBlY6VEGsggwSiJTiXrd/XIod3OdBT1fOT2NxZKHhoA4pbVZW55H/yJCKBf/M6x2x/u5s0gFqPld65qdCWEXK/PtoWkEpaD+oyr9s9uBnrBcGWlD0fSBWT1RGbQ/YTdAo/gRi7sYOc0wmpN1Zt0PGNgqa7FaUi2uvtzXocO52T42HbK2dZFyZIUjGie3GzK57N9BVAYOGkGF45y1MWgUlkFkbKyYVgTpHvi4NNONJ4PkGPD+rQctGEGL5coP1f6WMznOCgIGt60WhkJSroUDfaR4dUZH5Dzpg8WYiUNJXUkwCGi3XPWSLJZ///8HQx50JhJHnxwFoOqAWYoAAAA=="
+      }
+    },
+    {
+      "id": "empty-search",
+      "label": "検索結果なし",
+      "screen": "empty-filter-result",
+      "motif": "虫眼鏡と空のトレイ",
+      "quadrant": "bottom-right",
+      "category": "empty-state",
+      "theme": "white/mint green, soft rounded 3D, no text",
+      "accessibility": {
+        "decorative": true,
+        "alt": "",
+        "note": "Visible text remains authoritative; chart is decorative and not data."
+      },
+      "illustration": {
+        "filename": "toukei-empty-search-v2-95c2.webp",
+        "width": 480,
+        "height": 480,
+        "mime": "image/webp",
+        "bytes": 5462,
+        "sha256": "1ee34e83dbf8cf8e4aab357047919f9b47714c3ae3ab7dca4e3e6167dde69013",
+        "driveUrl": "https://drive.google.com/file/d/1h35S1LM9pPAhXW6TU4wH13QM56Puz1jI/view?usp=drivesdk"
+      },
+      "icon": {
+        "filename": "toukei-empty-search-v2-95c2-icon.webp",
+        "width": 128,
+        "height": 128,
+        "mime": "image/webp",
+        "bytes": 984,
+        "sha256": "63212748d565fe498c221064d4941dca5e944884b43bd0c17159af6203be523f",
+        "driveUrl": "https://drive.google.com/file/d/1yikGjlKX4VF-N5vFh-tUIeAz-tmYDNXa/view?usp=drivesdk",
+        "dataUri": "data:image/webp;base64,UklGRtADAABXRUJQVlA4IMQDAADQFgCdASqAAIAAPm0ylUekIqIhJxN64IANiWUA0ecE0p10QYzbxc8BpvO8+sCMBNrOG/lxh7FcgQQLwPf27nJkQb6tl58wR1+mxay/8FMAVU2w1+9ClBel9jk49l5pOAQaCLb9sIRX6uomp4dh2WL0DBTt+Fz7F2A7Gp2YtqvD2ilGlQEBxFGhD+gYBgvheKWvpRPAkFBPxpMwVtfKMTb2gYSikR230YWsWzRnN2kZ8Ye+nrdkYERzT7MTsFC6EAD+/Ervt/AUJCSkHo+2KvzSWLSDUKQdkoYjq3RfD/Urhbr4lEB85RPSP4m+nytVhSXFZXXABAoNsYOmdhkYh8A/+fa8j6W25HKwF6e5VjlRPe0tBSu3qWdtngh3LsTlDJwWlv03wfRS5ulMboZfeXAPWmlDVVOem7q/qw/KfGuZQv7k/ZtO8Up5th0/fW40c8vQtf8nWyJef/EQEJq6Tg9oVaTZHvNKHMWmr5bRpNs0URVndNlA4E9Y3gry5CWXdR0262HUqQd4bbL8q+FX9ENSlxUFv0NTn4AjVzmYfZWE73y4YFwRHxkzh2zqV9YIotaBowvXXafQ69JAToN/fdp9JlWfAD6xPHA8n2bD0HtudU89jZEDSCFLHubqTWKzBet4tnrp32pA6d9ja9Yf5Og7acR+6jxcMP5KGnytpqMKWuLkO22k2SKzIMOsv7Fg6LMA0Z3nbTxHvqGZtfM0mSvJtCQ6aQkg9LspzNjF2d84tf0V86TgUiIYjwFGsH4jfuEw7AOtDnwJwJL2Vezk0VF81GnUz3v96/kMk8VWv+voQdV+YGNOq6iuFAJWxJWWm6Bf8Y1KcwWICplQHiwL127Oa4e5Ti50b1wbG87wCZ/vgCEdrhtkXTMMrzW9kUOx9oSdjUeUle34Vdk16wZkGEEaY+ErDL3gOmndeEu3lOKUc4CbwvxiMQ+bIwOnTzOm4sFWcmDK+GCTo96O5V8J0Q5tBaL15VTsCjURnKjiOMwRGln5DXhOdVUftZtrs460iXN5tviH1QFf+x1iT5ENuKQb/KUAVJ5XTgTk0myFur/XvWXUUXLC3JliHw6tERbgAYe8cWSTJtjb+jNG3TpmJhLfAZfNPfB08Cl8b7gFoddhHPxvdK4QcBvln6vF1k8ZK2eOKK5dDhT76L4Zt1Ctv/nxIoxxN6WvvFmI15gcyv0v6B/7pzNPDux5EFcxwL1NqiIyL4fTPBhrA2OplmEhbIq1mk4cSwmKLW4WhwZXtmX06iG6siHOxrhpG2RTa36mnSAAAAAA"
+      }
+    }
+  ],
+  "usage": "Fetch manifest; use assets[].icon.dataUri as img src with alt='' and explicit width/height. Larger Drive images are source assets only; do not hotlink private Drive URLs from production. Copy into app static asset directory if needed. Review-mode and persistent progress are proposed UI placements, not implemented features. Existing files untouched.",
+  "verification": {
+    "localDecode": "pass for all nine files",
+    "driveUpload": "nine confirmed via listing",
+    "iconByteComparison": "four icons retrieved from Drive and identical to locally encoded files",
+    "browser": "not tested",
+    "main": "not merged",
+    "sharing": "Existing Drive permissions preserved; public access not verified"
+  }
+}
