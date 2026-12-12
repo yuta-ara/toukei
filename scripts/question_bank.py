@@ -104,12 +104,41 @@ def by_id(rows):
         out[q["id"]] = q
     return out
 
-def check_bank(rows, baseline, reviews, previous=None):
+def load_retired():
+    rows = []
+    for p in sorted((ROOT / "data/archive").glob("retired-*.json")):
+        rows.extend(read(p))
+    return rows
+
+def valid_retirement(q, reviews):
+    records = reviews.get((q["id"], digest(q)), [])
+    return bool(records) and all(
+        r.get("verdict") in ("rejected", "hold")
+        and isinstance(r.get("blockers"), list) and bool(r["blockers"])
+        and all(isinstance(r.get(k), str) and r[k].strip()
+                for k in ("generator", "reviewer", "source", "reason", "revision_plan"))
+        and r["generator"].strip().casefold() != r["reviewer"].strip().casefold()
+        for r in records
+    )
+
+def check_bank(rows, baseline, reviews, previous=None, retired=()):
     errors = []
     existing = by_id(baseline)
     current = by_id(rows)
-    required = set(existing) | (set(by_id(previous)) if previous is not None else set())
-    errors.extend(f"removed existing id: {i}" for i in sorted(required - set(current)))
+    prior = by_id(previous) if previous is not None else {}
+    required = set(existing) | set(prior)
+    archived = by_id(retired)
+    allowed = set()
+    for ident, q in archived.items():
+        if ident in current:
+            errors.append(f"active and retired id: {ident}")
+        if ident not in existing or q != existing[ident] or (ident in prior and q != prior[ident]):
+            errors.append(f"retirement must preserve exact legacy original: {ident}")
+        elif not valid_retirement(q, reviews):
+            errors.append(f"retirement missing valid rejection/hold: {ident}")
+        else:
+            allowed.add(ident)
+    errors.extend(f"removed existing id: {i}" for i in sorted(required - set(current) - allowed))
     seen = defaultdict(list)
     unchanged = {i for i, q in current.items() if i in existing and q == existing[i]}
     for ident, q in current.items():
@@ -117,6 +146,8 @@ def check_bank(rows, baseline, reviews, previous=None):
             errors.append(f"{ident}: invalid question")
             continue
         seen[normalized(q["question"])].append(ident)
+        if (ident, digest(q)) in reviews and not approved(q, reviews):
+            errors.append(f"{ident}: active question has non-approved review")
         if ident not in unchanged:
             errors.extend(f"{ident}: {s}" for s in schema(q))
             if not approved(q, reviews):
@@ -204,14 +235,15 @@ def main():
     rows = read(BANK)
     baseline = git_bank(BASELINE)
     reviews = load_reviews()
+    retired = load_retired()
     if a.command == "check":
-        errors = check_bank(rows, baseline, reviews, git_bank(a.base) if a.base else None)
+        errors = check_bank(rows, baseline, reviews, git_bank(a.base) if a.base else None, retired)
         if errors:
             print("\n".join(errors), file=sys.stderr)
             return 1
         report(rows, baseline, reviews)
         return 0
-    errors = check_bank(rows, baseline, reviews)
+    errors = check_bank(rows, baseline, reviews, retired=retired)
     if errors:
         raise ValueError("existing bank invalid: " + "; ".join(errors))
     candidates = [q for p in a.files for q in read(p)]
@@ -219,7 +251,7 @@ def main():
     for ident, reason in skipped:
         print(f"SKIP {ident}: {reason}")
     result = rows + additions
-    errors = check_bank(result, baseline, reviews, rows)
+    errors = check_bank(result, baseline, reviews, rows, retired)
     if errors:
         raise ValueError("; ".join(errors))
     print(f"{'APPLY' if a.apply else 'DRY RUN'}: add={len(additions)} skip={len(skipped)}")
