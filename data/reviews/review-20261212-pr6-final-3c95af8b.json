@@ -1,0 +1,146 @@
+[
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0181",
+    "question_sha256": "c3b69347e6bf1bc31b2ca5b74bbd2932b85441ece272577d9a2b67b757a9ba72",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : 個別iid再標本化は時点順序・ラグ共分散を再現しない。弱定常系列の平均分散にはγ(k)が寄与する。依存条件に応じブロック法等。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : 時系列依存を破壊する理由とブロック法の対策が対応。公式p2計算手法・時系列。#8-0146は手法名の再生で本問はiid抽出の失敗理由、学習目的を区別。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。本番STAT-0094は基本操作、STAT-COVP1-20261212-0090は最大値の問題。時間依存とブロック法は別学習目的。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0186",
+    "question_sha256": "cade26d96366d66d344c59654cabc3d8da1ed65500001007998e9b0d972eae46",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 13,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : c>0ならsign(c d_i)=sign(d_i)、零差も保持。符号検定の正差数などの統計量は不変。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : 正の倍率で正負と零が不変という明確な理由、符号検定の尺度不変性を問う。公式p1ノンパラメトリック法の基礎。STAT-AR1-20261212-085の零差除外とは異なる。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。正倍率による符号保存、零差除外の定義とは異なる。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0187",
+    "question_sha256": "b24a559dae503bb745681eb977bd86dd8bfc0243dda53834d572341c961f01e1",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : 反例: 前後(1,3)と(10,11)、元の差2>1。狭義増加変換expではexp(3)−exp(1)<exp(11)−exp(10)。符号のみ不変。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : 対応差の絶対順位と元観測の順位を区別し非線形変換で符号だけ保存と説明。公式p1符号付き順位検定。STAT-AR1-20261212-087は独立群の元順位の不変性で異なる。例(1,3),(10,11)をexp変換すれば逆転。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。対応差の絶対順位と元観測順位の区別。現行本番STAT-0359は順位検定の一般定義。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0190",
+    "question_sha256": "d59eb94df172ca59a5d6339d0ca47b7f07627365bffe0a2cd98ad38d29faceb4",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : 順位Rをn+1−Rに置換すると共分散が負に、標準偏差不変。n≥2で非定数順位の相関は−r。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : 同順位なしの逆順位の負線形変換という根拠が明確。公式p1順位相関。STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0062は完全逆順の相関値で本問は一般相関の符号変換。n≥2明示は改善案。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。逆順位による符号反転は一般の順位相関の変換。完全逆順の相関値とは異なる。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0193",
+    "question_sha256": "73f65b2e823a480a45ffcc95df2d80a0a42655a12f5567178581898438c88301",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : 連続ハザードHに対しS=e^(−H)の比S(H=2)/S(H=1)=e^−2/e^−1=e^−1。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : H=2の時点を分子、H=1の時点を分母と読む自然な順序。式と差1から倍率を説明。公式p1生存関数/p2比例ハザードの補助。STAT-COVP1-20261212-0095は一時点のS、STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0162は関係式、こちらは二時点の比。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。本番STAT-0202は一定ハザードで一時点の生存率と平均寿命、本問は二時点比。LaTeX区切りと指数の波括弧を静的確認、計算形式妥当。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0196",
+    "question_sha256": "5fa0099943b9ef9760feeec49dd75897837ba04f2e963eddd039bc665251cfda",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : 欠測指標Rが観測済み部署Dに依存しP(R|D)が一定でなければMCARのRと全データの独立条件に反する。MARかMNARかは別途。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : 観測済み部署に依存する具体状況からMCAR否定を問う。公式p2欠測メカニズム。STAT-JP-BULK-0197は定義、STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0171はMARの十分条件を明示した識別で本問はMCAR否定のみ。MAR断定を避ける。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。本番STAT-0229はMCAR/MARの定義比較。本問は観測部署への依存からMCARを否定し、MARとは断定しない。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0197",
+    "question_sha256": "5c117905e6ca8b54d37487dac47ea123c10c250d3280f7370403b442fffcfba6",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 13,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : 例えば線形補間は端点を結ぶため真の瞬間ジャンプやピークを消し得る。補間法一般で必ず消えるとは言わず『し得る』で正しい。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : 前後値補間の滑らかさ仮定と急変平滑化のリスクが対応。公式p2補完法・時系列。STAT-JP-APPLIED-2-20261212-015は移動平均で欠測補間とは別。線形補間を例示するとさらによい。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。補間の急変平滑化リスクは移動平均による平滑化一般と区別。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0199",
+    "question_sha256": "8798000cf83ad9f6356205c9e4a3dfeefceb71951c6b95b6f3479a3c665dd413",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1226-3c95af8b-2d17-49c4-ae61-743b80ce2fa9",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学担当 math-20261212-1217-52d91b0e-278c-4b90-8df5-d0af2bf29de8 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643298268 : 旧完全ケース集合C、新変数観測集合Dなら新完全ケースC∩D⊆C。同一母集団・同一行集合で件数は非増加。。独立教材担当 qa-20261212-1221-7e5c138b-51a2-4c42-b756-39e6c2bf19d3-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643368181 : 同一対象集合に変数を追加したとき完全ケース集合が包含関係で非増加と説明。公式p2削除法。STAT-JP-APPLIED-P1-20261212-087は分析ごとの変数組変更による標本数変動で、こちらは追加に限定した単調性。。両工程は別コンテキスト・生成者と異なる。2027年準1級範囲、旧hold時の未完了項目を独立両証跡で補完。最終担当は候補blobと内容SHA-256実計算9/9一致・main有効レビュー423件に相反記録なし・本番173問との近傍比較を実施。同一行集合で変数追加時の集合包含。変数組を変更する一般のケースと異なる。 旧hold原文はdata/archive/review-history/pr6-hold-3c95af8b.jsonに保存、旧PR原本も保持。候補全件再取得は呼出上限で未完、独立QAの全26ファイル比較を再利用。MathJax実表示未実施、統合時にIssue #13へ記録。",
+    "revision_plan": "不要（統合前に最新mainと候補・証跡の再照合、CI確認）"
+  }
+]
