@@ -1,0 +1,128 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0203",
+    "question_sha256": "d475db11e86f18807c0eebf1442a5d70700b1bbe31cae2745e6bf53fcee92416",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-i",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1639-1ec7e4b9-aac2-4715-831a-930b50a71ac4-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587955：μの信用区間は母数に関する区間で、Yの予測分布にはσ²が加わる。例えばμが既知に近づいてもYは変動する。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647687101：JP-20261212-0057の分布の定義に対し区間の誤用を見抜く。正規観測ノイズの寄与を説明。。公式範囲、関連候補意味比較、静的LaTeX検査、独立SHA一致。既存43レビュー＋追加#80の対象ID相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0204",
+    "question_sha256": "b829b5002e34269ea2c1bec3737426f48cad94fa86c09f1e1b330f4576438b36",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-i",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1639-1ec7e4b9-aac2-4715-831a-930b50a71ac4-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587955：v→0ならVar(Y|D)=σ²+v→σ²>0（非退化正規観測）。推定の不確実性と観測ノイズは異なる。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647687101：v→0という極限で観測ノイズが消えないことを問う。0203の区間選択とは学習目的が違う。。公式範囲、関連候補意味比較、静的LaTeX検査、独立SHA一致。既存43レビュー＋追加#80の対象ID相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0205",
+    "question_sha256": "7c43b1e31f33982bc06e98c2e6b459efe760423887a49cbcfecf14444ea101d3",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-i",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1639-1ec7e4b9-aac2-4715-831a-930b50a71ac4-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587955：Beta(2,2)密度6p(1−p)、Beta(1,1)密度1。p→0で前者→0。十分に0に近い領域で前者が小さい。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647687101：事前密度p(1-p)の端点での形状解釈。ベータ事後更新とは別。。公式範囲、関連候補意味比較、静的LaTeX検査、独立SHA一致。既存43レビュー＋追加#80の対象ID相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0207",
+    "question_sha256": "335a433240b81cfea1bb7c2ec9b1aebd08b3710b7eed45cbd43c7e0d757a6fc2",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-i",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1639-1ec7e4b9-aac2-4715-831a-930b50a71ac4-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587955：同じ尤度Lに対しπ_jを変え、事後∝Lπ_jの要約を比較する事前感度分析である。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647687101：同じ尤度で事前選択を変える手法を問う。0206のモデル診断一般と区別。。公式範囲、関連候補意味比較、静的LaTeX検査、独立SHA一致。既存43レビュー＋追加#80の対象ID相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0210",
+    "question_sha256": "8b873cb0c2c51a19f1807afd08370894ad84b52aecd5becbc12ed9f8ede9aaef",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-i",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1639-1ec7e4b9-aac2-4715-831a-930b50a71ac4-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587955：相関ρ≠0の二変量正規では同時密度は周辺の積ではない。独立周辺生成では共分散0になり目標を再現しない。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647687101：独立性の定義（AP-GP1-002）に対しGibbsの代わりに周辺独立抽出する誤用を識別。。公式範囲、関連候補意味比較、静的LaTeX検査、独立SHA一致。既存43レビュー＋追加#80の対象ID相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0211",
+    "question_sha256": "75c2d4f055533a98a2fcda882211212f53c35b8078e71e0966b601fcf1817d56",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-i",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1639-1ec7e4b9-aac2-4715-831a-930b50a71ac4-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587955：条件付き目標π_iを不変にするMH遷移（受理確率min(1,π_i(y)q(x|y)/(π_i(x)q(y|x)))）を用いるMetropolis-within-Gibbs。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647687101：条件付き目標を不変にするMH更新という実装選択。公式準1級MCMCの応用でありGibbs定義とは別。。公式範囲、関連候補意味比較、静的LaTeX検査、独立SHA一致。既存43レビュー＋追加#80の対象ID相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0214",
+    "question_sha256": "37011177eb9e9b94267157c94e29c674c8df5dbe2a88c0f797ed884bc50ea92c",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1637-6d8b932e-i",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1639-1ec7e4b9-aac2-4715-831a-930b50a71ac4-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647587955：同一生成器を同一seedで各反復に初期化すると同じ列、同じ試行設計なら結果も同じ。独立反復とみなせない。 独立教材 qa-20261212-1637-6d8b932e-8a51-45bb-a70f-091ce8b4fe22-c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647687101：各反復で同一生成器を初期化すると列を再利用する誤り。0213の再現性とは異なる独立性の問題。同一実装・同一初期化という通常の前提で読む。。公式範囲、関連候補意味比較、静的LaTeX検査、独立SHA一致。既存43レビュー＋追加#80の対象ID相反なし。",
+    "revision_plan": "不要"
+  }
+]
