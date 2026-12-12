@@ -1,0 +1,146 @@
+[
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0173",
+    "question_sha256": "cf98dbc491bcf22786100d8f99f9933ad3bc55b91b31521027fac3003b2145ee",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 14,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: E[Y|Z=1]−E[Y|Z=0] は割付のITT。実処置Xの群差ではない。無作為化により割付因果効果を識別。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: 勧奨割付と実受領を区別する独自目的。無作為化の割付を保つという理由あり。STAT-ae04d9be-0198は弱いIVの影響で別。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645985812 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0174",
+    "question_sha256": "8139b180e18934bb6aba4424cd166fe4e54a2fe7a78c74a0e649a1f473fae674",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: 除外制約 Y(z,x)=Y(x)。Z→Y のXを通らない因果経路なし。原答一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: 操作変数の除外制約を具体的な勧奨設定から選択。処置を通らない経路が禁止と解説。0173のITTや既存の弱いIVとは別目的。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645985812 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0175",
+    "question_sha256": "50bdaaec899dd0d33692247fd61cdf79e31646283b42e7a95a148921553c24fe",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 14,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: Wald比=ITT_Y/ITT_X=2/(1/2)=4。逆算4×0.5=2、分母非零。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: 結果平均差を受領率差で割るWald比の短い代表計算。2/0.5=4を独立数理証跡で確認。弱いIVの一般論とは別目的。因果解釈を問わないのでLATEの仮定は不要。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645985812 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0177",
+    "question_sha256": "dd0eb2d9a262fb4ac6b4e77b55687474563fcaebbb1a26b7dc9ca426734f5c47",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: 唯一の経路 X←A→M←B→Y でMはcollider、無条件d-separation。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: 唯一の長い経路をDAGから読み取り無条件の遮断を判断。合流点で閉じる理由あり。既存0199は条件付け後の選択バイアス、0179は複数条件付け。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645985812 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0179",
+    "question_sha256": "0fb973429cd9778ec25212b4d6523dbe6ae8492c2d067dfd7b748cdccc4b2e0d",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: Mを固定してもAは非colliderなのでA固定で唯一の経路を遮断。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: 合流点を固定して開いた経路を別の非合流点の固定で遮断する複数条件の判定。0177の無条件判定や既存0199と別の学習目的。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645985812 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0182",
+    "question_sha256": "43df473c0ee8b1b4e815722d36306fe3afb8535abc9219ad760c5680021c5997",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: 上記構造式代入でY=(5−6)X+3ε_M+ε_Y、総効果−1。解説の加法・交互作用なしと一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: 直接と間接の和として総効果を求める短い代表計算。解説で加法・交互作用なしを明示し、5+(-6)=-1。901-0125の係数積とは別目的。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645986537 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0184",
+    "question_sha256": "bc9996224090065930dfb825fcc747c5918f72dab92bb7c4fd6caa35f14d1db9",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: 反例：直接+100、間接−100なら総0でも両経路は強い。原答一致。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: 総効果が小さいことと各経路が弱いことを区別。正負の経路が相殺し得る理由を解説。0182の数値計算とは別の誤解防止。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645986537 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a904-79cd-4f12-955e-814906ba142e-0185",
+    "question_sha256": "def064b97ce14423f7d711465cc3d58bed48acdea5a3d9c485a9c2d95cb4d884",
+    "source": "data/staging/batch-20261212-76b0a904-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-d",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1240-4bd9b05e-27fc-4ab8-82f1-914852b7a0d5-c: X←U→MはUが非colliderで未条件付け、開いている。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643673912 。独立教材担当 qa-20261212-1458-73a1c4e6-9b25-4f70-8d1b-a9c2e6f83d51-c: X←U→Mという開いた交絡経路を特定する具体的グラフ判定。901-0121は追加交絡のないグラフでの識別理由、901-0122はM-Y間の遮断変数。 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7645986537 。同一blob d75010f78e240aff56f870f333a1b6bc95c6e6c6、SHA実計算18/18一致、公式準1級2027-01-01範囲表p2、main/候補の有効記録照合で相反なし。最新本番308件で枠内、静的LaTeX確認。実表示と統合CIは統合担当。",
+    "revision_plan": "不要"
+  }
+]
