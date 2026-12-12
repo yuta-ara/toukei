@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0081",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰の最小二乗傾きを、中心化平方和 \\(S_{xx}=\\sum_i(x_i-\\bar x)^2>0\\) と積和 \\(S_{xy}=\\sum_i(x_i-\\bar x)(y_i-\\bar y)\\) で表せ。",
+    "answer": "\\(\\hat b=\\frac{S_{xy}}{S_{xx}}\\)",
+    "explanation": "残差平方和を最小化すると得られる。説明変数にばらつきがないと傾きは識別できない。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0082",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰で最小二乗傾き \\(\\hat b\\) と両変数の標本平均を用いて切片を表せ。",
+    "answer": "\\(\\hat a=\\bar y-\\hat b\\bar x\\)",
+    "explanation": "回帰直線は標本平均の点を通る。切片は説明変数が0のときの予測値。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0083",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "切片付き単回帰の傾きをPearson相関 \\(r\\) と正の標本標準偏差 \\(s_x,s_y\\) で表せ。",
+    "answer": "\\(\\hat b=r\\frac{s_y}{s_x}\\)",
+    "explanation": "共分散を説明変数の分散で割る式と等価。傾きは測定単位に依存するが相関は無次元。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0084",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "観測値 \\(y_i\\) と回帰による適合値 \\(\\hat y_i\\) から残差を表せ。",
+    "answer": "\\(e_i=y_i-\\hat y_i\\)",
+    "explanation": "観測値から予測値を引く。正の残差はモデルの過小予測を意味する。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/最小二乗法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0085",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "最小二乗法",
+    "type": "formula",
+    "question": "観測値 \\(y_i\\) と適合値 \\(\\hat y_i\\) を使い、残差平方和SSEを表せ。",
+    "answer": "\\(SSE=\\sum_i(y_i-\\hat y_i)^2\\)",
+    "explanation": "最小二乗法が最小化する目的関数。残差を単純に足すと正負が打ち消し合う。",
+    "tags": [
+      "最小二乗法",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/最小二乗法",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0086",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰で全平方和 \\(SST>0\\) と残差平方和 \\(SSE\\) から決定係数を表せ。",
+    "answer": "\\(R^2=1-\\frac{SSE}{SST}\\)",
+    "explanation": "平均のみのモデルに比べ減少した残差平方和の割合。切片付き標本内OLSなら0以上1以下となる。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0087",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗単回帰で説明変数・目的変数とも分散が正とする。Pearson標本相関 \\(r\\) を使い決定係数を表せ。",
+    "answer": "\\(R^2=r^2\\)",
+    "explanation": "単回帰では説明平方和の比が相関の二乗に一致する。一般の重回帰で個別相関の二乗にはならない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0088",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "決定係数",
+    "type": "formula",
+    "question": "切片付き最小二乗回帰の標本サイズ \\(n\\)、説明変数の個数 \\(p\\)（切片を除き \\(n>p+1\\)）、決定係数 \\(R^2\\) から自由度調整済み決定係数を表せ。",
+    "answer": "\\(\\bar R^2=1-(1-R^2)\\frac{n-1}{n-p-1}\\)",
+    "explanation": "全平方和と残差平方和をそれぞれの自由度で割って比較する。説明変数追加で必ず上がるとは限らない。",
+    "tags": [
+      "決定係数",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/決定係数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0089",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "正規・独立・等分散誤差を仮定する切片付き単回帰で \\(n>2\\) のとき、残差平方和から誤差分散の不偏推定量を表せ。",
+    "answer": "\\(s_e^2=\\frac{SSE}{n-2}\\)",
+    "explanation": "説明変数が非定数で切片と傾きの二母数を推定するため残差自由度は \\(n-2\\)。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0090",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "固定説明変数・独立等分散誤差の切片付き単回帰で \\(S_{xx}>0\\) と残差標準偏差 \\(s_e\\) から傾きの推定標準誤差を表せ。",
+    "answer": "\\(\\widehat{\\operatorname{SE}}(\\hat b)=\\frac{s_e}{\\sqrt{S_{xx}}}\\)",
+    "explanation": "説明変数の中心化平方和が大きいほど傾きは精密に推定しやすい。残差自由度は \\(n-2\\)。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0091",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "単回帰",
+    "type": "formula",
+    "question": "正規独立等分散誤差の切片付き単回帰で、傾きが \\(\\beta_0\\) という帰無仮説のt統計量を推定傾き \\(\\hat b\\) とその推定標準誤差で表せ。",
+    "answer": "\\(T=\\frac{\\hat b-\\beta_0}{\\widehat{\\operatorname{SE}}(\\hat b)}\\)",
+    "explanation": "説明変数が非定数で \\(n>2\\) のとき帰無仮説下の自由度は \\(n-2\\)。傾き推定の不確実性を考慮する。",
+    "tags": [
+      "単回帰",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/単回帰",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0092",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "実験計画",
+    "type": "formula",
+    "question": "一元配置分散分析で群 \\(j\\) のサイズ \\(n_j\\)、平均 \\(\\bar y_j\\)、全平均 \\(\\bar y\\) から群間平方和を表せ。",
+    "answer": "\\(SS_B=\\sum_{j=1}^k n_j(\\bar y_j-\\bar y)^2\\)",
+    "explanation": "各群平均の全平均からのずれを群サイズで重み付けする。全平均は全観測値の平均。",
+    "tags": [
+      "実験計画",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/実験計画",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0093",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "実験計画",
+    "type": "formula",
+    "question": "一元配置分散分析の群 \\(j\\) の観測値 \\(y_{ij}\\)、群平均 \\(\\bar y_j\\) から群内平方和を表せ。",
+    "answer": "\\(SS_W=\\sum_{j=1}^k\\sum_{i=1}^{n_j}(y_{ij}-\\bar y_j)^2\\)",
+    "explanation": "各観測値の所属群平均からのずれを二乗して合計する。群間変動を含まない。",
+    "tags": [
+      "実験計画",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/実験計画",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0094",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "実験計画",
+    "type": "formula",
+    "question": "独立正規等分散誤差を仮定する一元配置分散分析で、\\(k\\ge2\\) 群、総数 \\(N>k\\) の群間・群内平方和からF統計量を表せ。",
+    "answer": "\\(F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}\\)",
+    "explanation": "各平方和を自由度で割ってから比を取る。全群平均が等しい帰無仮説下ではF分布に従う。",
+    "tags": [
+      "実験計画",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/実験計画",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0095",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "時系列",
+    "type": "formula",
+    "question": "前期の正の水準 \\(y_{t-1}\\) と当期水準 \\(y_t\\) による前期比成長率を小数で表せ。",
+    "answer": "\\(g_t=\\frac{y_t-y_{t-1}}{y_{t-1}}\\)",
+    "explanation": "増加分を前期水準で割る。百分率表示ではさらに100を掛ける。",
+    "tags": [
+      "時系列",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/時系列",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0096",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "時系列",
+    "type": "formula",
+    "question": "正の基準時点水準 \\(y_0\\) を100とした時点 \\(t\\) の指数を表せ。",
+    "answer": "\\(I_t=100\\frac{y_t}{y_0}\\)",
+    "explanation": "基準時点との比を100倍した無次元の指標。変化率そのものではない。",
+    "tags": [
+      "時系列",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/時系列",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0097",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "時系列",
+    "type": "formula",
+    "question": "各期の正の成長倍率 \\(r_1,\\ldots,r_m\\) の幾何平均を表せ（\\(m\\ge1\\)）。",
+    "answer": "\\(\\left(\\prod_{i=1}^m r_i\\right)^{1/m}\\)",
+    "explanation": "複利的な倍率の平均で、同じ期間の累積倍率を再現する。平均成長率はこの値から1を引く。",
+    "tags": [
+      "時系列",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/時系列",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0098",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "時系列",
+    "type": "formula",
+    "question": "時点 \\(t\\) の直近 \\(m\\ge1\\) 個の観測値による後方単純移動平均を表せ（必要な観測値は存在する）。",
+    "answer": "\\(M_t=\\frac1m\\sum_{j=0}^{m-1}y_{t-j}\\)",
+    "explanation": "直近の窓内を同じ重みで平均して短期変動を平滑化する。中心化移動平均とは時点の対応が異なる。",
+    "tags": [
+      "時系列",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/時系列",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0099",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "標本抽出",
+    "type": "formula",
+    "question": "層 \\(h\\) の母集団サイズ \\(N_h\\)、標本平均 \\(\\bar x_h\\) がある。各層から単純無作為抽出したとき、全母平均の層化推定量を表せ。",
+    "answer": "\\(\\hat\\mu=\\frac{\\sum_h N_h\\bar x_h}{\\sum_h N_h}\\)",
+    "explanation": "層の母集団構成比で重み付けする。各層から同数抽出しても単純平均ではない。",
+    "tags": [
+      "標本抽出",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/標本抽出",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0100",
+    "grade": "2級",
+    "category": "回帰と調査",
+    "subcategory": "標本抽出",
+    "type": "formula",
+    "question": "サイズ \\(N>1\\) の有限母集団から \\(1\\le n\\le N\\) 個を単純無作為非復元抽出する。母分散を分母 \\(N-1\\) の \\(S^2\\) としたとき、標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar X)=\\left(1-\\frac nN\\right)\\frac{S^2}{n}\\)",
+    "explanation": "非復元抽出の有限母集団修正を含む。全数抽出なら分散はゼロ。",
+    "tags": [
+      "標本抽出",
+      "公式暗記"
+    ],
+    "family_id": "回帰と調査/標本抽出",
+    "variant": "direct",
+    "difficulty": "standard"
+  }
+]
