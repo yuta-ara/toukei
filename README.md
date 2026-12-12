@@ -10,9 +10,9 @@
 - `data/reviews/`：独立レビュー記録（問題内容のSHA-256と評価）。
 - `data/approved/`、`data/rejected/`、`data/archive/`：必要に応じて候補の合格・不合格・統合済み原本を保存。判定の正本はレビュー記録。
 - `textbook/topics.json`、`textbook/GUIDELINES.md`：教科書の目次・執筆方針。
-- `AGENTS.md`：全AI共通の作業規約。詳細は [マネージャー指示書 v3.0](docs/manager-policy.md) と [運用ガイド](docs/question-workflow.md)。
+- `AGENTS.md`：全AI共通の作業規約。詳細は [マネージャー指示書 v3.1](docs/manager-policy.md) と [運用ガイド](docs/question-workflow.md)。
 
-生成 → 独立数理レビュー → 独立教材監査 → マネージャー枠確認 → 単一の統合担当による本番反映。共通実行プロンプトで通常作業が包括委任された場合、工程間の追加確認は不要。レビューは10〜20問の小範囲で独立二役を並行し、競合時は別範囲へ移る。管理台帳は [Issue #13](https://github.com/yuta-ara/toukei/issues/13)。品質ゲートと本番統合の単一担当は維持する。生成担当は固有のファイルとブランチで原則200問ずつ作業する。未審査ファイルだけのPRは本番データ変更とは区別する。
+生成 → 独立数理レビュー・独立教材監査（並行可能）→ 正式照合・枠確認 → 単一の統合担当による本番反映。共通実行プロンプトで通常作業が包括委任された場合、工程間の追加確認は不要。レビューは10〜20問の小範囲で独立二役を並行し、競合時は別範囲へ移る。管理台帳は [Issue #13](https://github.com/yuta-ara/toukei/issues/13)。品質ゲートと本番統合の単一担当は維持する。数理40%、教材40%、承認・統合15%、公式生成5%に集中。10〜20問は保存単位であって1回の作業上限ではない。データのみの変更は静的LaTeX検査・CI成功を必須とし実表示は記録付きで後追い可。生成担当は固有のファイルとブランチで原則200問ずつ作業する。未審査ファイルだけのPRは本番データ変更とは区別する。
 
 ## 問題仕様
 一問一答。回答は短く、解説は定義・理由・具体例・前提・誤解を丁寧に説明する。LaTeXはインライン区切りを使い、JSONで正しくエスケープする。
@@ -26,7 +26,7 @@ python -m unittest discover -s scripts -p 'test_*.py'
 python scripts/question_bank.py check
 python scripts/question_bank.py lint data/staging/batch-EXAMPLE.json
 python scripts/question_bank.py integrate data/staging/batch-EXAMPLE.json
-# dry-runの結果確認後、統合指示を受けた担当のみ：
+# dry-runまたは同等検査後、包括委任済みの統合担当のみ：
 python scripts/question_bank.py integrate data/staging/batch-EXAMPLE.json --apply
 ```
 移行時点の既存359問は監査PR #10で審査済み。新規追加・内容変更には独立レビュー記録が必須。既存IDと履歴を保持する。過去の分類は再審査なしに変更しない。
