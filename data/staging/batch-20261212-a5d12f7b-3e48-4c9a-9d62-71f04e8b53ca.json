@@ -1698,5 +1698,1705 @@
     "family_id": "記述統計/比率",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0101",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "条件付き期待値",
+    "type": "concept",
+    "question": "Xの関数g(X)と条件付き平均からの残差 \\(Y-E[Y\\mid X]\\) の積の期待値は？",
+    "answer": "0。ただし必要な積が可積分。",
+    "explanation": "Xで条件付けすると残差の平均が0で、g(X)は既知なので積の条件付き平均も0。",
+    "tags": [
+      "確率分布",
+      "条件付き期待値"
+    ],
+    "family_id": "確率分布/条件付き期待値",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0102",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "条件付き分散",
+    "type": "concept",
+    "question": "集団内の分散が0でも混合した全体の分散が正になる場合は？",
+    "answer": "集団ごとの平均が異なる場合。",
+    "explanation": "各群内にばらつきがなくても群間平均の変動が全分散に加わる。",
+    "tags": [
+      "確率分布",
+      "条件付き分散"
+    ],
+    "family_id": "確率分布/条件付き分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0103",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "同時分布",
+    "type": "concept",
+    "question": "離散二変数の同時確率表で対角セル以外が0なら、同じ値のラベルを用いる二変数はどんな関係か。",
+    "answer": "ほとんど確実に等しい。",
+    "explanation": "異なる値の組の確率が全て0だからである。",
+    "tags": [
+      "確率分布",
+      "同時分布"
+    ],
+    "family_id": "確率分布/同時分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0104",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "多変量正規分布",
+    "type": "concept",
+    "question": "正規ベクトルの一部の成分だけを抜き出すと分布族は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "成分選択は線形変換であり、多変量正規分布の線形変換は正規分布になる。",
+    "tags": [
+      "確率分布",
+      "多変量正規分布"
+    ],
+    "family_id": "確率分布/多変量正規分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0105",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "ベータ分布",
+    "type": "concept",
+    "question": "ベータ分布の形状aが1、bが2の場合、密度が高いのは0側か1側か。",
+    "answer": "0側。",
+    "explanation": "密度は \\(1-x\\) に比例し、xの増加に伴い低下する。",
+    "tags": [
+      "確率分布",
+      "ベータ分布"
+    ],
+    "family_id": "確率分布/ベータ分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0106",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "ガンマ分布",
+    "type": "concept",
+    "question": "独立で共通尺度のガンマ変数を合計するとき、尺度は足し合わせるか。",
+    "answer": "足さず共通尺度を維持する。",
+    "explanation": "合計の形状母数が加算され、尺度は共通のままとなる。",
+    "tags": [
+      "確率分布",
+      "ガンマ分布"
+    ],
+    "family_id": "確率分布/ガンマ分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0107",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "calculation",
+    "question": "指数寿命の時間単位を時間から分に変えると故障率の数値は何倍か。",
+    "answer": "60分の1。",
+    "explanation": "単位時間が短くなるため、毎時の率を毎分に換算する。",
+    "tags": [
+      "確率分布",
+      "指数分布"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0108",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "ワイブル分布",
+    "type": "concept",
+    "question": "ワイブル寿命モデルで形状が1なら累積ハザードは時間に対してどんな形か。",
+    "answer": "原点を通る直線。",
+    "explanation": "ハザードが一定となる指数分布の特殊例なので累積ハザードは時間に比例する。",
+    "tags": [
+      "確率分布",
+      "ワイブル分布"
+    ],
+    "family_id": "確率分布/ワイブル分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0109",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "変数変換",
+    "type": "concept",
+    "question": "Xの密度を平行移動してY=X+cにした場合、密度の最大の高さは変わるか。",
+    "answer": "変わらない。",
+    "explanation": "横軸の移動だけで、密度の形と面積は同一。",
+    "tags": [
+      "確率分布",
+      "変数変換"
+    ],
+    "family_id": "確率分布/変数変換",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0110",
+    "grade": "準1級",
+    "category": "確率分布",
+    "subcategory": "混合分布",
+    "type": "concept",
+    "question": "二つの分布を混ぜる重みが0と1の場合、結果はどんな分布か。",
+    "answer": "重み1の成分分布そのもの。",
+    "explanation": "重み0の成分は確率密度や質量に寄与しない。",
+    "tags": [
+      "確率分布",
+      "混合分布"
+    ],
+    "family_id": "確率分布/混合分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0111",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度",
+    "type": "concept",
+    "question": "対数尤度を最大化する代わりに負の対数尤度を最小化することは同等か。",
+    "answer": "同等。",
+    "explanation": "符号を反転すると値の大小関係が逆になるので最適点は同じ。",
+    "tags": [
+      "統計的推測",
+      "尤度"
+    ],
+    "family_id": "統計的推測/尤度",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0112",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "最尤推定",
+    "type": "concept",
+    "question": "微分可能な尤度でスコアが0の点を見つければ必ず最尤推定値か。",
+    "answer": "必ずではない。",
+    "explanation": "極小点や鞍点も停留点となる。境界と他の候補も比較する。",
+    "tags": [
+      "統計的推測",
+      "最尤推定"
+    ],
+    "family_id": "統計的推測/最尤推定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0113",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "モーメント法",
+    "type": "concept",
+    "question": "母平均と母分散を推定する際、第一原点モーメントと第二中心モーメントの違いは？",
+    "answer": "前者は位置、後者は平均からの散らばり。",
+    "explanation": "後者は平均を引いた偏差の二乗の期待値である。",
+    "tags": [
+      "統計的推測",
+      "モーメント法"
+    ],
+    "family_id": "統計的推測/モーメント法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0114",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "十分統計量",
+    "type": "concept",
+    "question": "ベルヌーイ標本で成功数が等しい二系列は同じpに対する尤度が等しいか。",
+    "answer": "等しい。",
+    "explanation": "独立同分布なら尤度は成功数と失敗数だけで決まる。",
+    "tags": [
+      "統計的推測",
+      "十分統計量"
+    ],
+    "family_id": "統計的推測/十分統計量",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0115",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "平均二乗誤差",
+    "type": "concept",
+    "question": "二つの推定量の偏りが等しいならMSEの比較は何の比較になるか。",
+    "answer": "分散。",
+    "explanation": "MSEは分散と偏りの二乗の和であり、後者が同じなら前者の大小で決まる。",
+    "tags": [
+      "統計的推測",
+      "平均二乗誤差"
+    ],
+    "family_id": "統計的推測/平均二乗誤差",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0116",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "一致性",
+    "type": "concept",
+    "question": "標本数が増えると偏りも分散も0へ収束する推定量のMSEは？",
+    "answer": "0へ収束する。",
+    "explanation": "MSEの二つの非負成分が両方0に近づく。",
+    "tags": [
+      "統計的推測",
+      "一致性"
+    ],
+    "family_id": "統計的推測/一致性",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0117",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "concept",
+    "question": "同じ母数に対する互いに独立な観測の情報量が加算できる理由は？",
+    "answer": "スコアが和となり交差項の期待値が0になる。",
+    "explanation": "正則条件で各スコアの平均0と独立性を使う。",
+    "tags": [
+      "統計的推測",
+      "フィッシャー情報量"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0118",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "クラメール・ラオの下限",
+    "type": "concept",
+    "question": "独立同分布の一観測あたり情報量Iが正なら、n観測での不偏推定分散の下限は？",
+    "answer": "\\(1/(nI)\\)。",
+    "explanation": "正則条件のもとで情報量がn倍となるため下限はn分の1。",
+    "tags": [
+      "統計的推測",
+      "クラメール・ラオの下限"
+    ],
+    "family_id": "統計的推測/クラメール・ラオの下限",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0119",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "デルタ法",
+    "type": "concept",
+    "question": "変換関数が母数付近で急峻な場合、同じ母数推定誤差が変換後に及ぼす影響は？",
+    "answer": "大きくなりやすい。",
+    "explanation": "一次デルタ法では導関数の絶対値が標準誤差の倍率になる。",
+    "tags": [
+      "統計的推測",
+      "デルタ法"
+    ],
+    "family_id": "統計的推測/デルタ法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0120",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "尤度比検定",
+    "type": "concept",
+    "question": "尤度比検定で制約なしモデルと制約付きモデルが実質的に同じなら、有効な自由度差をパラメータ数だけで数えてよいか。",
+    "answer": "よくない。",
+    "explanation": "識別可能な独立制約の数を考える必要があり、冗長な制約は自由度を増やさない。",
+    "tags": [
+      "統計的推測",
+      "尤度比検定"
+    ],
+    "family_id": "統計的推測/尤度比検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0121",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "ワルド検定",
+    "type": "concept",
+    "question": "ワルド検定では一般に帰無値と何の差を標準化するか。",
+    "answer": "制約なし推定値。",
+    "explanation": "推定された母数と帰無仮説の母数との差を推定標準誤差で測る。",
+    "tags": [
+      "統計的推測",
+      "ワルド検定"
+    ],
+    "family_id": "統計的推測/ワルド検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0122",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "スコア検定",
+    "type": "concept",
+    "question": "スコア検定が制約なしモデルの最尤推定を必ずしも必要としない理由は？",
+    "answer": "帰無制約下の尤度の傾きを利用するため。",
+    "explanation": "帰無値から離れる方向への改善可能性を局所的に評価する。",
+    "tags": [
+      "統計的推測",
+      "スコア検定"
+    ],
+    "family_id": "統計的推測/スコア検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0123",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "区間推定",
+    "type": "concept",
+    "question": "母数の信頼領域が二次元の場合、各座標の95%区間を掛け合わせた矩形は同時95%を保証するか。",
+    "answer": "保証しない。",
+    "explanation": "各区間の周辺被覆率と両方同時に覆う確率は異なる。",
+    "tags": [
+      "統計的推測",
+      "区間推定"
+    ],
+    "family_id": "統計的推測/区間推定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0124",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "検定理論",
+    "type": "concept",
+    "question": "帰無仮説が複数の母数値を含む場合、検定のサイズはどのように定義されるか。",
+    "answer": "帰無仮説内の棄却確率の上限。",
+    "explanation": "複合帰無仮説では真の母数ごとに誤棄却率が異なり得る。",
+    "tags": [
+      "統計的推測",
+      "検定理論"
+    ],
+    "family_id": "統計的推測/検定理論",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0125",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "多重検定",
+    "type": "concept",
+    "question": "Bonferroni法で検定ごとに異なる有意水準を割り振ることは可能か。",
+    "answer": "可能。",
+    "explanation": "各水準の合計を全体の許容誤り率以下にすれば和事象の上界を制御できる。",
+    "tags": [
+      "統計的推測",
+      "多重検定"
+    ],
+    "family_id": "統計的推測/多重検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0126",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "多重検定",
+    "type": "concept",
+    "question": "偽発見率を制御する方法は一度も偽陽性を出さないことを保証するか。",
+    "answer": "保証しない。",
+    "explanation": "偽発見割合の期待値を制御するので、少数の誤棄却は起こり得る。",
+    "tags": [
+      "統計的推測",
+      "多重検定"
+    ],
+    "family_id": "統計的推測/多重検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0127",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "推定量",
+    "type": "concept",
+    "question": "推定量の分散を比較するとき推定対象が異なる二つをそのまま比較できるか。",
+    "answer": "適切でない。",
+    "explanation": "単位や母数の意味が違えば分散の大小も直接比較できない。",
+    "tags": [
+      "統計的推測",
+      "推定量"
+    ],
+    "family_id": "統計的推測/推定量",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0128",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "漸近理論",
+    "type": "concept",
+    "question": "標本平均の漸近正規近似が成立する場合、標本数を倍にすると標準化した誤差の極限分布も変わるか。",
+    "answer": "変わらない。",
+    "explanation": "標本数の平方根で適切に標準化すれば同じ極限分布へ収束する。",
+    "tags": [
+      "統計的推測",
+      "漸近理論"
+    ],
+    "family_id": "統計的推測/漸近理論",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0129",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "情報量",
+    "type": "concept",
+    "question": "母数推定に無関係な定数を対数尤度に足してもスコアは変わるか。",
+    "answer": "変わらない。",
+    "explanation": "母数による微分で定数が消える。",
+    "tags": [
+      "統計的推測",
+      "情報量"
+    ],
+    "family_id": "統計的推測/情報量",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0130",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "識別可能性",
+    "type": "concept",
+    "question": "二つの異なる母数が全く同じ観測分布を与える場合、標本数を増やすだけでどちらが真か区別できるか。",
+    "answer": "できない。",
+    "explanation": "観測分布が同じならデータによる識別情報がない。",
+    "tags": [
+      "統計的推測",
+      "識別可能性"
+    ],
+    "family_id": "統計的推測/識別可能性",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0131",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "重回帰",
+    "type": "concept",
+    "question": "説明変数の一部を直交する座標系に変換しても、同じ列空間を張るならOLSの残差は？",
+    "answer": "変わらない。",
+    "explanation": "目的変数を同じ列空間に射影するので当てはめ値と残差が一致する。",
+    "tags": [
+      "回帰分析",
+      "重回帰"
+    ],
+    "family_id": "回帰分析/重回帰",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0132",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "重回帰",
+    "type": "concept",
+    "question": "説明変数が標準化されていても目的変数を標準化していなければ係数は無次元か。",
+    "answer": "一般に無次元ではない。",
+    "explanation": "説明変数が無次元でも応答の単位が係数に残る。",
+    "tags": [
+      "回帰分析",
+      "重回帰"
+    ],
+    "family_id": "回帰分析/重回帰",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0133",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ダミー変数",
+    "type": "concept",
+    "question": "基準カテゴリと比較したいカテゴリの平均差に関する回帰係数を求める際、基準を変更すると係数は変わるか。",
+    "answer": "変わり得る。",
+    "explanation": "比較対象が変わるので係数の意味が変わるが、予測平均は維持できる。",
+    "tags": [
+      "回帰分析",
+      "ダミー変数"
+    ],
+    "family_id": "回帰分析/ダミー変数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0134",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "交互作用",
+    "type": "concept",
+    "question": "連続変数XとZの交互作用を含む回帰でZを中心化する利点は？",
+    "answer": "Xの主効果を平均的なZでの傾きとして解釈できる。",
+    "explanation": "中心化後のZ=0が元のZの平均に対応する。",
+    "tags": [
+      "回帰分析",
+      "交互作用"
+    ],
+    "family_id": "回帰分析/交互作用",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0135",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "回帰診断",
+    "type": "concept",
+    "question": "通常のOLSでレバレッジが1の観測点は、誤差分散が正でも残差の分散がいくらか。",
+    "answer": "0。",
+    "explanation": "等分散誤差なら残差分散は \\(\\sigma^2(1-h_{ii})\\) である。",
+    "tags": [
+      "回帰分析",
+      "回帰診断"
+    ],
+    "family_id": "回帰分析/回帰診断",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0136",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "一般化最小二乗法",
+    "type": "concept",
+    "question": "誤差の共分散行列が単位行列の正の定数倍ならGLS推定は何に一致するか。",
+    "answer": "通常のOLS。",
+    "explanation": "逆共分散による重みが共通定数倍となり最小化点を変えない。",
+    "tags": [
+      "回帰分析",
+      "一般化最小二乗法"
+    ],
+    "family_id": "回帰分析/一般化最小二乗法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0137",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ロジスティック回帰",
+    "type": "concept",
+    "question": "ロジスティック回帰の予測確率0.5の境界は線形予測子がいくつの場所か。",
+    "answer": "0。",
+    "explanation": "逆ロジットは線形予測子0で0.5になる。",
+    "tags": [
+      "回帰分析",
+      "ロジスティック回帰"
+    ],
+    "family_id": "回帰分析/ロジスティック回帰",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0138",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "ポアソン回帰",
+    "type": "concept",
+    "question": "ポアソン回帰で条件付き平均より条件付き分散が大幅に大きいデータに何を疑うか。",
+    "answer": "過分散。",
+    "explanation": "ポアソンモデルの平均と分散が等しい仮定に適合しない可能性がある。",
+    "tags": [
+      "回帰分析",
+      "ポアソン回帰"
+    ],
+    "family_id": "回帰分析/ポアソン回帰",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0139",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "モデル選択",
+    "type": "concept",
+    "question": "AICとBICで同じモデルが常に選ばれるか。",
+    "answer": "限らない。",
+    "explanation": "パラメータ数に対する罰則が異なるため、適合度と複雑さの折り合いが異なる。",
+    "tags": [
+      "回帰分析",
+      "モデル選択"
+    ],
+    "family_id": "回帰分析/モデル選択",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0140",
+    "grade": "準1級",
+    "category": "回帰分析",
+    "subcategory": "正則化",
+    "type": "concept",
+    "question": "L1罰則で切片も罰する設定にすると、応答の原点の変更によって推定傾きが変化し得るか。",
+    "answer": "変化し得る。",
+    "explanation": "切片の罰則が原点に依存するので、通常の切片非罰則とは性質が異なる。",
+    "tags": [
+      "回帰分析",
+      "正則化"
+    ],
+    "family_id": "回帰分析/正則化",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0141",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "全変数を中心化せず原点周りの二次モーメント行列をPCAに使うと通常の共分散PCAと同じか。",
+    "answer": "一般に異なる。",
+    "explanation": "原点からの位置の影響が入り、平均周りの変動だけを分析することにならない。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0142",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "固有ベクトルの符号がソフトごとに異なる場合、主成分分析の結果が間違いとは限らない理由は？",
+    "answer": "符号反転も同じ固有方向を表すため。",
+    "explanation": "得点と負荷量を同時に反転すれば分散や再構成結果は不変。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0143",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分分析",
+    "type": "concept",
+    "question": "全変数が標準化済みでも個々の主成分得点の分散は必ず1か。",
+    "answer": "必ずではない。",
+    "explanation": "各成分得点の分散は相関行列の固有値であり、変数間相関に応じて異なる。",
+    "tags": [
+      "多変量解析",
+      "主成分分析"
+    ],
+    "family_id": "多変量解析/主成分分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0144",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "concept",
+    "question": "二つの観測項目に同じ因子が正負逆の負荷を持つ場合、その共通因子は両項目の相関にどの方向の寄与をするか。",
+    "answer": "負の方向。",
+    "explanation": "負荷量の積が負となるため。その他の因子の寄与によって全体の符号は変わり得る。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0145",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "concept",
+    "question": "独自分散が大きい項目を共通因子だけで精密に予測できるか。",
+    "answer": "一般には難しい。",
+    "explanation": "項目固有のばらつきが共通因子により説明されない。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0146",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "判別分析",
+    "type": "concept",
+    "question": "事前クラス確率が同じ二群で各群の尤度が等しい観測点の事後クラス確率は？",
+    "answer": "それぞれ0.5。",
+    "explanation": "ベイズ更新で事前重みと尤度が両群で同じになる。",
+    "tags": [
+      "多変量解析",
+      "判別分析"
+    ],
+    "family_id": "多変量解析/判別分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0147",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "concept",
+    "question": "k平均法で一つのクラスタに観測が全く割り当てられない場合、中心の通常の更新式は計算できるか。",
+    "answer": "できない。",
+    "explanation": "空集合の平均は定義できないので中心の再初期化などが必要。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0148",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "クラスター分析",
+    "type": "concept",
+    "question": "クラスタの数値ラベル1と2を交換しても分類結果は同じか。",
+    "answer": "同じ。",
+    "explanation": "群への所属の分割が同じなら番号自体に大小や意味はない。",
+    "tags": [
+      "多変量解析",
+      "クラスター分析"
+    ],
+    "family_id": "多変量解析/クラスター分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0149",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "正準相関分析",
+    "type": "concept",
+    "question": "同じ二組の変数について第2正準相関が第1正準相関より大きくなるか。",
+    "answer": "通常の順序付けではならない。",
+    "explanation": "第1は最大の相関を与え、第2は追加制約下の最大値である。",
+    "tags": [
+      "多変量解析",
+      "正準相関分析"
+    ],
+    "family_id": "多変量解析/正準相関分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0150",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "多次元尺度法",
+    "type": "concept",
+    "question": "距離だけを用いて配置した二次元点を鏡映しても元の距離は保存されるか。",
+    "answer": "保存される。",
+    "explanation": "鏡映は直交変換でありユークリッド距離を変えない。",
+    "tags": [
+      "多変量解析",
+      "多次元尺度法"
+    ],
+    "family_id": "多変量解析/多次元尺度法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0151",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "群ごとに異なる定数を足した場合、群内平方和は変化するか。",
+    "answer": "変化しない。",
+    "explanation": "各群内の観測と群平均が同じ量だけ移動するため偏差が不変。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0152",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "群間平方和は群ごとの標本数を無視して群平均のばらつきを計算するか。",
+    "answer": "無視しない。",
+    "explanation": "各群平均との差の二乗に群標本数を掛けて合計する。",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0153",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "分散分析",
+    "type": "concept",
+    "question": "通常の一元配置ANOVAで全観測数Nと群数kを固定したとき、群内自由度は？",
+    "answer": "N−k。",
+    "explanation": "各群で平均を一つずつ推定するためk個の自由度を使う。",
+    "tags": [
+      "実験計画",
+      "分散分析"
+    ],
+    "family_id": "実験計画/分散分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0154",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "交互作用",
+    "type": "concept",
+    "question": "交互作用図で線が交差しなくても交互作用が存在する場合はあるか。",
+    "answer": "ある。",
+    "explanation": "交互作用は傾きの違いであり、交差は必須ではない。",
+    "tags": [
+      "実験計画",
+      "交互作用"
+    ],
+    "family_id": "実験計画/交互作用",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0155",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "直交計画",
+    "type": "concept",
+    "question": "完全二水準要因計画で各因子列の+1と−1の個数が等しい場合、切片列と因子列は直交するか。",
+    "answer": "直交する。",
+    "explanation": "全て1の切片列との内積は因子列の符号和0になる。",
+    "tags": [
+      "実験計画",
+      "直交計画"
+    ],
+    "family_id": "実験計画/直交計画",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0156",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "ブロック計画",
+    "type": "concept",
+    "question": "同じ処置を特定ブロックにしか割り当てない設計で何が問題になり得るか。",
+    "answer": "処置とブロック効果の交絡。",
+    "explanation": "処置が異なるとブロックも変わるため差の由来を分けにくい。",
+    "tags": [
+      "実験計画",
+      "ブロック計画"
+    ],
+    "family_id": "実験計画/ブロック計画",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0157",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "多重比較",
+    "type": "concept",
+    "question": "全ペア比較で群数が増えると比較数は群数に比例するだけか。",
+    "answer": "比例より速く増える。",
+    "explanation": "k群のペア数は \\(k(k-1)/2\\) である。",
+    "tags": [
+      "実験計画",
+      "多重比較"
+    ],
+    "family_id": "実験計画/多重比較",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0158",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "反復測定",
+    "type": "concept",
+    "question": "前後測定の差を分析する際、被験者固有の加法的な効果はどうなるか。",
+    "answer": "差を取ることで相殺される。",
+    "explanation": "同じ個人の両測定に共通の定数が入ると差から消える。",
+    "tags": [
+      "実験計画",
+      "反復測定"
+    ],
+    "family_id": "実験計画/反復測定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0159",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "実験計画",
+    "type": "concept",
+    "question": "実験装置一台で処置を割り付け、装置内のセンサーを10個測定した場合、独立な割付単位は何か。",
+    "answer": "装置。",
+    "explanation": "処置が装置単位で決まるためセンサー数を独立な処置反復数とはみなせない。",
+    "tags": [
+      "実験計画",
+      "実験計画"
+    ],
+    "family_id": "実験計画/実験計画",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0160",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "無作為化",
+    "type": "concept",
+    "question": "ランダム割付に成功すれば有限標本で全共変量の群平均が厳密に一致するか。",
+    "answer": "一致する保証はない。",
+    "explanation": "割付の確率的性質によって平均的に偏りを抑えるが、偶然の不均衡は起こる。",
+    "tags": [
+      "実験計画",
+      "無作為化"
+    ],
+    "family_id": "実験計画/無作為化",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0161",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "弱定常性",
+    "type": "concept",
+    "question": "弱定常系列を時間方向に一定数だけずらすと平均と自己共分散は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "定義上それらは時点そのものに依存せず、ラグだけに依存する。",
+    "tags": [
+      "時系列",
+      "弱定常性"
+    ],
+    "family_id": "時系列/弱定常性",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0162",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "自己相関",
+    "type": "concept",
+    "question": "系列の符号を全時点で反転すると自己相関の符号も反転するか。",
+    "answer": "反転しない。",
+    "explanation": "共分散の二つの偏差が両方反転し、積は変化しない。",
+    "tags": [
+      "時系列",
+      "自己相関"
+    ],
+    "family_id": "時系列/自己相関",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0163",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "白色雑音",
+    "type": "concept",
+    "question": "非正規の無相関な白色雑音で各時点が必ず独立とはいえるか。",
+    "answer": "いえない。",
+    "explanation": "無相関は線形依存がない性質であり独立より弱い。",
+    "tags": [
+      "時系列",
+      "白色雑音"
+    ],
+    "family_id": "時系列/白色雑音",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0164",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "concept",
+    "question": "定常AR(1)でイノベーションの分散を増やし係数を固定すると自己相関は変わるか。",
+    "answer": "理論上変わらない。",
+    "explanation": "自己相関は係数のべき乗であり、分散の倍率は正規化で消える。",
+    "tags": [
+      "時系列",
+      "ARモデル"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0165",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "concept",
+    "question": "MA(1)で移動平均係数を0にすると何が残るか。",
+    "answer": "白色雑音と定数平均。",
+    "explanation": "過去のイノベーション項がなくなる。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0166",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARMAモデル",
+    "type": "concept",
+    "question": "ARMA(0,0)はどんなモデルか。",
+    "answer": "白色雑音モデル。",
+    "explanation": "過去の系列値と過去の雑音の項がどちらもない。",
+    "tags": [
+      "時系列",
+      "ARMAモデル"
+    ],
+    "family_id": "時系列/ARMAモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0167",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "差分",
+    "type": "concept",
+    "question": "二次トレンドを一階差分すると一般にトレンドの次数はどうなるか。",
+    "answer": "一次になる。",
+    "explanation": "隣接する二次多項式の差で最高次の二次項が相殺される。",
+    "tags": [
+      "時系列",
+      "差分"
+    ],
+    "family_id": "時系列/差分",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0168",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "季節性",
+    "type": "concept",
+    "question": "年間季節性を持つ四半期系列で季節ラグとして最初に考える値は？",
+    "answer": "4。",
+    "explanation": "一年が4四半期に対応するため同じ季節位置は4時点離れる。",
+    "tags": [
+      "時系列",
+      "季節性"
+    ],
+    "family_id": "時系列/季節性",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0169",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "時系列予測",
+    "type": "concept",
+    "question": "予測評価で一歩先予測と十二歩先予測の誤差を混ぜる問題は？",
+    "answer": "予測難易度が異なる。",
+    "explanation": "予測ホライズンごとに不確実性や利用可能情報が違うため分けて評価する。",
+    "tags": [
+      "時系列",
+      "時系列予測"
+    ],
+    "family_id": "時系列/時系列予測",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0170",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "スペクトル分析",
+    "type": "concept",
+    "question": "一定の周期が非常に強い系列のスペクトルにはどのような特徴が出るか。",
+    "answer": "その周期に対応する周波数付近にピーク。",
+    "explanation": "規則的な振動の変動が特定周波数に集中する。",
+    "tags": [
+      "時系列",
+      "スペクトル分析"
+    ],
+    "family_id": "時系列/スペクトル分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0171",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前分布",
+    "type": "concept",
+    "question": "点仮説に正の事前確率を与えたい場合、連続な事前密度だけで十分か。",
+    "answer": "十分でない。",
+    "explanation": "連続分布の一点の確率は0なので点質量などを設定する。",
+    "tags": [
+      "ベイズ統計",
+      "事前分布"
+    ],
+    "family_id": "ベイズ統計/事前分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0172",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後分布",
+    "type": "concept",
+    "question": "事後分布を平均一つだけで保存すると次のベイズ更新に必要な情報は一般に残るか。",
+    "answer": "残らない。",
+    "explanation": "事後の分散や分布形状が次の事前分布として必要になる。",
+    "tags": [
+      "ベイズ統計",
+      "事後分布"
+    ],
+    "family_id": "ベイズ統計/事後分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0173",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "concept",
+    "question": "共役事前分布を選べば観測モデルの妥当性も保証されるか。",
+    "answer": "保証されない。",
+    "explanation": "計算上の便利さを示す性質であり、データ生成過程への適合とは別問題。",
+    "tags": [
+      "ベイズ統計",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0174",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ベータ二項共役",
+    "type": "concept",
+    "question": "ベータ事前分布で失敗だけを観測した場合、成功確率の事後平均はどちらに動くか。",
+    "answer": "低くなる。",
+    "explanation": "成功側の形状母数は不変、失敗側の形状母数が増え分母が大きくなる。",
+    "tags": [
+      "ベイズ統計",
+      "ベータ二項共役"
+    ],
+    "family_id": "ベイズ統計/ベータ二項共役",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0175",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "信用区間",
+    "type": "concept",
+    "question": "事後分布が連続一様なら最高事後密度領域を一意に選べるか。",
+    "answer": "一般に選べない。",
+    "explanation": "密度が一定なので同じ確率質量を持つ領域間で密度の優劣がない。",
+    "tags": [
+      "ベイズ統計",
+      "信用区間"
+    ],
+    "family_id": "ベイズ統計/信用区間",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0176",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "階層ベイズ",
+    "type": "concept",
+    "question": "グループ間で共通の上位母数を学習する際、他グループのデータも一つのグループの推定に影響し得るか。",
+    "answer": "影響し得る。",
+    "explanation": "他グループが上位分布を更新し、共通分布を通じて情報を共有する。",
+    "tags": [
+      "ベイズ統計",
+      "階層ベイズ"
+    ],
+    "family_id": "ベイズ統計/階層ベイズ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0177",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "MCMCの標本平均の標準誤差を求めるとき、標本分散をそのまま標本数で割るだけでは不十分な理由は？",
+    "answer": "連鎖内の自己相関がある。",
+    "explanation": "独立標本と異なり平均の分散にラグ間共分散が寄与する。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0178",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "ギブスサンプリングが対象の同時分布を直接発生させなくてよい理由は？",
+    "answer": "各変数の完全条件付き分布を順に利用する。",
+    "explanation": "適切な条件で対象同時分布を不変分布とするマルコフ連鎖を構成できる。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0179",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "モンテカルロ法",
+    "type": "calculation",
+    "question": "独立なモンテカルロ標本数を100倍にすると有限分散の標本平均の標準誤差は？",
+    "answer": "10分の1。",
+    "explanation": "独立標本の平均の標準誤差は標本数の平方根に反比例する。",
+    "tags": [
+      "ベイズ統計",
+      "モンテカルロ法"
+    ],
+    "family_id": "ベイズ統計/モンテカルロ法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0180",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ベイズファクター",
+    "type": "concept",
+    "question": "二仮説の周辺尤度が同じときベイズファクターはいくらか。",
+    "answer": "1。",
+    "explanation": "観測によって両仮説の相対的支持が変化しない。",
+    "tags": [
+      "ベイズ統計",
+      "ベイズファクター"
+    ],
+    "family_id": "ベイズ統計/ベイズファクター",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0181",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "ブートストラップ",
+    "type": "concept",
+    "question": "通常の非パラメトリックブートストラップで最大値の推定に注意が必要な理由は？",
+    "answer": "再標本最大値が元標本の最大値を超えないため。",
+    "explanation": "経験分布の支持を超える尾部を再現できず、極値統計量の標本分布近似が不良な場合がある。",
+    "tags": [
+      "ノンパラメトリック",
+      "ブートストラップ"
+    ],
+    "family_id": "ノンパラメトリック/ブートストラップ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0182",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "ブートストラップ",
+    "type": "concept",
+    "question": "ブートストラップ反復数を増やしても元データの標本数が増えたことにはならない理由は？",
+    "answer": "同じ観測情報から再抽出しているため。",
+    "explanation": "反復数はモンテカルロ誤差を減らすが、元標本の情報量は変えない。",
+    "tags": [
+      "ノンパラメトリック",
+      "ブートストラップ"
+    ],
+    "family_id": "ノンパラメトリック/ブートストラップ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0183",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "ジャックナイフ",
+    "type": "concept",
+    "question": "一個ずつ除いた推定値がどれも同じ場合、通常のジャックナイフ分散推定は？",
+    "answer": "0。",
+    "explanation": "部分標本推定値間の変動がないため。実際の母集団での分散0を保証しない。",
+    "tags": [
+      "ノンパラメトリック",
+      "ジャックナイフ"
+    ],
+    "family_id": "ノンパラメトリック/ジャックナイフ",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0184",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "置換検定",
+    "type": "concept",
+    "question": "置換検定で全てのラベル配置を列挙できる場合、乱数による近似が必須か。",
+    "answer": "必須ではない。",
+    "explanation": "正確な帰無分布を全列挙によって構成できる。",
+    "tags": [
+      "ノンパラメトリック",
+      "置換検定"
+    ],
+    "family_id": "ノンパラメトリック/置換検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0185",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位和検定",
+    "type": "concept",
+    "question": "二群の観測数が違う場合、順位和の期待値が大きい群は通常どちらか。",
+    "answer": "標本数が大きい群。",
+    "explanation": "帰無仮説下では各観測の平均順位が等しく、人数が多い群は和も大きくなる。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位和検定"
+    ],
+    "family_id": "ノンパラメトリック/順位和検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0186",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "符号検定",
+    "type": "concept",
+    "question": "前後差の正負のみを使う検定で、差を正の定数倍しても統計量は？",
+    "answer": "変わらない。",
+    "explanation": "正負と0の分類が維持されるため。",
+    "tags": [
+      "ノンパラメトリック",
+      "符号検定"
+    ],
+    "family_id": "ノンパラメトリック/符号検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0187",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位検定",
+    "type": "concept",
+    "question": "順位検定で観測の単位換算が狭義単調増加なら順位の情報は変わるか。",
+    "answer": "変わらない。",
+    "explanation": "大小関係と同順位が保存される。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位検定"
+    ],
+    "family_id": "ノンパラメトリック/順位検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0188",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "経験分布",
+    "type": "concept",
+    "question": "経験分布の各観測点に対する質量は、すべての観測値が相異なればいくらか。",
+    "answer": "\\(1/n\\)。",
+    "explanation": "各観測を等しい重みの点質量として扱う。",
+    "tags": [
+      "ノンパラメトリック",
+      "経験分布"
+    ],
+    "family_id": "ノンパラメトリック/経験分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0189",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "ノンパラメトリック検定",
+    "type": "concept",
+    "question": "ノンパラメトリック法は平均の検定だけを対象とするか。",
+    "answer": "いいえ。",
+    "explanation": "分布の差や位置の差、順位の関連など様々な仮説を扱う。",
+    "tags": [
+      "ノンパラメトリック",
+      "ノンパラメトリック検定"
+    ],
+    "family_id": "ノンパラメトリック/ノンパラメトリック検定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0190",
+    "grade": "準1級",
+    "category": "ノンパラメトリック",
+    "subcategory": "順位相関",
+    "type": "concept",
+    "question": "二つの順位の一方だけ順序を逆転すると同順位がないスピアマン相関はどうなるか。",
+    "answer": "符号が反転する。",
+    "explanation": "逆順位は元の順位の負の線形変換なので相関の符号が逆になる。",
+    "tags": [
+      "ノンパラメトリック",
+      "順位相関"
+    ],
+    "family_id": "ノンパラメトリック/順位相関",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0191",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "生存関数",
+    "type": "concept",
+    "question": "時点tまでにイベントが発生した累積確率が0.2なら、単一イベントの生存確率は？",
+    "answer": "0.8。",
+    "explanation": "イベント未発生は発生済みの余事象。",
+    "tags": [
+      "生存時間解析",
+      "生存関数"
+    ],
+    "family_id": "生存時間解析/生存関数",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0192",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "ハザード",
+    "type": "concept",
+    "question": "イベントが起こり得ない時間区間の瞬間ハザードは？",
+    "answer": "リスク集合が正なら0。",
+    "explanation": "その区間では条件付きイベント発生率が0となる。",
+    "tags": [
+      "生存時間解析",
+      "ハザード"
+    ],
+    "family_id": "生存時間解析/ハザード",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0193",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "累積ハザード",
+    "type": "concept",
+    "question": "連続生存モデルの累積ハザードが0の時点で生存関数は？",
+    "answer": "1。",
+    "explanation": "\\(S(t)=e^{-H(t)}\\) なのでHが0なら生存確率1。",
+    "tags": [
+      "生存時間解析",
+      "累積ハザード"
+    ],
+    "family_id": "生存時間解析/累積ハザード",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0194",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "カプラン・マイヤー法",
+    "type": "concept",
+    "question": "イベント発生時のリスク集合が同じならイベント数が多いほど生存曲線のその時点での相対的な低下は？",
+    "answer": "大きい。",
+    "explanation": "条件付き生存割合は \\(1-d/n\\) でイベント数dが増えるほど小さくなる。",
+    "tags": [
+      "生存時間解析",
+      "カプラン・マイヤー法"
+    ],
+    "family_id": "生存時間解析/カプラン・マイヤー法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0195",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "比例ハザード",
+    "type": "concept",
+    "question": "比例ハザードモデルで係数が0の説明変数のハザード比は？",
+    "answer": "1。",
+    "explanation": "他条件一定で係数の指数 \\(e^0\\) は1となる。",
+    "tags": [
+      "生存時間解析",
+      "比例ハザード"
+    ],
+    "family_id": "生存時間解析/比例ハザード",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0196",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測機構",
+    "type": "concept",
+    "question": "回答の欠測が観測済みの部署に依存する場合、単純にMCARと仮定してよいか。",
+    "answer": "一般にできない。",
+    "explanation": "欠測確率が観測データと関連するので完全ランダム欠測とは異なる。",
+    "tags": [
+      "欠測データ",
+      "欠測機構"
+    ],
+    "family_id": "欠測データ/欠測機構",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0197",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "欠測補完",
+    "type": "concept",
+    "question": "時系列の欠測を前後の値で補間する際、急激な変動点で注意する理由は？",
+    "answer": "実際の急変を平滑化し得るため。",
+    "explanation": "補間は変化が滑らかという仮定に依存する。",
+    "tags": [
+      "欠測データ",
+      "欠測補完"
+    ],
+    "family_id": "欠測データ/欠測補完",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0198",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "多重代入法",
+    "type": "concept",
+    "question": "複数の補完データの推定値を平均した値だけを報告する場合、何の情報が不足するか。",
+    "answer": "推定の不確実性。",
+    "explanation": "データ内分散と補完間分散を統合して標準誤差を評価する必要がある。",
+    "tags": [
+      "欠測データ",
+      "多重代入法"
+    ],
+    "family_id": "欠測データ/多重代入法",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0199",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "完全ケース分析",
+    "type": "concept",
+    "question": "調査変数を追加して完全ケースだけを使うと利用可能な標本数は増えるか。",
+    "answer": "増えない。",
+    "explanation": "全項目が観測されたという条件が厳しくなり、対象集合が縮小するか同じになる。",
+    "tags": [
+      "欠測データ",
+      "完全ケース分析"
+    ],
+    "family_id": "欠測データ/完全ケース分析",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0200",
+    "grade": "準1級",
+    "category": "欠測データ",
+    "subcategory": "感度分析",
+    "type": "concept",
+    "question": "欠測の仮定を変えた分析結果が大きく違う場合、何を報告するべきか。",
+    "answer": "結論が欠測機構の仮定に敏感なこと。",
+    "explanation": "観測値だけで確定できない仮定に結論が依存しているため。",
+    "tags": [
+      "欠測データ",
+      "感度分析"
+    ],
+    "family_id": "欠測データ/感度分析",
+    "variant": "application",
+    "difficulty": "standard"
   }
 ]
