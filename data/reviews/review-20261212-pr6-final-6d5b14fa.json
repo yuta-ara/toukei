@@ -1,0 +1,74 @@
+[
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0043",
+    "question_sha256": "10b6de51d25192bbb46b6d15cea0048038e19ee556b5bd1f6a17e709daf19a43",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別担当数理 math-20261212-1218-ef6cfa19-3db2-47be-9e2d-8165dba4f7c3 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643279480 と別担当教材 qa-20261212-1221-9632a8e4-1c65-4a83-b3f9-95e6d1270c41-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643405790 の個別点数・ハッシュを照合。正規母集団の不偏分散の標本分布はカイ二乗型の右歪み。公式範囲・標本分布のカイ二乗分布。 旧holdは検証未完了のみ。公式2級範囲表2018/12/14 p1を最終照合担当が実際に確認。独立教材の3661件近傍比較と静的検査を採用。実SHA-256、最新本番217件のID・正規化文・関連問題、475レビュー記録に相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0057",
+    "question_sha256": "2ea78e0e9cb8cd27efaae72f387ecc2456796e2975eb6c6f58b30b179fa76863",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別担当数理 math-20261212-1218-ef6cfa19-3db2-47be-9e2d-8165dba4f7c3 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643279480 と別担当教材 qa-20261212-1221-9632a8e4-1c65-4a83-b3f9-95e6d1270c41-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643405790 の個別点数・ハッシュを照合。標準誤差と個別の実現誤差を区別する。公式範囲・推定量と推定値、点推定。 旧holdは検証未完了のみ。公式2級範囲表2018/12/14 p1を最終照合担当が実際に確認。独立教材の3661件近傍比較と静的検査を採用。実SHA-256、最新本番217件のID・正規化文・関連問題、475レビュー記録に相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0058",
+    "question_sha256": "0599abaa0a72ad537491bdb4d0c5538fb609fb6703772715224c03bf1e595e39",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別担当数理 math-20261212-1218-ef6cfa19-3db2-47be-9e2d-8165dba4f7c3 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643279480 と別担当教材 qa-20261212-1221-9632a8e4-1c65-4a83-b3f9-95e6d1270c41-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643405790 の個別点数・ハッシュを照合。独立標本を増やし母平均区間を狭くする目的。単純なSDとSEの定義の差とは異なる。公式範囲・標本平均の分散、母平均の区間推定。 旧holdは検証未完了のみ。公式2級範囲表2018/12/14 p1を最終照合担当が実際に確認。独立教材の3661件近傍比較と静的検査を採用。実SHA-256、最新本番217件のID・正規化文・関連問題、475レビュー記録に相反なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0059",
+    "question_sha256": "15ff6cf7ec7eb72875b206b74b35fd1e4c7a9aa5828cc2bde1ec7998c86aab9e",
+    "source": "data/staging/batch-20261212-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca.json",
+    "generator": "generate/batch-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca",
+    "reviewer": "finalize-20261212-1315-6d5b14fa-248e-4ad7-b5b1-f22a0f3c84e9-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別担当数理 math-20261212-1218-ef6cfa19-3db2-47be-9e2d-8165dba4f7c3 https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643279480 と別担当教材 qa-20261212-1221-9632a8e4-1c65-4a83-b3f9-95e6d1270c41-b https://github.com/yuta-ara/toukei/pull/6#issuecomment-7643405790 の個別点数・ハッシュを照合。正の既知母数空間と区間の共通部分。公式範囲・区間推定の性質。 旧holdは検証未完了のみ。公式2級範囲表2018/12/14 p1を最終照合担当が実際に確認。独立教材の3661件近傍比較と静的検査を採用。実SHA-256、最新本番217件のID・正規化文・関連問題、475レビュー記録に相反なし。",
+    "revision_plan": "不要"
+  }
+]
