@@ -1,0 +1,182 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0047",
+    "question_sha256": "a64eed75f32ebe650bf2af7ef372f6a1d133ec11deb8b2532eddd05eda66df8e",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625330 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271204 の実SHA-256一致、非対称カイ二乗の両裾配置と同距離でないことを問う。0046の片側・平均の両側検定とは別。通常の等尾型で各α/2の補足は有用だが現問は配置のみ。総94。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0048",
+    "question_sha256": "ce89b092130c082d19c156ba9bf2b19493093758ac92a1385371d9826379915f",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625330 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271204 の実SHA-256一致、平均t検定非有意から分散の同一性を導けない誤解を扱う。STAT-AP-A7F3-G2-040の分布特性比較とは検定解釈が別。『別の検定』は分散を直接調べる意味。総91。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0051",
+    "question_sha256": "ee20cd06b45083c1cbafb8683bab2efbc4aabc5b319dac90e64a0bec27970de5",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625330 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271204 の実SHA-256一致、ゼロ件でも正の率の可能性が残るという片側信頼上限の直感。ゼロ過剰診断や二項ゼロ件検定と別。有限正曝露が前提として読める。総95。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0103",
+    "question_sha256": "eb0613ea5cce490e909ca36dd29f6b86723105e78b57a46c847216c4d3575c83",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625844 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271752 の実SHA-256一致、異なる周期成分が複数ピークとして現れ得るという目的。STAT-JP-APPLIED-P1-20261212-047やPR6 0170の単一ピークの意味とは別。漏れ・雑音と『現れ得る』で限界説明あり。総94。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0104",
+    "question_sha256": "709edbc2b70b186c5bfdd72f2eb0abd6d12b76314b4b7aa46d4ac7f0c11cee43",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625844 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271752 の実SHA-256一致、最大ピークから因果的外部要因を断定できない誤解防止。単なるピーク解釈とは異なる。総94。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0106",
+    "question_sha256": "cb4697737a322ecb7c6e6b498450d97d855e0fdbf007cb1c172b8a6c847cc16e",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625844 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271752 の実SHA-256一致、DW式の値代入代表。#44 0010は式再生、f3d7 0156は0近傍の意味。隣接差3個・平方和12・分母4を明示。総95。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0107",
+    "question_sha256": "5f6fa23ccb6b9660781480715e574862405803932e00d77eee1676435e50d332",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625844 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271752 の実SHA-256一致、DWによる一次相関診断と高次相関の区別。f3d7 0156の正の一次相関解釈と別。総97。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0109",
+    "question_sha256": "43d8b490eda0c4e2a0bf708c070c2e41393979c19e79efd61ffe31e7535fdecd",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625844 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271752 の実SHA-256一致、周波数格子間隔の具体的計算。年周期の逆数を求めるUNDER1-A-0079と異なる。単位サイクル/月明記。総94。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0110",
+    "question_sha256": "6ded6d965ed29c9a20f014fa892db2e6b1d7db79073df4a586b7a6c499462bdf",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625844 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271752 の実SHA-256一致、周期を格子番号に対応させる計算。0109の格子間隔の算出と別操作、2番目の正周波数と一意。総93。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0112",
+    "question_sha256": "55465e26c86e2b86cc0f1c17cbff863cf2a5102a68713861dd562e55c5c43074",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43-b",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "別コンテキスト独立数理 math-20261212-1238-9b84c731-59c8-4d17-90af-25f679de4d3a https://github.com/yuta-ara/toukei/pull/9#issuecomment-7643625844 と独立教材 qa-20261212-342-4e77c2b9-1ad3-4d2f-9c21-76b5aef08c43 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646271752 の実SHA-256一致、ゼロ埋めと実観測追加の情報量・分解能の違い。0111の格子間隔と別目的。DFTの語の展開を補足するとより親切。総94。 最新本番・枠・相反レビュー照合済み。",
+    "revision_plan": "不要"
+  }
+]
