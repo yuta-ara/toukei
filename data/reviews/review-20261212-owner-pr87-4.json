@@ -1,0 +1,308 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0061",
+    "question_sha256": "4b61aa4f97c0644ac40949b94dc0295d287361eae04e056460895d9a7051f45f",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 ATE=E[Y(1)−Y(0)]=E[Y(1)]−E[Y(0)]、有限期待値あり。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 潜在結果と有限期待値を指定、観測群差と区別。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0062",
+    "question_sha256": "4617a8118aa273813729588698d4118263e63eb08dcdde3d572e4cfba928f693",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 ATT=E[Y(1)−Y(0)|A=1]、処置群に限定した潜在結果差の期待値。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 対象が実処置群、ATEとの違いが明確。期待値存在は通常の定義を前提。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0066",
+    "question_sha256": "19f103dcf5306daaf84b70cdd37c80c7daac173cf5bcb5d3d83dbcd262fb0837",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 媒介式を結果式に代入しY=(c'+ab)X+bε_M+ε_Y、総効果係数。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 因果モデルとして正しいことを明示、直接・間接を足す根拠を説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0067",
+    "question_sha256": "c1754f311e75870fb931be35f83d1638cb4cd4099e8dabde22c6594fb848619b",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 Cov(Z,Y)=βCov(Z,X)+Cov(Z,u)、後項ゼロ、分母非零。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 定数効果・直交条件と関連性を明示、共分散操作で導く。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0068",
+    "question_sha256": "9420aae2bea0ae010f59bd48fc89e983edb3b5cc8043eace721195e40ba2f467",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 群間平方和は Σ n_j(平均_j−全平均)²、群サイズ加重。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 群サイズと全平均を指定、不均衡でも重み付き平方和となる点を説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0069",
+    "question_sha256": "f9708fe8c4f80088a9fd690286edcbf01b329e9cab87a6c19d160da123b047eb",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 群内平方和は Σ_jΣ_i(y_ij−平均_j)²。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 群内偏差と全平均偏差を区別、添字範囲明瞭。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0070",
+    "question_sha256": "6829456400247a88fd4096411790bff4a8bb191f051d0002884fadb7c1fec722",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 F=(SS_B/(k−1))/(SS_W/(N−k))、正規独立等分散で帰無F。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 独立正規等分散、自由度と正分母を明記。帰無分布の自由度を説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0071",
+    "question_sha256": "34feec8c3c73a2ae1165a3ceff50e29601f537d0a1cd3f6e8cc5b639c6dd75ce",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 交互作用自由度は各主効果のコントラスト次元積 (a−1)(b−1)。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 均衡完全配置の交互作用自由度、主効果との差を説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0072",
+    "question_sha256": "45a2e0fec26bdcf402252b00c7edb3043c9561557841f95f12c556668d6ad5ae",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 各セルr−1、abセルでab(r−1)。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 全セル同数反復r>1、セル内残差自由度の根拠が明確。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0073",
+    "question_sha256": "d3394f75f70927d7b40154b78d68c6e72a33e5710c3af9cd9c2cba69ecda7844",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 交互作用対比 セル平均−行平均−列平均+全平均、平方和をr倍。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 セル・周辺・全平均を明示、加法予測からの偏差として説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0074",
+    "question_sha256": "7feaaf259c482bcf659f88ef5c1f0dc9ba4247c926b6a1f3ec3f755b3d201349",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 tb−1−(t−1)−(b−1)=(t−1)(b−1)、加法乱塊モデル。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 完全乱塊・加法モデルを指定、全自由度から差し引く理由と交互作用注意。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0075",
+    "question_sha256": "c53134137bd7a8fec4052d73ee98d953efa8d6fd631ec2abee4f032949cd1512",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 単純無作為非復元抽出でVar平均=(1−n/N)S²/n、分母N−1流儀。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 分散のN-1流儀と非復元を明示、全数調査の境界確認。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0076",
+    "question_sha256": "8c9e146ef63e35bf8fe4bd645870822a50090236949a508b502573233ff8602b",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 層重みN_h/Nで層平均を加重、不偏。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 層サイズ重みと標本配分の違いを明示。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0077",
+    "question_sha256": "3ffd4b8715d5273586bc9eaa38ca164b2577e050bab2b648253221d7a06553ac",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 独立層の線形結合分散ΣW_h² Var(平均_h)、各層有限修正。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 層独立と非復元・母分散流儀を指定、加重和分散から説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0078",
+    "question_sha256": "9fadb4516d3b740fe1a45cefa836415a96380e7c5694b0298b8cb287f7d82bce",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 定数を除きΣN_h²S_h²/n_hをΣn_h=nで最小化、n_h∝N_hS_h。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 費用・総数・制約・分母の条件を明記、有限修正の定数項を説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0079",
+    "question_sha256": "1d3bcd9d599fc0c29dbe022a3177074368b5164835dd3123f48aad50bedd5421",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 比例配分n_h=nN_h/N、総数n。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 整数丸め前・抽出率一定を説明、Neyman配分と区別。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0080",
+    "question_sha256": "5f33742b81192a1a3c7fc4771f825047fb530b4255be3997a99e76c4f2bb0775",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-04.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648270973 包含指標I_iの期待値π_i、Σ I_i y_i/π_i の期待値が総量。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649264407 包含確率正、総量推定と指示変数期待値による不偏性を説明。候補blob 05eaeb75b5a7c5ad8f0ceeb843369c5325a39078、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  }
+]

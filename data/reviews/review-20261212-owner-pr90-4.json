@@ -1,0 +1,254 @@
+[
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0061",
+    "question_sha256": "a763ad3747e5326cb0d3acb1c508c371212827a17a24d11c1586280bbeb0b776",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 独立な平均差の分散はσ1²/n1+σ2²/n2、各母分散を不偏分散で置換して平方根。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 群別サイズと不偏分散を明示しプール不要を説明。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0062",
+    "question_sha256": "caab3a1c58a570a2513085f478bf437d1cae662f34a0cd8ba4f6259adf409981",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 独立な分散推定量の相対変動をχ²近似で一致させると自由度=(a+b)²/(a²/(n1−1)+b²/(n2−1))。正の分母条件あり。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 近似自由度の入力・サイズ条件・非整数性を明示。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0064",
+    "question_sha256": "53bc928897c0c15fb907956e3fef9f771a435be2d3f07a302f5dccb012922b23",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 Fピボット=(s1²/s2²)/(σ1²/σ2²)。上下分位点不等式を正の母分散比について反転、分位点順逆。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 母分散比・F下側分位点・順序が明瞭。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0066",
+    "question_sha256": "e2f4bb98e937dcb5c7e9bf9cb450b0d0fed01afd2648e0c7430915bfd1103818",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 帰無平均を引いた正規標本平均を既知σ/√nで割りN(0,1)。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 既知正分散、帰無分布と平均のSEの区別を説明。nは標本数と補足すると親切。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0067",
+    "question_sha256": "3df45ea14c569a476c5005fe0db1086ce8a0fb41022066e88f750e774d06f0b5",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 帰無平均との差をS/√nで除す、正規性・独立性でt_{n−1}。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 標本数、Sの定義、帰無自由度を明示。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0068",
+    "question_sha256": "a717c32a20d53adf76b0e9a10b1ab791bb532263f3ea4de8405d99ba09251f1e",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 帰無分散で残差平方和(n−1)S²を標準化するとχ²_{n−1}。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 正規性と帰無分散、S²、自由度を明示。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0069",
+    "question_sha256": "c4f2ba8177aaed1f8ae3eab5ef64e58a0bc0584c2d9c80db0cb39d11e9ce4244",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 帰無下の標本比率の平均p0、分散p0(1−p0)/n。0<p0<1と近似条件は解説に明記。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 帰無比率の範囲、期待度数と帰無SEの条件を説明。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0071",
+    "question_sha256": "2c464ded81583b24400c0a181a7f2de881ae363de3a3d76e97efbabd04dcf76e",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 等分散下の独立平均差の分散はσ²(1/n1+1/n2)。プール分散で置換するとt_{n1+n2−2}。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 等分散、プール標準偏差、サイズ条件と自由度を明示。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0073",
+    "question_sha256": "c8a5907929565b6992869a65cc3d258a020ce6865b87eb2555649db63d8dafd7",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 ペア差を1標本として扱い帰無平均0を引いて差の推定SEで割る。ペア間iid正規。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 対応差のiid条件、n、ペア内独立不要を明示。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0074",
+    "question_sha256": "e39f3611cd226dc4926f362f799efd6a14a174a68cdfab20544554b0a101a9e8",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 帰無分散が共通なので独立な分散ピボットの比はS1²/S2²、Fの順序は各n−1。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 不偏分散と自由度、独立・各サイズの条件を説明。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0075",
+    "question_sha256": "b7a3aac0d6cf00068cb52b476cca4f94955218b84836dc46ee6df3a2816b4069",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 共通p下の合計成功数はBin(n1+n2,p)、対数尤度最大点は合計成功/合計試行。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 成功数とサイズ、重み付きのプールの意味が明瞭。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0077",
+    "question_sha256": "bcbe1e17fb389ffcdfd03efccbfda7b49e3288efb29470065c58d8b9fdd589da",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 各セルの偏差二乗を正の期待度数で割った総和がPearson統計量。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 正期待度数、標準化、近似条件に言及。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0078",
+    "question_sha256": "ce83b04c9904df0010d82d39b0eab6c12381af2abbd6743cd0f28cfbb629652f",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 独立性下のセル確率=(Ri/N)(Cj/N)、Nを掛けRi Cj/N。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 総度数と周辺合計の定義、独立性の計算理由が明瞭。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0080",
+    "question_sha256": "4de550a4a1f6a10e41098e9134cc583890e5adfd0434b3af54e14cace938fc77",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-04.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-e https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649293801 第2種過誤は対立下で棄却しない確率β、棄却確率は補数1−β。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649437860 特定対立仮説と棄却確率の関係が明瞭。。候補blob d661871e09b78c16f3c2547e20bb8cd0b27a9196、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  }
+]

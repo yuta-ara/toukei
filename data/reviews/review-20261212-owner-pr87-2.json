@@ -1,0 +1,344 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0021",
+    "question_sha256": "ed5ffe8c7dc313c03d9a686cdd9d583ddc26875bd3771947c003659ee2cb4a67",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 中心化データを単位固有ベクトルに射影し v_jᵀ(x−μ)。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 中心化と単位固有ベクトル指定、射影の意味を説明；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 中心化と単位固有方向が明示され、射影の意味が説明される。平均ベクトルμの明示定義があるとさらに良い。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 中心化済みベクトルの射影。μは平均ベクトルと明記するとより良い。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0022",
+    "question_sha256": "9d35b11696b4674ac7d50b6b5d67007d62c5dfb5c49faf2b35358e2b824486b8",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 主成分分散λ_j、総分散trΣ=Σλ_k>0、比λ_j/Σλ_k。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 固有値順・総分散正を指定、トレースとの関係が明瞭；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 総分散正・降順の設定、分散比と固有値総和の根拠が明確。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 総分散正・降順明示、固有値が分散に等しい根拠がある。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0023",
+    "question_sha256": "d2fc2f1082c555916ba4bf9397d6d9c1a124c05bd1bb336d6ab2e66a011186aa",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 上位m成分の分散和/総分散、Σ_{j≤m}λ_j/Σ_{j≤p}λ_j。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 上位mの分散比という目的が明瞭、mの範囲は文脈で特定；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 累積寄与率の想起。m≤pは上位mの語から読み取れるが明記が望ましい。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 分子が上位m固有値の和、分母が全和。採用成分の説明率を言語化。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0024",
+    "question_sha256": "cb51b2f53d191ef8c2ce0dfdb558237df5c97cd00178ae891276fd17f80b78d9",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 Cov(X_i,v_jᵀX)=λ_j v_ij、各標準偏差1と√λ_jで割る。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 標準化・正の固有値・相関行列を特定、共分散から説明；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 標準化・固有値正・単位固有ベクトルを指定。共分散から相関への変換が具体的。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 標準化・正の固有値・単位ベクトルを明示し、共分散から相関への導出あり。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0026",
+    "question_sha256": "da07506d67e4f9c5659360f7aa48d0af0d616b23fe9e1f62f8c53b9f7bfda638",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 log π_k−(x−μ_k)ᵀΣ⁻¹(x−μ_k)/2 を展開し群共通の−xᵀΣ⁻¹x/2を除く。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 共通正定値共分散と正事前確率を指定、共通項除去・分類規則を説明；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 共通正定値共分散と事前確率を指定。対数密度から共通項を落とす理由を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 共通共分散・正規・事前正、共通項除去と最大スコア選択を説明。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0027",
+    "question_sha256": "021ebec50f5bbf6a3c914f247ca7351c49b43a06e114e3bf93647b46e256dbc0",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 13,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 log π_k−log detΣ_k/2−(x−μ_k)ᵀΣ_k⁻¹(x−μ_k)/2、共通正規化定数を除く。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 群別共分散と事前確率、二次項の差を説明；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 群別共分散と事前確率を明示。二次判別の式は長くbasicよりstandard相当。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 群ごとの正定値共分散と事前正を明示。観測xを設問で明示するとさらに良い。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0028",
+    "question_sha256": "1f9abc9d13775f86a4c1c3b72724aa881fa53f2f9df3568e7ff1c7e3ee7dddf3",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 TP/(TP+FN)、真の陽性が存在する条件確認。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 分母正と混同行列の真陽性・偽陰性、ROC縦軸を結ぶ；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 分母の正条件とTP/FNの日本語、ROC縦軸を明記。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 分母非零、真の陽性のうち正判定と明示しROC縦軸に接続。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0029",
+    "question_sha256": "0c58cd95be7420d9abf65dce1919e6d808be5c20dee42d58913f76d91a15f0ec",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 FP/(FP+TN)=1−特異度、分母正。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 真陰性群が非空、特異度との対比が明確；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 真陰性存在条件と特異度の補数という別表現が有用。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 分母非零、誤陽性の意味と特異度の補数を明示。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0030",
+    "question_sha256": "6c4eba20261b25b9a0054eae19a3ad7c986e2c7a9c2eadee14e068fe22c91751",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 順位の確率表現 P(S+>S−)+P(S+=S−)/2、独立選択。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 独立抽出・スコア方向・同点規約明記、AUCの順位解釈；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 独立選択・スコア向き・同点処理を明示。確率解釈は基本式よりやや応用的。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 独立抽出、スコア向き、同点半分の規約がそろい順位確率を説明。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0031",
+    "question_sha256": "c7a7c8ff4e18156a03ecdea21f99697be963f42b3e0035ef449d770fb9221909",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 固定KでΣ_kΣ_{i∈C_k}||x_i−μ_k||²を最小化。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 群内平方距離と固定K・局所解の関係が明確；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 群内平方距離の目的と局所解依存を説明。Kの定義はK-means文脈で明白だが明記推奨。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 群内平方距離と固定Kの関係、初期値依存の誤解防止あり。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0032",
+    "question_sha256": "2c17a6e27b72f9017a026ccd993d7c943c7a928f7e874338fa3d767c874f4ca7",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 μで微分すると2|C|μ−2Σx_i=0、非空なら一意。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 非空条件と群平均、微分による理由が有用；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 非空条件と微分根拠が明確。x_iは観測点、|C_k|は個数と補記できる。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 非空条件あり、微分による群平均。x_iを観測ベクトルと定義すると明瞭。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0033",
+    "question_sha256": "5d43fe08175364c617568327e92f74c1911b45e5b2e3c5560ae70542d45980bd",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 距離の二乗が (x−y)ᵀΣ⁻¹(x−y)、正の平方根で距離。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 正定値条件と相関調整、距離の直感を説明；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 正定値条件・差ベクトル・相関調整の意味を説明。クラスター距離の関連論点。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 正定値条件、分散と相関で尺度調整する意味を説明。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0034",
+    "question_sha256": "73eec9b8442560ac0f9cc57bff739325b5f544ec16de95f3cb21d01b87d4086f",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 因子共分散Iのとき共通因子の分散λ_iᵀIλ_i=Σλ_ij²。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 直交単位分散と負荷量を指定、mは因子数と読める；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 直交因子の単位共分散を指定し負荷平方和の意味を明示。mは因子数と補記推奨。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 直交・単位分散で共通性が負荷平方和。mは因子数と明記するとよい。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0035",
+    "question_sha256": "7b1154b58ae25453ace9419a6eb87ff5a5a390e9ac52532f38a030885d90c5c6",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 全分散1=h_i²+ψ_i、共通因子と独自因子無相関。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 標準化と無相関条件、非標準化との違いを説明；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 標準化と無相関条件を明示。非標準化時の注意が誤解防止に有用。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 標準化と無相関条件を満たし、非標準化への誤適用を防止。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0036",
+    "question_sha256": "e3db8da749b67f69dffb4fcd36c81f65dbe5aa4339b6be7e3035f38fc8bbebde",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 14,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 Cov(aᵀX,bᵀY)=aᵀΣ_XY b、両分散の積の平方根で割る。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 両分散正と共分散ブロック指定、最大化との関係；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 両分散正と共分散ブロックを示す。最大化との関係明確、式の長さからbasicはやや低め。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 両分散正、共分散ブロックから相関を構成し最大化との関係を説明。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0037",
+    "question_sha256": "fa98d72627bc3fd22159f8872feac4549932fd0a101e56593c383b27bb55a67d",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 (a/b)/(c/d)=ad/(bc)、全セル正。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 行列配置と全セル正・オッズ方向を明示、反転の注意；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 表の配置と全セル正を指定。行列反転で逆数になる点が有用。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 配置と正セル条件あり、段ごとのオッズ比と一方の反転時の逆数を説明。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0038",
+    "question_sha256": "77f52106c32b7d47be84ddef5f446f79e5c67d93ca927958caddcd487ea8cbd8",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 二値指標のPearson相関を展開し (ad−bc)/√[(a+b)(c+d)(a+c)(b+d)]。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 周辺和正・符号付きの指定、二値符号化を説明；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 周辺和正・符号付きの指定、二値符号化との関係と符号反転を説明。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 周辺和正・符号付きと明示。二値符号化相関との対応、符号反転あり。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0039",
+    "question_sha256": "146b4f751897433fa0cef045b1bb136a957cd8b18b67f9a2a44f8ab5be0bb817",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 Cramér V=√[χ²/(n min(r−1,c−1))]。通常の有効行列（全周辺度数正）が前提。解説で条件を明記しており、設問のPearson統計量が適切に定義された表を前提に式一致。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 Pearson統計量を既知とし定義可能な表を前提、説明に正周辺度数を明記；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 Pearson統計量を所与とし分母正。周辺和正は解説に明記、設問への移記が望ましい。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 表サイズとPearson統計量で標準化。周辺和正は解説にも明記。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0040",
+    "question_sha256": "1afb799d474246c81d68ebe4bbb7a37f1717fb612b63e2f29f2b46c364e8a628",
+    "source": "data/staging/batch-20261212-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-02.json",
+    "generator": "generate-20261212-1715-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-b87d319e-64d1-4ef2-a826-1f5a0d572c93 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7648234232 (O−E)/√E、二乗の総和がPearson統計量、E>0。；独立教材 qa-20261212-1832-4fa8c291 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649237258 期待度数正、標準化残差とカイ二乗への接続が明瞭；qa-20261212-1832-ec705ab1 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649242751 期待度数正、観測と期待の差の尺度調整、二乗和と統計量の関係を明示。；qa-20261212-1833-7e920c42 https://github.com/yuta-ara/toukei/pull/87#issuecomment-7649249515 期待度数正、観測との差を尺度調整し平方和と全体統計量を結ぶ。。候補blob c1218bd65214b9ce392b7e16c7326f4ff270b8cb、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  }
+]

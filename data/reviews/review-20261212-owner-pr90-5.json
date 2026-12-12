@@ -1,0 +1,290 @@
+[
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0081",
+    "question_sha256": "6808fa98048b61088cbf5fc2e9dd11a13a13d51c95e0d6b77ada2c646a08b46a",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 切片を消去した残差平方和の傾き微分は−2Sxy+2bSxx、ゼロからb=Sxy/Sxx。Sxx正。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 SxxとSxyを式で明示し識別条件も説明。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0082",
+    "question_sha256": "8a9eb8b2f6a57da59f2cadb4a68f364353b0168106e4bdae3a1bcd9fd897a7cf",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 切片の正規方程式Σ(y_i−a−bx_i)=0をaについて解く。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 標本平均点を通る理由と切片の意味が明確。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0083",
+    "question_sha256": "96c6741305e5c02151bfcfe44b7869fdca77cff49eb8b930b6b39efdfaa0c72b",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 Sxy/Sxxをr=Sxy/√(Sxx Syy)で置換するとr√(Syy/Sxx)=r s_y/s_x。同じ分母規約。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 相関と傾きの単位の違い、正分散条件が有用。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0084",
+    "question_sha256": "1ccf6d15424addceffad062f6603f3261f48a0f4b5b4f9eb82b16e8eef9d52e1",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 残差は観測値−適合値、正負の解釈も整合。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 観測値と適合値の符号・意味を説明。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0085",
+    "question_sha256": "9424d2e6d03fc396337dbf1f533850dd708f207a2965c4e83589087c77d485d5",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 各残差を二乗して総和、SSEの定義。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 平方和と符号相殺の違いを説明。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0086",
+    "question_sha256": "f77a40bc2f203e1b7a473461e830322630c0888878695024ea0f8716c1ab946e",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 OLSの切片付きモデルのR²=1−残差平方和/全平方和、SST正。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 SST正、切片付きOLSの範囲を明示。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0087",
+    "question_sha256": "1d3167edc41c07dd40e103d0d91243a529fe9201d8cf31a9e7c01bc91e18bb40",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 単回帰の説明平方和はb²Sxx=Sxy²/Sxx、Syyで割るとr²。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 単回帰と一般重回帰の区別が明確。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0090",
+    "question_sha256": "36acb8987fc1d4115159545d2e8394b01197fd1ab1ed7d6f6ec9bf91b00a7160",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 固定xで傾きはΣ(x_i−x̄)ε_i/Sxxを誤差項に持つため分散σ²/Sxx。σを残差標準偏差で置換。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 固定x・Sxx正・残差標準偏差、精度の直感が明確。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0092",
+    "question_sha256": "ba526e254f68fee440fe3745dcf0d649cf202496b96f0360919e84f7e44386da",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 群平均の偏差二乗を各群サイズで重み付けし群間変動を合計。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 群サイズと平均の定義は明確だが総和上限kが未定義、群数を追記すると明確。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0094",
+    "question_sha256": "47bfafbb949f4d3df20ebdd792a586529cb1c8c2b5409c7d3ab060441c7767a4",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 群間平方和の自由度k−1、群内平方和の自由度N−kで各々を割った比。通常の非退化正規モデル。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 k,Nの条件・帰無仮説を明示、群間/群内の平均平方を区別。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0095",
+    "question_sha256": "ba55067034e1ae3aa19cd0f33964868cbe676760f137ca622f5aeef8a2d395bc",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 相対増分=(当期−前期)/前期、前期正。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 前期正、比と百分率の区別が明瞭。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0096",
+    "question_sha256": "a0a5f84f2ac662d55b8f74e51c23b48c2ed01a3bd18ba59248d4f5f166a9a3d8",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 当期/基準期を100倍、基準時点を代入すると100。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 指数化と変化率を区別。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0097",
+    "question_sha256": "0e06a4d6011cfee00788f519e47d3601fe8c0acf855ed1333322c4faeae5a9b8",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 一定倍率Gをm回掛けると積になるようG^m=Πr_iを解く。正の根。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 正の倍率・期間数・平均成長率との違いを明示。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0098",
+    "question_sha256": "2f2665446882a8f99ad384e3339c7049190ab9d274f059fb3529c9736121633b",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 t,t−1,…,t−m+1のm観測の和をmで除す。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 後方窓の観測存在条件、等重みと中心化の違いが明確。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0099",
+    "question_sha256": "148888df6c9ac5dcbe48a9528f7fee737357d1968b7dd63513dd57aaaeee3b42",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 母平均を層ごとの母平均のN_h/N加重平均で分解し、層平均を不偏な標本平均で置換。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 層サイズと平均、構成比の重みを説明。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0100",
+    "question_sha256": "ed940207ff4f394284eccdca0758f29edb082d71ac8cc4da85442fdbd84ec84c",
+    "source": "data/staging/batch-20261212-b87d319e-64d1-4ef2-a826-1f5a0d572c93-05.json",
+    "generator": "generate-b87d319e-64d1-4ef2-a826-1f5a0d572c93",
+    "reviewer": "integrate-20261212-owner-complete",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-73e1bc5d-f https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649305996 有限母集団分散のN−1規約では単純無作為非復元の標本平均分散はS²/n−S²/N。n=Nでゼロ。；独立教材 qa-20261212-1838-9ac47e61 https://github.com/yuta-ara/toukei/pull/90#issuecomment-7649445195 分母N−1の母分散と非復元・有限修正、全数抽出の極限を明示。。候補blob b50f85d05f06c14c9e269f905c4151330f7a45ab、実SHA256・現行本番完全一致・既存有効レビュー54ファイル照合。",
+    "revision_plan": "不要"
+  }
+]
