@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0061",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "formula",
+    "question": "二値処置の潜在結果 \\(Y(1),Y(0)\\) が有限な期待値を持つとき、平均処置効果ATEの定義式は？",
+    "answer": "\\(E[Y(1)-Y(0)]\\)",
+    "explanation": "同一母集団における処置ありとなしの潜在結果の平均差。観測された群間平均差とは一般に異なる。",
+    "tags": [
+      "因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "formula_recall_61",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0062",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "formula",
+    "question": "二値処置 \\(A\\) で処置群が存在するとき、処置群における平均処置効果ATTを潜在結果で表せ。",
+    "answer": "\\(E[Y(1)-Y(0)\\mid A=1]\\)",
+    "explanation": "実際に処置を受けた集団を対象とする平均因果効果であり、全体のATEとは区別する。",
+    "tags": [
+      "因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "formula_recall_62",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0063",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "formula",
+    "question": "離散共変量Zが処置Aから結果Yへのバックドア経路を遮断し、整合性と正値性を満たすとき、介入 \\(do(A=a)\\) 下の平均結果を表せ。",
+    "answer": "\\(\\sum_z E[Y\\mid A=a,Z=z]P(Z=z)\\)",
+    "explanation": "共変量別の観測平均を共変量の母集団分布で平均する。処置群の共変量分布を用いるのではない。",
+    "tags": [
+      "因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "formula_recall_63",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0064",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果効果",
+    "type": "formula",
+    "question": "離散媒介変数Mが完全媒介・AからMへの非交絡・Aで条件付けたMからYへの非交絡を満たすとき、フロントドア調整による \\(P(y\\mid do(a))\\) を表せ（必要な正値性を仮定）。",
+    "answer": "\\(\\sum_m P(m\\mid a)\\sum_{a'}P(y\\mid m,a')P(a')\\)",
+    "explanation": "Mの処置別分布と、Aで交絡調整したMの結果分布を組み合わせる。全因果経路がMを通ることが必要。",
+    "tags": [
+      "因果効果",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/因果効果",
+    "variant": "formula_recall_64",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0065",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "構造方程式モデル",
+    "type": "formula",
+    "question": "線形モデル \\(M=aX+\\varepsilon_M,\\ Y=c'X+bM+\\varepsilon_Y\\) で誤差と原因の適切な独立性を仮定する。XからMを経由するYへの間接効果は？",
+    "answer": "\\(ab\\)",
+    "explanation": "経路上の係数を掛ける。交互作用のない線形構造での単位変化当たり効果である。",
+    "tags": [
+      "構造方程式モデル",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/構造方程式モデル",
+    "variant": "formula_recall_65",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0066",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "構造方程式モデル",
+    "type": "formula",
+    "question": "線形構造方程式 \\(M=aX+\\varepsilon_M,\\ Y=c'X+bM+\\varepsilon_Y\\) が因果モデルとして正しいとき、XからYへの総効果は？",
+    "answer": "\\(c'+ab\\)",
+    "explanation": "直接経路の係数と媒介経路の係数積を加える。媒介方程式を結果方程式に代入しても得られる。",
+    "tags": [
+      "構造方程式モデル",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/構造方程式モデル",
+    "variant": "formula_recall_66",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0067",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "操作変数",
+    "type": "formula",
+    "question": "定数効果の線形構造 \\(Y=\\alpha+\\beta X+u\\) に対し、操作変数Zが \\(Cov(Z,u)=0\\)、\\(Cov(Z,X)\\ne0\\) を満たす。母集団IV係数を共分散で表せ。",
+    "answer": "\\(\\beta=\\frac{\\operatorname{Cov}(Z,Y)}{\\operatorname{Cov}(Z,X)}\\)",
+    "explanation": "構造式の両辺とZの共分散を取ると誤差項が消える。分母がゼロでないことが必要。",
+    "tags": [
+      "操作変数",
+      "公式暗記"
+    ],
+    "family_id": "統計的因果推論/操作変数",
+    "variant": "formula_recall_67",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0068",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "k群の群サイズ \\(n_j\\)、群平均 \\(\\bar y_j\\)、全平均 \\(\\bar y\\) から群間平方和を表せ。",
+    "answer": "\\(SS_B=\\sum_{j=1}^k n_j(\\bar y_j-\\bar y)^2\\)",
+    "explanation": "群平均の全平均からの偏差を群サイズで重み付けする。不均衡群でも成立する。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "formula_recall_68",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0069",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "k群の観測 \\(y_{ij}\\) と群平均 \\(\\bar y_j\\)、群サイズ \\(n_j\\) から群内平方和を表せ。",
+    "answer": "\\(SS_W=\\sum_{j=1}^k\\sum_{i=1}^{n_j}(y_{ij}-\\bar y_j)^2\\)",
+    "explanation": "各観測とその所属群の平均との差を平方して合計する。全平均との差ではない。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "formula_recall_69",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0070",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "formula",
+    "question": "独立・正規・等分散誤差の一元配置で、全観測数 \\(N>k>1\\)、群間平方和 \\(SS_B\\)、群内平方和 \\(SS_W>0\\) のF統計量は？",
+    "answer": "\\(F=\\frac{SS_B/(k-1)}{SS_W/(N-k)}\\)",
+    "explanation": "群間と群内の平均平方の比を取る。全群母平均が等しい帰無仮説の下で自由度はk-1とN-k。",
+    "tags": [
+      "一元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/一元配置分散分析",
+    "variant": "formula_recall_70",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0071",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "二要因A,Bの水準数をa,b、各セル反復数をrとする均衡完全二元配置で、交互作用の自由度を表せ。",
+    "answer": "\\((a-1)(b-1)\\)",
+    "explanation": "各要因の主効果では説明できない組合せの変動に対応する自由度。",
+    "tags": [
+      "二元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "formula_recall_71",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0072",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "a水準とb水準の全セルに同数 \\(r>1\\) の観測があり、交互作用を含む完全二元配置の誤差自由度は？",
+    "answer": "\\(ab(r-1)\\)",
+    "explanation": "各セル内で平均を一つ推定するため、セルごとにr-1の自由度が残る。",
+    "tags": [
+      "二元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "formula_recall_72",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0073",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "二元配置分散分析",
+    "type": "formula",
+    "question": "a×bセルに各r反復の均衡二元配置でセル平均 \\(\\bar y_{ij\\cdot}\\)、周辺平均 \\(\\bar y_{i\\cdot\\cdot},\\bar y_{\\cdot j\\cdot}\\)、全平均 \\(\\bar y_{\\cdot\\cdot\\cdot}\\) による交互作用平方和は？",
+    "answer": "\\(r\\sum_i\\sum_j(\\bar y_{ij\\cdot}-\\bar y_{i\\cdot\\cdot}-\\bar y_{\\cdot j\\cdot}+\\bar y_{\\cdot\\cdot\\cdot})^2\\)",
+    "explanation": "セル平均から加法モデルの予測を除いた偏差を平方し反復数を掛ける。",
+    "tags": [
+      "二元配置分散分析",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/二元配置分散分析",
+    "variant": "formula_recall_73",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0074",
+    "grade": "準1級",
+    "category": "実験計画",
+    "subcategory": "乱塊法",
+    "type": "formula",
+    "question": "t処理、bブロック、各処理×ブロックに1観測の完全乱塊法で加法モデルを仮定するとき、残差自由度は？",
+    "answer": "\\((t-1)(b-1)\\)",
+    "explanation": "全自由度tb-1から処理t-1とブロックb-1を除く。交互作用は別に推定しない。",
+    "tags": [
+      "乱塊法",
+      "公式暗記"
+    ],
+    "family_id": "実験計画/乱塊法",
+    "variant": "formula_recall_74",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0075",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "標本調査法",
+    "type": "formula",
+    "question": "サイズNの有限母集団からn個を単純無作為非復元抽出する。母分散 \\(S^2=\\sum_{i=1}^N(y_i-\\bar Y)^2/(N-1)\\) を用いて標本平均の分散を表せ。",
+    "answer": "\\((1-n/N)S^2/n\\)",
+    "explanation": "非復元抽出では負の依存があり、有限母集団修正を掛ける。全数調査なら分散ゼロ。",
+    "tags": [
+      "標本調査法",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/標本調査法",
+    "variant": "formula_recall_75",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0076",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "標本調査法",
+    "type": "formula",
+    "question": "層hの母集団サイズ \\(N_h\\)、層別単純無作為標本平均 \\(\\bar y_h\\)、全母集団サイズNから層化標本の母平均推定量を表せ。",
+    "answer": "\\(\\sum_h(N_h/N)\\bar y_h\\)",
+    "explanation": "層別平均は標本配分ではなく母集団の層比率で加重する。",
+    "tags": [
+      "標本調査法",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/標本調査法",
+    "variant": "formula_recall_76",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0077",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "標本調査法",
+    "type": "formula",
+    "question": "層別に独立した単純無作為非復元抽出を行う。母集団層比率 \\(W_h\\)、層母分散 \\(S_h^2\\)（分母 \\(N_h-1\\)）、層標本数 \\(n_h\\)、層サイズ \\(N_h>1\\) から層化平均の分散を表せ。",
+    "answer": "\\(\\sum_h W_h^2(1-n_h/N_h)S_h^2/n_h\\)",
+    "explanation": "独立な層平均の加重和なので各分散に重みの二乗を掛けて足す。",
+    "tags": [
+      "標本調査法",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/標本調査法",
+    "variant": "formula_recall_77",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0078",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "標本調査法",
+    "type": "formula",
+    "question": "層別単純無作為抽出において各観測の抽出費用が同じで、総標本数nが固定されている。整数制約・上限制約を無視したNeyman配分を層サイズ \\(N_h\\)、層標準偏差 \\(S_h\\) で表せ（全層の加重標準偏差和は正）。",
+    "answer": "\\(n_h=n\\frac{N_h S_h}{\\sum_jN_j S_j}\\)",
+    "explanation": "大きくばらつきの大きい層へ多く配分する。有限修正の定数部分は最適配分を変えない。",
+    "tags": [
+      "標本調査法",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/標本調査法",
+    "variant": "formula_recall_78",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0079",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "標本調査法",
+    "type": "formula",
+    "question": "層サイズ \\(N_h\\)、全母集団サイズN、総標本数nを使い、整数丸め前の比例配分を表せ。",
+    "answer": "\\(n_h=nN_h/N\\)",
+    "explanation": "各層の抽出率を等しくする配分。ばらつきに応じて変えるNeyman配分とは異なる。",
+    "tags": [
+      "標本調査法",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/標本調査法",
+    "variant": "formula_recall_79",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de-0080",
+    "grade": "準1級",
+    "category": "標本調査法",
+    "subcategory": "標本調査法",
+    "type": "formula",
+    "question": "有限母集団の各単位iの値 \\(y_i\\)、正の包含確率 \\(\\pi_i\\)、抽出標本sによるHorvitz–Thompson総量推定式は？",
+    "answer": "\\(\\widehat T=\\sum_{i\\in s}y_i/\\pi_i\\)",
+    "explanation": "抽出された単位を包含確率の逆数で重み付けする。各単位の抽出指示変数の期待値が包含確率なので総量に対して不偏。",
+    "tags": [
+      "標本調査法",
+      "公式暗記"
+    ],
+    "family_id": "標本調査法/標本調査法",
+    "variant": "formula_recall_80",
+    "difficulty": "standard"
+  }
+]
