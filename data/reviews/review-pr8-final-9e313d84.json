@@ -1,0 +1,74 @@
+[
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0042",
+    "question_sha256": "6cad97014fdfe49dec9581fda4b46b20439cee71d995550cb600abde3fe24e97",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1247-9e313d84-89ba-4db6-a79d-3cc30ba614d2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1219-6c41eeb8-d704-4f91-9ae3-61bcf80527da https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291137 と独立教材 qa-20261212-1240-6c394b2f-151e-4b29-a186-9c8f037e412d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643698296 の個別証跡照合。入れ子の最大対数尤度差から2×3=6。漸近分布は条件別。STAT-0214は一般式・分布、PR9の0058/0060は自由度・ゼロの解釈で別目的。 公式2027-01-01準1級範囲表p1検定/p2回帰（独立QA確認）。当担当が同一blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5 から正規化SHA-256実計算し両証跡・旧holdに一致。main 044437440bb640500c1ac06a61d3314b5552d91c の本番186問との関連語照合、候補横断比較は独立QAの3680レコード証跡を利用。main436・候補219レビューに相反する実質判定なし。静的LaTeX確認。旧holdは未完項目のみで、独立二工程で解消、原文は data/archive/review-history/pr8-hold-9e313d84.json に保存。旧原本 https://github.com/yuta-ara/toukei/blob/80d25d82d7514b4e22d85925bb6fa61589c91774/data/reviews/review-20261212-1018-pr8-largest.json 。MathJax実表示未実施は統合時にIssue #13へ記録。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0055",
+    "question_sha256": "a562bbc09b3571b2d9bae7df7e5712388a18164aef2fe6f64f9790f907769192",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1247-9e313d84-89ba-4db6-a79d-3cc30ba614d2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1219-6c41eeb8-d704-4f91-9ae3-61bcf80527da https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291137 と独立教材 qa-20261212-1240-6c394b2f-151e-4b29-a186-9c8f037e412d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643698296 の個別証跡照合。OLSのRSS微分でX^T(y-Xβ̂)=0。標本直交は独立でない。PR6の0131は列空間変換による残差不変で別目的。 公式2027-01-01準1級範囲表p1検定/p2回帰（独立QA確認）。当担当が同一blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5 から正規化SHA-256実計算し両証跡・旧holdに一致。main 044437440bb640500c1ac06a61d3314b5552d91c の本番186問との関連語照合、候補横断比較は独立QAの3680レコード証跡を利用。main436・候補219レビューに相反する実質判定なし。静的LaTeX確認。旧holdは未完項目のみで、独立二工程で解消、原文は data/archive/review-history/pr8-hold-9e313d84.json に保存。旧原本 https://github.com/yuta-ara/toukei/blob/80d25d82d7514b4e22d85925bb6fa61589c91774/data/reviews/review-20261212-1018-pr8-largest.json 。MathJax実表示未実施は統合時にIssue #13へ記録。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0058",
+    "question_sha256": "70c2e965378d2497942487950348846302d5407df866e27e1584dc6661a267a2",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1247-9e313d84-89ba-4db6-a79d-3cc30ba614d2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1219-6c41eeb8-d704-4f91-9ae3-61bcf80527da https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291137 と独立教材 qa-20261212-1240-6c394b2f-151e-4b29-a186-9c8f037e412d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643698296 の個別証跡照合。x²を設計行列の列とするため係数について線形。STAT-UNDER1-A-0095はMAPの母数変換で別論点。 公式2027-01-01準1級範囲表p1検定/p2回帰（独立QA確認）。当担当が同一blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5 から正規化SHA-256実計算し両証跡・旧holdに一致。main 044437440bb640500c1ac06a61d3314b5552d91c の本番186問との関連語照合、候補横断比較は独立QAの3680レコード証跡を利用。main436・候補219レビューに相反する実質判定なし。静的LaTeX確認。旧holdは未完項目のみで、独立二工程で解消、原文は data/archive/review-history/pr8-hold-9e313d84.json に保存。旧原本 https://github.com/yuta-ara/toukei/blob/80d25d82d7514b4e22d85925bb6fa61589c91774/data/reviews/review-20261212-1018-pr8-largest.json 。MathJax実表示未実施は統合時にIssue #13へ記録。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0060",
+    "question_sha256": "11d5e0b286172e1be2c8191afda5bd0a0b11c5dc1c7b2b780cf9a31bdf676588",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1247-9e313d84-89ba-4db6-a79d-3cc30ba614d2",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1219-6c41eeb8-d704-4f91-9ae3-61bcf80527da https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643291137 と独立教材 qa-20261212-1240-6c394b2f-151e-4b29-a186-9c8f037e412d https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643698296 の個別証跡照合。独立誤差の逆分散重みは1と1/4で4:1。STAT-COVP1-20261212-0040は定義、STAT-JP-APPLIED-P1-20261212-023は理由で別目的。 公式2027-01-01準1級範囲表p1検定/p2回帰（独立QA確認）。当担当が同一blob 19916c9188ef08d8612c86bbb367dee4fa8ae7d5 から正規化SHA-256実計算し両証跡・旧holdに一致。main 044437440bb640500c1ac06a61d3314b5552d91c の本番186問との関連語照合、候補横断比較は独立QAの3680レコード証跡を利用。main436・候補219レビューに相反する実質判定なし。静的LaTeX確認。旧holdは未完項目のみで、独立二工程で解消、原文は data/archive/review-history/pr8-hold-9e313d84.json に保存。旧原本 https://github.com/yuta-ara/toukei/blob/80d25d82d7514b4e22d85925bb6fa61589c91774/data/reviews/review-20261212-1018-pr8-largest.json 。MathJax実表示未実施は統合時にIssue #13へ記録。",
+    "revision_plan": "不要（実表示検証残は別管理）"
+  }
+]
