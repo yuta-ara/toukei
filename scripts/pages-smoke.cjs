@@ -40,6 +40,8 @@ const { chromium } = require('playwright');
     await page.waitForFunction(()=>!document.getElementById('rank-choice-0').disabled);
     assert.equal(await page.locator('#rank-options button').count(),4);
     assert.equal(await page.locator('#rank-choice-feedback').isVisible(),false);
+    const minFont=async(selector,size)=>assert.ok(await page.locator(selector).evaluate(el=>parseFloat(getComputedStyle(el).fontSize))>=size,selector+' font');
+    for(const width of [320,390]){await page.setViewportSize({width,height:700});await minFont('#rank-question',22);await minFont('#rank-choice-0 .choice-text',18);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
     const source=()=>page.evaluate(()=>document.getElementById('rank-question').textContent);
     const firstQuestion=await source();
     const first=data.find(q=>q.question===firstQuestion&&q.grade==='2級');
@@ -50,11 +52,14 @@ const { chromium } = require('playwright');
     assert.ok(await page.locator('#rank-choice-feedback').isVisible());
     assert.equal(await page.locator('#rank-wrong-list article').count(),4);
     assert.equal(await page.locator('#rank-wrong-list .selected-wrong').count(),1);
-    assert.ok(await page.locator('#rank-wrong-list .selected-wrong .choice-reason').innerText());
+    assert.equal(await page.locator('#rank-wrong-list .correct-note').isVisible(),true);
+    for(const width of [320,390]){await page.setViewportSize({width,height:700});await minFont('#rank-wrong-list article:visible .choice-meaning',18);await minFont('#rank-wrong-list article:visible .choice-reason',18);await minFont('#self-3',18);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
+    await wrong.click();assert.equal(await page.locator('#rank-wrong-list .selected-wrong').isVisible(),true);assert.ok(await page.locator('#rank-wrong-list .selected-wrong .choice-reason').innerText());
     assert.equal(await page.locator('#choice-review-tabs button').count(),4);
     for(const tab of await page.locator('#choice-review-tabs button').all()){await tab.click();assert.equal(await page.locator('#rank-wrong-list article:visible').count(),1);assert.ok((await page.locator('#rank-wrong-list article:visible .choice-meaning').innerText()).length>15);assert.ok((await page.locator('#rank-wrong-list article:visible .choice-reason').innerText()).length>20);}
     assert.match(await page.locator('#rank-game-score').innerText(),/0点/);
     assert.ok(await page.locator('#rank-next').isDisabled());
+    assert.equal(await page.locator('#rank-next').isVisible(),false);
     await page.locator('#self-0').click();
     await page.locator('#rank-next').click();
     await page.waitForFunction(()=>!document.getElementById('rank-choice-0').disabled);
@@ -125,6 +130,7 @@ const { chromium } = require('playwright');
     await page.waitForFunction(() => !document.getElementById('reveal').disabled);
     assert.match(await page.locator('#summary').innerText(), new RegExp('全'+count('2級','concept')+'問'));
     assert.ok((await page.locator('#question').innerText()).trim());
+    for(const width of [320,390]){await page.setViewportSize({width,height:700});await minFont('#question',22);await minFont('#answer',18);await minFont('#explanation',18);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
     assert.equal(await page.locator('#solution').isVisible(), false);
     assert.equal(await page.locator('#explanation-panel').isVisible(), false);
     await page.locator('#reveal').click();
