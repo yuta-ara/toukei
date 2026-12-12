@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0021",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "formula",
+    "question": "正確率の事象分割 \\(A_1,\\ldots,A_m\\) に対し、全確率の公式で \\(P(B)\\) を表せ。",
+    "answer": "\\(P(B)=\\sum_{i=1}^m P(B\\mid A_i)P(A_i)\\)",
+    "explanation": "互いに排反な場合ごとの同時確率を合計する。ベイズの定理の分母にもなる。",
+    "tags": [
+      "ベイズの定理",
+      "公式暗記"
+    ],
+    "family_id": "確率/ベイズの定理",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0022",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "離散確率変数 \\(X\\) の確率質量関数 \\(p(x)\\) から期待値を表せ（絶対可積分とする）。",
+    "answer": "\\(E[X]=\\sum_x xp(x)\\)",
+    "explanation": "各値を発生確率で重み付けする。総和は取り得る値全体。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0023",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "密度 \\(f(x)\\) をもつ連続確率変数 \\(X\\) の期待値を表せ（絶対可積分とする）。",
+    "answer": "\\(E[X]=\\int_{-\\infty}^{\\infty}xf(x)\\,dx\\)",
+    "explanation": "離散分布の重み付き和を積分に置き換えた式。密度は点の確率ではない。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0024",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限二次モーメントをもつ確率変数 \\(X\\) の分散を一次・二次の原点まわりモーメントで表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=E[X^2]-(E[X])^2\\)",
+    "explanation": "平均との差の二乗の期待値を展開した式。二乗の期待値と期待値の二乗を区別する。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0025",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "期待値が存在する \\(X,Y\\) と定数 \\(a,b,c\\) に対して \\(E[aX+bY+c]\\) を表せ。",
+    "answer": "\\(aE[X]+bE[Y]+c\\)",
+    "explanation": "期待値の線形性による。変数同士が独立である必要はない。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0026",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限分散の \\(X\\) と定数 \\(a,b\\) について \\(\\operatorname{Var}(aX+b)\\) を表せ。",
+    "answer": "\\(a^2\\operatorname{Var}(X)\\)",
+    "explanation": "平行移動は分散を変えず、尺度変更の効果は二乗になる。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0027",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限分散の \\(X,Y\\) について、独立性を仮定せず和の分散を共分散で表せ。",
+    "answer": "\\(\\operatorname{Var}(X+Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)+2\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "中心化した和の二乗を展開すると交差項が生じる。独立なら交差項はゼロ。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0028",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限分散の \\(X,Y\\) の差の分散を、共分散を含めて表せ。",
+    "answer": "\\(\\operatorname{Var}(X-Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)-2\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "差の二乗の展開では交差項だけが負になる。分散同士を引くのではない。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0029",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "共分散",
+    "type": "formula",
+    "question": "有限二次モーメントをもつ \\(X,Y\\) の共分散を積の期待値と各期待値で表せ。",
+    "answer": "\\(\\operatorname{Cov}(X,Y)=E[XY]-E[X]E[Y]\\)",
+    "explanation": "中心化した二変数の積の期待値を展開した結果。独立ならゼロだが逆は一般に成り立たない。",
+    "tags": [
+      "共分散",
+      "公式暗記"
+    ],
+    "family_id": "確率/共分散",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0030",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "相関係数",
+    "type": "formula",
+    "question": "正の有限標準偏差 \\(\\sigma_X,\\sigma_Y\\) をもつ確率変数の母相関係数を表せ。",
+    "answer": "\\(\\rho=\\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X\\sigma_Y}\\)",
+    "explanation": "共分散を尺度で割った無次元量で、値は \\(-1\\) から \\(1\\) の範囲。",
+    "tags": [
+      "相関係数",
+      "公式暗記"
+    ],
+    "family_id": "確率/相関係数",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0031",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "formula",
+    "question": "独立な \\(n\\) 回のベルヌーイ試行（成功確率 \\(p\\)）における成功回数 \\(X\\) の期待値を表せ。",
+    "answer": "\\(E[X]=np\\)",
+    "explanation": "成功指標の期待値 \\(p\\) を \\(n\\) 回分足す。分散にはさらに \\(1-p\\) が掛かる。",
+    "tags": [
+      "二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0032",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン分布",
+    "type": "formula",
+    "question": "率ではなく区間の平均回数を母数 \\(\\lambda>0\\) としたポアソン分布の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\lambda\\)",
+    "explanation": "ポアソン分布では平均と分散が同じ母数に等しい。標準偏差はその平方根。",
+    "tags": [
+      "ポアソン分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ポアソン分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0033",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "formula",
+    "question": "独立試行で成功確率 \\(0<p<1\\)、初成功までの総試行回数 \\(X\\) が \\(k\\) となる確率を表せ。",
+    "answer": "\\(P(X=k)=(1-p)^{k-1}p\\)",
+    "explanation": "最初の \\(k-1\\) 回は失敗し最後に成功する。\\(k=1,2,\\ldots\\) で、失敗回数の定義とは異なる。",
+    "tags": [
+      "幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0034",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立試行で初成功を含む総試行回数 \\(X\\) の期待値は？",
+    "answer": "\\(E[X]=\\frac1p\\)",
+    "explanation": "幾何分布の期待値。失敗回数だけを数える場合はこれより1小さい。",
+    "tags": [
+      "幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0035",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "超幾何分布",
+    "type": "formula",
+    "question": "全 \\(N\\) 個中 \\(K\\) 個が当たりの集団から \\(n\\) 個を単純無作為非復元抽出したとき、当たり数の期待値は？",
+    "answer": "\\(E[X]=\\frac{nK}{N}\\)",
+    "explanation": "各抽出位置の当たり確率は \\(K/N\\)。位置間が独立でなくても期待値は加算できる。\\(0\\le n,K\\le N,\\ N>0\\)。",
+    "tags": [
+      "超幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/超幾何分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0036",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "一様分布",
+    "type": "formula",
+    "question": "連続一様分布 \\(U(a,b)\\)（\\(a<b\\)）の期待値を表せ。",
+    "answer": "\\(E[X]=\\frac{a+b}{2}\\)",
+    "explanation": "区間の中央に対称な密度をもつため平均は両端の中点。",
+    "tags": [
+      "一様分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/一様分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0037",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率母数 \\(\\lambda>0\\) の指数分布の平均待ち時間を表せ。",
+    "answer": "\\(E[X]=\\frac1\\lambda\\)",
+    "explanation": "率が高いほど待ち時間は短い。尺度母数で定義する場合と区別する。",
+    "tags": [
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0038",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\)、分散 \\(\\sigma^2>0\\) の正規変数 \\(X\\) を標準正規変数に変換する式を表せ。",
+    "answer": "\\(Z=\\frac{X-\\mu}{\\sigma}\\)",
+    "explanation": "平均を引き標準偏差で割れば平均0・分散1の正規分布になる。",
+    "tags": [
+      "正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0039",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "平均 \\(\\mu\\) の独立同分布標本 \\(X_1,\\ldots,X_n\\) の標本平均 \\(\\bar X\\) の期待値を表せ。",
+    "answer": "\\(E[\\bar X]=\\mu\\)",
+    "explanation": "期待値の線形性により母平均の不偏推定量となる。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-b87d319e-64d1-4ef2-a826-1f5a0d572c93-0040",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "有限母分散 \\(\\sigma^2\\) の独立同分布標本 \\(n\\) 個における標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar X)=\\frac{\\sigma^2}{n}\\)",
+    "explanation": "独立性で共分散がゼロとなる。標本平均の標準誤差は \\(\\sigma/\\sqrt n\\)。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "direct",
+    "difficulty": "standard"
+  }
+]
