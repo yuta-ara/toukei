@@ -1,10 +1,10 @@
 name: Publish quiz to GitHub Pages
 on:
   pull_request:
-    paths: ['index.html', 'engine.js', 'data/questions.json', 'scripts/pages-smoke.cjs', '.github/workflows/pages.yml']
+    paths: ['index.html', 'engine.js', 'data/questions.json', 'scripts/pages-smoke.cjs', 'assets/**', '.github/workflows/pages.yml']
   push:
     branches: [main]
-    paths: ['index.html', 'engine.js', 'data/questions.json', 'scripts/pages-smoke.cjs', '.github/workflows/pages.yml']
+    paths: ['index.html', 'engine.js', 'data/questions.json', 'scripts/pages-smoke.cjs', 'assets/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -39,11 +39,17 @@ jobs:
           mkdir -p _site/data
           cp index.html engine.js _site/
           cp data/questions.json _site/data/
+          mkdir -p _site/assets/app _site/assets/audio/role2-v1 _site/assets/audio/role2-integration-v1
+          cp assets/app/media.js _site/assets/app/
+          cp assets/audio/role2-v1/catalog.json assets/audio/role2-v1/synth.js _site/assets/audio/role2-v1/
+          cp assets/audio/role2-integration-v1/quiz-audio.js _site/assets/audio/role2-integration-v1/
           touch _site/.nojekyll
       - name: Install browser test dependency
         run: |
           npm install --no-save --package-lock=false playwright@1.56.1
           npx playwright install --with-deps chromium
+      - name: Verify audio assets and adapter
+        run: node assets/audio/role2-qa-20261212-c8e4/verify-audio.cjs
       - name: Browser smoke test
         shell: bash
         run: |
@@ -80,6 +86,9 @@ jobs:
         shell: bash
         run: |
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 "${SITE_URL%/}/" -o /tmp/live-index.html
-          grep -q 'reveal-explanation' /tmp/live-index.html
+          grep -q 'assets/app/media.js' /tmp/live-index.html
+          curl --fail --location --retry 5 --retry-all-errors "${SITE_URL%/}/assets/app/media.js" -o /tmp/live-media.js
+          curl --fail --location --retry 5 --retry-all-errors "${SITE_URL%/}/assets/audio/role2-v1/catalog.json" -o /tmp/live-catalog.json
+          python3 -c 'import json; c=json.load(open("/tmp/live-catalog.json")); assert len(c["tracks"])==10 and len(c["effects"])==10'
           curl --fail --location --retry 5 --retry-all-errors --retry-delay 5 "${SITE_URL%/}/data/questions.json" -o /tmp/live-questions.json
           python3 -c 'import json; q=json.load(open("/tmp/live-questions.json")); assert isinstance(q,list) and q; print("Published questions:",len(q))'

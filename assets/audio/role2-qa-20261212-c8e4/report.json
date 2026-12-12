@@ -1,0 +1,197 @@
+{
+  "base": "684de4c762b614c51fe697ed34bf7dcaebd94d45",
+  "sourceHeads": {
+    "106": "cd120c243d6338929f6b8b2477a6052a284a27f4",
+    "108": "eeae4b2260161f110d5de00790daa12d011444e9"
+  },
+  "execution": "JS runtime with mock require and assertion functions; Node/browser not run",
+  "status": "pass",
+  "waveformCount": 20,
+  "adapter": "mock lifecycle checks passed",
+  "warnings": [
+    "Failed unlock leaves enabled=true; UI should display started=false and allow retry.",
+    "All BGM default RMS below -40 dBFS; audition on phone before choosing default gain."
+  ],
+  "rows": [
+    {
+      "id": "morning-mean",
+      "seconds": 22.8572,
+      "peak": 0.1667,
+      "rmsDb": -28.24,
+      "defaultRmsDb": -41.39,
+      "dc": 0.0000015,
+      "edgePeak": 0.00719
+    },
+    {
+      "id": "gentle-variance",
+      "seconds": 25.2632,
+      "peak": 0.1678,
+      "rmsDb": -28.08,
+      "defaultRmsDb": -41.23,
+      "dc": 9e-7,
+      "edgePeak": 0.00797
+    },
+    {
+      "id": "sample-walk",
+      "seconds": 21.3333,
+      "peak": 0.16536,
+      "rmsDb": -28.12,
+      "defaultRmsDb": -41.27,
+      "dc": 0.000001,
+      "edgePeak": 0.02261
+    },
+    {
+      "id": "quiet-density",
+      "seconds": 32,
+      "peak": 0.16638,
+      "rmsDb": -28.57,
+      "defaultRmsDb": -41.72,
+      "dc": 0.0000017,
+      "edgePeak": 0.00725
+    },
+    {
+      "id": "bayes-lamp",
+      "seconds": 29.0909,
+      "peak": 0.16445,
+      "rmsDb": -28.45,
+      "defaultRmsDb": -41.6,
+      "dc": 0.0000013,
+      "edgePeak": 0.00702
+    },
+    {
+      "id": "regression-line",
+      "seconds": 26.6667,
+      "peak": 0.16501,
+      "rmsDb": -28.59,
+      "defaultRmsDb": -41.74,
+      "dc": 0.0000011,
+      "edgePeak": 0.00797
+    },
+    {
+      "id": "confidence-garden",
+      "seconds": 24,
+      "peak": 0.16702,
+      "rmsDb": -27.99,
+      "defaultRmsDb": -41.14,
+      "dc": -0.0000011,
+      "edgePeak": 0.02019
+    },
+    {
+      "id": "tiny-milestone",
+      "seconds": 18.4615,
+      "peak": 0.16662,
+      "rmsDb": -28.19,
+      "defaultRmsDb": -41.34,
+      "dc": 3e-7,
+      "edgePeak": 0.00715
+    },
+    {
+      "id": "clear-result",
+      "seconds": 21.8182,
+      "peak": 0.16747,
+      "rmsDb": -27.9,
+      "defaultRmsDb": -41.05,
+      "dc": 6e-7,
+      "edgePeak": 0.02261
+    },
+    {
+      "id": "evening-posterior",
+      "seconds": 30,
+      "peak": 0.16765,
+      "rmsDb": -28.41,
+      "defaultRmsDb": -41.56,
+      "dc": -9e-7,
+      "edgePeak": 0.01732
+    },
+    {
+      "id": "tap",
+      "seconds": 0.07,
+      "peak": 0.13627,
+      "rmsDb": -28.12,
+      "defaultRmsDb": -37.23,
+      "dc": -0.0000018,
+      "edgePeak": 0.02698
+    },
+    {
+      "id": "reveal",
+      "seconds": 0.23,
+      "peak": 0.21927,
+      "rmsDb": -23.37,
+      "defaultRmsDb": -32.49,
+      "dc": 0.0000111,
+      "edgePeak": 0.03759
+    },
+    {
+      "id": "explanation",
+      "seconds": 0.24,
+      "peak": 0.19536,
+      "rmsDb": -23.59,
+      "defaultRmsDb": -32.71,
+      "dc": -0.0000104,
+      "edgePeak": 0.03749
+    },
+    {
+      "id": "next",
+      "seconds": 0.175,
+      "peak": 0.16808,
+      "rmsDb": -25.09,
+      "defaultRmsDb": -34.21,
+      "dc": 0.000014,
+      "edgePeak": 0.04146
+    },
+    {
+      "id": "previous",
+      "seconds": 0.175,
+      "peak": 0.16912,
+      "rmsDb": -25.09,
+      "defaultRmsDb": -34.21,
+      "dc": 0.0000044,
+      "edgePeak": 0.03896
+    },
+    {
+      "id": "correct",
+      "seconds": 0.43,
+      "peak": 0.24553,
+      "rmsDb": -21.57,
+      "defaultRmsDb": -30.69,
+      "dc": 0.0000073,
+      "edgePeak": 0.0412
+    },
+    {
+      "id": "incorrect",
+      "seconds": 0.28,
+      "peak": 0.21074,
+      "rmsDb": -23.73,
+      "defaultRmsDb": -32.85,
+      "dc": 0.0000032,
+      "edgePeak": 0.02678
+    },
+    {
+      "id": "achievement",
+      "seconds": 0.67,
+      "peak": 0.27793,
+      "rmsDb": -20.81,
+      "defaultRmsDb": -29.93,
+      "dc": -0.0000032,
+      "edgePeak": 0.04612
+    },
+    {
+      "id": "complete",
+      "seconds": 0.79,
+      "peak": 0.24164,
+      "rmsDb": -21.92,
+      "defaultRmsDb": -31.04,
+      "dc": 0.0000094,
+      "edgePeak": 0.04585
+    },
+    {
+      "id": "toggle",
+      "seconds": 0.08,
+      "peak": 0.13447,
+      "rmsDb": -27.86,
+      "defaultRmsDb": -36.98,
+      "dc": 0.0000211,
+      "edgePeak": 0.03317
+    }
+  ]
+}
