@@ -3965,5 +3965,107 @@
     "family_id": "欠測データ/完全ケース分析",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0043",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本分散",
+    "type": "concept",
+    "question": "正規母集団の不偏分散の標本分布は小標本でも左右対称か。",
+    "answer": "一般に右に歪む。",
+    "explanation": "尺度調整したカイ二乗分布に従うため。",
+    "tags": [
+      "標本分布",
+      "標本分散"
+    ],
+    "family_id": "標本分布/標本分散",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0057",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "推定精度",
+    "type": "concept",
+    "question": "標準誤差の小さい推定値は一回の観測でも必ず真値に近いか。",
+    "answer": "限らない。",
+    "explanation": "標準誤差は反復抽出での変動を示し、個別誤差を保証しない。",
+    "tags": [
+      "推定",
+      "推定精度"
+    ],
+    "family_id": "推定/推定精度",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0058",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "区間推定",
+    "type": "concept",
+    "question": "個体差が大きくても母平均の信頼区間を狭くできる理由は？",
+    "answer": "十分な独立標本で平均の標準誤差を減らせる。",
+    "explanation": "個体の標準偏差と平均の標準誤差は異なる。",
+    "tags": [
+      "推定",
+      "区間推定"
+    ],
+    "family_id": "推定/区間推定",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0059",
+    "grade": "2級",
+    "category": "推定",
+    "subcategory": "信頼区間",
+    "type": "concept",
+    "question": "母数が正と分かっていて区間下限が負の場合、負の母数を許容する必要はあるか。",
+    "answer": "ない。",
+    "explanation": "母数の許容範囲と区間を交差させることで不可能な値を除ける。",
+    "tags": [
+      "推定",
+      "信頼区間"
+    ],
+    "family_id": "推定/信頼区間",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0044",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "十分統計量",
+    "type": "concept",
+    "question": "独立指数標本で率λを推定する。標本数nは固定。 総和のみで指数分布の適合度も元データと同様に調べられるか。",
+    "answer": "一般にはできない。",
+    "explanation": "十分性は仮定したモデル内の母数について成立する。分布形状の診断には個別データが必要な場合がある。",
+    "tags": [
+      "統計的推測",
+      "十分統計量"
+    ],
+    "family_id": "統計的推測/十分統計量",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0048",
+    "grade": "準1級",
+    "category": "統計的推測",
+    "subcategory": "フィッシャー情報量",
+    "type": "concept",
+    "question": "独立Bernoulli試行で成功確率pを推定し、0<p<1とする。 同じ試行の結果を2回複製すれば総情報量は独立2観測と同じになるか。",
+    "answer": "ならない。",
+    "explanation": "複製は新情報を与えない。独立性がある場合に情報量が加算される。",
+    "tags": [
+      "統計的推測",
+      "フィッシャー情報量"
+    ],
+    "family_id": "統計的推測/フィッシャー情報量",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
