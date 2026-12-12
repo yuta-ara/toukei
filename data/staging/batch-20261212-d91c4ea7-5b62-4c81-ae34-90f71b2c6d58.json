@@ -1018,5 +1018,345 @@
     "family_id": "推定と検定/信頼区間",
     "variant": "formula_recall",
     "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0061",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母平均の検定",
+    "type": "formula",
+    "question": "正規母集団の独立標本で母標準偏差 \\(\\sigma>0\\) が既知の場合、帰無仮説 \\(\\mu=\\mu_0\\) を検定するZ統計量は？",
+    "answer": "\\(Z=\\frac{\\bar X-\\mu_0}{\\sigma/\\sqrt n}\\)",
+    "explanation": "帰無仮説下で標準正規分布となる。観測平均と帰無値の差を標準誤差で割る。",
+    "tags": [
+      "母平均の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母平均の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0062",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母平均の検定",
+    "type": "formula",
+    "question": "母分散未知の正規母集団からの独立標本で、帰無仮説 \\(\\mu=\\mu_0\\) の1標本t統計量を表せ。",
+    "answer": "\\(T=\\frac{\\bar X-\\mu_0}{s/\\sqrt n}\\)",
+    "explanation": "sは不偏分散の平方根、帰無仮説下で自由度n-1のt分布に従う。",
+    "tags": [
+      "母平均の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母平均の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0063",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母平均の検定",
+    "type": "formula",
+    "question": "正規分布に従う独立な対応差 \\(D_i=X_i-Y_i\\) が \\(n\\) 組ある。平均差0の帰無仮説を検定するt統計量は？",
+    "answer": "\\(T=\\frac{\\bar D}{s_D/\\sqrt n}\\)",
+    "explanation": "各ペアの差を1標本として扱う。\\(s_D\\) は差の不偏分散の平方根で自由度はn-1。",
+    "tags": [
+      "母平均の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母平均の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0064",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母平均の検定",
+    "type": "formula",
+    "question": "独立2群の正規母集団で未知の母分散が等しいと仮定する。各不偏分散 \\(s_1^2,s_2^2\\) からプール分散を表せ。",
+    "answer": "\\(s_p^2=\\frac{(n_1-1)s_1^2+(n_2-1)s_2^2}{n_1+n_2-2}\\)",
+    "explanation": "各群の残差平方和を合計し自由度の合計で割る。標本サイズが異なる場合に単純平均しない。",
+    "tags": [
+      "母平均の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母平均の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0065",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母平均の検定",
+    "type": "formula",
+    "question": "独立2群の正規母集団で等分散を仮定し、プール分散を \\(s_p^2\\) とする。平均差0の帰無仮説に対するt統計量は？",
+    "answer": "\\(T=\\frac{\\bar X_1-\\bar X_2}{s_p\\sqrt{1/n_1+1/n_2}}\\)",
+    "explanation": "共通母分散をプール分散で推定する。帰無仮説下の自由度は \\(n_1+n_2-2\\)。",
+    "tags": [
+      "母平均の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母平均の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0066",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母平均の検定",
+    "type": "formula",
+    "question": "独立2群の正規母集団で等分散を仮定しない場合、平均差0の帰無仮説に対するWelchのt統計量は？",
+    "answer": "\\(T=\\frac{\\bar X_1-\\bar X_2}{\\sqrt{s_1^2/n_1+s_2^2/n_2}}\\)",
+    "explanation": "各群の不偏分散を別々に使う。帰無仮説下で近似t分布を用いる。",
+    "tags": [
+      "母平均の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母平均の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0067",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母平均の検定",
+    "type": "formula",
+    "question": "Welchの2標本t検定で \\(a=s_1^2/n_1,b=s_2^2/n_2\\) とおく。近似自由度を表せ。",
+    "answer": "\\(\\nu=\\frac{(a+b)^2}{a^2/(n_1-1)+b^2/(n_2-1)}\\)",
+    "explanation": "各群の分散推定の不確実性を反映する近似自由度。\\(n_1,n_2>1\\) で分母が正の場合に使う。",
+    "tags": [
+      "母平均の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母平均の検定",
+    "variant": "formula_recall",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0068",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母比率の検定",
+    "type": "formula",
+    "question": "独立なベルヌーイ標本で帰無仮説 \\(p=p_0\\)、\\(0<p_0<1\\) とする。正規近似が妥当な場合の1標本Z統計量を表せ。",
+    "answer": "\\(Z=\\frac{\\hat p-p_0}{\\sqrt{p_0(1-p_0)/n}}\\)",
+    "explanation": "帰無仮説下の標準誤差を用いるため分母は標本比率ではなくp0。",
+    "tags": [
+      "母比率の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母比率の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0069",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母比率の検定",
+    "type": "formula",
+    "question": "独立な2群で成功数 \\(x_1,x_2\\)、標本サイズ \\(n_1,n_2\\) のとき、母比率同一の帰無仮説下のプール比率推定量を表せ。",
+    "answer": "\\(\\hat p=\\frac{x_1+x_2}{n_1+n_2}\\)",
+    "explanation": "共通の母比率を仮定し全成功数を全試行数で割る。各群の比率の単純平均ではない。",
+    "tags": [
+      "母比率の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母比率の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0070",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母比率の検定",
+    "type": "formula",
+    "question": "独立2群の母比率同一を検定する。プール比率 \\(\\hat p\\) が0と1の間にあり正規近似が妥当な場合のZ統計量は？",
+    "answer": "\\(Z=\\frac{\\hat p_1-\\hat p_2}{\\sqrt{\\hat p(1-\\hat p)(1/n_1+1/n_2)}}\\)",
+    "explanation": "帰無仮説の共通比率をプール推定し、差をその標準誤差で割る。",
+    "tags": [
+      "母比率の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母比率の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0071",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母分散の検定",
+    "type": "formula",
+    "question": "正規母集団の独立標本から帰無仮説 \\(\\sigma^2=\\sigma_0^2>0\\) を検定する統計量は？",
+    "answer": "\\(\\chi^2=\\frac{(n-1)s^2}{\\sigma_0^2}\\)",
+    "explanation": "帰無仮説下で自由度n-1のカイ二乗分布に従う。sの二乗は不偏分散。",
+    "tags": [
+      "母分散の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母分散の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0072",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "母分散の検定",
+    "type": "formula",
+    "question": "独立な2つの正規母集団について母分散が等しいという帰無仮説を検定するF統計量を、不偏分散で表せ。",
+    "answer": "\\(F=\\frac{s_1^2}{s_2^2}\\)",
+    "explanation": "帰無仮説下で自由度 \\(n_1-1,n_2-1\\) のF分布に従う。分母側の標本分散は正とする。",
+    "tags": [
+      "母分散の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/母分散の検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0073",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "適合度検定",
+    "type": "formula",
+    "question": "カテゴリの観測度数 \\(O_j\\)、正の期待度数 \\(E_j\\) に対するPearsonの適合度検定統計量を表せ。",
+    "answer": "\\(\\chi^2=\\sum_j\\frac{(O_j-E_j)^2}{E_j}\\)",
+    "explanation": "各カテゴリのずれを期待度数で標準化して足す。期待度数が十分大きいなどの条件下でカイ二乗近似を使う。",
+    "tags": [
+      "適合度検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/適合度検定",
+    "variant": "formula_recall",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0074",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "適合度検定",
+    "type": "formula",
+    "question": "標本サイズ \\(n\\)、完全に指定された帰無分布のカテゴリ確率 \\(p_j\\) から期待度数を表せ。",
+    "answer": "\\(E_j=np_j\\)",
+    "explanation": "帰無仮説が真ならカテゴリjの度数の期待値はn回の試行の成功確率の和。",
+    "tags": [
+      "適合度検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/適合度検定",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0075",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "適合度検定",
+    "type": "formula",
+    "question": "確率がすべて既知で正の \\(k\\) カテゴリの多項分布に対する適合度検定の近似カイ二乗分布の自由度は？",
+    "answer": "\\(\\nu=k-1\\)",
+    "explanation": "度数の和が標本サイズに固定されるため独立に変動できる度数はk-1個。母数を追加推定する場合は別途調整する。",
+    "tags": [
+      "適合度検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/適合度検定",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0076",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "独立性の検定",
+    "type": "formula",
+    "question": "クロス表で行合計 \\(R_i\\)、列合計 \\(C_j\\)、総度数 \\(N>0\\) のとき、独立性の帰無仮説下の期待度数を表せ。",
+    "answer": "\\(E_{ij}=\\frac{R_iC_j}{N}\\)",
+    "explanation": "行と列の周辺比率を掛けて同時確率を推定し、総度数を掛ける。",
+    "tags": [
+      "独立性の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/独立性の検定",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0077",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "独立性の検定",
+    "type": "formula",
+    "question": "構造的ゼロがなく全周辺度数が正の \\(r\\times c\\) 分割表で、独立性検定の近似カイ二乗分布の自由度は？",
+    "answer": "\\(\\nu=(r-1)(c-1)\\)",
+    "explanation": "行列の周辺度数の制約によって自由なセル数が減る。十分な期待度数など近似条件も必要。",
+    "tags": [
+      "独立性の検定",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/独立性の検定",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0078",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "検出力",
+    "type": "formula",
+    "question": "特定の対立仮説が真の場合の第2種過誤確率を \\(\\beta\\) とする。検出力を表せ。",
+    "answer": "\\(\\text{Power}=1-\\beta\\)",
+    "explanation": "対立仮説が真のとき帰無仮説を棄却する確率。対立仮説の具体的な母数値に依存する。",
+    "tags": [
+      "検出力",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/検出力",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0079",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "p値",
+    "type": "formula",
+    "question": "帰無仮説下で標準正規分布に従う統計量の観測値が \\(z\\) のとき、対称な両側検定のp値を標準正規CDF \\(\\Phi\\) で表せ。",
+    "answer": "\\(p=2\\{1-\\Phi(\\lvert z\\rvert)\\}\\)",
+    "explanation": "絶対値が観測値以上となる両側の尾確率。片側検定の確率とは異なる。",
+    "tags": [
+      "p値",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/p値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-d91c4ea7-5b62-4c81-ae34-90f71b2c6d58-0080",
+    "grade": "2級",
+    "category": "推定と検定",
+    "subcategory": "p値",
+    "type": "formula",
+    "question": "帰無仮説下で標準正規分布に従うZ統計量の観測値が \\(z\\) のとき、上側片側検定のp値を \\(\\Phi\\) で表せ。",
+    "answer": "\\(p=1-\\Phi(z)\\)",
+    "explanation": "観測値以上の統計量が出る帰無仮説下の確率。両側検定のように2倍しない。",
+    "tags": [
+      "p値",
+      "公式暗記"
+    ],
+    "family_id": "推定と検定/p値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
   }
 ]
