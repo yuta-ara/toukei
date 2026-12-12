@@ -6328,5 +6328,158 @@
     "family_id": "分割表/残差分析",
     "variant": "interpretation",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0121",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "フロントドア基準",
+    "type": "concept",
+    "question": "XからYへの有向経路がX→M→Yだけで、未観測UがX,Yの共通原因とする。Mへの追加交絡はない。 XとMの関係を直接推定し得る理由は？",
+    "answer": "X-M間の開いたバックドア経路がないため。",
+    "explanation": "経路X←U→Y←MはYが合流点で閉じる。",
+    "tags": [
+      "統計的因果推論",
+      "フロントドア基準"
+    ],
+    "family_id": "統計的因果推論/フロントドア基準",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0122",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "フロントドア基準",
+    "type": "concept",
+    "question": "XからYへの有向経路がX→M→Yだけで、未観測UがX,Yの共通原因とする。Mへの追加交絡はない。 MとYの関係で交絡経路M←X←U→Yを遮断する変数は？",
+    "answer": "X。",
+    "explanation": "Xを条件付けると非合流点が固定され、この経路が閉じる。",
+    "tags": [
+      "統計的因果推論",
+      "フロントドア基準"
+    ],
+    "family_id": "統計的因果推論/フロントドア基準",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0123",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "フロントドア基準",
+    "type": "concept",
+    "question": "XからYへの有向経路がX→M→Yだけで、未観測UがX,Yの共通原因とする。Mへの追加交絡はない。 X→Yの直接矢印を追加してもMは全有向経路を遮断するか。",
+    "answer": "遮断しない。",
+    "explanation": "Mを通らない直接経路が残り、通常のフロントドア条件が破れる。",
+    "tags": [
+      "統計的因果推論",
+      "フロントドア基準"
+    ],
+    "family_id": "統計的因果推論/フロントドア基準",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0125",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "直接効果・間接効果",
+    "type": "calculation",
+    "question": "線形構造式が \\(M=2X+u,\\ Y=3M+4X+v\\) で誤差の因果仮定が成立する。 Xを1増やしたときMを経由する間接効果は？",
+    "answer": "6。",
+    "explanation": "X→Mの係数2とM→Yの係数3を掛ける。",
+    "tags": [
+      "統計的因果推論",
+      "直接効果・間接効果"
+    ],
+    "family_id": "統計的因果推論/直接効果・間接効果",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0126",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "直接効果・間接効果",
+    "type": "calculation",
+    "question": "線形構造式が \\(M=2X+u,\\ Y=3M+4X+v\\) で誤差の因果仮定が成立する。 Mを介入で固定したときXの単位増加の直接効果は？",
+    "answer": "4。",
+    "explanation": "Mが固定されるのでY式でXの係数4が残る。",
+    "tags": [
+      "統計的因果推論",
+      "直接効果・間接効果"
+    ],
+    "family_id": "統計的因果推論/直接効果・間接効果",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0127",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "直接効果・間接効果",
+    "type": "concept",
+    "question": "線形構造式が \\(M=2X+u,\\ Y=3M+4X+v\\) で誤差の因果仮定が成立する。 Mを固定する実験と自然に変化させる実験は同じ総効果を測るか。",
+    "answer": "測らない。",
+    "explanation": "Mを固定すると媒介経路の変化を除いた直接効果になる。",
+    "tags": [
+      "統計的因果推論",
+      "直接効果・間接効果"
+    ],
+    "family_id": "統計的因果推論/直接効果・間接効果",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0128",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "直接効果・間接効果",
+    "type": "concept",
+    "question": "線形構造式が \\(M=2X+u,\\ Y=3M+4X+v\\) で誤差の因果仮定が成立する。 Y式にXとMの交互作用が加わっても直接効果は常に一定の4か。",
+    "answer": "一定とは限らない。",
+    "explanation": "交互作用があると直接効果は固定したMの水準に依存する。",
+    "tags": [
+      "統計的因果推論",
+      "直接効果・間接効果"
+    ],
+    "family_id": "統計的因果推論/直接効果・間接効果",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0129",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果ダイアグラム",
+    "type": "concept",
+    "question": "DAGが \\(X\\to Y,\\ Y\\to Z,\\ X\\to Z\\) からなる。 このグラフのトポロジカル順序の一例は？",
+    "answer": "X,Y,Z。",
+    "explanation": "全ての矢印の始点が終点より先に来るよう並べる。",
+    "tags": [
+      "統計的因果推論",
+      "因果ダイアグラム"
+    ],
+    "family_id": "統計的因果推論/因果ダイアグラム",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0130",
+    "grade": "準1級",
+    "category": "統計的因果推論",
+    "subcategory": "因果ダイアグラム",
+    "type": "concept",
+    "question": "DAGが \\(X\\to Y,\\ Y\\to Z,\\ X\\to Z\\) からなる。 XからZへの総効果にはどの経路が含まれるか。",
+    "answer": "X→ZとX→Y→Z。",
+    "explanation": "直接経路とYを介した間接経路が存在する。",
+    "tags": [
+      "統計的因果推論",
+      "因果ダイアグラム"
+    ],
+    "family_id": "統計的因果推論/因果ダイアグラム",
+    "variant": "application",
+    "difficulty": "standard"
   }
 ]
