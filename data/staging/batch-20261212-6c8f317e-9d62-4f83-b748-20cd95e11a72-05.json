@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0081",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "条件付き確率",
+    "type": "formula",
+    "question": "事象A,Bで \\(P(B)>0\\) とする。Bが起きた条件でAの確率を同時確率で表せ。",
+    "answer": "\\(P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}\\)",
+    "explanation": "Bが起きた範囲に標本空間を限定して確率を規格化する。条件と結果を逆にしない。",
+    "tags": [
+      "条件付き確率",
+      "公式暗記"
+    ],
+    "family_id": "確率/条件付き確率",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0082",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "ベイズの定理",
+    "type": "formula",
+    "question": "互いに排反で全事象を覆う \\(A_1,\\ldots,A_k\\) の確率が正で、 \\(P(B)>0\\) とする。Bの観測後にA_jが起きた確率を事前確率と条件付き確率で表せ。",
+    "answer": "\\(P(A_j\\mid B)=\\frac{P(B\\mid A_j)P(A_j)}{\\sum_iP(B\\mid A_i)P(A_i)}\\)",
+    "explanation": "分子は事前確率と尤度の積、分母はBの全確率である。尤度だけを事後確率と解釈しない。",
+    "tags": [
+      "ベイズの定理",
+      "公式暗記"
+    ],
+    "family_id": "確率/ベイズの定理",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0083",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "確率変数",
+    "type": "formula",
+    "question": "離散確率変数Xが値 \\(x_i\\) を確率 \\(p_i\\) で取り、二次モーメントが有限である。二乗の期待値と平均から分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\sum_i x_i^2p_i-\\left(\\sum_i x_i p_i\\right)^2\\)",
+    "explanation": "平均との差の二乗の期待値を展開するとこの形になる。期待値を取る操作と二乗を取り違えない。",
+    "tags": [
+      "確率変数",
+      "公式暗記"
+    ],
+    "family_id": "確率/確率変数",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0084",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限二次モーメントの確率変数X,Yの共分散をcとする。差 \\(X-Y\\) の分散を各分散とcで表せ。",
+    "answer": "\\(\\operatorname{Var}(X-Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)-2c\\)",
+    "explanation": "差の偏差平方を展開すると共分散項の符号が負になる。独立ならc=0だが各分散の和は残る。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0085",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "分散の性質",
+    "type": "formula",
+    "question": "有限分散の確率変数X,Yと定数a,bに対し、線形結合 \\(aX+bY\\) の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(aX+bY)=a^2\\operatorname{Var}(X)+b^2\\operatorname{Var}(Y)+2ab\\operatorname{Cov}(X,Y)\\)",
+    "explanation": "分散は尺度の二乗で変化し、依存があれば共分散項も生じる。独立時だけ共分散項を0にできる。",
+    "tags": [
+      "分散の性質",
+      "公式暗記"
+    ],
+    "family_id": "確率/分散の性質",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0086",
+    "grade": "2級",
+    "category": "確率",
+    "subcategory": "期待値",
+    "type": "formula",
+    "question": "同時分布を持ち期待値が有限なX,Yと定数a,b,cに対し、 \\(aX+bY+c\\) の期待値を表せ。",
+    "answer": "\\(E[aX+bY+c]=aE[X]+bE[Y]+c\\)",
+    "explanation": "期待値の線形性はX,Yの独立性を必要としない。分散には同じ線形性がない。",
+    "tags": [
+      "期待値",
+      "公式暗記"
+    ],
+    "family_id": "確率/期待値",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0087",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立ベルヌーイ試行で初成功までの総試行数Xの確率質量関数を正整数kについて表せ。",
+    "answer": "\\(P(X=k)=(1-p)^{k-1}p\\)",
+    "explanation": "最初のk−1回が失敗しk回目が成功する確率。失敗回数を数える別の定義では支持が0からになる。",
+    "tags": [
+      "幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0088",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立試行を初成功まで行うとき、初成功回を含む総試行数Xの期待値を表せ。",
+    "answer": "\\(E[X]=1/p\\)",
+    "explanation": "成功までの待ち回数の平均は成功確率の逆数になる。失敗回数だけの期待値はこれから1を引く。",
+    "tags": [
+      "幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0089",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "幾何分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立試行における初成功までの総試行数Xの分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\frac{1-p}{p^2}\\)",
+    "explanation": "幾何分布の二次モーメントと平均の二乗の差から得られる。pが小さいほど待ち回数のばらつきが大きい。",
+    "tags": [
+      "幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/幾何分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0090",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "二項分布",
+    "type": "formula",
+    "question": "独立なn回のベルヌーイ試行で成功確率pが共通とする。成功回数Xの期待値を表せ。",
+    "answer": "\\(E[X]=np\\)",
+    "explanation": "各成功指標の期待値がpであり、Xはn個の指標の和である。分散np(1−p)とは異なる。",
+    "tags": [
+      "二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/二項分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0091",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "ポアソン分布",
+    "type": "formula",
+    "question": "率ではなく対象区間の平均発生数 \\(\\lambda>0\\) を母数とするポアソン分布Xの分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(X)=\\lambda\\)",
+    "explanation": "ポアソン分布は平均と分散が同じ母数で表される。過分散が強いデータではモデルの適合に注意する。",
+    "tags": [
+      "ポアソン分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/ポアソン分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0092",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "超幾何分布",
+    "type": "formula",
+    "question": "N個のうちK個が当たりの母集団からn個を単純無作為に非復元抽出する。抽出された当たり個数Xの期待値を表せ。",
+    "answer": "\\(E[X]=nK/N\\)",
+    "explanation": "各抽出位置が当たりである周辺確率はK/Nなので期待値を足す。抽出間の独立性は期待値には不要である。",
+    "tags": [
+      "超幾何分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/超幾何分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0093",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "負の二項分布",
+    "type": "formula",
+    "question": "成功確率 \\(0<p<1\\) の独立試行でr回目の成功までの総試行数X（rは正整数）の期待値を表せ。",
+    "answer": "\\(E[X]=r/p\\)",
+    "explanation": "成功間の待ち回数は独立な幾何分布に従い、そのr個の平均を足す。失敗回数を数える定義ではrを引く。",
+    "tags": [
+      "負の二項分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/負の二項分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0094",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "一様分布",
+    "type": "formula",
+    "question": "連続一様分布 \\(U(a,b)\\)（\\(a<b\\)）の期待値を端点a,bで表せ。",
+    "answer": "\\(E[X]=(a+b)/2\\)",
+    "explanation": "区間上で密度が一定で左右対称のため中点が平均となる。離散一様分布とは分散式が異なる。",
+    "tags": [
+      "一様分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/一様分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0095",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率母数 \\(\\lambda>0\\) の指数分布に従う非負の待ち時間Xの生存関数を \\(t\\ge0\\) について表せ。",
+    "answer": "\\(P(X>t)=e^{-\\lambda t}\\)",
+    "explanation": "累積分布関数1−exp(−λt)の補数である。尺度母数を使う場合は指数の母数の置き方が変わる。",
+    "tags": [
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0096",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "指数分布",
+    "type": "formula",
+    "question": "率母数 \\(\\lambda>0\\) の指数分布に従うXの期待値を表せ。",
+    "answer": "\\(E[X]=1/\\lambda\\)",
+    "explanation": "密度λexp(−λx)を非負の範囲で積分して平均を求めると率の逆数になる。λを平均と混同しない。",
+    "tags": [
+      "指数分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/指数分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0097",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "標準正規分布",
+    "type": "formula",
+    "question": "母平均 \\(\\mu\\)、正の母標準偏差 \\(\\sigma\\) の正規変数Xから標準正規変数を作る式を表せ。",
+    "answer": "\\(Z=\\frac{X-\\mu}{\\sigma}\\)",
+    "explanation": "平均を引いて中心を0にし、標準偏差で割って分散を1にする。母分散そのもので割らない。",
+    "tags": [
+      "標準正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/標準正規分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0098",
+    "grade": "2級",
+    "category": "確率分布",
+    "subcategory": "正規分布",
+    "type": "formula",
+    "question": "互いに独立な正規変数 \\(X\\sim N(\\mu_X,\\sigma_X^2),Y\\sim N(\\mu_Y,\\sigma_Y^2)\\) に対して差X−Yの分布を表せ。",
+    "answer": "\\(X-Y\\sim N(\\mu_X-\\mu_Y,\\sigma_X^2+\\sigma_Y^2)\\)",
+    "explanation": "独立正規変数の線形結合は正規分布になる。平均は引くが分散は足す。",
+    "tags": [
+      "正規分布",
+      "公式暗記"
+    ],
+    "family_id": "確率分布/正規分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0099",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本平均",
+    "type": "formula",
+    "question": "独立同分布で母平均 \\(\\mu\\)、母分散 \\(\\sigma^2\\) が有限の標本n個の標本平均の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\bar X)=\\sigma^2/n\\)",
+    "explanation": "独立なn個の和の分散はnσ²で、平均を取る際にn²で割る。標準誤差はさらに平方根を取る。",
+    "tags": [
+      "標本平均",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本平均",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  },
+  {
+    "id": "STAT-6c8f317e-9d62-4f83-b748-20cd95e11a72-0100",
+    "grade": "2級",
+    "category": "標本分布",
+    "subcategory": "標本分布",
+    "type": "formula",
+    "question": "独立ベルヌーイ標本n個の成功数をX、標本比率を \\(\\hat p=X/n\\)、成功確率をpとする。標本比率の分散を表せ。",
+    "answer": "\\(\\operatorname{Var}(\\hat p)=p(1-p)/n\\)",
+    "explanation": "成功数は二項分布で分散np(1−p)。nで割った比率の分散はn²で割る。",
+    "tags": [
+      "標本分布",
+      "公式暗記"
+    ],
+    "family_id": "標本分布/標本分布",
+    "variant": "formula_recall",
+    "difficulty": "basic"
+  }
+]
