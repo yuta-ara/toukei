@@ -1,0 +1,80 @@
+[
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0106",
+    "question_sha256": "12ebc40dda6a021df4f905d4013b94266c0108e7b27610ee5660f71a487ef19e",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "independent-review-20261212-1018-pr2-audit",
+    "verdict": "hold",
+    "blockers": [
+      "全候補との意味的重複の確定、公式範囲照合、実際のMathJax表示確認が未完了"
+    ],
+    "reason": "問題・回答・解説の目視確認と形式・完全一致の照合を実施。現時点で合格に必要な全項目の検証は終了していないため未採点・保留。",
+    "revision_plan": "残る検証を行い、この保留記録を確定判定に更新してから統合する。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0107",
+    "question_sha256": "80825a113e5db11a0a81c5d7b557cb302b587829ac7cb6d7aa4e15755fefc9aa",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "independent-review-20261212-1018-pr2-audit",
+    "verdict": "hold",
+    "blockers": [
+      "全候補との意味的重複の確定、公式範囲照合、実際のMathJax表示確認が未完了"
+    ],
+    "reason": "問題・回答・解説の目視確認と形式・完全一致の照合を実施。現時点で合格に必要な全項目の検証は終了していないため未採点・保留。",
+    "revision_plan": "残る検証を行い、この保留記録を確定判定に更新してから統合する。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0111",
+    "question_sha256": "4c7ae78d35e32dd3a0ac91d9d751598ae14ae69d1a82a5405a921c41276f7381",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "independent-review-20261212-1018-pr2-audit",
+    "verdict": "hold",
+    "blockers": [
+      "全候補との意味的重複の確定、公式範囲照合、実際のMathJax表示確認が未完了"
+    ],
+    "reason": "問題・回答・解説の目視確認と形式・完全一致の照合を実施。現時点で合格に必要な全項目の検証は終了していないため未採点・保留。",
+    "revision_plan": "残る検証を行い、この保留記録を確定判定に更新してから統合する。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0112",
+    "question_sha256": "0a73f4ea5c5921b19b8415e9fe7ca0bf73f15425e31fbb478777a27dbe002214",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "independent-review-20261212-1018-pr2-audit",
+    "verdict": "hold",
+    "blockers": [
+      "全候補との意味的重複の確定、公式範囲照合、実際のMathJax表示確認が未完了"
+    ],
+    "reason": "問題・回答・解説の目視確認と形式・完全一致の照合を実施。現時点で合格に必要な全項目の検証は終了していないため未採点・保留。",
+    "revision_plan": "残る検証を行い、この保留記録を確定判定に更新してから統合する。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0115",
+    "question_sha256": "a7402f707abd525a3f3964b84d1c53a0c14b18ffe369a000ff51c4087572c774",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "independent-review-20261212-1018-pr2-audit",
+    "verdict": "hold",
+    "blockers": [
+      "全候補との意味的重複の確定、公式範囲照合、実際のMathJax表示確認が未完了"
+    ],
+    "reason": "問題・回答・解説の目視確認と形式・完全一致の照合を実施。現時点で合格に必要な全項目の検証は終了していないため未採点・保留。",
+    "revision_plan": "残る検証を行い、この保留記録を確定判定に更新してから統合する。"
+  },
+  {
+    "id": "STAT-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f-0116",
+    "question_sha256": "311217e0243805882c52843b25cd4d563a47a393e448bbdd88780399b98c2c6a",
+    "source": "data/staging/batch-20261212-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f.json",
+    "generator": "generation-g2-7f41c9d2-62ac-4bb8-ae76-31d5e908b42f",
+    "reviewer": "independent-review-20261212-1018-pr2-audit",
+    "verdict": "hold",
+    "blockers": [
+      "全候補との意味的重複の確定、公式範囲照合、実際のMathJax表示確認が未完了"
+    ],
+    "reason": "問題・回答・解説の目視確認と形式・完全一致の照合を実施。現時点で合格に必要な全項目の検証は終了していないため未採点・保留。",
+    "revision_plan": "残る検証を行い、この保留記録を確定判定に更新してから統合する。"
+  }
+]
