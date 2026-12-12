@@ -28,6 +28,7 @@ function render(entry){
  // zero at clip endpoints, preventing clicks at loops and stops.
  const fade=Math.min(240,Math.floor(out.length/2));
  for(let i=0;i<fade;i++){out[i]*=i/fade;out[out.length-1-i]*=i/fade;}
+ out[0]=0;out[out.length-1]=0;
  return out;
 }
 function wav(entry){
