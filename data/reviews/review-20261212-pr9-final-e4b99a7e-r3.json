@@ -1,0 +1,164 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0061",
+    "question_sha256": "373a5231008b4828a7141eae4e20c5e21570c818fd3343dabe1c60ab268818aa",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646184882 0061 | 373a5231008b4828a7141eae4e20c5e21570c818fd3343dabe1c60ab268818aa | math_pass 30/30 | 20−30+6=−4。共通のフルモデル分散推定量が正なら式は定義され、負もあり得る。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259260 Cpの具体値。STAT-f3d7…0087はp近傍の意味で別目的。式と各数値が設問に揃う。解説は代入と負値の注意。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0063",
+    "question_sha256": "1de7372b614c3cd84e7fd9cd89389f4d86e9dd187fa484e970b4b97f0deb9a4a",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646184882 0063 | 1de7372b614c3cd84e7fd9cd89389f4d86e9dd187fa484e970b4b97f0deb9a4a | math_pass 30/30 | ΔCp=ΔRSS/σ̂²+2Δp>0なので減少したRSSの利得より罰則増加が大きい。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259260 Cpの適合改善と複雑性のトレードオフ。0087の偏り判断とは別。設問の数値は冗長だが単独成立。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0064",
+    "question_sha256": "1dc3bb5daff85cb4689c73785a0849baafa944d8538c819596306324669e25b7",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646184882 0064 | 1dc3bb5daff85cb4689c73785a0849baafa944d8538c819596306324669e25b7 | math_pass 30/30 | 通常のMallows Cpは全候補共通のフルモデル誤差分散推定値を使用。候補別分母では同じ尺度にならない。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259260 Cp比較で共通分散尺度が必要という適用条件。0063の罰則解釈とは別。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0066",
+    "question_sha256": "a0006b9eaa93812869cfb1b5ff2fdf08564f4119911c68c42306dc8ae9c6d2c1",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646184882 0066 | a0006b9eaa93812869cfb1b5ff2fdf08564f4119911c68c42306dc8ae9c6d2c1 | math_pass 30/30 | レバレッジは設計点の位置に依存する。極端な正当観測もあり誤測定を含意しない。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259260 高レバレッジと誤測定を区別する判断。AP-A7F3-GP1-043は残差の大小、c84d…0146はCook距離。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0067",
+    "question_sha256": "a6f0226bde9099ea1b407a797b7aeb6470352e867cc728620438322a2e1b9e78",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646184882 0067 | a6f0226bde9099ea1b407a797b7aeb6470352e867cc728620438322a2e1b9e78 | math_pass 30/30 | Xが固定ならH=X(XᵀX)⁻¹Xᵀはyに依存しない。この設問の非一定xで切片付きXは列フルランク。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259260 応答変更に対するハット行列の不変性。c84d…0156は冪等性、f3d7…0086は平均レバレッジ。設計変数が異なるので切片付き単回帰の列ランク成立。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0068",
+    "question_sha256": "27d50aa8def8a40cabd5b98647c89c592a61be4283b7b05d54ee24f396fb6dee",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646184882 0068 | 27d50aa8def8a40cabd5b98647c89c592a61be4283b7b05d54ee24f396fb6dee | math_pass 30/30 | 削除前後の係数や予測値、データ取得の妥当性を比較する感度分析。高影響点は即誤測定ではない。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259260 影響点の感度分析と自動削除回避。0066は誤測定断定可否、こちらは係数変化の検証。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0070",
+    "question_sha256": "1fdfcb29e09b8d0b9b7f0c23818fa3baa3c5ff01af0d4f4d30e6076a97ab0257",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646184882 0070 | 1fdfcb29e09b8d0b9b7f0c23818fa3baa3c5ff01af0d4f4d30e6076a97ab0257 | math_pass 30/30 | 同じ位置・尺度の基準線に対し左尾がより負、右尾がより正なら典型的に重い裾を示唆。有限標本で断定は不可、設問の『典型的』は適切。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259260 左右端が外側という具体方向から重い裾を識別。f3d7…0085は両端のずれ一般で重いか軽いかを特定しない。典型的解釈と限定。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0071",
+    "question_sha256": "c9170a49b03a91c9d9d5e27515f64ff84995d439e757c65417b60f77cc19010f",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646185427 0071 | c9170a49b03a91c9d9d5e27515f64ff84995d439e757c65417b60f77cc19010f | math_pass 30/30 | 順序を捨てた周辺分位点のQ-Q図では独立性を識別できない。ACFや時系列図を併用。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259887 Q-Q図で独立性を判定できないという誤解。0070は裾の形。周辺分布と時系列図の区別。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0080",
+    "question_sha256": "a5f7e2d3230d66adb54d71c846fa589e3517d75fbc11cd6552f9b7dbaa547e3a",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR #9 generate/pre1-800-20261212-76b0a9",
+    "reviewer": "finalize-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数学 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646185427 0080 | a5f7e2d3230d66adb54d71c846fa589e3517d75fbc11cd6552f9b7dbaa547e3a | math_pass 30/30 | 群別共分散の推定誤差が大きい場合、共通共分散制約による分散低下がバイアス増加を上回ることがありLDA優位は可能。; 独立教材 qa-20261212-1518-e4b99a7e-17a6-4be1-b2fa-c66af9dca975-r3 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646259887 QDA対LDAのバイアス・分散による予測性能比較。STAT-COVP1…0058は手法選択で別目的。標本数と共分散差の条件、近似の偏りと推定分散を説明。。別コンテキスト、実計算SHA一致。公式2027年1月1日範囲表。main29+候補固有3レビュー644件相反記録なし。",
+    "revision_plan": "不要"
+  }
+]
