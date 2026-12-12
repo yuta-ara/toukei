@@ -1,0 +1,344 @@
+[
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0053",
+    "question_sha256": "6b6f133384670a3d89a5fabdef42ffe6a6e832d6583ccc6f41f4ecc94cb21fb0",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318654：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0053 | sha256=6b6f133384670a3d89a5fabdef42ffe6a6e832d6583ccc6f41f4ecc94cb21fb0 | math_pass 30/30 | 帰無ρ=0、n>2、|r|<1ならt=r√((n−2)/(1−r²))、t_{n−2}の対称性によりp=2P(T≥|t|)。符号反転で不変。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0053 | sha256=6b6f133384670a3d89a5fabdef42ffe6a6e832d6583ccc6f41f4ecc94cb21fb0 | qa_pass | QA=14/19/15/18 | 両側検定の対称性を問う独立論点。0055の標本数効果、既存のt値算出とは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0054",
+    "question_sha256": "d24ec86f6c6086607eaa776e3a9e40fa00c41f030d6e70b5792b8f04403d69d4",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318654：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0054 | sha256=d24ec86f6c6086607eaa776e3a9e40fa00c41f030d6e70b5792b8f04403d69d4 | math_pass 30/30 | 二変量正規ではρ=0⇔独立だが、非棄却はρ=0の確定ではない。第2種過誤も可能。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0054 | sha256=d24ec86f6c6086607eaa776e3a9e40fa00c41f030d6e70b5792b8f04403d69d4 | qa_pass | QA=14/19/15/18 | 二変量正規の無相関と独立の同値と非棄却の限界を区別。STAT-0061の一般的な無相関≠独立とは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0055",
+    "question_sha256": "2fb3efdee55b77b686aa370e947fe257ce0c2b8199c97c583652c40508c7afa6",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318654：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0055 | sha256=2fb3efdee55b77b686aa370e947fe257ce0c2b8199c97c583652c40508c7afa6 | math_pass 30/30 | r=0.4固定で|t|=0.4√((n−2)/0.84)はn>2で狭義増加。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0055 | sha256=2fb3efdee55b77b686aa370e947fe257ce0c2b8199c97c583652c40508c7afa6 | qa_pass | QA=14/19/15/18 | r固定時のn依存性。式の利用で明確、t値の計算問題とは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0057",
+    "question_sha256": "e7d77a65e15e3d8bdecc8eb10f55d77d2846e849aa7de1fdba13855551f3710e",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318654：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0057 | sha256=e7d77a65e15e3d8bdecc8eb10f55d77d2846e849aa7de1fdba13855551f3710e | math_pass 30/30 | 正規密度比exp(−(x−2)²/2+x²/2)=exp(2x−2)。微分は2exp(2x−2)>0。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0057 | sha256=e7d77a65e15e3d8bdecc8eb10f55d77d2846e849aa7de1fdba13855551f3710e | qa_pass | QA=14/19/15/17 | 尤度比の単調性を問う。0058の棄却域・既存NP補題の定義とは学習目標が異なる。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0058",
+    "question_sha256": "10aec1c60d73a6ee4b145840e73115b8b4e86c88254854d0f8ddd4bee07bf562",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318654：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0058 | sha256=10aec1c60d73a6ee4b145840e73115b8b4e86c88254854d0f8ddd4bee07bf562 | math_pass 30/30 | Neyman–Pearson補題により尤度比が大きい領域を棄却。比はxの狭義増加関数ゆえ上側。0<α<1で閾値設定可能。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0058 | sha256=10aec1c60d73a6ee4b145840e73115b8b4e86c88254854d0f8ddd4bee07bf562 | qa_pass | QA=14/19/15/18 | 単純仮説の最強力棄却域の向き。0057は比の単調性、既存は定義。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0060",
+    "question_sha256": "e7e8cfa18623ddfa6a600740bd1ebf414ee8eba1fcb5d52852331bfaac667b54",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 17
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646318654：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0060 | sha256=e7e8cfa18623ddfa6a600740bd1ebf414ee8eba1fcb5d52852331bfaac667b54 | math_pass 30/30 | 第一種過誤はP₀(X>1)=1−Φ(1)。連続分布で境界の等号は無関係。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0060 | sha256=e7e8cfa18623ddfa6a600740bd1ebf414ee8eba1fcb5d52852331bfaac667b54 | qa_pass | QA=14/18/15/17 | 固定境界で第一種過誤をCDFで表す計算。定義の既存STAT-0062とは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0114",
+    "question_sha256": "077c002cfa220ad10f6fdc1d3c88cc53785f4723cf88876d5c9c6e8c79d59cf1",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646319069：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0114 | sha256=077c002cfa220ad10f6fdc1d3c88cc53785f4723cf88876d5c9c6e8c79d59cf1 | math_pass 30/30 | Bの子孫Dへの条件付けで合流点経路がd接続。関連が必ず生じるという主張ではなく経路の開閉なので正しい。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0114 | sha256=077c002cfa220ad10f6fdc1d3c88cc53785f4723cf88876d5c9c6e8c79d59cf1 | qa_pass | QA=14/19/15/18 | 合流点そのものでなく子孫への条件付けで開く点が本番の直接条件付けとは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0118",
+    "question_sha256": "1edb92ca19ab7b07c479f08bc72a15a88620a27747a3784030be6ec7a7e04077",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646319069：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0118 | sha256=1edb92ca19ab7b07c479f08bc72a15a88620a27747a3784030be6ec7a7e04077 | math_pass 30/30 | MはX→M→Yの媒介変数でXの子孫。Mを固定すれば当該経路を遮断するため総効果の調整変数として常に有益ではない。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0118 | sha256=1edb92ca19ab7b07c479f08bc72a15a88620a27747a3784030be6ec7a7e04077 | qa_pass | QA=14/19/15/18 | 総効果を推定する際に媒介を調整する問題。既存の直接・間接効果計算とは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0120",
+    "question_sha256": "43751b12e2c396b838aa42e044fc752116f8fdf676c5d796c7bc5d7ac288b4af",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1523-a41f6c93-27b8-4d60-9e12-8fc3b6570a2d-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646319069：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0120 | sha256=43751b12e2c396b838aa42e044fc752116f8fdf676c5d796c7bc5d7ac288b4af | math_pass 30/30 | MはXの子孫でバックドア集合に含められず、X←Z→Yの非合流点Zも未条件付けのまま。Mのみでは通常バックドア基準を満たせない。。独立教材 qa-20261212-1638-63dc9be2-46a1-4f7d-a368-9550d8c671ac-d https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647669591：STAT-76b0a901-79cd-4f12-955e-814906ba142e-0120 | sha256=43751b12e2c396b838aa42e044fc752116f8fdf676c5d796c7bc5d7ac288b4af | qa_pass | QA=14/19/15/18 | 未観測交絡を媒介調整で除けない具体的なバックドア条件。既存の調整式やフロントドア条件とは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0131",
+    "question_sha256": "445d2cf1cb2eba6940101d858538e310dd22ae6324aa746720dfd05bcb8faa95",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646276228：0131 | 445d2cf1cb2eba6940101d858538e310dd22ae6324aa746720dfd05bcb8faa95 | math_pass | 30/30 | X→Z→XおよびX→Y→Z→Xが有向閉路。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647619636：0131 | 445d2cf1cb2eba6940101d858538e310dd22ae6324aa746720dfd05bcb8faa95 | qa_pass | 15/17/15/18 | 具体的な逆向き矢印追加による閉路の発見。0129のトポロジカル順序、0130の効果経路とは異なる。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0133",
+    "question_sha256": "67d8ad6042d19e42e7f971900dabd30355a7787a07cbca5039092cfc257b0aec",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646276228：0133 | 67d8ad6042d19e42e7f971900dabd30355a7787a07cbca5039092cfc257b0aec | math_pass | 30/30 | Eステップは現母数で潜在所属の条件付き期待値を求める。硬い割当は通常のEMではない。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647619636：0133 | 67d8ad6042d19e42e7f971900dabd30355a7787a07cbca5039092cfc257b0aec | qa_pass | 15/18/15/18 | 潜在成分への確率的所属と硬い割当の区別。f3d7-0176のEステップ一般定義と異なる具体的な学習目的。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0134",
+    "question_sha256": "d0ce90d90b78dd9d3e2c95831f9f1923ff92bd5c18203a150a3feebe7cc09ac9",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646276228：0134 | d0ce90d90b78dd9d3e2c95831f9f1923ff92bd5c18203a150a3feebe7cc09ac9 | math_pass | 30/30 | 責任度r_ik=P(Z_i=k|x_i,θ旧)。平均更新はΣr_ik x_i/Σr_ik（分母正）。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647619636：0134 | d0ce90d90b78dd9d3e2c95831f9f1923ff92bd5c18203a150a3feebe7cc09ac9 | qa_pass | 14/18/15/18 | 正規混合の平均更新で責任度を重みに用いる。f3d7-0177のMステップ一般定義より具体的。旧母数で評価した事後確率を説明するとさらに明確。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0135",
+    "question_sha256": "a783fbeda4860047857974dde9ac92c69b3082ddd2dc7dcf41c1c3541d408e5e",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 13,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646276228：0135 | a783fbeda4860047857974dde9ac92c69b3082ddd2dc7dcf41c1c3541d408e5e | math_pass | 30/30 | πと成分母数を一緒に置換してもΣπ_k f_k(x)が不変で尤度も不変。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647619636：0135 | a783fbeda4860047857974dde9ac92c69b3082ddd2dc7dcf41c1c3541d408e5e | qa_pass | 13/17/15/18 | 成分ラベル交換の識別問題。c84d7-0112の成分平均分散とは別。ラベルと対応パラメータ全体を交換する旨を補う余地。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0138",
+    "question_sha256": "d0be96aa2b2bc6f99e454680911bdd386b0f402ce2883c8207b0f5ab2e7fca28",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646276228：0138 | d0be96aa2b2bc6f99e454680911bdd386b0f402ce2883c8207b0f5ab2e7fca28 | math_pass | 30/30 | E[Y|R=1]=Σ_a E[Y|A=a]P(A=a|R=1)。母集団の年齢分布と異なれば平均も異なり得る。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647619636：0138 | d0be96aa2b2bc6f99e454680911bdd386b0f402ce2883c8207b0f5ab2e7fca28 | qa_pass | 14/18/15/18 | MARでも回答者の構成差による周辺平均偏りを説明。f3d7-0128は未観測所得自身に依存する欠測、無回答一般とは別の条件付き推論。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a901-79cd-4f12-955e-814906ba142e-0139",
+    "question_sha256": "2c8b9cdfd20233f3e254a8395405acee034b31d3aba3daba59f994eb6d34a0d1",
+    "source": "data/staging/batch-20261212-76b0a901-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1521-8b4a3d19-6e2f-49b0-a7cd-5f128e3d6c91 https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646276228：0139 | 2c8b9cdfd20233f3e254a8395405acee034b31d3aba3daba59f994eb6d34a0d1 | math_pass | 30/30 | e(A)=P(R=1|A)>0ならE[RY/e(A)]=E[Y]。逆確率重み付けは正しい。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647619636：0139 | 2c8b9cdfd20233f3e254a8395405acee034b31d3aba3daba59f994eb6d34a0d1 | qa_pass | 15/18/15/19 | 回答率逆数重みで年齢層構成を補正。抽出確率を問うAPPLIED-P1-093・処置割付IPWとは対象が違い、正値性も明記。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0121",
+    "question_sha256": "27d560df952d2de686c0f93fbc84815310e141879ef584c475bb708c13a4608e",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 16
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1522-7d5a3c91-9e41-4dba-8a73-6e2c9b0f147c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646329972：STAT-76b0a902-79cd-4f12-955e-814906ba142e-0121 | 27d560df952d2de686c0f93fbc84815310e141879ef584c475bb708c13a4608e | math_pass 30/30 | ブロック3水準の自由度3−1=2。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647620116：0121 | 27d560df952d2de686c0f93fbc84815310e141879ef584c475bb708c13a4608e | qa_pass | 15/16/15/16 | 完全乱塊法のブロック効果固有の自由度。f3d7-0112の残差自由度とは異なり、短い代表計算。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0123",
+    "question_sha256": "cdf9137fb80a0b42ebfd9a063c08b37be63092a1b6ff977ee2173c138afb3f04",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1522-7d5a3c91-9e41-4dba-8a73-6e2c9b0f147c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646329972：STAT-76b0a902-79cd-4f12-955e-814906ba142e-0123 | cdf9137fb80a0b42ebfd9a063c08b37be63092a1b6ff977ee2173c138afb3f04 | math_pass 30/30 | 総df=11、主効果df=3+2、交互作用df=(4−1)(3−1)=6。全交互作用を入れると誤差df=0で分離不能。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647620116：0123 | cdf9137fb80a0b42ebfd9a063c08b37be63092a1b6ff977ee2173c138afb3f04 | qa_pass | 15/17/15/19 | 1セル1観測の交互作用と誤差の識別不能。残差dfゼロの説明あり、f3d7-0112の加法残差df計算とは異なる。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0124",
+    "question_sha256": "c71939e33214b30c62d96bc825ce2b7fc9cf6ad1fb7b9a99902ace163fd714df",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1522-7d5a3c91-9e41-4dba-8a73-6e2c9b0f147c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646329972：STAT-76b0a902-79cd-4f12-955e-814906ba142e-0124 | c71939e33214b30c62d96bc825ce2b7fc9cf6ad1fb7b9a99902ace163fd714df | math_pass 30/30 | 処置割付前の共変量でブロック化する。応答に依存する事後選別を避ける。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647620116：0124 | c71939e33214b30c62d96bc825ce2b7fc9cf6ad1fb7b9a99902ace163fd714df | qa_pass | 14/17/15/18 | ブロック化で処置前変動源を使う理由。#8 ae04-0193の傾向スコア変数選択とは目的が異なる。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0128",
+    "question_sha256": "40f4071d7b5408ab880d0818793324fc14bbaccb622e3e6f9266a245d7c50def",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "generate/pre1-800-20261212-76b0a9",
+    "reviewer": "integrate-20261212-1806-7c3a92e1",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 16,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1522-7d5a3c91-9e41-4dba-8a73-6e2c9b0f147c https://github.com/yuta-ara/toukei/pull/9#issuecomment-7646329972：STAT-76b0a902-79cd-4f12-955e-814906ba142e-0128 | 40f4071d7b5408ab880d0818793324fc14bbaccb622e3e6f9266a245d7c50def | math_pass 30/30 | AB=CD、AC=BD、AD=BCの対があり、すべてを別々に識別不能。。独立教材 qa-20261212-1639-4fd7c8a1-b https://github.com/yuta-ara/toukei/pull/9#issuecomment-7647620116：0128 | 40f4071d7b5408ab880d0818793324fc14bbaccb622e3e6f9266a245d7c50def | qa_pass | 15/16/15/18 | 解像度IVでも二因子交互作用全体を分離できないという識別可能性の概念。ae04-0114の解像度IIIの主効果との交絡とは別。。生成者・両担当は異なる実行コンテキストとの原本記録。準1級2027-01-01範囲、同一候補blob・SHA256実計算一致、main全45正式記録・PR9追加3記録で対象19件の相反なし。本番/追加内完全一致なし、静的LaTeX検査。",
+    "revision_plan": "不要"
+  }
+]
