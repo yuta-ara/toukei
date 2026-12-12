@@ -31,6 +31,7 @@ const { chromium } = require('playwright');
     await page.locator('#online-back').click();
     await page.locator('#rank-start').click();
     assert.equal(await page.locator('#rank-current').innerText(),'10級');
+    await page.waitForFunction(()=>{const i=document.getElementById('rank-menu-art');return i.complete&&i.naturalWidth===625});
     assert.match(await page.locator('#rank-pilot-count').innerText(),/4択 10問/);
     await page.locator('#rank-g1').click();
     assert.match(await page.locator('#rank-pilot-count').innerText(),/4択 10問/);
@@ -47,9 +48,11 @@ const { chromium } = require('playwright');
     await wrong.click();
     assert.match(await page.locator('#rank-feedback').innerText(),/不正解/);
     assert.ok(await page.locator('#rank-choice-feedback').isVisible());
-    assert.equal(await page.locator('#rank-wrong-list article').count(),3);
+    assert.equal(await page.locator('#rank-wrong-list article').count(),4);
     assert.equal(await page.locator('#rank-wrong-list .selected-wrong').count(),1);
-    assert.ok(await page.locator('#rank-wrong-list .selected-wrong p').innerText());
+    assert.ok(await page.locator('#rank-wrong-list .selected-wrong .choice-reason').innerText());
+    assert.equal(await page.locator('#choice-review-tabs button').count(),4);
+    for(const tab of await page.locator('#choice-review-tabs button').all()){await tab.click();assert.equal(await page.locator('#rank-wrong-list article:visible').count(),1);assert.ok((await page.locator('#rank-wrong-list article:visible .choice-meaning').innerText()).length>15);assert.ok((await page.locator('#rank-wrong-list article:visible .choice-reason').innerText()).length>20);}
     assert.match(await page.locator('#rank-game-score').innerText(),/0点/);
     assert.ok(await page.locator('#rank-next').isDisabled());
     await page.locator('#self-0').click();
@@ -60,7 +63,7 @@ const { chromium } = require('playwright');
     assert.ok(second);
     await page.locator('#rank-options').getByRole('button',{name:second.answer,exact:true}).click();
     assert.match(await page.locator('#rank-feedback').innerText(),/正解/);
-    assert.equal(await page.locator('#rank-wrong-list article').count(),3);
+    assert.equal(await page.locator('#rank-wrong-list article').count(),4);
     assert.equal(await page.locator('#rank-wrong-list .selected-wrong').count(),0);
     assert.match(await page.locator('#rank-game-score').innerText(),/10点/);
     await page.locator('#self-1').click();
@@ -87,14 +90,15 @@ const { chromium } = require('playwright');
       const qtext=await source();const row=data.find(q=>q.grade==='2級'&&q.question===qtext);assert.ok(row);
       if(i===0){for(const width of [320,390]){await page.setViewportSize({width,height:700});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));for(const b of await page.locator('#rank-options button').all())assert.ok((await b.boundingBox()).height>=44)}}
       await page.locator('#rank-options').getByRole('button',{name:row.answer,exact:true}).click();
-      assert.equal(await page.locator('#rank-wrong-list article').count(),3);
-      for(const reason of await page.locator('#rank-wrong-list article p').all())assert.ok((await reason.innerText()).trim().length>=20);
+      assert.equal(await page.locator('#rank-wrong-list article').count(),4);
+      for(const tab of await page.locator('#choice-review-tabs button').all()){await tab.click();assert.ok((await page.locator('#rank-wrong-list article:visible .choice-meaning').innerText()).trim().length>=15);assert.ok((await page.locator('#rank-wrong-list article:visible .choice-reason').innerText()).trim().length>=15);}
       await page.locator('#self-2').click();
       await page.locator('#self-3').click();
       await page.locator('#rank-next').click();
     }
     assert.match(await page.locator('#rank-result-summary').innerText(),/10問中 10問正解/);
     assert.equal(await page.locator('#rank-result-level').innerText(),'8級');
+    await page.waitForFunction(()=>{const i=document.getElementById('rank-result-art');return i.complete&&i.naturalWidth===625});
     assert.equal(await page.locator('#rank-result-points').innerText(),'100点');
     await page.locator('#rank-again').click();
     await page.locator('#rank-play').click();

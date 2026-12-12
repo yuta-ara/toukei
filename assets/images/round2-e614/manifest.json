@@ -29,7 +29,7 @@
       "drive_id": "1eYiOyx33kvnuLkK7e7EmsxRaT-T_kHNF",
       "bytes": 96672,
       "sha256": "bb4ab21a95fbc88390a0b31092366aeb52698add8f4f857f26375c1ecd4ac863",
-      "public_ref": null
+      "public_ref": "index.html#rank-menu-art and .battle-emblem"
     },
     {
       "file": "owl-demon-battle.webp",
@@ -49,10 +49,10 @@
       "drive_id": "1_6YA3MbdJ2bFiJYw1qcH9rUPW0OxwjY0",
       "bytes": 98938,
       "sha256": "2ebe439c55b2215f50c08c6d3852037db6194028ff0a2768497cb075af030184",
-      "public_ref": null
+      "public_ref": "index.html#rank-result-art"
     }
   ],
-  "readback": "title image Drive raw base64 151704 characters; 113776 bytes; other 3 Drive metadata verified",
+  "readback": "title image Drive raw base64 151704 characters; 113776 bytes; other 3 Drive metadata verified; rank/result raw base64 fetched from Drive this turn",
   "sharing": "existing permissions unchanged",
-  "notes": "原本と四素材保存。タイトルのみ今回公開。残り3枚は用途別保管、未組込。"
+  "notes": "タイトル・段位・結果の3素材を利用。対戦素材はオンライン実装まで保管。"
 }
