@@ -7025,5 +7025,226 @@
     "family_id": "確率分布/確率分布の線形結合",
     "variant": "direct",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0183",
+    "grade": "準1級",
+    "category": "分割表",
+    "subcategory": "対数線形モデル",
+    "type": "concept",
+    "question": "3変数の階層的対数線形モデルを考える。 XYとYZを含めたらXZも階層性により必須か。",
+    "answer": "必須ではない。",
+    "explanation": "XZはXYまたはYZの部分集合ではない。階層性は含まれる項の下位項を要求する。",
+    "tags": [
+      "分割表",
+      "対数線形モデル"
+    ],
+    "family_id": "分割表/対数線形モデル",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0188",
+    "grade": "準1級",
+    "category": "不完全データ",
+    "subcategory": "多重代入",
+    "type": "concept",
+    "question": "3個の完成データで推定値が2,3,4、各推定分散が0.5とする。 完成データを縦に連結し標本数が3倍とみなして通常推論を行えばよいか。",
+    "answer": "よくない。",
+    "explanation": "完成データは同じ観測元を共有して独立ではない。補完不確実性も反映できない。",
+    "tags": [
+      "不完全データ",
+      "多重代入"
+    ],
+    "family_id": "不完全データ/多重代入",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0193",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "打ち切り",
+    "type": "concept",
+    "question": "観測期間内に故障した装置と期間終了まで故障しなかった装置がある。 右打ち切りの装置の尤度寄与は連続寿命モデルで何か。",
+    "answer": "打ち切り時点の生存確率。",
+    "explanation": "故障時刻はその時点より後にあると分かるため \\(S(c)\\) を用いる。",
+    "tags": [
+      "生存時間解析",
+      "打ち切り"
+    ],
+    "family_id": "生存時間解析/打ち切り",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0196",
+    "grade": "準1級",
+    "category": "生存時間解析",
+    "subcategory": "打ち切り",
+    "type": "concept",
+    "question": "観測期間内に故障した装置と期間終了まで故障しなかった装置がある。 右打ち切りを全て除いた場合、寿命を長く推定する傾向があるか。",
+    "answer": "一般に逆に短く推定する傾向がある。",
+    "explanation": "長く生存した装置ほど打ち切りとなり得るため、除外すると短寿命の観測が残りやすい。",
+    "tags": [
+      "生存時間解析",
+      "打ち切り"
+    ],
+    "family_id": "生存時間解析/打ち切り",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0198",
+    "grade": "準1級",
+    "category": "モデル選択",
+    "subcategory": "交差検証",
+    "type": "concept",
+    "question": "時系列順に並んだ製造データを使い将来の品質を予測する。 固定窓と拡張窓の違いは？",
+    "answer": "固定窓は訓練長一定、拡張窓は過去データを累積。",
+    "explanation": "環境変化が速ければ古いデータを除く固定窓が有用な場合もある。",
+    "tags": [
+      "モデル選択",
+      "交差検証"
+    ],
+    "family_id": "モデル選択/交差検証",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0133",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "有限母集団",
+    "type": "concept",
+    "question": "200個の有限母集団を調査し、50個を非復元抽出する。 抽出による不確実性と母集団内のばらつきは同じ概念か。",
+    "answer": "違う。",
+    "explanation": "抽出不確実性は標本ごとの推定値の変動。母集団のばらつきは個体間変動。",
+    "tags": [
+      "標本調査",
+      "有限母集団"
+    ],
+    "family_id": "標本調査/有限母集団",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0136",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "有限母集団",
+    "type": "concept",
+    "question": "200個の有限母集団を調査し、50個を非復元抽出する。 1回の標本の標準偏差が小さければ抽出枠の欠落もないと結論できるか。",
+    "answer": "できない。",
+    "explanation": "観測された個体の散らばりと抽出枠のカバレッジは別問題。",
+    "tags": [
+      "標本調査",
+      "有限母集団"
+    ],
+    "family_id": "標本調査/有限母集団",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0137",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "系統抽出",
+    "type": "calculation",
+    "question": "母集団名簿100人から無作為開始点1〜10のいずれかを選び10人おきに抽出する。 各個体の包含確率は？",
+    "answer": "0.1。",
+    "explanation": "10種類の開始点のうち1種類で選ばれる。",
+    "tags": [
+      "標本調査",
+      "系統抽出"
+    ],
+    "family_id": "標本調査/系統抽出",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0139",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "系統抽出",
+    "type": "concept",
+    "question": "母集団名簿100人から無作為開始点1〜10のいずれかを選び10人おきに抽出する。 各個体の包含確率が同じなら単純無作為抽出と全く同じ設計か。",
+    "answer": "違う。",
+    "explanation": "同時包含確率が異なる。標本の組合せが制限される。",
+    "tags": [
+      "標本調査",
+      "系統抽出"
+    ],
+    "family_id": "標本調査/系統抽出",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0140",
+    "grade": "準1級",
+    "category": "標本調査",
+    "subcategory": "系統抽出",
+    "type": "concept",
+    "question": "母集団名簿100人から無作為開始点1〜10のいずれかを選び10人おきに抽出する。 名簿の並び順が目的変数と周期的に関係する場合の対策候補は？",
+    "answer": "名簿の無作為化や別の抽出設計。",
+    "explanation": "抽出間隔と周期が一致する問題を避ける。",
+    "tags": [
+      "標本調査",
+      "系統抽出"
+    ],
+    "family_id": "標本調査/系統抽出",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0145",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分負荷量",
+    "type": "calculation",
+    "question": "相関行列PCAである固有値が2、対応する単位固有ベクトルの第j成分が0.5である。 標準化元変数と主成分スコアの相関としての負荷量は？",
+    "answer": "\\(0.5\\sqrt2\\)。",
+    "explanation": "相関負荷量は固有ベクトル成分に固有値の平方根を掛ける。",
+    "tags": [
+      "多変量解析",
+      "主成分負荷量"
+    ],
+    "family_id": "多変量解析/主成分負荷量",
+    "variant": "direct",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0148",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "主成分負荷量",
+    "type": "concept",
+    "question": "相関行列PCAである固有値が2、対応する単位固有ベクトルの第j成分が0.5である。 主成分の意味を命名するとき何を比較するか。",
+    "answer": "負荷量の大きさと符号、元変数の意味。",
+    "explanation": "数値的方向を実質的な変動パターンとして解釈する。",
+    "tags": [
+      "多変量解析",
+      "主成分負荷量"
+    ],
+    "family_id": "多変量解析/主成分負荷量",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0149",
+    "grade": "準1級",
+    "category": "多変量解析",
+    "subcategory": "因子分析",
+    "type": "calculation",
+    "question": "標準化変数2個が分散1の共通因子1個に対し負荷量0.8と0.5を持つ。独自因子は互いに無相関で共通因子とも無相関。 共通因子が説明する2変数間の共分散は？",
+    "answer": "0.4。",
+    "explanation": "負荷量の積と因子分散の積0.8×0.5×1。",
+    "tags": [
+      "多変量解析",
+      "因子分析"
+    ],
+    "family_id": "多変量解析/因子分析",
+    "variant": "direct",
+    "difficulty": "standard"
   }
 ]
