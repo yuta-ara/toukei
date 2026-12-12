@@ -2945,5 +2945,141 @@
     "family_id": "実験計画/一元配置分散分析",
     "variant": "comparison",
     "difficulty": "basic"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0162",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "自己相関",
+    "type": "concept",
+    "question": "系列の符号を全時点で反転すると自己相関の符号も反転するか。",
+    "answer": "反転しない。",
+    "explanation": "共分散の二つの偏差が両方反転し、積は変化しない。",
+    "tags": [
+      "時系列",
+      "自己相関"
+    ],
+    "family_id": "時系列/自己相関",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0164",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "ARモデル",
+    "type": "concept",
+    "question": "定常AR(1)でイノベーションの分散を増やし係数を固定すると自己相関は変わるか。",
+    "answer": "理論上変わらない。",
+    "explanation": "自己相関は係数のべき乗であり、分散の倍率は正規化で消える。",
+    "tags": [
+      "時系列",
+      "ARモデル"
+    ],
+    "family_id": "時系列/ARモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0165",
+    "grade": "準1級",
+    "category": "時系列",
+    "subcategory": "MAモデル",
+    "type": "concept",
+    "question": "MA(1)で移動平均係数を0にすると何が残るか。",
+    "answer": "白色雑音と定数平均。",
+    "explanation": "過去のイノベーション項がなくなる。",
+    "tags": [
+      "時系列",
+      "MAモデル"
+    ],
+    "family_id": "時系列/MAモデル",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0171",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前分布",
+    "type": "concept",
+    "question": "点仮説に正の事前確率を与えたい場合、連続な事前密度だけで十分か。",
+    "answer": "十分でない。",
+    "explanation": "連続分布の一点の確率は0なので点質量などを設定する。",
+    "tags": [
+      "ベイズ統計",
+      "事前分布"
+    ],
+    "family_id": "ベイズ統計/事前分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0172",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後分布",
+    "type": "concept",
+    "question": "事後分布を平均一つだけで保存すると次のベイズ更新に必要な情報は一般に残るか。",
+    "answer": "残らない。",
+    "explanation": "事後の分散や分布形状が次の事前分布として必要になる。",
+    "tags": [
+      "ベイズ統計",
+      "事後分布"
+    ],
+    "family_id": "ベイズ統計/事後分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0173",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "共役事前分布",
+    "type": "concept",
+    "question": "共役事前分布を選べば観測モデルの妥当性も保証されるか。",
+    "answer": "保証されない。",
+    "explanation": "計算上の便利さを示す性質であり、データ生成過程への適合とは別問題。",
+    "tags": [
+      "ベイズ統計",
+      "共役事前分布"
+    ],
+    "family_id": "ベイズ統計/共役事前分布",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0175",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "信用区間",
+    "type": "concept",
+    "question": "事後分布が連続一様なら最高事後密度領域を一意に選べるか。",
+    "answer": "一般に選べない。",
+    "explanation": "密度が一定なので同じ確率質量を持つ領域間で密度の優劣がない。",
+    "tags": [
+      "ベイズ統計",
+      "信用区間"
+    ],
+    "family_id": "ベイズ統計/信用区間",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-a5d12f7b-3e48-4c9a-9d62-71f04e8b53ca-0178",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "MCMC",
+    "type": "concept",
+    "question": "ギブスサンプリングで二変数を更新する場合、最初の変数を更新した直後に第二変数を更新するとき、最初の変数の新旧どちらを条件にするか。",
+    "answer": "更新後の値。",
+    "explanation": "逐次ギブス更新では各ステップで現在の他成分を条件とする完全条件付き分布を使う。",
+    "tags": [
+      "ベイズ統計",
+      "MCMC"
+    ],
+    "family_id": "ベイズ統計/MCMC",
+    "variant": "application",
+    "difficulty": "standard"
   }
 ]
