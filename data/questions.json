@@ -7722,5 +7722,124 @@
     "family_id": "仮説検定/二項分布",
     "variant": "application",
     "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0203",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後予測分布",
+    "type": "concept",
+    "question": "正規観測の平均μの事後分布が平均m、分散vであり、次観測の条件付き分散はσ²とする。 μの事後信用区間を次観測の予測区間としてそのまま使えるか。",
+    "answer": "使えない。",
+    "explanation": "次観測自体の変動σ²が追加される。",
+    "tags": [
+      "ベイズ統計",
+      "事後予測分布"
+    ],
+    "family_id": "ベイズ統計/事後予測分布",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0204",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事後予測分布",
+    "type": "concept",
+    "question": "正規観測の平均μの事後分布が平均m、分散vであり、次観測の条件付き分散はσ²とする。 標本数が大きくなりvが0に近づいても次観測の分散は0になるか。",
+    "answer": "ならない。",
+    "explanation": "観測固有の分散σ²が残る。",
+    "tags": [
+      "ベイズ統計",
+      "事後予測分布"
+    ],
+    "family_id": "ベイズ統計/事後予測分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0205",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前分布",
+    "type": "concept",
+    "question": "母成功確率pの事前分布をBeta(2,2)とする。 一様事前分布Beta(1,1)と比べてp=0付近への密度はどうなるか。",
+    "answer": "低くなる。",
+    "explanation": "Beta(2,2)の密度はp(1-p)に比例し端に近づくと0へ近づく。",
+    "tags": [
+      "ベイズ統計",
+      "事前分布"
+    ],
+    "family_id": "ベイズ統計/事前分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0207",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "事前分布",
+    "type": "concept",
+    "question": "母成功確率pの事前分布をBeta(2,2)とする。 同じデータで複数の事前を使って事後結論を比較する方法は？",
+    "answer": "事前感度分析。",
+    "explanation": "合理的な事前選択によって結論がどれほど変わるか確認する。",
+    "tags": [
+      "ベイズ統計",
+      "事前分布"
+    ],
+    "family_id": "ベイズ統計/事前分布",
+    "variant": "interpretation",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0210",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ギブスサンプリング",
+    "type": "concept",
+    "question": "2母数θ1,θ2の完全条件付き分布から順次乱数を生成する。 両成分を常に周辺事後分布から独立生成すれば同時事後分布を再現できるか。",
+    "answer": "依存があればできない。",
+    "explanation": "周辺分布の積は一般に同時分布と異なる。",
+    "tags": [
+      "ベイズ統計",
+      "ギブスサンプリング"
+    ],
+    "family_id": "ベイズ統計/ギブスサンプリング",
+    "variant": "error_identification",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0211",
+    "grade": "準1級",
+    "category": "ベイズ統計",
+    "subcategory": "ギブスサンプリング",
+    "type": "concept",
+    "question": "2母数θ1,θ2の完全条件付き分布から順次乱数を生成する。 条件付き分布から直接生成できない成分には何を組み合わせられるか。",
+    "answer": "Metropolis–Hastings更新など。",
+    "explanation": "目標条件付き分布を不変にする更新を内部で使える。",
+    "tags": [
+      "ベイズ統計",
+      "ギブスサンプリング"
+    ],
+    "family_id": "ベイズ統計/ギブスサンプリング",
+    "variant": "application",
+    "difficulty": "standard"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0214",
+    "grade": "準1級",
+    "category": "シミュレーション",
+    "subcategory": "乱数",
+    "type": "concept",
+    "question": "独立な一様乱数を使って複数の試行をシミュレーションする。 反復ごとに同じシードへ初期化すれば独立な反復結果が得られるか。",
+    "answer": "得られない。",
+    "explanation": "同じ乱数列を繰り返すため反復間の情報が増えない。",
+    "tags": [
+      "シミュレーション",
+      "乱数"
+    ],
+    "family_id": "シミュレーション/乱数",
+    "variant": "error_identification",
+    "difficulty": "standard"
   }
 ]
