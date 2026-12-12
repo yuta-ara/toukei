@@ -15,7 +15,7 @@ BASELINE = "fcc702256c6872c29f4b70fc9747258005c10389"
 SCORES = {"mathematics": 30, "clarity": 15, "explanation": 20, "scope": 15, "learning": 20}
 FIELDS = ("id", "grade", "category", "subcategory", "type", "question", "answer",
           "explanation", "family_id", "variant", "difficulty")
-ENUMS = {"grade": {"2級", "準1級"}, "type": {"concept", "calculation"},
+ENUMS = {"grade": {"2級", "準1級"}, "type": {"concept", "formula", "calculation"},
          "difficulty": {"basic", "standard", "advanced"}}
 
 def load(path):
@@ -206,6 +206,12 @@ def report(rows, baseline, reviews):
     print(f"production={len(rows)} review_approved={verified} not_review_approved={len(rows)-verified}")
     for k in ("grade", "type", "category"):
         print(k, dict(Counter(q.get(k, "未分類") for q in rows)))
+    print("approved quota progress (recorded classification):")
+    counts = Counter((q.get("grade"), q.get("type")) for q in rows if approved(q, reviews))
+    for grade in ("2級", "準1級"):
+        for kind, target in (("concept", 500), ("formula", 200), ("calculation", 300)):
+            n = counts[grade, kind]
+            print(f"{grade} {kind}: {n}/{target} remaining={max(0, target-n)} excess={max(0, n-target)}")
 
 def main():
     parser = argparse.ArgumentParser()
