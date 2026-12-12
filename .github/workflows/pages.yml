@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -23,7 +25,15 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate production questions
-        run: python scripts/question_bank.py check
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        shell: bash
+        run: |
+          if [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ ]] && [[ "$BASE_SHA" != "0000000000000000000000000000000000000000" ]]; then
+            python scripts/question_bank.py check --base "$BASE_SHA"
+          else
+            python scripts/question_bank.py check
+          fi
       - name: Prepare public files only
         run: |
           mkdir -p _site/data
