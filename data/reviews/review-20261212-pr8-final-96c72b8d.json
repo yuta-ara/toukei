@@ -1,0 +1,92 @@
+[
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0126",
+    "question_sha256": "87f7def39a44da34cb3cd51f25de823a1391550871ee2bcca5743da493b3d133",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1226-96c72b8d-30f9-4d73-a18e-ff4b390be506",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 13,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-b7439a20-5de2-4f9a-96c3-c70b83f4e521 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643296397) と独立教材担当 qa-20261212-1221-c8e04d9f-317a-4a65-b948-021c72d51a69 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643394253) の個別根拠・点数・同一ハッシュを照合。設計効果は分散比、標準誤差比は√4=2。STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0129と#9第4バッチ0090/0091は設計効果自体を求めるため評価目的が異なる。 準1級2027-01-01版範囲表p.2照合は教材証跡。教材担当の26ファイル3661レコード関連語比較を採用し、最新main本番173問のID・正規化問題文・familyを再比較、同一評価目的の追加なし。対象5件のSHA-256を独立再計算し旧hold・両証跡に一致。必須12項目と制御文字・LaTeX区切り静的検査済み（数式区切りなし）。旧holdは未完了のみであり原文をdata/archive/review-history/pr8-hold-96c72b8d.jsonに保存。実描画・CIは未実施、本番統合時に確認。",
+    "revision_plan": "不要（統合時に最新mainとCIを確認）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0133",
+    "question_sha256": "daf06d9284003638273663617c500bae18404024bfe2a3ea408002e16e1e5d2c",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1226-96c72b8d-30f9-4d73-a18e-ff4b390be506",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-b7439a20-5de2-4f9a-96c3-c70b83f4e521 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643296397) と独立教材担当 qa-20261212-1221-c8e04d9f-317a-4a65-b948-021c72d51a69 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643394253) の個別根拠・点数・同一ハッシュを照合。母数条件付き独立、同一モデル・事前のとき事後は事前×尤度1×尤度2を正規化。STAT-AP-A7F3-GP1-084とSTAT-UNDER1-A-0096は次の事前分布を問うため同時更新との等価性とは異なる。 準1級2027-01-01版範囲表p.2照合は教材証跡。教材担当の26ファイル3661レコード関連語比較を採用し、最新main本番173問のID・正規化問題文・familyを再比較、同一評価目的の追加なし。対象5件のSHA-256を独立再計算し旧hold・両証跡に一致。必須12項目と制御文字・LaTeX区切り静的検査済み（数式区切りなし）。旧holdは未完了のみであり原文をdata/archive/review-history/pr8-hold-96c72b8d.jsonに保存。実描画・CIは未実施、本番統合時に確認。",
+    "revision_plan": "不要（統合時に最新mainとCIを確認）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0135",
+    "question_sha256": "a85e37ee3d8291af93ea57d520e6605e4508369b31726d9444c738681e00c825",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1226-96c72b8d-30f9-4d73-a18e-ff4b390be506",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-b7439a20-5de2-4f9a-96c3-c70b83f4e521 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643296397) と独立教材担当 qa-20261212-1221-c8e04d9f-317a-4a65-b948-021c72d51a69 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643394253) の個別根拠・点数・同一ハッシュを照合。条件付き独立Bernoulliの予測成功確率は事後平均3/(3+7)=0.3。STAT-0041の母数推定と異なり次回観測の事象確率を予測する。#9第2バッチ0201/0202の正規観測の予測平均・分散とも異なる。 準1級2027-01-01版範囲表p.2照合は教材証跡。教材担当の26ファイル3661レコード関連語比較を採用し、最新main本番173問のID・正規化問題文・familyを再比較、同一評価目的の追加なし。対象5件のSHA-256を独立再計算し旧hold・両証跡に一致。必須12項目と制御文字・LaTeX区切り静的検査済み（数式区切りなし）。旧holdは未完了のみであり原文をdata/archive/review-history/pr8-hold-96c72b8d.jsonに保存。実描画・CIは未実施、本番統合時に確認。",
+    "revision_plan": "不要（統合時に最新mainとCIを確認）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0138",
+    "question_sha256": "207a49e7f744cb83ecacb91851b0def999393058fbfabeaaa2ec2b5107e6ac97",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1226-96c72b8d-30f9-4d73-a18e-ff4b390be506",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-b7439a20-5de2-4f9a-96c3-c70b83f4e521 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643296397) と独立教材担当 qa-20261212-1221-c8e04d9f-317a-4a65-b948-021c72d51a69 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643394253) の個別根拠・点数・同一ハッシュを照合。階層モデルの部分プーリングは群別情報を保持する。完全プーリングとの違いを問う。STAT-UNDER1-A-0100/#9第1バッチ0150の縮小方向・強さとは別目的。 準1級2027-01-01版範囲表p.2照合は教材証跡。教材担当の26ファイル3661レコード関連語比較を採用し、最新main本番173問のID・正規化問題文・familyを再比較、同一評価目的の追加なし。対象5件のSHA-256を独立再計算し旧hold・両証跡に一致。必須12項目と制御文字・LaTeX区切り静的検査済み（数式区切りなし）。旧holdは未完了のみであり原文をdata/archive/review-history/pr8-hold-96c72b8d.jsonに保存。実描画・CIは未実施、本番統合時に確認。",
+    "revision_plan": "不要（統合時に最新mainとCIを確認）"
+  },
+  {
+    "id": "STAT-ae04d9be-386c-4ee9-8c57-8d23900fd468-0140",
+    "question_sha256": "40b2e93fb8ec113abcb3c9a29766a634a364981c2b08632ba8532ac792e3a8c7",
+    "source": "data/staging/batch-20261212-ae04d9be-386c-4ee9-8c57-8d23900fd468.json",
+    "generator": "generation-batch-ae04d9be-386c-4ee9-8c57-8d23900fd468",
+    "reviewer": "finalize-20261212-1226-96c72b8d-30f9-4d73-a18e-ff4b390be506",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理担当 math-20261212-1218-b7439a20-5de2-4f9a-96c3-c70b83f4e521 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643296397) と独立教材担当 qa-20261212-1221-c8e04d9f-317a-4a65-b948-021c72d51a69 (https://github.com/yuta-ara/toukei/pull/8#issuecomment-7643394253) の個別根拠・点数・同一ハッシュを照合。微小ランダムウォーク提案は受理率が高くても移動が遅い。自己相関・混合の診断が必要。本番STAT-COVP1-20261212-0087はMH棄却の定常分布維持の理由を問うため別目的。#9第1バッチ0148の正規化定数、STAT-f3d7c298-66ea-4c90-b29c-3f74ef2a8b61-0196の複数鎖診断とも異なる。 準1級2027-01-01版範囲表p.2照合は教材証跡。教材担当の26ファイル3661レコード関連語比較を採用し、最新main本番173問のID・正規化問題文・familyを再比較、同一評価目的の追加なし。対象5件のSHA-256を独立再計算し旧hold・両証跡に一致。必須12項目と制御文字・LaTeX区切り静的検査済み（数式区切りなし）。旧holdは未完了のみであり原文をdata/archive/review-history/pr8-hold-96c72b8d.jsonに保存。実描画・CIは未実施、本番統合時に確認。",
+    "revision_plan": "不要（統合時に最新mainとCIを確認）"
+  }
+]
