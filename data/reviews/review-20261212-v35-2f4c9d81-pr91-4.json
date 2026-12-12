@@ -1,0 +1,344 @@
+[
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0061",
+    "question_sha256": "75c136140f6028c9df5c7efd6a16b07a9a28c89e1f74dd332b27144f44e36128",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 単位固有方向への射影は内積 a_j^T x。符号の任意性も正しい。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 中心化・単位固有ベクトル・射影と符号任意を説明。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0062",
+    "question_sha256": "4668820234dc47814e9da646303c0eee1abc98c6fa6a5ed732d75459adcbd641",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 主成分分散λ_jをtraceΣ=Σλ_kで割る。正の総和が明記。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 固有値の総和正、全分散への寄与の意味。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0063",
+    "question_sha256": "48352dcc2dd57dbf3cbb92657f76f271a167ef58267c4ff885f664ac3f56873b",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 直交主成分の分散を先頭m個合計し総分散で割る。相関行列ならtrace=p。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 累積比率と標準化時の分母pを説明。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0064",
+    "question_sha256": "0e898c43c9153cacffd59cb6a53802469f388c5334bd4c77c777002f7463067a",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: Cov(X_i,a_j^TX)=(Σa_j)_i=λ_j a_ij。標準偏差√λ_jで割り√λ_j a_ij。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 負荷量を相関と定義、固有ベクトル成分との違いを明示。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0066",
+    "question_sha256": "5b3be8c2962ebfceeb36ae2378c9c4d6e282028d5b9cc5093e392e554c98f311",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 条件付き陽性判定率=TP/(TP+FN)。分母正、適合率と区別。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 分母正、感度と適合率の区別。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0067",
+    "question_sha256": "32d554e5ee18b80b32e8cc993cdcc14403be5e53e14931f6f11c7d6d4d4384cf",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 陰性群の誤陽性比 FP/(TN+FP)、1−specificity。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 陰性母数と特異度の補数を説明。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0068",
+    "question_sha256": "5fd7b27c7d2cbb8138cb58179c1922f90a062ff2c3c13dcdca674ac98068c632",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 独立な陽性陰性の順位比較で勝ち1、同点1/2、負け0の期待値。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 独立な陽性・陰性スコアと同点半加算規約を明記。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0069",
+    "question_sha256": "6702723adffdc43ffd0e9f048c94bb3b4db36b1ca07567189fef7854a44cbc87",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: Σ正定値なら二次形式非負で平方根が距離。平方距離と区別。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 正定値、相関と尺度を考慮、平方根の注意。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0070",
+    "question_sha256": "145bf209576b1f3323077dddbd268c74d5280b7ba23710bed25f359a60749a2f",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: クラスタ所属点と中心との差の二乗ノルムを全点で総和。中心微分から平均。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 非空クラスタ、二乗距離の目的関数と中心の平均。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0071",
+    "question_sha256": "847a9724b92f3214763df31945e89d7654004611db3dd1021d59e44c784ef0bf",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 併合平均を加重平均として各群内偏差を展開、交差項0、増分 n_A n_B/(n_A+n_B) |  | μ_A−μ_B |  | ²。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 併合による群内平方和増分と実装規約差を説明。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0072",
+    "question_sha256": "e42f1c7e50536c31d99bd7b47435433a60afbb3762a9cd596014dc13968a8f10",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: Cov(Λf+ε)=ΛIΛ^T+Ψ、交差共分散0。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 直交・独自成分無相関、共通と独自共分散の分解。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0073",
+    "question_sha256": "838eb326ffca0e666b5e7dbffa19ca37d6bbb539b9afb8805646f1bd51f09e09",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 直交単位分散因子の線形和の分散=Σλ_ij²。斜交では交差項が生じる。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 直交因子の二乗和と斜交因子との差。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0074",
+    "question_sha256": "860ec8ed6d3d7a0441a953639c526286f1fe392b120a955bef01a6b31a88ac24",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 線形結合の共分散 a^TΣ_XY b を両標準偏差の積で割る。正分散条件あり。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 分母正、共分散ブロックと正準相関の関係。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0075",
+    "question_sha256": "84c0aa99ad1653e17c9d4357e2e5e2228a83e10972d8dc2909eb64e9f4f94bd9",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 行別オッズ a/b と c/d の比=ad/bc、全セル正。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: セル正、行別オッズの比、入替時の逆数。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0076",
+    "question_sha256": "55f09a980d5ccbdaeda96c28df3747872d688de0e05f0d08cf4ee8b21651e4a4",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 0/1変数の相関を周辺度数で展開すると分子ad−bc、分母は4周辺度数積の平方根。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 周辺正、符号規約と二値ピアソン相関を説明。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0077",
+    "question_sha256": "6d13930bebea0f234daf64e56ad3ae16472cff4d8567a79ebb3f4f856761134e",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: χ²/Nをmin(r−1,c−1)で規格化して平方根、周辺正かつr,c≥2。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 行列サイズ補正と符号なしの関連尺度。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0078",
+    "question_sha256": "e4f191cd9491bba087fe89c1773016bb9f6aff8c74f362a52779a362b40a5c2c",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 第1列のc_1人をN人から選ぶ組合せのうち第1行a人、第2行c_1−a人を選ぶ比。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 固定周辺の超幾何分布、正確検定の棄却側確率。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0079",
+    "question_sha256": "2d0cb29a970af67c245139bb07e9e072f3a88ba5289be588d9a16f6999faa854",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 観測と期待の差を√Eで割る。二乗和がPearson χ²。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 期待度数正、二乗和と調整済残差との差。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0080",
+    "question_sha256": "fa0b6601540f4887b5d5f1e7c11b71dc6f3bfdb8a7ed90fefcc56e5f32273ebb",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-04.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-20261212-1832-58d4a7c2 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649235825: 独立期待度数 m_ij が行・列効果の積に分解され、対数で加法、交互作用なし。識別制約は別。。独立教材 qa-20261212-1832-c64a7f91-e https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649278480: 交互作用なしの独立モデル、識別制約の必要性。。候補blob 82434c57a401167345ae4eac16a31072eafabca9・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  }
+]

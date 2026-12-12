@@ -1,0 +1,362 @@
+[
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0001",
+    "question_sha256": "ced321ee391dde7b3c491fa2e40522f75cefb864bc32ff72bbff65330b58bbac",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 定義 E[e^{tX}]、原点近傍有限なら積率導出可能。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 積率母関数（公式範囲表p1）: 原点近傍有限と指数の期待値が明確。特性関数との区別が誤解防止。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0002",
+    "question_sha256": "fce6e2b7408bba0b17b6c291ef626bf9237a4b10c19e2159a4c8d19e45d84aac",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: r階微分で X^r e^{tX}、t=0 で E[X^r]。原点近傍有限が微分交換を保証。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 積率母関数（公式範囲表p1）: r正整数と原点評価を明示。微分による原点積率の想起に有効。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0003",
+    "question_sha256": "691e9fb5b287515d5ac3d7df8939e4865ec4d2dea217882eca6fcf8b8a5da35a",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 独立性で E[e^{tX}e^{tY}]=M_X(t)M_Y(t)。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 積率母関数（公式範囲表p1）: 独立と無相関を区別し、積の期待値分解を説明。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0004",
+    "question_sha256": "913ad1ef5582bcee1527072aae4997ff0d39dfe356066b84554a2e564e3a8d03",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: E[s^X]=Σ p_k s^k。0≤s≤1 で絶対収束。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 確率母関数（公式範囲表p1）: 非負整数、質量関数と変数の範囲を明記。係数の意味が明確。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0005",
+    "question_sha256": "f537d57b314b6aa2fe5674f1352598649fa05b686e5a4d6604b70fa0c776fbc0",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 原点でのk階微分が k!p_k、k=0も成立。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 確率母関数（公式範囲表p1）: 原点係数と階乗の関係、k=0の場合も説明。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0006",
+    "question_sha256": "a00b49dfcfab0b81f07eb65e81db9a9b2ba6dbc45db53007e171fd4059bd9a19",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 20,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: E[X²]−E[X]² を条件付き二次積率で分解すると全分散公式。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 条件付き期待値（公式範囲表p1）: 二乗可積分性を限定し、条件内と条件間の分散を日本語で対応。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0007",
+    "question_sha256": "049bf8283e0fbc41a254bee495ab5277d7217d8621031cb7fd2f12d05705b6c2",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 条件付き期待値の塔則、可積分性のみで成立。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 条件付き期待値（公式範囲表p1）: 条件付き期待値の縦棒が全角混在だが意味明確。独立不要の説明が有用。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0008",
+    "question_sha256": "e0a02f703d8989642199b6bdbe2229187c251ef97478a6a41bf2e3efed97887e",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 同時密度をy全域で積分して周辺密度を得る。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 周辺分布（公式範囲表p1）: 台外ゼロで積分域が一意。離散との対比が有効。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0009",
+    "question_sha256": "f8bf6c4a90b47f62fbcee7c0404d3bf91ea7617fe22e9ef4dd3893dfc2542f41",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 同時密度を正の周辺密度で割ると条件付き密度、x積分1。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 条件付き密度（公式範囲表p1）: 分母正条件と積分1の規格化を説明。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0010",
+    "question_sha256": "83268637c1ce535960cf8088867036b93c1c53df98ca5391838ac421e64cb0e7",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: {T>t} は {T≤t} の補事象、1−F_T(t)。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 生存関数（公式範囲表p1）: 補事象と密度との差を明記。短い想起問題として適切。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0011",
+    "question_sha256": "3f4bab0a02ea7f8c26d787b3af0be1561b6e17379c04699795343aff834f02c6",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 14,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 変数変換公式 f_X(h(y)) | h'(y) | （密度のa.e.の等式）。逆関数の微分可能性・単調性が提示済み。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 変数変換（公式範囲表p1）: 逆関数微分と絶対値を説明、減少変換も含む。密度は通常a.e.の意味。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0012",
+    "question_sha256": "42bd3515b8ba12bab9e2b42c1c5acaa41bc842ae08e86b08e6c0ef4765f4a033",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: Box-Cox標準形 (x^λ−1)/λ、λ→0でlog x。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: Box-Cox変換（公式範囲表p1）: 正値とλ≠0を明示、対数への接続で意味を補う。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0013",
+    "question_sha256": "84e9368bc7700cceb43672985b44c164ea4175762fc29dc60c4a53f8d9c21d96",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 一次デルタ法で極限分散 g'(θ)^2v、微分可能・g'非ゼロ明記。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: デルタ法（公式範囲表p1）: 漸近正規性・非退化条件と一次展開を説明。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0014",
+    "question_sha256": "e56c5ea2618d5f46f98cf3e25b1f098edbd8d30e81cd3142058803c1fd68d5fe",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 率βの密度 β^α x^{α−1}exp(−βx)/Γ(α)、ガンマ積分で正規化。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: ガンマ分布（公式範囲表p1）: 形状・率の母数化と台を区別、尺度との混同防止。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0015",
+    "question_sha256": "a3472b1c2af74593899917d8ed54e8a31aad86d429d1baf6994c35ac7d7f07f4",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 尺度θのガンマ分散 αθ²、率の逆数と整合。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: ガンマ分布（公式範囲表p1）: 尺度と率の両表現を示し、二乗依存を説明。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0016",
+    "question_sha256": "7f63cb78ec96db7da10c4dcaa6c9b91dc2f2cebd285e85e407c6967f1904a53e",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 18
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: ベータ積分比 B(α+1,β)/B(α,β)=α/(α+β)。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: ベータ分布（公式範囲表p1）: 形状正と台、相対形状と平均の関係が有用。導出は簡略。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0017",
+    "question_sha256": "12e94a0f6c10a4eb82feceab47ba7b388545bca2f7ae157aa2b918b1b624c62d",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 17,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: E[X²]=α(α+1)/[(α+β)(α+β+1)] から平均平方を引くと原答。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: ベータ分布（公式範囲表p1）: 形状比一定と集中の関係を説明、導出は簡略。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0018",
+    "question_sha256": "731e3535ea91b5a1b0870b5d130e9a3736486ce690ceab0a762dbb396e793009",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: X=e^Z、正規MGFをt=1に代入して exp(μ+σ²/2)。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 対数正規分布（公式範囲表p1）: 正規MGFの評価と中央値の違いを説明。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0019",
+    "question_sha256": "76babfc9bd514a17155e7224953a0fe5bc41c6fd22a32a6662c4dc3ceb73c2a7",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 19,
+      "scope": 15,
+      "learning": 20
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 正規MGF t=2 で E[X²]=exp(2μ+2σ²)、平均平方を引くと原答。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: 対数正規分布（公式範囲表p1）: 二次積率からの導出と対数尺度の区別を明記。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  },
+  {
+    "id": "STAT-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-0020",
+    "question_sha256": "f5445fcc0217ca84b8e6018a63047753a7f9ac8751bf6b5ba6c54dbd6193fca5",
+    "source": "data/staging/batch-20261212-c6af7d29-45b8-4f62-9a71-8c13e5b247d0-01.json",
+    "generator": "c6af7d29-45b8-4f62-9a71-8c13e5b247d0",
+    "reviewer": "integrate-20261212-1832-2f4c9d81",
+    "verdict": "approved",
+    "scores": {
+      "mathematics": 30,
+      "clarity": 15,
+      "explanation": 18,
+      "scope": 15,
+      "learning": 19
+    },
+    "blockers": [],
+    "reason": "独立数理 math-f5f4a8e1-79b2-4d91-a3c7-5e8b46f201de https://github.com/yuta-ara/toukei/pull/91#issuecomment-7648229661: 標準Cauchy密度を位置尺度変換し 1/[πγ(1+((x−x₀)/γ)²)]、平均・分散不存在。。独立教材 qa-20261212-1832-a8f3c2d9 https://github.com/yuta-ara/toukei/pull/91#issuecomment-7649232715: コーシー分布（公式範囲表p1）: 位置・尺度の指定、重い裾と平均不存在の注意が有用。。候補blob d088ccd51b79568bcd4b051c295f96efc5a68768・正規化SHA256・採点・独立性・起点main有効レビュー46ファイル・本番および選択内完全一致・級形式枠・静的LaTeX照合済。 生成者IDは元候補PR本文と照合。",
+    "revision_plan": "不要"
+  }
+]
