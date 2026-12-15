@@ -1,0 +1,402 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0001",
+    "question_sha256": "90351f79aa845b2b99e8a4a6b01e2dd062d4e1e9fb152f48bb8a030d877bd623",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "E(T)=1/λ=4よりλ=0.25/時。STAT-0083の逆向き数値適用であり学習目的の差を要確認。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "λの単位と式を明示。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0002",
+    "question_sha256": "4a57c20733356828d136fc3ad55f5e6177c3058c42ecfeaf1075b4cd7cf86bcf",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "P(T>s+4|T>s)=exp(-1)。STAT-AP-A7F3-GP1-005、STAT-COVP1-20261212-0008、STAT-JP-BULK-0108と無記憶性の理解目的が重複。さらに『故障まで2時間以上経過』は未故障条件が不明瞭。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "既存代表を優先。条件をT>2と明示し、条件付き確率を数値で求める別目的なら再審査。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0003",
+    "question_sha256": "64e10c5e5ccc0924f140ba37f77be8c3141679d310419e69cfdce29f4a84582a",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "t≥0でF(t)=1-exp(-t/4)、t<0で0。平均から率を代入して具体的な分布関数を導く問いであり概念解釈ではない。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "t≥0を明記しcalculationへ再分類、または一般率λで公式再生に改題。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0004",
+    "question_sha256": "b63bc739119a66a2bb312e3f6ba46f4589c80722e2f0cf0b46004acee6c7b640",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "F(4)=1-exp(-1)=0.63212056、中央値4log2。『半数とは限らない』より明確に半数ではない。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "中央値と平均の差を説明し、約63.2%と明答。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0005",
+    "question_sha256": "7876d079eb8f701751d85569405804d86ae6882faceb33c697e99fc0beed5032",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "独立かつ共通率ならラプラス変換の積からGamma(5,2)。STAT-AP-A7F3-GP1-006と加法性の学習目的が実質同じで単純な数字適用。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "既存代表を優先し、異なる率の反例等の別目的を検討。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0006",
+    "question_sha256": "3348044afe7c92558a1aa5b3be84e45a910d8589b365d60dbbc5697987f347b6",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "E(A+B)=2/2+3/2=2.5。独立性や共通率は期待値の線形性自体には不要。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "形状和を経由しない別解と条件の差を明示。0005との学習目的の区別を確認。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0007",
+    "question_sha256": "56f40be0eeb61786485a060a5c13d58133ce57e21b9f3101a3b54be7dd06d136",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "率が異なるとラプラス変換(β1/(β1+s))^α1(β2/(β2+s))^α2は一般に単一ガンマ型にならない。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "具体例または共通率が必要な理由を示し、0005との差を明示。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0008",
+    "question_sha256": "41f562b84d1742fa3b19a5c9ec353fb2b3e5a7d29fde6b4a9b859479de8667a1",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "Y=60Xなら率β/60、形状α不変。STAT-COVP1-20261212-0009の率・尺度の逆数関係の応用。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "元の単位を明記し率2/60を併記、単位変換としての独自性を確認。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0009",
+    "question_sha256": "a77fccb354ec6970a4ea485d4bd576088dfb20f27f986bf77021ae32ff268414",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "2/(2+8)=20/(20+80)=0.2。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "公式α/(α+β)と分母の意味を明示。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0010",
+    "question_sha256": "f9163ed4c60460aa503ee82d10c9635cb729c4b83c3475ba73248e703097486d",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "平均0.2固定でVar=0.16/(α+β+1)。0.16/101<0.16/11。STAT-COVP1-20261212-0011と同じ学習目的の数字替え。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "既存代表を優先。別目的なら分散の具体値や比の計算に変更。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0011",
+    "question_sha256": "03b1fff53b1ecd53b075556e24791274cd1b080515770c50694f8d700b6fc442",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "pの密度p^(α-1)(1-p)^(β-1)を1-pで置換するとBeta(8,2)。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "後半のBeta(20,80)は不要。変換の理由を密度で説明し分類再確認。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0012",
+    "question_sha256": "6d57699795bbed967bcf3fcbf9bb7383dc7ed33d1bface47deaf49c2141e8220",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "連続分布なのでP(p=0.2)=0、平均は実現値を固定しない。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "二重否定をやめ『いいえ。』とし、確率変数の実現値と平均を区別。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0013",
+    "question_sha256": "441b23cba09b3d3563dd87fbe5f45dd88cf9893f115e5f12436c20c2e83b5ca8",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "P(max Xi>θ)=0。θ>0、n≥1の通常の一様分布。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "支持を『取り得る値の範囲』と説明し、準1級としての学習価値を再確認。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0014",
+    "question_sha256": "fd6f86e8f5bd0041fc9cedab047f0b224749e962034fb85ce3b8c92d135b9406",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "L(θ)=θ^-n I(θ≥max Xi)（通常の閉端点密度の約束）。正の最大値で単調減少ゆえ最尤値は最大値。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "θ>0と支持端点の扱いを明示し、式と日本語を対応させる。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0015",
+    "question_sha256": "f8f9c1668accf552880f3f2b07fef0fd22bdc53b38bc816a32b2cbf9f03a95eb",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "母数θ自身の支持ではなく、観測Xの支持[0,θ]がθに依存する。通常の正則条件が成立しない例。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "『標本の支持が母数θに依存する』へ修正し、境界項の説明を加える。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0016",
+    "question_sha256": "d40aa62b110c8a6c77d8beff7a030d85e09e8fd40643836eb16b12db2c282c15",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "F_M(m)=(m/θ)^n、積分からE(M)=nθ/(n+1)。下方バイアスあり。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "(n+1)M/nで不偏となることを説明。θ>0、n≥1。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0017",
+    "question_sha256": "279884751605682c01fb666c296a2005fb2f1aa3c8802a0bc098f557706cd95e",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "y>0の実数逆像は±√yの2個。STAT-COVP1-20261212-0006と複数原像を考慮する同じ学習目的。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "既存代表を優先。密度計算は別目的として再分類。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0018",
+    "question_sha256": "94d87f59a6f492f705295e2099b7492b3624a6d1a0c67b456c6b184c0df02f2c",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "F_Y(y)=F_X(√y)-F_X(-√y)を微分すると両密度の和/(2√y)。問いは一般式の再生・導出で概念の意味解釈ではない。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "formulaとして明確化するか、具体的密度を与えるcalculationへ変更。f_Xの定義を明示。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0019",
+    "question_sha256": "c9b2b2d4da4d3194f3e1a082e6e498039166764ddaaeb1550fbb1753b6dfbb96",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "個別理由に記載の重複・分類・用語不備"
+    ],
+    "reason": "負側の密度寄与f_X(-√y)/(2√y)を落とすため一般には誤り。STAT-COVP1-20261212-0006及び同バッチ0017と実質同じ学習目的。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "既存代表優先。片側支持など本質的に異なる条件なら再審査。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0020",
+    "question_sha256": "2b4715843447f9c88a6f3a5a42372b0f4bf57c629c48660c16a379e3407d992c",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9/batch-76b0a902",
+    "reviewer": "review-20261212-1111-5d42a93e",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 0,
+      "clarity": 0,
+      "explanation": 0,
+      "scope": 0,
+      "learning": 0
+    },
+    "blockers": [
+      "全候補横断照合・公式範囲・第二品質確認未完了"
+    ],
+    "reason": "標準正規Zの二乗はχ²_1の定義。 初回数理所見。全項目の正式採点は未実施（0は未採点のプレースホルダー）。本番・隔離・PR9全800件およびmain候補9ファイルを照合したが全候補との意味重複確認は未完了。",
+    "revision_plan": "定義の日本語と自由度の意味を補足し、全候補との重複を確認。"
+  }
+]

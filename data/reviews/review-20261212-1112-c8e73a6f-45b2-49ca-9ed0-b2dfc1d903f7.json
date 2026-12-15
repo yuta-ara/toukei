@@ -1,0 +1,209 @@
+[
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0081",
+    "question_sha256": "8159e18b93d79a62b7a60b0c000c67b21435ec4978a169c9fef8e4f978bbb969",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "第二品質監査未実施",
+      "全候補横断重複・公式範囲最終確認未実施"
+    ],
+    "reason": "P11=1、P12=0なので状態1は吸収状態。状態2はP21=0.2で離脱可能。0084は同一行列・同一性質の逆方向の問いで、こちらを代表として残す候補。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "吸収状態の定義と状態2が吸収でない理由も説明する。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0082",
+    "question_sha256": "163a95a8fc0979a273853489040f4863efdef0061a19c6084a51dc1ee4724aa3",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "第二品質監査未実施",
+      "全候補横断重複・公式範囲最終確認未実施"
+    ],
+    "reason": "状態2から2回連続で状態2へ遷移する条件付き確率の積は0.8×0.8=0.64。吸収待ち時間の尾確率を求める問題で0083の平均とは目的が異なる。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "遷移ごとの条件付き確率の積とマルコフ性を説明する。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0083",
+    "question_sha256": "540cb1c17c86cb4faaa86252eb0574a97395bdba5a8249dfbfc0f0658461924a",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "形式誤分類"
+    ],
+    "reason": "Tを初到達時刻とすると E[T]=1+0.8E[T]、従って5。正答だが与えられた数値から具体的平均を得るためconceptではなくcalculation。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "typeをcalculationへ修正し、variantも計算目的に合わせ、別ハッシュで再審査。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0084",
+    "question_sha256": "2b72dd84f3bc6bbe6da0373e228a95bc8f37e359286212482e053703afa94307",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "P12=0、かつP11=1なので何期後も状態2へ戻る確率0。0081と同一行列で吸収状態の定義を問うだけで、新しい学習目的が明確でない。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "0081を代表候補にし、本問は異なる学習目的（例：到達可能性と吸収状態の違い）で再設計。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0085",
+    "question_sha256": "a6af6b0d2b114f0ed591a02f37924424935d062efb344939cb2170105cf7e14e",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "第二品質監査未実施",
+      "全候補横断重複・公式範囲最終確認未実施"
+    ],
+    "reason": "X,Yを前後半件数とすれば独立Poisson(λ/2)。P(X=k|X+Y=3)=C(3,k)/8でBin(3,1/2)。0088との重複は0085を代表候補とする。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "独立増分と条件付き二項分布の導出を追加。具体的な分布を求めるため形式の再確認も必要。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0086",
+    "question_sha256": "979d07a90091a43371c510cecb568afeab9806f7aad4006e50771f898f9c9a78",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "第二品質監査未実施",
+      "全候補横断重複・公式範囲最終確認未実施"
+    ],
+    "reason": "独立増分の積を総数3の確率で割れば P(X=3,Y=0)/P(X+Y=3)=1/8。0085の二項分布を数値確率に適用する計算なので目的は区別可能。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "条件付き確率としての立式と0.5の根拠を明記。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0087",
+    "question_sha256": "b111db4961f1c2ac1bf69a9872124b9773c7c96d3e00969d7adb1ef14af92e8a",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "第二品質監査未実施",
+      "全候補横断重複・公式範囲最終確認未実施"
+    ],
+    "reason": "Y=3-XでCov(X,Y)=-Var(X)=-3/4。両者は非退化なので独立ではない。無条件の独立増分とは別の学習目的。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "合計固定だけでは退化時に独立の場合もあるため、条件付き分布が非退化であることを明記。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0088",
+    "question_sha256": "cc27e24ef4dae79c5823767b4da09e9211cc74c2d1a68e87719b1e727d4e407e",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "rejected",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "意味的重複"
+    ],
+    "reason": "条件付きXは0〜3のみ、Bin(3,1/2)。率が正のPoissonは4以上にも正の確率を持つ。同一設定の0085と条件付き分布の知識が同じで、単なる否定形への変更。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "0085を代表候補にし、条件付けの異なる応用へ再設計。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0089",
+    "question_sha256": "7480daff8a5f9205329674cc34464bde94cca2335f306919f151e5309420c209",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "第二品質監査未実施",
+      "全候補横断重複・公式範囲最終確認未実施"
+    ],
+    "reason": "S5=Σ(i=1..5)Xi、線形性から E[S5]=5×1=5。独立性は期待値の加法には不要。0090の分散とは条件・学習目的が異なる。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "期待値の加法に独立性が不要である点を補足。"
+  },
+  {
+    "id": "STAT-76b0a902-79cd-4f12-955e-814906ba142e-0090",
+    "question_sha256": "377d4c0bbd1fbcbfb967a1ee5acf2d18618f30cf1774e30af56abeb6ddd5d45f",
+    "source": "data/staging/batch-20261212-76b0a902-79cd-4f12-955e-814906ba142e.json",
+    "generator": "PR9:generate/pre1-800-20261212-76b0a9（元生成セッションID未確認）",
+    "reviewer": "review-20261212-1112-c8e73a6f-45b2-49ca-9ed0-b2dfc1d903f7",
+    "verdict": "hold",
+    "scores": {
+      "mathematics": 30,
+      "clarity": null,
+      "explanation": null,
+      "scope": null,
+      "learning": null
+    },
+    "blockers": [
+      "第二品質監査未実施",
+      "全候補横断重複・公式範囲最終確認未実施"
+    ],
+    "reason": "Var(S5)=ΣVar(Xi)=5×2=10（独立により交差共分散0）。0091の異時点共分散とは学習目的が異なる。 本番162問の該当論点（STAT-0223、STAT-0231）とは上記の問いは異なる。全候補横断照合・公式範囲表の実確認・MathJax実描画・Python lintは未実施。数理のみ採点し、他項目は未確定(null)。",
+    "revision_plan": "独立性の必要性、分散と標準偏差の区別を補足。"
+  }
+]
