@@ -1,0 +1,342 @@
+[
+  {
+    "id": "STAT-e614b-20261212-0001",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "処理",
+    "type": "concept",
+    "question": "実験計画における処理とは何を指すか。",
+    "answer": "実験単位に割り付ける実験条件を指す。",
+    "explanation": "例えば薬の種類や肥料の量など、効果を比較するため意図的に設定する条件が処理である。測定して得られる結果そのものとは異なる。",
+    "family_id": "g2-experiment-処理",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "処理"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0002",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "因子と水準",
+    "type": "concept",
+    "question": "実験で操作する因子とその水準を区別するとどうなるか。",
+    "answer": "因子は効果を調べる要因、水準はその要因に設定する個々の値や条件である。",
+    "explanation": "温度を調べる実験なら温度が因子で、20度、30度、40度などが水準である。複数の因子を用いる場合は水準の組合せが処理になることもある。",
+    "family_id": "g2-experiment-因子と水準",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "因子と水準"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0003",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "応答変数",
+    "type": "concept",
+    "question": "実験の応答変数は何を表すか。",
+    "answer": "処理の効果を評価するために観測する結果の変数である。",
+    "explanation": "薬の効果を調べるときの血圧変化量などが応答変数である。薬の種類などの説明変数とは役割が異なる。",
+    "family_id": "g2-experiment-応答変数",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "応答変数"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0004",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "実験単位",
+    "type": "concept",
+    "question": "実験単位とはどのような単位か。",
+    "answer": "処理を独立に割り付ける対象の最小単位である。",
+    "explanation": "水槽ごとに餌を変えるなら実験単位は水槽である。同じ水槽内の複数の魚を測定しても、その水槽内では別々に処理が割り付けられたわけではない。",
+    "family_id": "g2-experiment-実験単位",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "実験単位"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0005",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "処理群",
+    "type": "concept",
+    "question": "処理群とは何か。",
+    "answer": "調べたい処理を割り付けた実験単位の集まりである。",
+    "explanation": "新薬の試験では新薬を受ける群が処理群になる。効果を評価するには適切な比較対象や測定条件も必要である。",
+    "family_id": "g2-experiment-処理群",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "処理群"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0006",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "対照群",
+    "type": "concept",
+    "question": "実験の対照群はどのような群か。",
+    "answer": "処理の効果を比較する基準となる条件を割り付けた群である。",
+    "explanation": "対照群は無処理だけでなく従来薬や標準的な処理を受ける場合もある。処理群との違いを目的の処理に帰属しやすくするため、ほかの条件をそろえる工夫が重要になる。",
+    "family_id": "g2-experiment-対照群",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "対照群"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0007",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "無作為化",
+    "type": "concept",
+    "question": "実験計画の原則でいう無作為化とは何か。",
+    "answer": "実験単位への処理の割付などを確率的な手続きで決めることである。",
+    "explanation": "割付を恣意的に決めないことで、既知・未知の背景要因が処理と系統的に結び付くのを防ぎやすくする。ただし個々の実験で背景が完全に一致する保証はない。",
+    "family_id": "g2-experiment-無作為化",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "無作為化"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0008",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "反復",
+    "type": "concept",
+    "question": "フィッシャーの三原則における反復とは何か。",
+    "answer": "同じ処理を複数の独立した実験単位に割り付けることである。",
+    "explanation": "独立な実験単位を増やすと処理効果のばらつきを推定しやすくなる。同一試料の繰り返し測定だけでは、実験単位間のばらつきを評価する反復とはならない。",
+    "family_id": "g2-experiment-反復",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "反復"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0009",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "局所管理",
+    "type": "concept",
+    "question": "実験計画でいう局所管理はどのような工夫か。",
+    "answer": "似た実験単位をまとめるなどして、目的外の要因による変動を抑える工夫である。",
+    "explanation": "例えば土壌条件の似た区画をブロックに分け、各ブロック内で処理を比較する。目的の処理効果と土壌差を区別しやすくなる。",
+    "family_id": "g2-experiment-局所管理",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "局所管理"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0010",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "ブロック化",
+    "type": "concept",
+    "question": "実験単位をブロックに分ける目的は何か。",
+    "answer": "処理と無関係な既知の変動要因を管理し、処理間の比較精度を高めることである。",
+    "explanation": "機械ごとに測定値が異なるなら機械をブロックとして、その中で処理を割り付ける。ブロック内の比較を通じて機械差の影響を抑えやすくなる。",
+    "family_id": "g2-experiment-ブロック化",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "ブロック化"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0011",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "盲検化",
+    "type": "concept",
+    "question": "実験で評価者に処理内容を知らせない盲検化は何を防ぐためか。",
+    "answer": "評価者の期待や先入観による測定・判定の偏りを抑えるためである。",
+    "explanation": "処理群を知っている評価者が無意識に高く評価する可能性を減らす。処理を無作為に割り付ける操作とは目的が異なる。",
+    "family_id": "g2-experiment-盲検化",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "盲検化"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0012",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "プラセボ",
+    "type": "concept",
+    "question": "薬の比較試験でプラセボを用いる主な目的は何か。",
+    "answer": "有効成分を含まない比較条件を設け、期待や治療を受ける行為の影響と薬の効果を区別しやすくすることである。",
+    "explanation": "プラセボを対照群に使うことで、服薬に伴う期待などが両群に生じるようにする。盲検化や無作為化を併用することが多い。",
+    "family_id": "g2-experiment-プラセボ",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "プラセボ"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0013",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "一元配置実験とはどのような実験か。",
+    "answer": "一つの因子の複数の水準を処理条件として比較する実験である。",
+    "explanation": "肥料の種類だけを変えて植物の成長を比較する場合などが該当する。因子の数が一つであることを表し、処理群が一つであるという意味ではない。",
+    "family_id": "g2-experiment-一元配置分散分析",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0014",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "通常の一元配置分散分析で検定する帰無仮説は何か。",
+    "answer": "比較するすべての群の母平均が等しいことである。",
+    "explanation": "例えば3種類の処理なら3群の母平均が同じという仮説を検定する。有意でも、どの群同士が異なるかはこの検定だけでは決まらない。",
+    "family_id": "g2-experiment-一元配置分散分析",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0015",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "一元配置分散分析の群内変動は何を表しているか。",
+    "answer": "同じ群に属する観測値が、その群の平均からどれだけばらつくかを表す。",
+    "explanation": "処理条件が同じでも観測値は一致しないことがある。群内平方和はそれぞれの観測値と所属群の平均の差の二乗を合計して求める。",
+    "family_id": "g2-experiment-分散分析表",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0016",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "群間変動が群内変動より相対的に大きいとき、分散分析では何を疑うか。",
+    "answer": "群の母平均がすべて同じという仮説が成り立たない可能性を疑う。",
+    "explanation": "通常の一元配置分散分析では群間平均平方と群内平均平方の比をF統計量として用いる。自由度や分布に基づく判断が必要で、群間変動が大きいという印象だけで有意とは断定できない。",
+    "family_id": "g2-experiment-分散分析表",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0017",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "一元配置分散分析の群内平均平方は、通常のモデルで何を推定する量か。",
+    "answer": "各群に共通する誤差分散を推定する量である。",
+    "explanation": "独立性と共通分散を仮定した通常のモデルでは、群内平方和を群内自由度で割った量の期待値が誤差分散になる。群平均の差そのものを表す量ではない。",
+    "family_id": "g2-experiment-分散分析表",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0018",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "分散分析表",
+    "type": "concept",
+    "question": "一元配置分散分析のF統計量が0未満になることはあるか。",
+    "answer": "通常のF統計量が定義できる場合、負になることはない。",
+    "explanation": "群間平均平方と群内平均平方は二乗和を自由度で割った非負の量であり、分母が正なら比も非負である。分母が0の場合には通常の比が定義できない。",
+    "family_id": "g2-experiment-分散分析表",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "分散分析表"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0019",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "一元配置分散分析",
+    "type": "concept",
+    "question": "一元配置分散分析で各群の観測数が等しくなければ検定できないか。",
+    "answer": "通常の一元配置分散分析は群の観測数が等しくなくても実施できる。",
+    "explanation": "各群の観測数を反映して平方和と自由度を求める。独立性や等分散性など、通常のF検定が用いる仮定を確認することは別に必要である。",
+    "family_id": "g2-experiment-一元配置分散分析",
+    "variant": "interpretation",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "一元配置分散分析"
+    ]
+  },
+  {
+    "id": "STAT-e614b-20261212-0020",
+    "grade": "2級",
+    "category": "実験計画",
+    "subcategory": "無作為化",
+    "type": "concept",
+    "question": "無作為に処理を割り付けることと、母集団から無作為に標本を選ぶことは何が違うか。",
+    "answer": "前者は処理と背景要因の結び付きを抑えるため、後者は母集団への推測を支えるための操作である。",
+    "explanation": "例えば募集した参加者を無作為に2群に割り付けると群間の因果比較を支えやすいが、参加者が母集団から無作為に選ばれていなければ結果を母集団全体に一般化する際に注意が必要である。",
+    "family_id": "g2-experiment-無作為化",
+    "variant": "definition",
+    "difficulty": "basic",
+    "tags": [
+      "実験計画",
+      "無作為化"
+    ]
+  }
+]
